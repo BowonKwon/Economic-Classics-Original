@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>두 비율 — 인구와 식량 (토머스 로버트 맬서스) — 원전으로 읽는 경제사상사</title><meta name="description" content="맬서스 『인구론』 익명 초판(1798)의 1–2장을 원문으로 읽고 1803년 2판과 대조한 뒤, 흔히 도는 통념 다섯 줄을 원문과 맞대 본다.">
+<script>(function(){var k="eco-theme";try{var q=new URLSearchParams(location.search).get("theme");if(q==="light"||q==="dark"){localStorage.setItem(k,q)}else if(q==="auto"){localStorage.removeItem(k)}var v=localStorage.getItem(k);if(v)document.documentElement.setAttribute("data-theme",v)}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8f7f3;--bg2:#efede6;--card:#ffffff;--line:#ddd9cf;--line2:#ebe7df;--fg:#1d1f24;--fg2:#565a63;--fg3:#7d818b;--accent:#285f86;--accent2:#9a5a2c;--mark:#1d1f24;--life:#c9d6e0;--grid:#e7e3da;--shadow:0 1px 2px rgba(30,32,40,.05),0 6px 18px rgba(30,32,40,.05);
+--display:"Noto Serif KR","Source Serif 4",Georgia,serif;--body:"Noto Sans KR",-apple-system,"Segoe UI","Apple SD Gothic Neo",Roboto,sans-serif;
+--math:"STIX Two Math","Cambria Math","Latin Modern Math","Noto Serif KR",Georgia,serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}
+*{box-sizing:border-box}html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font:16px/1.75 var(--body);background:var(--bg);color:var(--fg);overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:.55rem 1rem;display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap}
+header .brand{font-family:var(--display);font-weight:600;font-size:1.05rem;color:var(--fg)}
+header nav{display:flex;gap:.9rem;flex-wrap:wrap}header nav a{color:var(--fg2);font-size:.92rem;border-bottom:2px solid transparent}header nav a:hover{text-decoration:none;color:var(--fg)}header nav a.on{color:var(--fg);border-bottom-color:var(--accent2)}
+header .right{margin-left:auto;display:flex;gap:.6rem;align-items:center}
+header .hub{display:inline-flex;align-items:center;height:30px;padding:0 .8rem;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);font-size:.84rem;font-weight:600;white-space:nowrap}header .hub:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+header .lang{font-size:.88rem;color:var(--fg2);border:1px solid var(--line);border-radius:999px;padding:.15rem .7rem}header .lang:hover{text-decoration:none;color:var(--fg)}
+.theme{border:1px solid var(--line);background:transparent;color:var(--fg2);border-radius:999px;width:30px;height:30px;cursor:pointer;font-size:.9rem;line-height:1;padding:0}
+main{max-width:980px;margin:0 auto;padding:1.5rem 1rem 4rem;min-width:0}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.3;margin:.3rem 0 .6rem;text-wrap:balance}
+h2{font-family:var(--display);font-weight:600;font-size:1.25rem;line-height:1.35;margin:2.3rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--line);text-wrap:balance}
+h3{font-size:1.02rem;line-height:1.45;margin:1.6rem 0 .4rem}
+.eyebrow{color:var(--fg3);font-size:.86rem;margin:0}
+.hero{padding:.4rem 0 .4rem}.hero h1{font-size:clamp(1.8rem,4vw,2.5rem)}.lead{color:var(--fg2);font-size:1.06rem;max-width:68ch;margin:.2rem 0 .4rem}
+.meta{display:grid;grid-template-columns:max-content 1fr;gap:.15rem .9rem;font-size:.9rem;color:var(--fg2);margin:.3rem 0 .8rem;max-width:72ch}.meta dt{color:var(--fg3)}.meta dd{margin:0}
+.sum{border:1px solid var(--line);border-left:4px solid var(--accent2);border-radius:0 10px 10px 0;background:var(--card);padding:.7rem 1.1rem .75rem;margin:.6rem 0 1.2rem;max-width:76ch;box-shadow:var(--shadow)}
+.sum dl{margin:0}.sum dt{font-weight:700;font-size:.9rem;color:var(--fg);margin-top:.45rem}.sum dt:first-child{margin-top:0}.sum dd{margin:.05rem 0 0;line-height:1.65}
+:lang(ko) p,:lang(ko) li,:lang(ko) .lead,:lang(ko) blockquote,:lang(ko) figcaption,:lang(ko) .sum dd,:lang(ko) .meta dd{word-break:keep-all;overflow-wrap:anywhere}
+.prose p,.prose ul,.prose ol,.prose blockquote{max-width:72ch}.prose p{margin:.8rem 0}.prose ul,.prose ol{padding-left:1.3rem}.prose li{margin:.3rem 0}
+blockquote{border-left:4px solid var(--accent);background:var(--bg2);border-radius:0 10px 10px 0;padding:.75rem 1.1rem;margin:.8rem 0 1rem;font-family:var(--display);font-weight:400}blockquote p{margin:0}
+code{font-size:.88em;background:var(--bg2);border-radius:4px;padding:.05rem .3rem}
+.eq{font-family:var(--math)}p.eqblock{display:flex;align-items:baseline;gap:1rem;justify-content:space-between;max-width:52ch;margin:1rem 0 1rem 1.2rem;padding:.55rem 1rem;background:var(--bg2);border-radius:8px;font-size:1.08rem}p.eqblock .eqno{color:var(--fg3);font-size:.9rem;font-family:var(--body)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.6rem 0}th,td{border-bottom:1px solid var(--line2);padding:.42rem .6rem;text-align:left;vertical-align:top}
+thead th{color:var(--fg2);font-weight:600;font-size:.84rem;border-bottom:1px solid var(--line)}tbody tr:nth-child(even){background:color-mix(in srgb,var(--bg2) 55%,transparent)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td.v{white-space:nowrap}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 .3rem;margin:.6rem 0 1rem}.wrap table{margin:0}.wrap th,.wrap td{overflow-wrap:normal;word-break:normal;min-width:4.5em}:lang(ko) .wrap td{word-break:keep-all}
+.wrap td:first-child,.wrap th:first-child{min-width:0}
+figure{margin:1.2rem 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1rem .8rem;box-shadow:var(--shadow)}
+.chart{overflow-x:auto;-webkit-overflow-scrolling:touch}.chart svg{min-width:860px}
+svg{max-width:100%;height:auto;display:block}svg text{font-family:var(--body);fill:var(--fg2);font-size:13px}svg text.ttl{fill:var(--fg);font-size:15px;font-weight:700}svg text.axt{fill:var(--fg);font-size:13px;font-weight:600}svg text.lg{font-size:12.5px}
+svg .grid{stroke:var(--grid)}svg .ax{stroke:var(--line)}svg .life{fill:var(--life)}svg .mk-first{fill:var(--mark)}svg .mk-cmp{fill:var(--card);stroke:var(--mark);stroke-width:1.6}svg .mk-base{fill:var(--accent2)}
+svg g.m:hover .mk-first,svg g.m:hover .mk-base{stroke:var(--accent);stroke-width:2}svg g.m:hover .mk-cmp{stroke:var(--accent)}
+details{margin-top:.6rem}summary{cursor:pointer;color:var(--fg2);font-size:.88rem}
+.vf{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0 .2rem;font-size:.86rem;align-items:center}.vf span{color:var(--fg3);margin-right:.2rem}
+.vf button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:.15rem .7rem;cursor:pointer}.vf button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.pn{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:2.4rem;padding-top:1rem;font-size:.92rem}.pn a[rel=next]{margin-left:auto;text-align:right}.pn small{display:block;color:var(--fg3)}
+footer{border-top:1px solid var(--line);color:var(--fg3);font-size:.82rem;padding:1.2rem;text-align:center}
+@media(max-width:640px){header{gap:.6rem}header .right{gap:.5rem;margin-left:0}main{padding:1.2rem 1rem 4rem}p.eqblock{margin-left:0}.meta{grid-template-columns:1fr}.meta dt{margin-top:.25rem}}
+
+h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,.9rem)}
+@media(min-width:900px){body{overflow-x:clip}h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,3.9rem)}.sibs{top:var(--hh,3.9rem);max-height:calc(100vh - var(--hh,3.9rem) - .8rem)}}
+.hx{margin-left:.45rem;font-family:var(--body);font-size:.8em;font-weight:400;color:var(--fg3);opacity:0;transition:opacity .15s}.hx:hover{text-decoration:none;color:var(--accent)}
+h2:hover .hx,h3:hover .hx,.hx:focus-visible{opacity:1}@media(hover:none){.hx{opacity:.6}}
+nav.toc{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:.7rem 1rem .8rem;margin:1.3rem 0 .2rem;font-size:.92rem;max-width:72ch}
+nav.toc b{display:block;font-size:.84rem;font-weight:600;color:var(--fg2);margin-bottom:.3rem}
+nav.toc ul{list-style:none;margin:0;padding:0;columns:2;column-gap:1.8rem;max-width:none}nav.toc li{margin:0;padding:.14rem 0;break-inside:avoid;line-height:1.5}
+@media(max-width:640px){nav.toc ul{columns:1}}
+.chlist{margin:.1rem 0 1rem;font-size:.92rem}.chlist summary{font-size:.92rem}.chlist summary small{color:var(--fg3);margin-left:.4rem}
+.chlist ol,.chlist .box{list-style:none;margin:.5rem 0 .4rem;padding:.6rem 1rem .7rem;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:72ch}
+.chlist li{margin:0;padding:.16rem 0;line-height:1.5}.chlist li small{color:var(--fg3);margin-left:.35rem;white-space:nowrap}
+.chlist a[aria-current]{color:var(--fg);font-weight:600}.chlist p{margin:.3rem 0 0;font-size:.88rem}
+.chlist .tree,.chlist .tree ul{list-style:none;margin:0;padding:0}.chlist .tree>li{padding:.3rem 0}.chlist .tree>li>a{font-weight:600}
+.chlist .tree ul{padding-left:1rem;font-size:.95em}.chlist .box b{display:block;margin:.7rem 0 .1rem;font-size:.84rem;font-weight:600;color:var(--fg2);border-top:1px solid var(--line2);padding-top:.6rem}
+.totoc{position:fixed;right:.9rem;bottom:.9rem;z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow)}
+.tolang{position:fixed;bottom:.9rem;right:calc(.9rem + var(--tocw,0px));z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.tolang.show{opacity:1;visibility:visible}.tolang:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.totoc:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.navjs .totoc{opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.navjs .totoc.show{opacity:1;visibility:visible}
+@media print{.totoc,.tolang,.hx{display:none}}
+</style></head><body>
+<header><a class="brand" href="index.html">원전으로 읽는 경제사상사</a><nav><a href="index.html">처음</a><a href="index.html#pages" class="on">면</a><a href="method.html">방법</a></nav>
+<div class="right"><a class="hub" href="https://bowonkwon.github.io/">공개 자료 허브</a><button id="theme" class="theme" type="button" aria-label="테마">◑</button><a class="lang" href="../en/malthus.html">English</a></div></header>
+<main><p class="eyebrow">17면 가운데 5번째 · 토머스 로버트 맬서스</p><h1>토머스 로버트 맬서스 『인구론』 1798 1–2장 — 두 비율</h1><dl class="meta"><dt>저작</dt><dd>『인구론』 초판 1798 1–2장</dd><dt>기준 본문</dt><dd>초판 1798</dd><dt>대조</dt><dd>2판 1803</dd></dl><aside class="sum" aria-label="요약"><dl><dt>무엇을 보는 면인가</dt><dd>맬서스 『인구론』 익명 초판(1798)의 1–2장을 원문으로 읽고 1803년 2판과 대조한 뒤, 흔히 도는 통념 다섯 줄을 원문과 맞대 본다.</dd><dt>무엇이 보이는가</dt><dd>「식량은 등차로 는다」는 관찰이 아니라 가정이다. 맬서스는 영국 섬의 생산이 25년마다 현재 생산량만큼씩 는다고 잡으면서 「틀림없이 진실을 훨씬 넘어서는 것이지만」이라고 스스로 적었다(1798, 2장 22면). 수열은 초판에서 225년 뒤 512 대 10까지, 2판에서 200년 뒤 256 대 9까지 간다.</dd><dt>조심할 것</dt><dd>「도덕적 억제」라는 이름은 2판의 것이지만 혼인을 미루는 억제 자체는 초판에도 있다. 3–6판은 대조하지 않았다.</dd></dl></aside><details class="chlist"><summary>면 목록 <small>17면 가운데 5번째</small></summary><ol><li><a href="quesnay.html">1. 경제표 — 프랑수아 케네</a></li><li><a href="smith-division-of-labour.html">2. 분업 — 애덤 스미스</a></li><li><a href="smith-price.html">3. 가격 — 애덤 스미스</a></li><li><a href="smith-invisible-hand.html">4. 보이지 않는 손 — 애덤 스미스</a></li><li><a href="malthus.html" aria-current="page">5. 두 비율 — 토머스 로버트 맬서스</a> <small>지금 읽는 면</small></li><li><a href="say.html">6. 판로 — 장바티스트 세이</a></li><li><a href="ricardo.html">7. 외국 무역 — 데이비드 리카도</a></li><li><a href="mill.html">8. 소유 — 존 스튜어트 밀</a></li><li><a href="marx.html">9. 상품 — 카를 마르크스</a></li><li><a href="jevons.html">10. 효용과 교환 — 윌리엄 스탠리 제번스</a></li><li><a href="menger.html">11. 가치론 — 카를 멩거</a></li><li><a href="walras.html">12. 라레테 — 레옹 왈라스</a></li><li><a href="marshall.html">13. 가위의 두 날 — 앨프리드 마셜</a></li><li><a href="pareto.html">14. 소득 곡선 — 빌프레도 파레토</a></li><li><a href="veblen.html">15. 과시적 소비 — 소스타인 베블런</a></li><li><a href="pigou.html">16. 사회적 순생산물 — 아서 세실 피구</a></li><li><a href="schumpeter.html">17. 창조적 파괴 — 조지프 슘페터</a></li></ol><p><a href="index.html#pages">면 목록</a></p></details><div class="prose"><nav class="toc" id="toc" aria-label="이 면의 절"><b>이 면의 절</b><ul><li><a href="#about">이 면에서 읽는 것</a></li><li><a href="#structure">논증의 짜임</a></li><li><a href="#ch1">1장 문제와 두 비율 (1798, 1–17면)</a></li><li><a href="#ch2">2장 비율의 근거와 결과 (1798, 18–38면)</a></li><li><a href="#propositions">세 명제 (1798, 2장 37–38면)</a></li><li><a href="#myths">통념 대 원문</a></li><li><a href="#editions">판 차이 — 1798 초판과 1803 2판</a></li><li><a href="#later">수치에 대하여</a></li><li><a href="#related">같은 사이트의 면</a></li><li><a href="#sources">출처</a></li></ul></nav><h2 id="about">이 면에서 읽는 것<a class="hx" href="#about" aria-label="‘이 면에서 읽는 것’ 절로 바로 가는 링크">#</a></h2>
+<p>토머스 로버트 맬서스의 『인구의 원리에 관한 시론(An Essay on the Principle of Population)』 익명 초판(1798)의 1장(1–17면)과 2장(18–38면)을 단락 단위로 읽고, 1803년 실명 2판의 서문과 1권 1–2장을 대조한다. 초판 1장은 문제 설정(고드윈·콩도르세의 완성 가능성론에 대한 반론)과 두 공준·두 비율, 2장은 두 비율의 근거·계산과 그 결과(진동)를 다룬다.</p>
+<p><strong>원문.</strong> 기준 판은 초판이다(London: J. Johnson, 1798, 익명, University of Toronto 소장본 스캔). 대조 판은 2판이다(「A New Edition, Very Much Enlarged」, London: J. Johnson, 1803, University of California 소장본 스캔). 위키문헌 전사본은 쓰지 않았다(장 면이 본문 대신 틀 호출 문자열만 보여 준다).</p>
+<p><strong>위치 표기.</strong> 1798 판은 장과 면으로 적는다(「1798, 2장 22면」). 이 판에는 대조할 표준 단락 번호가 없어 단락 번호를 매기지 않았다. 1803 판은 권·장·면(「1803, 1권 1장 5면」)으로 적는다.</p>
+<p><strong>표기.</strong> 각 대목은 원문 · 옮김 · 풀이 순서다. 두 판 모두 긴 s(ſ)를 쓰는데 인용에서는 s 로 옮겼다(「fubfiftence」→「subsistence」). 그 밖의 철자(「shew」)는 그대로 둔다. 숫자는 면 그림으로 확인했다. 스캔 글자층은 숫자를 잘못 읽는 곳이 있다(1803 8면 「32」를 「33」으로).</p>
+<p><strong>핵심 용어.</strong></p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>원어</th>
+<th>옮김</th>
+<th>위치</th>
+<th>메모</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>postulata</td>
+<td>공준</td>
+<td>1798, 1장 11면</td>
+<td>식량의 필요, 남녀 정념의 불변</td>
+</tr>
+<tr>
+<td>geometrical ratio / arithmetical ratio</td>
+<td>등비 / 등차 비율</td>
+<td>1798, 1장 14면</td>
+<td>오늘날 말로 기하급수·산술급수</td>
+</tr>
+<tr>
+<td>check</td>
+<td>억제</td>
+<td>1798, 1장 14면</td>
+<td>「strong and constantly operating check」</td>
+</tr>
+<tr>
+<td>misery and vice</td>
+<td>비참과 악덕</td>
+<td>1798, 1장 15면</td>
+<td>초판의 두 결과</td>
+</tr>
+<tr>
+<td>oscillation</td>
+<td>진동</td>
+<td>1798, 2장 31면</td>
+<td>인구·임금·경작의 순환</td>
+</tr>
+<tr>
+<td>preventive / positive checks</td>
+<td>예방적 / 적극적 억제</td>
+<td>1803, 1권 2장 9면</td>
+<td>초판은 1–3장에 없다. 「preventive check」는 4장 머리 요약(53면)과 목차의 4장 항목에 먼저 나오고 본문에서는 62면에, 「positive check」는 본문 63면(4장)에 처음 나온다. 목차에서 positive check 는 5장 항목에 있다. 2판은 1권 2장에서 이 둘로 분류한다</td>
+</tr>
+<tr>
+<td>moral restraint</td>
+<td>도덕적 억제</td>
+<td>1803, 1권 2장 11면</td>
+<td>2판에서 정의</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="structure">논증의 짜임<a class="hx" href="#structure" aria-label="‘논증의 짜임’ 절로 바로 가는 링크">#</a></h2>
+<p>맬서스는 아래 순서를 「Assuming then」「Consequently」「This implies」로 잇는다.</p>
+<ol>
+<li><strong>공준 둘.</strong> 식량은 필요하다. 남녀의 정념은 지금과 같다.</li>
+<li><strong>그러므로</strong> 인구의 힘은 식량을 생산하는 힘보다 한없이 크다(1798, 13면).</li>
+<li><strong>두 비율.</strong> 인구는 억제되지 않으면 등비로 는다. 근거는 미국의 25년 배가다(20–21면). 식량은 기껏해야 등차로 는다. 근거는 「진실을 훨씬 넘는」 가정이다(21–22면).</li>
+<li><strong>두 힘의 효과는 같게 유지되어야 하므로</strong> 억제가 작동한다. 그 결과는 비참(필연)과 악덕(개연)이다(15면). 인구가 늘면 임금이 내리고 식량값이 올라, 혼인이 줄고 경작이 느는 진동이 생긴다(29–31면).</li>
+<li><strong>결론.</strong> 완성된 평등 사회는 불가능하다(16–17면).</li>
+</ol>
+<p>짜임에는 비대칭이 하나 있다. 3번에서 인구 쪽 근거는 관찰이고, 등차 비율 쪽 근거만 관찰이 아니라 가정이다.</p>
+<h2 id="ch1">1장 문제와 두 비율 (1798, 1–17면)<a class="hx" href="#ch1" aria-label="‘1장 문제와 두 비율 (1798, 1–17면)’ 절로 바로 가는 링크">#</a></h2>
+<h3>누구와 논쟁하는가 (1798, 1장 1–10면)</h3>
+<blockquote>
+<p>The most important argument that I shall adduce is certainly not new. The principles on which it depends have been explained in part by Hume, and more at large by Dr. Adam Smith. It has been advanced and applied to the present subject, though not with its proper weight, or in the most forcible point of view, by Mr. Wallace …</p>
+</blockquote>
+<p><strong>옮김.</strong> 내가 내세울 가장 중요한 논거는 분명 새로운 것이 아니다. 그 논거가 기대는 원리는 흄이 일부, 애덤 스미스 박사가 더 자세히 설명했다. 월리스 씨가 이 주제에 적용한 적이 있으나 제 무게를 다 주지는 않았고 가장 힘 있는 관점에서 내세우지도 않았다(1798, 1장 8면).</p>
+<p><strong>풀이.</strong> 맬서스는 독창성을 내세우지 않는다. 겨냥하는 상대는 고드윈과 콩도르세이고, 프랑스 혁명 뒤 「인간과 사회의 완성 가능성(perfectibility)」을 둘러싼 논쟁이 배경이다(1장 1–3면). 근거 없는 추측을 걸러야 한다며 「사람이 결국 타조가 될 것」이라는 예를 드는 대목(10면)은 논쟁의 어조를 보여 준다.</p>
+<h3>두 공준 (1798, 1장 11–13면)</h3>
+<blockquote>
+<p>I think I may fairly make two postulata. First, That food is necessary to the existence of man. Secondly, That the passion between the sexes is necessary, and will remain nearly in its present state.</p>
+<p>Assuming then, my postulata as granted, I say, that the power of population is indefinitely greater than the power in the earth to produce subsistence for man.</p>
+</blockquote>
+<p><strong>옮김.</strong> 나는 두 공준을 세워도 무리가 없다고 생각한다. 첫째, 식량은 사람의 생존에 필요하다. 둘째, 남녀 사이의 정념은 필요하며 지금 상태와 거의 같게 유지될 것이다(1798, 1장 11면). … 그러니 내 공준을 받아들인다고 할 때, 나는 인구의 힘이 사람을 위한 식량을 생산하는 땅의 힘보다 한없이 크다고 말한다(13면).</p>
+<p><strong>풀이.</strong> 둘째 공준은 고드윈이 남녀의 정념이 언젠가 사라질 수 있다고 추측한 데 대한 응답이다(12면). 맬서스는 그 방향으로 「아무런 진전도 없었다」고 답한다(13면).</p>
+<h3>두 비율 (1798, 1장 14면)</h3>
+<blockquote>
+<p>Population, when unchecked, increases in a geometrical ratio. Subsistence increases only in an arithmetical ratio. A slight acquaintance with numbers will shew the immensity of the first power in comparison of the second.</p>
+</blockquote>
+<p><strong>옮김.</strong> 인구는 억제되지 않으면 등비로 는다. 식량은 등차로만 는다. 숫자를 조금만 알아도 앞의 힘이 뒤의 힘에 비해 얼마나 엄청난지 알 수 있다.</p>
+<p><strong>풀이.</strong> 등비는 같은 기간마다 같은 배수로(1, 2, 4, 8 …), 등차는 같은 기간마다 같은 양씩(1, 2, 3, 4 …) 느는 것이다. 두 명제는 비대칭이다. 인구 쪽에는 「when unchecked」라는 조건이 붙고, 식량 쪽에는 「only」가 붙는다. 인구는 <strong>최대 잠재력</strong>을, 식량은 <strong>실제로 가능한 최대치</strong>를 말한다. 바로 뒤에 「강하고 끊임없이 작동하는 억제(a strong and constantly operating check)」가 이 명제에서 나온다(14면).</p>
+<h3>비참과 악덕 (1798, 1장 15–17면)</h3>
+<blockquote>
+<p>Among plants and animals its effects are waste of seed, sickness, and premature death. Among mankind, misery and vice. The former, misery, is an absolutely necessary consequence of it. Vice is a highly probable consequence, and we therefore see it abundantly prevail; but it ought not, perhaps, to be called an absolutely necessary consequence.</p>
+</blockquote>
+<p><strong>옮김.</strong> 동식물에서 그 결과는 씨앗의 낭비, 병, 때 이른 죽음이다. 사람에게서는 비참과 악덕이다. 앞의 것, 비참은 그것의 절대적으로 필연적인 결과다. 악덕은 매우 개연성 높은 결과이고 그래서 우리는 악덕이 널리 퍼진 것을 보지만, 아마 절대적으로 필연적인 결과라고 부를 수는 없을 것이다(1798, 1장 15–16면).</p>
+<p><strong>풀이.</strong> 1장의 결론은 정책 예측이 아니라 반론이다. 「어떤 상상된 평등도, 극단까지 밀어붙인 토지 분배 규제도 한 세기 동안조차 이 압력을 없앨 수 없다」(16면). 따라서 모든 구성원이 안락하게 사는 사회는 불가능하다(16–17면). 1장 끝에서 맬서스는 경험이 「모든 지식의 참된 원천이자 토대(the true source and foundation of all knowledge)」로서 이 논증을 확인할 것이라고 적는다(17면).</p>
+<h2 id="ch2">2장 비율의 근거와 결과 (1798, 18–38면)<a class="hx" href="#ch2" aria-label="‘2장 비율의 근거와 결과 (1798, 18–38면)’ 절로 바로 가는 링크">#</a></h2>
+<h3>인구 — 미국의 25년 (1798, 2장 18–21면)</h3>
+<blockquote>
+<p>In the United States of America, where the means of subsistence have been more ample, the manners of the people more pure, and consequently the checks to early marriages fewer, than in any of the modern states of Europe, the population has been found to double itself in twenty-five years.</p>
+<p>This ratio of increase, though short of the utmost power of population, yet as the result of actual experience, we will take as our rule; and say,</p>
+<p>That population, when unchecked, goes on doubling itself every twenty-five years, or increases in a geometrical ratio.</p>
+</blockquote>
+<p><strong>옮김.</strong> 근대 유럽 어느 나라보다 생계 수단이 넉넉하고 사람들의 풍속이 순박하며 그래서 이른 혼인을 막는 억제가 적은 미국에서는 인구가 25년 만에 두 배가 되는 것이 확인되었다. 이 증가율은 인구의 최대 힘에는 못 미치지만 실제 경험의 결과이므로 우리의 규칙으로 삼아, 인구는 억제되지 않으면 25년마다 두 배가 되어 간다, 곧 등비로 는다고 말하겠다(1798, 2장 20–21면).</p>
+<p><strong>풀이.</strong> 「확인되었다(has been found)」의 출처는 이 판에 적혀 있지 않다. 1803년 판은 같은 자리에 프라이스(Price)의 책을 각주로 달고 수치를 늘린다(아래 「판 차이」).</p>
+<h3>식량 — 「진실을 훨씬 넘는」 가정 (1798, 2장 21–23면)</h3>
+<blockquote>
+<p>If I allow that by the best possible policy, by breaking up more land, and by great encouragements to agriculture, the produce of this Island may be doubled in the first twenty-five years, I think it will be allowing as much as any person can well demand.</p>
+<p>Let us then take this for our rule, though certainly far beyond the truth; and allow that by great exertion, the whole produce of the Island might be increased every twenty-five years, by a quantity of subsistence equal to what it at present produces. The most enthusiastic speculator cannot suppose a greater increase than this.</p>
+</blockquote>
+<p><strong>옮김.</strong> 가능한 최선의 정책으로, 땅을 더 개간하고 농업을 크게 장려해 이 섬의 생산을 첫 25년에 두 배로 늘릴 수 있다고 인정한다면, 누구라도 요구할 수 있는 만큼은 다 인정해 준 셈이라고 생각한다(21면). … 그러면 이것을, 틀림없이 진실을 훨씬 넘어서는 것이지만, 우리의 규칙으로 삼자. 큰 노력을 기울이면 섬의 전체 생산이 25년마다 현재 생산량만큼의 식량씩 늘 수 있다고 인정하자. 가장 열광적인 사색가라도 이보다 큰 증가를 가정할 수는 없다(1798, 2장 22면).</p>
+<p><strong>풀이.</strong> <strong>등차 비율은 관찰값이 아니라 상대에게 양보한 상한이다.</strong> 인구 쪽에는 「실제 경험의 결과」를, 식량 쪽에는 「진실을 훨씬 넘는」 넉넉한 가정을 썼다. 논증의 형식은 「이렇게 너그럽게 잡아도 인구를 따라잡지 못한다」이다. 그래서 「농업 생산이 실제로 등차급수보다 빨리 늘었으니 맬서스가 틀렸다」는 반박은 맬서스의 가정을 관찰 명제로 바꿔 읽은 위에 서 있다. 그 반박이 맞는지와는 별개로, 원문이 주장한 것은 상한이다.</p>
+<h3>섬과 세계의 숫자 (1798, 2장 23–26면)</h3>
+<blockquote>
+<p>Taking the population of the world at any number, a thousand millions, for instance, the human species would increase in the ratio of—1, 2, 4, 8, 16, 32, 64, 128, 256, 512, &amp;c. and subsistence as—1, 2, 3, 4, 5, 6, 7, 8, 9, 10, &amp;c. In two centuries and a quarter, the population would be to the means of subsistence as 512 to 10: in three centuries as 4096 to 13; and in two thousand years the difference would be almost incalculable, though the produce in that time would have increased to an immense extent.</p>
+</blockquote>
+<p><strong>옮김.</strong> 세계 인구를 아무 수, 예컨대 10억으로 잡으면 인류는 1, 2, 4, 8, 16, 32, 64, 128, 256, 512 …의 비율로, 식량은 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 …의 비율로 늘 것이다. 두 세기와 4분의 1이 지나면 인구 대 식량은 512 대 10, 세 세기면 4096 대 13이 되고, 2천 년이면 그동안 생산이 엄청나게 늘었더라도 그 차이는 거의 셀 수 없을 것이다(1798, 2장 25–26면).</p>
+<p><strong>풀이.</strong> 섬(영국)과 세계의 숫자를 한 표로 옮겼다. 「지수」는 처음 값을 1로 놓은 배수다.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>시점 (25년 단위)</th>
+<th>섬 인구 (1798, 23–24면)</th>
+<th>섬 식량이 먹일 수 있는 인구</th>
+<th>세계 인구 지수</th>
+<th>세계 식량 지수</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>700만</td>
+<td>700만</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>25년</td>
+<td>1,400만</td>
+<td>1,400만</td>
+<td>2</td>
+<td>2</td>
+</tr>
+<tr>
+<td>50년</td>
+<td>2,800만</td>
+<td>2,100만</td>
+<td>4</td>
+<td>3</td>
+</tr>
+<tr>
+<td>75년</td>
+<td>5,600만</td>
+<td>2,800만</td>
+<td>8</td>
+<td>4</td>
+</tr>
+<tr>
+<td>100년</td>
+<td>1억 1,200만</td>
+<td>3,500만 (7,700만 무부양)</td>
+<td>16</td>
+<td>5</td>
+</tr>
+<tr>
+<td>225년</td>
+<td>—</td>
+<td>—</td>
+<td>512</td>
+<td>10</td>
+</tr>
+<tr>
+<td>300년</td>
+<td>—</td>
+<td>—</td>
+<td>4,096</td>
+<td>13</td>
+</tr>
+</tbody>
+</table></div>
+<p>섬 칸은 맬서스가 본문에 적은 수다. 세계 칸의 225년·300년은 본문 수치, 나머지는 수열에서 읽었다. 검산: 225년 = 9주기 → 2⁹ = 512, 1 + 9 = 10. 300년 = 12주기 → 2¹² = 4,096, 1 + 12 = 13. 섬의 100년 뒤 1억 1,200만 − 3,500만 = 7,700만. 모두 맞는다. 25면 수열 숫자 사이의 사선 표시(「8,/16」)는 옮기지 않았다(인쇄인지 손 표시인지 판별하지 않았다).</p>
+<h3>혼인의 억제와 악덕 (1798, 2장 27–29면)</h3>
+<blockquote>
+<p>These considerations are calculated to prevent, and certainly do prevent, a very great number in all civilized nations from pursuing the dictate of nature in an early attachment to one woman. And this restraint almost necessarily, though not absolutely so, produces vice.</p>
+</blockquote>
+<p><strong>옮김.</strong> 이런 고려(신분이 내려가지 않을까, 더 고되게 일해야 하지 않을까, 자식이 누더기를 입고 빵을 달라고 울지 않을까)는 모든 문명국에서 아주 많은 사람이 한 여자에게 일찍 애착하라는 자연의 명령을 따르지 못하게 막기에 알맞고, 실제로 막는다. 그리고 이 억제는 절대적으로는 아니어도 거의 필연적으로 악덕을 낳는다(1798, 2장 28–29면).</p>
+<p><strong>풀이.</strong> 「예방적 억제」라는 이름은 이 장에는 아직 없지만(초판은 4장에서 처음 쓴다. 장 머리 요약 53면, 본문은 62면) 그 내용(신중한 판단에 따른 혼인 연기)은 초판에 있다. 초판은 그것을 악덕과 거의 한 묶음으로 본다. 2판이 갈라놓은 것이 바로 이 연결이다(아래 「억제의 분류」).</p>
+<h3>진동과 「부자의 결탁」 (1798, 2장 29–36면)</h3>
+<blockquote>
+<p>But the want of freedom in the market of labour, which occurs more or less in all communities, either from parish laws, or the more general cause of the facility of combination among the rich, and its difficulty among the poor, operates to prevent the price of labour from rising at the natural period …</p>
+</blockquote>
+<p><strong>옮김.</strong> 그러나 정도의 차이는 있어도 모든 공동체에서 일어나는 노동시장의 부자유는, 교구법 때문이든 부자들은 결탁하기 쉽고 가난한 사람들은 어렵다는 더 일반적인 원인 때문이든, 노동 가격이 자연스러운 시기에 오르지 못하게 막는다(1798, 2장 35면).</p>
+<p><strong>풀이.</strong> 진동의 기제는 이렇다. 인구가 식량보다 먼저 늘면(700만을 먹이던 식량을 750만~800만이 나눈다) 임금은 떨어지는 쪽으로, 식량값은 오르는 쪽으로 기운다. 혼인이 줄고 인구가 멈추는 사이 싼 노동으로 경작이 늘어 균형이 돌아오면 억제가 다시 얼마간(in some degree) 풀린다(29–31면). 맬서스는 실제의 진동이 여러 엇갈리는 원인으로 이보다 훨씬 덜 뚜렷하고 불규칙하다고 덧붙인다(31면). 이 순환이 잘 보이지 않는 이유로 맬서스는 「우리가 가진 인류의 역사」(the histories of mankind that we possess)가 상층 계급의 역사뿐이라는 점과 명목 임금과 실질 임금의 차이를 든다(31–34면). 위 문장은 그 이유 가운데 하나로, 노동시장의 제도적 부자유를 짚는다. 맬서스는 이어서 부자들이 흉년에 임금 인상을 「동정과 호의」인 양 내주고 풍년이 오면 임금이 내려가지 않는다고 불평한다며 「그들 자신의 부당한 결탁(an unjust conspiracy of their own)」을 말한다(36면). 그러나 결론은 「어떤 형태의 사회도」 비참(misery)의 거의 끊임없는 작용을 막을 수 없다는 것이다. 불평등한 상태라면 인류의 큰 부분에, 모두가 평등하다면 모두에게 작용한다(36면).</p>
+<h2 id="propositions">세 명제 (1798, 2장 37–38면)<a class="hx" href="#propositions" aria-label="‘세 명제 (1798, 2장 37–38면)’ 절로 바로 가는 링크">#</a></h2>
+<blockquote>
+<p>That population cannot increase without the means of subsistence, is a proposition so evident, that it needs no illustration.</p>
+<p>That population does invariably increase, where there are the means of subsistence, the history of every people that have ever existed will abundantly prove.</p>
+<p>And, that the superior power of population cannot be checked, without producing misery or vice, the ample portion of these too bitter ingredients in the cup of human life, and the continuance of the physical causes that seem to have produced them, bear too convincing a testimony.</p>
+</blockquote>
+<p><strong>옮김.</strong> 인구가 생계 수단 없이 늘 수 없다는 것은 설명이 필요 없을 만큼 자명한 명제다. 생계 수단이 있는 곳에서 인구가 언제나 는다는 것은 지금까지 존재한 모든 민족의 역사가 넉넉히 증명할 것이다. 그리고 인구의 우월한 힘이 비참이나 악덕을 낳지 않고는 억제될 수 없다는 것은 인생의 잔에 담긴 이 너무 쓴 성분의 넉넉한 양과 그것을 낳은 듯한 물리적 원인의 지속이 너무도 확실하게 증언한다.</p>
+<p><strong>풀이.</strong> 3장부터는 이 세 명제를 수렵 사회·유목 사회·문명국 순으로 「검토」한다. 2판은 이 검토를 1–2권 전체(지역별 억제의 비교)로 키웠다.</p>
+<h2 id="myths">통념 대 원문<a class="hx" href="#myths" aria-label="‘통념 대 원문’ 절로 바로 가는 링크">#</a></h2>
+<p>판정 기호: ✅ 원문과 맞다 · ⚠️ 일부만 맞거나 원문의 한정이 빠졌다 · ❌ 원문과 반대이거나 원문에 근거가 없다 · ❓ 이 면의 자료로는 판정하지 않는다. 「판」 칸은 같은 대목을 2판(1803)이 어떻게 적는지를 적는다.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>번호</th>
+<th>통념</th>
+<th>원문 (위치)</th>
+<th>판</th>
+<th>판정</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>맬서스는 식량이 등차급수로 는다는 사실을 관찰했다</td>
+<td>「Let us then take this for our rule, though certainly far beyond the truth」(1798, 2장 22면). 「The most enthusiastic speculator cannot suppose a greater increase than this.」(같은 면)</td>
+<td>1803, 1권 1장 7면도 같은 취지: 「a supposition, which, without pretending to accuracy, is clearly more favourable to the power of production in the earth, than any experience … will warrant」</td>
+<td>❌ 관찰이 아니라 상대에게 양보한 상한 가정이다</td>
+</tr>
+<tr>
+<td>2</td>
+<td>인구는 25년마다 두 배로 는다</td>
+<td>「That population, when unchecked, goes on doubling itself every twenty-five years」 — 미국의 경험을 「our rule」로 삼았고 「short of the utmost power」라고 덧붙인다(1798, 2장 20–21면)</td>
+<td>1803(1권 1장 4–5면)은 미국 북부 25년, 오지 정착지 15년, 오일러 표 12⅘년, 페티 10년을 들고 「가장 느린 것」인 25년을 택한다</td>
+<td>⚠️ 「억제되지 않을 때」의 잠재 속도다. 실제 인구가 그렇게 는다는 명제가 아니다</td>
+</tr>
+<tr>
+<td>3</td>
+<td>맬서스는 인구 폭발로 인한 파국을 예언했다</td>
+<td>억제가 「끊임없이」 작동해 인구를 식량 수준에 묶어 두고(1798, 1장 14면), 인구·임금·경작이 진동한다(2장 29–31면). 결론은 완성된 평등 사회가 불가능하다는 것이다(1장 16–17면)</td>
+<td>1803 2장 12–13면도 같은 진동 서술</td>
+<td>⚠️ 원문은 특정 시점의 붕괴가 아니라 상시 작동하는 억제와 진동을 말한다</td>
+</tr>
+<tr>
+<td>4</td>
+<td>초판은 억제를 비참과 악덕 둘로만 보았고, 「도덕적 억제」는 2판에서 처음 나왔다</td>
+<td>초판에도 혼인을 미루는 억제가 있다. 다만 「this restraint almost necessarily, though not absolutely so, produces vice」(1798, 2장 28–29면). 2판 서문: 「another check to population possible, which does not strictly come under the head either of vice or misery」(1803, vii면). 정의: 「Of the preventive checks, that which is not followed by irregular gratifications, may properly be termed moral restraint.」(1803, 1권 2장 11면). 초판 4장은 「preventive check」·「positive check」라는 이름도 쓴다(1798, 62–63면)</td>
+<td>1798 ↔ 1803</td>
+<td>⚠️ 범주와 이름은 2판의 것이 맞다. 억제의 내용은 초판에도 있었고, 바뀐 것은 그것을 악덕에서 떼어 낸 분류다</td>
+</tr>
+<tr>
+<td>5</td>
+<td>맬서스의 수열: 두 세기 뒤 인구 대 식량은 256 대 9</td>
+<td>1798: 「1, 2, 4, … 512, &amp;c.」 대 「1, … 10, &amp;c.」, 「In two centuries and a quarter … as 512 to 10」(2장 25–26면)</td>
+<td>1803: 「1, 2, 4, 8, 16, 32, 64, 128, 256」 대 「1, … 9」, 「In two centuries … as 256 to 9」(1권 1장 8면). 300년 4096 대 13은 두 판이 같다</td>
+<td>⚠️ 비율 자체는 두 판 모두에서 나온다(초판 수열의 아홉째 항도 인구 256·식량 9다). 다만 「두 세기 뒤 256 대 9」를 문장으로 적은 것은 2판이고, 초판이 문장으로 적은 비교는 「두 세기와 4분의 1, 512 대 10」이다</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="editions">판 차이 — 1798 초판과 1803 2판<a class="hx" href="#editions" aria-label="‘판 차이 — 1798 초판과 1803 2판’ 절로 바로 가는 링크">#</a></h2>
+<h3>저자 스스로의 평가 (1803, 서문 v·vii면)</h3>
+<blockquote>
+<p>In its present shape, it may be considered as a new work …</p>
+<p>Throughout the whole of the present work, I have so far differed in principle from the former, as to suppose another check to population possible, which does not strictly come under the head either of vice or misery ; and, in the latter part, I have endeavoured to soften some of the harshest conclusions of the first essay.</p>
+</blockquote>
+<p><strong>옮김.</strong> 지금의 모양으로는 새 저작으로 볼 수 있다(서문 v면). … 이번 저작 전체에 걸쳐 나는, 악덕이나 비참 어느 쪽에도 엄밀히 들지 않는 또 다른 인구 억제가 가능하다고 가정하는 만큼 원리상 앞의 것과 달라졌다. 그리고 뒷부분에서는 첫 시론의 가장 가혹한 결론 몇 가지를 누그러뜨리려 했다(서문 vii면).</p>
+<p><strong>풀이.</strong> 「원리상(in principle)」이라는 말을 맬서스 자신이 썼다. 서문 날짜는 「London, June 8, 1803」(viii면, 그림 확인).</p>
+<h3>1권 1장의 숫자 (1803, 1–8면)</h3>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>항목</th>
+<th>1798 초판</th>
+<th>1803 2판</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>미국 근거</td>
+<td>「United States of America」 25년 배가, 출처 표시 없음(2장 20면)</td>
+<td>「northern states of America」 25년 배가, 오지 정착지 15년, 일부 도시는 사망이 출생보다 많았다는 단서, 프라이스 각주(4면)</td>
+</tr>
+<tr>
+<td>추가 추정치</td>
+<td>없음</td>
+<td>오일러 표: 사망률 36분의 1, 출생:사망 = 3:1이면 12⅘년. 페티: 10년. 「to be perfectly sure that we are far within the truth, we will take the slowest of these rates of increase」(5면)</td>
+</tr>
+<tr>
+<td>섬 인구</td>
+<td>700만 → 100년 뒤 1억 1,200만 대 3,500만(7,700만 무부양)</td>
+<td>1,100만 → 100년 뒤 1억 7,600만 대 5,500만(1억 2,100만 무부양)(8면)</td>
+</tr>
+<tr>
+<td>세계 수열</td>
+<td>512 대 10 까지, 「&amp;c.」, 「two centuries and a quarter」</td>
+<td>256 대 9 까지, 「In two centuries」(8면)</td>
+</tr>
+<tr>
+<td>식량 가정</td>
+<td>「though certainly far beyond the truth」(22면)</td>
+<td>「without pretending to accuracy, is clearly more favourable … than any experience … will warrant」(7면)</td>
+</tr>
+</tbody>
+</table></div>
+<p>2판의 섬 계산 검산: 1,100만 × 2⁴ = 1억 7,600만, 1,100만 × 5 = 5,500만, 차이 1억 2,100만. 맞는다.</p>
+<h3>억제의 분류 (1803, 1권 2장 9–11면)</h3>
+<blockquote>
+<p>On examining these obstacles to the increase of population which I have classed under the heads of preventive, and positive checks, it will appear that they are all resolvable into moral restraint, vice, and misery. Of the preventive checks, that which is not followed by irregular gratifications, may properly be termed moral restraint.</p>
+</blockquote>
+<p><strong>옮김.</strong> 내가 예방적 억제와 적극적 억제라는 항목으로 분류한 인구 증가의 장애를 살펴보면, 그것들이 모두 도덕적 억제, 악덕, 비참으로 나뉨을 알게 될 것이다. 예방적 억제 가운데 비정상적 충족이 뒤따르지 않는 것을 도덕적 억제라고 부르는 것이 마땅하다(1803, 1권 2장 11면).</p>
+<p><strong>풀이.</strong> 초판(28–29면)과 거의 같은 질문 목록(신분, 고된 노동, 자식의 누더기, 자선에 기대는 처지) 뒤에 2판은 다른 평가를 붙인다. 이 억제가 악덕을 낳지 않으면 「인구 원리에서 생길 수 있는 가장 작은 악(the least evil)」이라는 것이다(1803, 10면). 이 억제가 악덕을 낳지 않는 일이 많고 「중간 이상 계급의 여성」에게서는 아주 일반적으로 그렇다고 하며, 악덕을 낳는 경우로는 「남자들 사이에서 가장 잦고, 수많은 여성 계층에서도」를 든다(같은 면).</p>
+<h3>이 면 범위 밖의 차이</h3>
+<p>2판 4권 6장(531면)에 「At nature's mighty feast there is no vacant cover for him.」 구절이 있다. 초판에는 이 구절이 없다(초판 글자층에 「vacant」가 한 번도 나오지 않는다). 3판 이후 빠졌다는 통설은 이 면에서 대조하지 않았다.</p>
+<h2 id="later">수치에 대하여<a class="hx" href="#later" aria-label="‘수치에 대하여’ 절로 바로 가는 링크">#</a></h2>
+<p>이 두 장의 수치는 맬서스 자신의 가정과 계산이거나, 그가 옮겨 온 관측·추정(미국의 25년 배가, 2판의 프라이스·오일러·페티)이다. 이 면의 표에 실린 수끼리의 내적 산술은 맞는다(「섬과 세계의 숫자」 표와 「1권 1장의 숫자」의 검산). 옮겨 온 관측·추정 자체는 검증하지 않았다. 미국 인구의 25년 배가처럼 당대 관측과 맞댈 수 있는 수치가 있지만, 이 면에서는 인구 조사 원자료와 대조하지 않았다. 인구 증가와 식량 생산의 장기 관계를 잰 현대 연구는 원문과 직접 맞닿는 측정이 아니라서 이 면에서 다루지 않는다.</p>
+<h2 id="related">같은 사이트의 면<a class="hx" href="#related" aria-label="‘같은 사이트의 면’ 절로 바로 가는 링크">#</a></h2>
+<ul>
+<li><a href="smith-division-of-labour.html">스미스 『국부론』 1권 1–3장 — 분업</a></li>
+<li><a href="ricardo.html">리카도 『원리』 7장 — 외국무역</a></li>
+<li><a href="mill.html">밀 『정치경제학 원리』 2권 1장 — 소유</a></li>
+<li><a href="method.html">판을 정한 방법</a></li>
+</ul>
+<h2 id="sources">출처<a class="hx" href="#sources" aria-label="‘출처’ 절로 바로 가는 링크">#</a></h2>
+<p><strong>원문</strong>
+- [T. R. Malthus], <em>An Essay on the Principle of Population, as it affects the Future Improvement of Society</em>, London: J. Johnson, 1798(초판, 익명). University of Toronto 소장본 스캔, Internet Archive — <a href="https://archive.org/details/essayonprincipl00malt">https://archive.org/details/essayonprincipl00malt</a> . 14·25면은 면 그림으로 확인했다.
+- T. R. Malthus, <em>An Essay on the Principle of Population; or, A View of its Past and Present Effects on Human Happiness</em>, a new edition, very much enlarged, London: J. Johnson, 1803(2판). University of California 소장본 스캔, Internet Archive — <a href="https://archive.org/details/principleessayon00maltrich">https://archive.org/details/principleessayon00maltrich</a> . 5·8면과 서문 끝 날짜는 면 그림으로 확인했다.</p>
+<p><strong>대조하지 않은 것</strong>
+- 3–6판(1806–1826)의 해당 대목.
+- 「mighty feast」 구절이 3판부터 빠졌다는 통설.
+- 1798 판이 미국 25년 배가의 근거로 삼은 자료(판에 출처 표시가 없다).
+- 25면 수열의 사선 표시가 인쇄인지 여부.</p><a class="totoc" href="#toc" aria-label="이 면의 절 목록으로">↑ 목차</a></div><nav class="pn"><a rel="prev" href="smith-invisible-hand.html"><small>앞 면</small>보이지 않는 손 — 애덤 스미스</a><a rel="next" href="say.html"><small>다음 면</small>판로 — 장바티스트 세이</a></nav></main>
+<footer>원전으로 읽는 경제사상사 · 판 1.0 · 생성 2026-12-04 · <a href="https://github.com/BowonKwon/Economic-Classics-Original">GitHub</a> · 공개 자료 허브 <a href="https://bowonkwon.github.io/">bowonkwon.github.io</a></footer>
+<script>(function(){var k="eco-theme",r=document.documentElement,b=document.getElementById("theme");function ap(v){if(v)r.setAttribute("data-theme",v);else r.removeAttribute("data-theme");if(b)b.textContent=v==="dark"?"\u263E":v==="light"?"\u2600":"\u25D1"}var cur="";try{cur=localStorage.getItem(k)||""}catch(e){}ap(cur);if(b)b.addEventListener("click",function(){cur=cur===""?"light":cur==="light"?"dark":"";try{if(cur)localStorage.setItem(k,cur);else localStorage.removeItem(k)}catch(e){}ap(cur)})})();
+(function(){var f=document.querySelector(".vf");if(!f)return;f.hidden=false;var rows=document.querySelectorAll("#mt tbody tr");f.addEventListener("click",function(e){var t=e.target.closest("button");if(!t)return;var v=t.getAttribute("data-v");f.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===t?"true":"false")});rows.forEach(function(r){r.hidden=!!v&&r.getAttribute("data-v")!==v})})})();(function(){var d=document,r=d.documentElement,h=d.querySelector("header"),SF=900,m=SF&&window.matchMedia?matchMedia("(min-width:"+SF+"px)"):null;r.classList.add("navjs");function gap(){var on=h&&m&&m.matches&&window.CSS&&CSS.supports&&CSS.supports("overflow-x","clip");r.style.setProperty("--hh",on?(h.offsetHeight+12)+"px":".9rem")}gap();addEventListener("resize",gap);addEventListener("load",gap);var c=d.querySelector("nav.toc"),p=d.querySelector(".totoc");function pill(){p.classList.toggle("show",c.getBoundingClientRect().bottom<0)}if(c&&p){addEventListener("scroll",pill,{passive:true});addEventListener("resize",pill);pill()}var hl=d.querySelector("header a.lang,header .lang a");if(h&&hl){var fl=d.createElement("a");fl.className="tolang";fl.href=hl.getAttribute("href");fl.textContent=hl.textContent;d.body.appendChild(fl);function lp(){var off=h.getBoundingClientRect().bottom<0;fl.classList.toggle("show",off);r.style.setProperty("--tocw",p&&p.classList.contains("show")?(p.offsetWidth+8)+"px":"0px")}addEventListener("scroll",lp,{passive:true});addEventListener("resize",lp);lp()}var ls=d.querySelectorAll("header a.lang,header .lang a,a.tolang");for(var i=0;i<ls.length;i++)(function(l){l.addEventListener("click",function(){if(location.hash&&(l.getAttribute("href")||"").indexOf("http")!==0)l.href=l.href.split("#")[0]+location.hash})})(ls[i])})();</script></body></html>

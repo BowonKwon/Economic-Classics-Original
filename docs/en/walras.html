@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rareté: the intensity of the last want (Léon Walras) — Economic Classics in the Original</title><meta name="description" content="Lessons 14, 15 and 18 (utility curves, maximum satisfaction, rareté) of the first edition (1874) of Walras&#x27;s Éléments d&#x27;économie politique pure, read in the French original and compared with the 4th edition (1900), with five common claims set against the text.">
+<script>(function(){var k="eco-theme";try{var q=new URLSearchParams(location.search).get("theme");if(q==="light"||q==="dark"){localStorage.setItem(k,q)}else if(q==="auto"){localStorage.removeItem(k)}var v=localStorage.getItem(k);if(v)document.documentElement.setAttribute("data-theme",v)}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8f7f3;--bg2:#efede6;--card:#ffffff;--line:#ddd9cf;--line2:#ebe7df;--fg:#1d1f24;--fg2:#565a63;--fg3:#7d818b;--accent:#285f86;--accent2:#9a5a2c;--mark:#1d1f24;--life:#c9d6e0;--grid:#e7e3da;--shadow:0 1px 2px rgba(30,32,40,.05),0 6px 18px rgba(30,32,40,.05);
+--display:"Noto Serif KR","Source Serif 4",Georgia,serif;--body:"Noto Sans KR",-apple-system,"Segoe UI","Apple SD Gothic Neo",Roboto,sans-serif;
+--math:"STIX Two Math","Cambria Math","Latin Modern Math","Noto Serif KR",Georgia,serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}
+*{box-sizing:border-box}html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font:16px/1.75 var(--body);background:var(--bg);color:var(--fg);overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:.55rem 1rem;display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap}
+header .brand{font-family:var(--display);font-weight:600;font-size:1.05rem;color:var(--fg)}
+header nav{display:flex;gap:.9rem;flex-wrap:wrap}header nav a{color:var(--fg2);font-size:.92rem;border-bottom:2px solid transparent}header nav a:hover{text-decoration:none;color:var(--fg)}header nav a.on{color:var(--fg);border-bottom-color:var(--accent2)}
+header .right{margin-left:auto;display:flex;gap:.6rem;align-items:center}
+header .hub{display:inline-flex;align-items:center;height:30px;padding:0 .8rem;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);font-size:.84rem;font-weight:600;white-space:nowrap}header .hub:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+header .lang{font-size:.88rem;color:var(--fg2);border:1px solid var(--line);border-radius:999px;padding:.15rem .7rem}header .lang:hover{text-decoration:none;color:var(--fg)}
+.theme{border:1px solid var(--line);background:transparent;color:var(--fg2);border-radius:999px;width:30px;height:30px;cursor:pointer;font-size:.9rem;line-height:1;padding:0}
+main{max-width:980px;margin:0 auto;padding:1.5rem 1rem 4rem;min-width:0}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.3;margin:.3rem 0 .6rem;text-wrap:balance}
+h2{font-family:var(--display);font-weight:600;font-size:1.25rem;line-height:1.35;margin:2.3rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--line);text-wrap:balance}
+h3{font-size:1.02rem;line-height:1.45;margin:1.6rem 0 .4rem}
+.eyebrow{color:var(--fg3);font-size:.86rem;margin:0}
+.hero{padding:.4rem 0 .4rem}.hero h1{font-size:clamp(1.8rem,4vw,2.5rem)}.lead{color:var(--fg2);font-size:1.06rem;max-width:68ch;margin:.2rem 0 .4rem}
+.meta{display:grid;grid-template-columns:max-content 1fr;gap:.15rem .9rem;font-size:.9rem;color:var(--fg2);margin:.3rem 0 .8rem;max-width:72ch}.meta dt{color:var(--fg3)}.meta dd{margin:0}
+.sum{border:1px solid var(--line);border-left:4px solid var(--accent2);border-radius:0 10px 10px 0;background:var(--card);padding:.7rem 1.1rem .75rem;margin:.6rem 0 1.2rem;max-width:76ch;box-shadow:var(--shadow)}
+.sum dl{margin:0}.sum dt{font-weight:700;font-size:.9rem;color:var(--fg);margin-top:.45rem}.sum dt:first-child{margin-top:0}.sum dd{margin:.05rem 0 0;line-height:1.65}
+:lang(ko) p,:lang(ko) li,:lang(ko) .lead,:lang(ko) blockquote,:lang(ko) figcaption,:lang(ko) .sum dd,:lang(ko) .meta dd{word-break:keep-all;overflow-wrap:anywhere}
+.prose p,.prose ul,.prose ol,.prose blockquote{max-width:72ch}.prose p{margin:.8rem 0}.prose ul,.prose ol{padding-left:1.3rem}.prose li{margin:.3rem 0}
+blockquote{border-left:4px solid var(--accent);background:var(--bg2);border-radius:0 10px 10px 0;padding:.75rem 1.1rem;margin:.8rem 0 1rem;font-family:var(--display);font-weight:400}blockquote p{margin:0}
+code{font-size:.88em;background:var(--bg2);border-radius:4px;padding:.05rem .3rem}
+.eq{font-family:var(--math)}p.eqblock{display:flex;align-items:baseline;gap:1rem;justify-content:space-between;max-width:52ch;margin:1rem 0 1rem 1.2rem;padding:.55rem 1rem;background:var(--bg2);border-radius:8px;font-size:1.08rem}p.eqblock .eqno{color:var(--fg3);font-size:.9rem;font-family:var(--body)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.6rem 0}th,td{border-bottom:1px solid var(--line2);padding:.42rem .6rem;text-align:left;vertical-align:top}
+thead th{color:var(--fg2);font-weight:600;font-size:.84rem;border-bottom:1px solid var(--line)}tbody tr:nth-child(even){background:color-mix(in srgb,var(--bg2) 55%,transparent)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td.v{white-space:nowrap}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 .3rem;margin:.6rem 0 1rem}.wrap table{margin:0}.wrap th,.wrap td{overflow-wrap:normal;word-break:normal;min-width:4.5em}:lang(ko) .wrap td{word-break:keep-all}
+.wrap td:first-child,.wrap th:first-child{min-width:0}
+figure{margin:1.2rem 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1rem .8rem;box-shadow:var(--shadow)}
+.chart{overflow-x:auto;-webkit-overflow-scrolling:touch}.chart svg{min-width:860px}
+svg{max-width:100%;height:auto;display:block}svg text{font-family:var(--body);fill:var(--fg2);font-size:13px}svg text.ttl{fill:var(--fg);font-size:15px;font-weight:700}svg text.axt{fill:var(--fg);font-size:13px;font-weight:600}svg text.lg{font-size:12.5px}
+svg .grid{stroke:var(--grid)}svg .ax{stroke:var(--line)}svg .life{fill:var(--life)}svg .mk-first{fill:var(--mark)}svg .mk-cmp{fill:var(--card);stroke:var(--mark);stroke-width:1.6}svg .mk-base{fill:var(--accent2)}
+svg g.m:hover .mk-first,svg g.m:hover .mk-base{stroke:var(--accent);stroke-width:2}svg g.m:hover .mk-cmp{stroke:var(--accent)}
+details{margin-top:.6rem}summary{cursor:pointer;color:var(--fg2);font-size:.88rem}
+.vf{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0 .2rem;font-size:.86rem;align-items:center}.vf span{color:var(--fg3);margin-right:.2rem}
+.vf button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:.15rem .7rem;cursor:pointer}.vf button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.pn{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:2.4rem;padding-top:1rem;font-size:.92rem}.pn a[rel=next]{margin-left:auto;text-align:right}.pn small{display:block;color:var(--fg3)}
+footer{border-top:1px solid var(--line);color:var(--fg3);font-size:.82rem;padding:1.2rem;text-align:center}
+@media(max-width:640px){header{gap:.6rem}header .right{gap:.5rem;margin-left:0}main{padding:1.2rem 1rem 4rem}p.eqblock{margin-left:0}.meta{grid-template-columns:1fr}.meta dt{margin-top:.25rem}}
+
+h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,.9rem)}
+@media(min-width:900px){body{overflow-x:clip}h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,3.9rem)}.sibs{top:var(--hh,3.9rem);max-height:calc(100vh - var(--hh,3.9rem) - .8rem)}}
+.hx{margin-left:.45rem;font-family:var(--body);font-size:.8em;font-weight:400;color:var(--fg3);opacity:0;transition:opacity .15s}.hx:hover{text-decoration:none;color:var(--accent)}
+h2:hover .hx,h3:hover .hx,.hx:focus-visible{opacity:1}@media(hover:none){.hx{opacity:.6}}
+nav.toc{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:.7rem 1rem .8rem;margin:1.3rem 0 .2rem;font-size:.92rem;max-width:72ch}
+nav.toc b{display:block;font-size:.84rem;font-weight:600;color:var(--fg2);margin-bottom:.3rem}
+nav.toc ul{list-style:none;margin:0;padding:0;columns:2;column-gap:1.8rem;max-width:none}nav.toc li{margin:0;padding:.14rem 0;break-inside:avoid;line-height:1.5}
+@media(max-width:640px){nav.toc ul{columns:1}}
+.chlist{margin:.1rem 0 1rem;font-size:.92rem}.chlist summary{font-size:.92rem}.chlist summary small{color:var(--fg3);margin-left:.4rem}
+.chlist ol,.chlist .box{list-style:none;margin:.5rem 0 .4rem;padding:.6rem 1rem .7rem;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:72ch}
+.chlist li{margin:0;padding:.16rem 0;line-height:1.5}.chlist li small{color:var(--fg3);margin-left:.35rem;white-space:nowrap}
+.chlist a[aria-current]{color:var(--fg);font-weight:600}.chlist p{margin:.3rem 0 0;font-size:.88rem}
+.chlist .tree,.chlist .tree ul{list-style:none;margin:0;padding:0}.chlist .tree>li{padding:.3rem 0}.chlist .tree>li>a{font-weight:600}
+.chlist .tree ul{padding-left:1rem;font-size:.95em}.chlist .box b{display:block;margin:.7rem 0 .1rem;font-size:.84rem;font-weight:600;color:var(--fg2);border-top:1px solid var(--line2);padding-top:.6rem}
+.totoc{position:fixed;right:.9rem;bottom:.9rem;z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow)}
+.tolang{position:fixed;bottom:.9rem;right:calc(.9rem + var(--tocw,0px));z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.tolang.show{opacity:1;visibility:visible}.tolang:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.totoc:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.navjs .totoc{opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.navjs .totoc.show{opacity:1;visibility:visible}
+@media print{.totoc,.tolang,.hx{display:none}}
+</style></head><body>
+<header><a class="brand" href="index.html">Economic Classics in the Original</a><nav><a href="index.html">Home</a><a href="index.html#pages" class="on">Pages</a><a href="method.html">Method</a></nav>
+<div class="right"><a class="hub" href="https://bowonkwon.github.io/en/">All public materials</a><button id="theme" class="theme" type="button" aria-label="Theme">◑</button><a class="lang" href="../ko/walras.html">한국어</a></div></header>
+<main><p class="eyebrow">Page 12 of 17 · Léon Walras</p><h1>Léon Walras, *Éléments d&#x27;économie politique pure*, lessons 14–18: rareté (scarcity)</h1><dl class="meta"><dt>Work</dt><dd>Éléments d&#x27;économie politique pure 1874, lessons 14, 15 and 18</dd><dt>Base text</dt><dd>1st edition 1874 (–77)</dd><dt>Compared</dt><dd>4th edition 1900</dd></dl><aside class="sum" aria-label="Summary"><dl><dt>What this page looks at</dt><dd>Lessons 14, 15 and 18 (utility curves, maximum satisfaction, rareté) of the first edition (1874) of Walras's <em>Éléments d'économie politique pure</em>, read in the French original and compared with the 4th edition (1900), with five common claims set against the text.</dd><dt>What it shows</dt><dd>Walras defines rareté (usually rendered "scarcity") as "the intensity of the last want satisfied by a quantity possessed" (lesson 14, p. 80) and writes that "rareté, one might say, is individual" (lesson 18, p. 102). "Marginal" is never found in the OCR of the first edition, and the preface gives the priority of the formula to Jevons, whose exchange equation, known to Walras for a month, is "rigorously identical" with his own formula (pp. vii–viii). An OCR search finds "tâtonnement" once in the 1874 part (p. 127) and 23 times in the second part of 1877.</dd><dt>What to watch for</dt><dd>The 2nd and 3rd editions were not compared. So where a difference seen in the 4th edition arose is not known, except for the last three sections of lesson 16 (Gossen, Jevons, Grenznutzen; 2nd edition).</dd></dl></aside><details class="chlist"><summary>Pages <small>Page 12 of 17</small></summary><ol><li><a href="quesnay.html">1. Tableau économique — François Quesnay</a></li><li><a href="smith-division-of-labour.html">2. Division of labor — Adam Smith</a></li><li><a href="smith-price.html">3. Price — Adam Smith</a></li><li><a href="smith-invisible-hand.html">4. The invisible hand — Adam Smith</a></li><li><a href="malthus.html">5. Two ratios — Thomas Robert Malthus</a></li><li><a href="say.html">6. Outlets — Jean-Baptiste Say</a></li><li><a href="ricardo.html">7. Foreign trade — David Ricardo</a></li><li><a href="mill.html">8. Property — John Stuart Mill</a></li><li><a href="marx.html">9. The commodity — Karl Marx</a></li><li><a href="jevons.html">10. Utility and exchange — William Stanley Jevons</a></li><li><a href="menger.html">11. Theory of value — Carl Menger</a></li><li><a href="walras.html" aria-current="page">12. Rareté — Léon Walras</a> <small>you are here</small></li><li><a href="marshall.html">13. Two blades — Alfred Marshall</a></li><li><a href="pareto.html">14. Income curve — Vilfredo Pareto</a></li><li><a href="veblen.html">15. Conspicuous consumption — Thorstein Veblen</a></li><li><a href="pigou.html">16. Social net product — Arthur Cecil Pigou</a></li><li><a href="schumpeter.html">17. Creative destruction — Joseph A. Schumpeter</a></li></ol><p><a href="index.html#pages">Pages</a></p></details><div class="prose"><nav class="toc" id="toc" aria-label="On this page"><b>On this page</b><ul><li><a href="#about">What this page reads</a></li><li><a href="#structure">How lessons 14–18 are built</a></li><li><a href="#preface">The preface: the month after learning of Jevons (pp. v–viii)</a></li><li><a href="#utility">The two components of utility (lesson 14, §§71–74, pp. 77–79)</a></li><li><a href="#rarete">The definition of rareté (lesson 14, §75, pp. 80–81)</a></li><li><a href="#maximum">The theorem of maximum satisfaction (lesson 15, §§76–81, pp. 82–87)</a></li><li><a href="#cause">Rareté is the cause of exchange value, and it is individual (lesson 18, §§96–98, pp. 99–102)</a></li><li><a href="#tatonnement">The first place of "tâtonnement" (lesson 22, §§124–127, pp. 126–127)</a></li><li><a href="#myths">Common claims against the original</a></li><li><a href="#editions">Edition differences: the 1874 first edition and the 1900 4th edition</a></li><li><a href="#later">About the numbers</a></li><li><a href="#related">Related pages on this site</a></li><li><a href="#sources">Sources</a></li></ul></nav><h2 id="about">What this page reads<a class="hx" href="#about" aria-label="Link to the section ‘What this page reads’">#</a></h2>
+<p>From the first edition of Léon Walras's (1834–1910) <em>Éléments d'économie politique pure, ou Théorie de la richesse sociale</em>, this page reads, in Section II, "Théorie mathématique de l'échange" (the mathematical theory of exchange), lesson 14, "Courbes d'utilité ou de besoin" (utility or want curves, pp. 77–81), lesson 15, "Théorème de la satisfaction maximum" (the theorem of maximum satisfaction, pp. 82–87), and lesson 18, "De la rareté, ou de la cause de la valeur d'échange" (on rareté, or the cause of exchange value, pp. 99–104). Lessons 16 and 17 (pp. 88–98) are summarized, and the preface (pp. v–viii) and the "tâtonnement" passage of lesson 22 (pp. 126–127) are read alongside. The page takes up the same question as the <a href="jevons.html">Jevons</a> and <a href="menger.html">Menger</a> pages on this site.</p>
+<p><strong>Text used.</strong> The base edition is the first (Lausanne: Imprimerie L. Corbaz &amp; Cie; Paris: Guillaumin &amp; Cie; Bâle: H. Georg, 1874; the preface ends "Lausanne, 30 juin 1874"). The first edition appeared in two parts: lessons 1–34 (pp. 1–208) in 1874, lessons 35–64 (pp. 211–407) in a second part (the place of pp. 209–210 is taken by a folding plate). That the second part appeared in 1877 was confirmed by a sentence of the preface of the 4th edition ("La seconde partie de la première édition parut en 1877," 1900, p. vii). The scan of the Harvard copy used on this page binds the two parts in one volume under the 1874 title, and the title page of the second part is missing. For the edition differences the 4th edition (Lausanne: F. Rouge, 1900, "QUATRIÈME ÉDITION") was used. The 1954 English translation (Jaffé) was not used, because the translator's copyright subsists. Translations are made directly from the French.</p>
+<p><strong>Locators.</strong> Lesson (Leçon) and paragraph number (the § numbers of the original) + page of the first edition. Example: lesson 18, §98, p. 101.</p>
+<p><strong>Conventions.</strong> Each passage is given as original, translation, commentary. Italics of the original are not reproduced. "rareté" narrows or widens in meaning when translated, so it is kept as rareté, with a gloss at its first occurrence. "OCR" means the text layer read from a scan by machine.</p>
+<p><strong>Key terms.</strong></p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>French</th>
+<th>English</th>
+<th>Where</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>utilité d'extension (extensive)</td>
+<td>utility of extension</td>
+<td>Lesson 14, §71, p. 77</td>
+<td>The quantity that would be consumed at a price of 0. It can be measured</td>
+</tr>
+<tr>
+<td>utilité d'intensité (intensive)</td>
+<td>utility of intensity</td>
+<td>Lesson 14, §72, p. 78</td>
+<td>What acts on the slope of the demand curve (the utilities of intensity of both commodities act together). A unit to measure it is "supposed" (§74)</td>
+</tr>
+<tr>
+<td>utilité effective</td>
+<td>effective utility</td>
+<td>Lesson 14, §75, p. 80</td>
+<td>The sum of the wants satisfied by the quantity possessed (an area)</td>
+</tr>
+<tr>
+<td>rareté</td>
+<td>rareté (intensity of the last want satisfied)</td>
+<td>Lesson 14, §75, p. 80</td>
+<td>Usually rendered "scarcity." Defined as the intensity of an individual's last want</td>
+</tr>
+<tr>
+<td>condition de satisfaction maximum</td>
+<td>condition of maximum satisfaction</td>
+<td>Preface, p. vii; lesson 15</td>
+<td>Ratio of the raretés = price</td>
+</tr>
+<tr>
+<td>porteur</td>
+<td>holder</td>
+<td>Throughout</td>
+<td>One who comes to the market holding a commodity</td>
+</tr>
+<tr>
+<td>tâtonnement</td>
+<td>tâtonnement (groping)</td>
+<td>Lesson 22, §126, p. 127</td>
+<td>Only this once in the 1874 part</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="structure">How lessons 14–18 are built<a class="hx" href="#structure" aria-label="Link to the section ‘How lessons 14–18 are built’">#</a></h2>
+<ol>
+<li>The cause behind the demand curve is sought (lesson 14, §71).</li>
+<li>Utility of extension, utility of intensity and the quantity possessed are separated (§§71–73).</li>
+<li>A unit for measuring the utility of intensity is assumed (§74, p. 79).</li>
+<li>Rareté is the intensity of the last want satisfied by the quantity possessed (§75, p. 80).</li>
+<li>The theorem of maximum satisfaction: satisfaction is greatest when the ratio of the raretés equals the price (lesson 15, §80, p. 86).</li>
+<li>Price is therefore the ratio of the raretés, and exchange values are proportional to the raretés (lesson 18, §97, p. 101).</li>
+<li>Rareté is the cause of exchange value, and rareté is individual (§98, pp. 101–102).</li>
+</ol>
+<p>Walras deals with demand curves and price first, in lessons 9–13, and in lesson 14 goes back to the question of where the curve comes from. The order is the reverse of that of Jevons, who starts from utility, and Menger, who starts from the awareness that the satisfaction of wants depends on goods (the "Bedeutung," importance, of goods), and both go on to exchange. Lesson 18, §98, states this order itself ("arriver à la rareté en partant de la valeur d'échange").</p>
+<h2 id="preface">The preface: the month after learning of Jevons (pp. v–viii)<a class="hx" href="#preface" aria-label="Link to the section ‘The preface: the month after learning of Jevons (pp. v–viii)’">#</a></h2>
+<blockquote>
+<p>Ce demi-volume était entièrement rédigé et presque entièrement imprimé, et j'avais communiqué le principe de la théorie qui y est exposée à l'Académie des Sciences morales et politiques, à Paris¹, lorsqu'il y a un mois, j'ai eu connaissance d'un ouvrage sur le même sujet, intitulé : « The theory of Political Economy, » publié en 1871 chez Macmillan &amp; Cᵒ, à Londres, par M. W. Stanley Jevons, professeur d'économie politique à Manchester.</p>
+<p>il fait reposer toute cette application sur une formule fondamentale qu'il appelle équation d'échange, et qui est rigoureusement identique à celle qui me sert à moi-même de point de départ et que j'appelle condition de satisfaction maximum.</p>
+<p>C'est ce qui fait que je puis restituer, comme je le dois, à M. Jevons la priorité de sa formule, en conservant des droits sur quelques déductions importantes.</p>
+</blockquote>
+<p><strong>Translation.</strong> This half-volume was entirely written and almost entirely printed, and I had communicated the principle of the theory set out in it to the Académie des Sciences morales et politiques in Paris, when, a month ago, I learned of a work on the same subject, entitled "The theory of Political Economy," published in 1871 by Macmillan &amp; Co. in London, by Mr. W. Stanley Jevons, professor of political economy at Manchester. … he rests this whole application on a fundamental formula which he calls the equation of exchange, and which is rigorously identical with the one that serves me as my own starting point and which I call the condition of maximum satisfaction. … That is why I can restore to Mr. Jevons, as I ought, the priority of his formula, while keeping rights to some important deductions (pp. vii–viii).</p>
+<p><strong>Commentary.</strong> For the communication to the Académie, a footnote (the "Paris¹" of the text) refers the reader to the January 1874 issue of the Académie's proceedings or (ou) the April 1874 issue of the <em>Journal des Économistes</em> (p. vii). The preface is dated June 30, 1874 (p. viii). "A month ago" puts Walras's learning of Jevons around the end of May 1874 (counted from the date of the preface). Walras divides the work: Jevons applied himself above all to "the general and philosophical exposition of the new method," he himself to setting out in depth "the mathematical theory of exchange." Jevons's name occurs only in this preface (pp. vii–viii), not in the 64 lessons of the text (search range: OCR of all pages). Jevons's equation of exchange is read on the <a href="jevons.html">Jevons</a> page.</p>
+<h2 id="utility">The two components of utility (lesson 14, §§71–74, pp. 77–79)<a class="hx" href="#utility" aria-label="Link to the section ‘The two components of utility (lesson 14, §§71–74, pp. 77–79)’">#</a></h2>
+<blockquote>
+<p>Supposons que ce rapport existe, et nous allons pouvoir nous rendre un compte exact et mathématique de l'influence respective de l'utilité d'extension, de l'utilité d'intensité et de la quantité possédée sur les prix. Je suppose donc qu'il existe un étalon de mesure de l'intensité des besoins ou de l'utilité intensive, commun non-seulement aux unités similaires d'une même espèce de la richesse mais aux unités différentes des espèces diverses de la richesse.</p>
+</blockquote>
+<p><strong>Translation.</strong> Let us suppose that this relation exists, and we shall be able to give an exact and mathematical account of the respective influence of the utility of extension, the utility of intensity and the quantity possessed on prices. I suppose, then, that there exists a standard of measure of the intensity of wants, or of intensive utility, common not only to similar units of one and the same kind of wealth but also to the different units of the various kinds of wealth (§74, p. 79).</p>
+<p><strong>Commentary.</strong> Walras first grants that at first sight (au premier abord) it seems impossible to push the analysis further, because the <strong>absolute</strong> utility of intensity (l'utilité absolue d'intensité) "eludes us," standing in no direct and measurable relation to time or space (the opening of §74), and then brings in a unit of measure <strong>as an assumption</strong>. If this relation is supposed to exist, he says, an "exact and mathematical" (exact et mathématique) account can be given of the respective influence of the utility of extension, the utility of intensity and the quantity possessed on prices (§74, p. 79), and the later rareté curve (fig. 3) is drawn on this assumption. The utility of extension, being the quantity that would be consumed at a price of 0, is called "an appreciable magnitude" (grandeur appréciable) (§71, p. 78), and the utility of intensity is said to act on the slope of the demand curve: the slope of the demand curve for (A) depends not only on the utility of intensity of (A) but also on that of (B) (§72, p. 78). The quantity of commodity (B) held by holder (1) also acts on the slope (§73, p. 79).</p>
+<h2 id="rarete">The definition of rareté (lesson 14, §75, pp. 80–81)<a class="hx" href="#rarete" aria-label="Link to the section ‘The definition of rareté (lesson 14, §75, pp. 80–81)’">#</a></h2>
+<blockquote>
+<p>Et, en appelant rareté l'intensité du dernier besoin satisfait par une quantité possédée de marchandise, la courbe … serait la courbe de rareté en fonction de la quantité possédée de (B) pour le même individu.</p>
+<p>Il faut admettre, je le répète, que la rareté croît quand la quantité possédée décroît, et réciproquement.</p>
+</blockquote>
+<p><strong>Translation.</strong> And, calling rareté the intensity of the last want satisfied by a quantity possessed of a commodity, the curve … would be the curve of rareté as a function of the quantity possessed of (B) for the same individual (§75, p. 80). … It must be admitted, I repeat, that rareté increases when the quantity possessed decreases, and conversely (p. 81).</p>
+<p><strong>Commentary.</strong> "utilité effective" (effective utility) is the area, rareté a length. Walras's figure (Fig. 3) puts the quantity on the vertical axis Oq and the intensity of wants on the horizontal axis Or, so rareté appears as a horizontal length (pp. 79–80). With the axes exchanged, the structure is the same as Jevons's distinction between total utility and the final degree of utility (<a href="jevons.html">Jevons</a>). As the words "Il faut admettre" (it must be admitted) show, that rareté moves against the quantity is also laid down as a premise, not proved.</p>
+<h2 id="maximum">The theorem of maximum satisfaction (lesson 15, §§76–81, pp. 82–87)<a class="hx" href="#maximum" aria-label="Link to the section ‘The theorem of maximum satisfaction (lesson 15, §§76–81, pp. 82–87)’">#</a></h2>
+<blockquote>
+<p>Deux marchandises étant données sur un marché, la satisfaction maximum des besoins, ou le maximum d'utilité effective, a lieu, pour chaque porteur, lorsque le rapport des intensités des derniers besoins satisfaits, ou le rapport des raretés, est égal au prix.</p>
+</blockquote>
+<p><strong>Translation.</strong> Two commodities being given on a market, the maximum satisfaction of wants, or the maximum of effective utility, takes place for each holder when the ratio of the intensities of the last wants satisfied, or the ratio of the raretés, is equal to the price (§80, p. 86).</p>
+<p><strong>Commentary.</strong> The proof is a geometric argument that splits the exchange into s small exchanges and compares the gain and loss of each step by areas (§§77–79, pp. 83–86). The same §80 adds that, until the equality is reached, it pays to sell the commodity whose rareté is smaller than "the product of its price by the rareté of the other" and to buy the one whose rareté is larger. There is also the proviso that if the curves are discontinuous, the quantities exchanged may be indeterminate within certain limits (p. 87). The following §81 derives from this condition the equation of the demand curve, and says that since the equations of the utility curves cannot be known, the demand curve is "empirique" (empirical) (p. 87). Lessons 16 and 17 (pp. 88–98) deal with the shape of the demand curves and the general solution of the exchange of two commodities (not read sentence by sentence on this page).</p>
+<h2 id="cause">Rareté is the cause of exchange value, and it is individual (lesson 18, §§96–98, pp. 99–102)<a class="hx" href="#cause" aria-label="Link to the section ‘Rareté is the cause of exchange value, and it is individual (lesson 18, §§96–98, pp. 99–102)’">#</a></h2>
+<blockquote>
+<p>Les prix courants ou prix d'équilibre sont égaux aux rapports des raretés. Soit autrement : Les valeurs d'échange sont proportionnelles aux raretés.</p>
+<p>il est certain que la rareté est la cause de la valeur d'échange. La valeur d'échange est un fait relatif; la rareté est un fait absolu.</p>
+<p>La rareté, pourrait-on dire, est individuelle. C'est seulement en ce qui concerne tel ou tel individu qu'on peut, … définir la rareté la dérivée de l'utilité effective par rapport à la quantité possédée, exactement comme on définit la vitesse la dérivée de l'espace parcouru par rapport au temps employé à le parcourir.</p>
+</blockquote>
+<p><strong>Translation.</strong> Current prices, or equilibrium prices, are equal to the ratios of the raretés. Or otherwise: exchange values are proportional to the raretés (§97, p. 101). … it is certain that rareté is the cause of exchange value. Exchange value is a relative fact; rareté is an absolute fact (§98, p. 101). … Rareté, one might say, is individual. It is only with regard to this or that individual that one can … define rareté as the derivative of effective utility with respect to the quantity possessed, exactly as one defines velocity as the derivative of the distance traveled with respect to the time taken to travel it (§98, p. 102).</p>
+<p><strong>Commentary.</strong> The qualification "pourrait-on dire" (one might say) is attached. On the same page Walras writes that there is no such thing as the rareté of commodity (A); there are only the raretés of holders (1), (2), (3) …. §98 says that this rareté coincides strictly ("se confond rigoureusement") with the rareté defined in Section I (paragraph 21) by the double condition of "utility and limitation in quantity." The rareté of Section I is not the everyday sense of rarity either. §22 says that it is a scientific sense, like "vitesse" (velocity) in mechanics, so that rareté and abundance are not opposed, and that a thing is rare once it is useful and limited in quantity (p. 24). The rareté of lesson 14 turns it into a magnitude, the intensity of an individual's last want. Changes in price are said to come from one or more of four causes, namely changes in the utility and in the quantity possessed of each of the two commodities (§99, p. 102). In practice these circumstances might be more or less difficult to determine, but "théoriquement" (in theory) nothing obliges one to declare it impossible, and an inquiry (enquête) questioning all the exchangers in turn on the elements of their partial demand curves would clear up the question (p. 103).</p>
+<h2 id="tatonnement">The first place of "tâtonnement" (lesson 22, §§124–127, pp. 126–127)<a class="hx" href="#tatonnement" aria-label="Link to the section ‘The first place of &quot;tâtonnement&quot; (lesson 22, §§124–127, pp. 126–127)’">#</a></h2>
+<blockquote>
+<p>Il s'agit de fonder sur le fait de cette détermination sans calcul une méthode de résolution par tâtonnement des équations d'égalité de l'offre et de la demande totales.</p>
+</blockquote>
+<p><strong>Translation.</strong> The task is to found on the fact of this determination without calculation (of each exchanger's demand or supply) a method of solving by tâtonnement the equations of equality of total supply and total demand (§126, p. 127).</p>
+<p><strong>Commentary.</strong> Lesson 22, "Loi d'établissement des prix d'équilibre" (law of the establishment of equilibrium prices), deals with the exchange of several commodities. §126 says that prices can only be cried (crier) "au hasard" (at random) (p. 127), and the summary at the head of the lesson states the rule that prices are raised proportionally when demand exceeds supply and lowered proportionally when it falls short (p. 126). The word "tâtonnement" itself occurs only this once in the 1874 part (pp. 1–208) (search range: OCR of all pages; p. 127 checked on the image). The other 23 occurrences are in the second part, in the markets for production and capital (pp. 252–310) and in monopoly (pp. 378–379).</p>
+<h2 id="myths">Common claims against the original<a class="hx" href="#myths" aria-label="Link to the section ‘Common claims against the original’">#</a></h2>
+<p>Verdict symbols: ✅ matches the original · ⚠️ only partly right, or a qualification in the original is dropped · ❌ contrary to the original, or without basis in it · ❓ not judged on the material of this page. The "Edition" column states the edition used for the verdict ("1874 ↔ 1900" means that the first and the 4th editions were compared).</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>No.</th>
+<th>Common claim</th>
+<th>Original (location)</th>
+<th>Edition</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Walras explained value by "marginal utility" (utilité marginale)</td>
+<td>"marginal" does not occur in the whole text of the 1874–77 first edition (search range: OCR of all pages of the Harvard copy, counted again in the OCR of the UC copy). His words are "rareté … l'intensité du dernier besoin satisfait" (lesson 14, §75, p. 80). The 4th edition (1900) has no "utilité marginale" either, and "marginal" is used only in "productivité marginale" (of productivity) (OCR of all pages of the 4th edition)</td>
+<td>1874 ↔ 1900</td>
+<td>❌ The word of the first edition is rareté. The 4th edition introduces the Austrians' word "Grenznutzen," rendering it as "utilité-limite" (1900, p. 172)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Jevons, Menger and Walras discovered the same theory at the same time, without knowing of one another</td>
+<td>1874 preface: Walras learned of Jevons's book "a month ago," when his own was almost entirely printed, and, calling the fundamental formula "rigoureusement identique," restores the priority to Jevons (pp. vii–viii). 4th-edition preface: "théorie produite presque simultanément par Jevons, M. Menger et moi" (1900, p. xvi), and Menger "indépendamment de nous trois, en 1872" (p. vii). A footnote says that the three paragraphs at the end of lesson 16 of the 4th edition (Gossen, Jevons, Grenznutzen) were added in the 2nd edition, and that he did not cite the three works in the text of the first edition because he was "entirely unaware of their existence" (1900, p. 172)</td>
+<td>1874 ↔ 1900</td>
+<td>⚠️ "Almost simultaneous and independent" is Walras's own account, set down in the 4th edition (1900). When the 1874 book came out he knew of Jevons, and said so in the preface. The methods also differ: Walras goes back from the demand curve to utility (text, lesson 14, §§73–74) and sets the unit of measure of utility as an assumption (§74). A critique of the historiography that treats the three as one group: Jaffé (1976) (abstract only checked)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>"Tâtonnement" was there from the exchange theory of the 1874 first edition</td>
+<td>The 1874 part (lessons 1–34) has the word once, lesson 22, §126, "une méthode de résolution par tâtonnement" (p. 127). The summary of the same lesson: if demand &gt; supply, prices are raised proportionally (p. 126). The other 23 occurrences are in the 1877 part (pp. 252–379). In the text layer of the 4th edition, 47 occurrences (including the preface; an approximation, with misreadings)</td>
+<td>1874 ↔ 1877 ↔ 1900</td>
+<td>⚠️ The word and the rule of price adjustment are in the 1874 part. The rule of price adjustment already appears in the exchange of two commodities (lesson 12, p. 69: the commodity whose demand exceeds its supply rises in price, and the reverse falls), while the word occurs only once, first in the exchange of several commodities (lesson 22). The 23 occurrences of the 1877 part are the tâtonnement of the markets for production and capital, and the "tâtonnement" by which the entrepreneur finds the price of greatest profit (pp. 378–379). The preface of the 4th edition says that the preliminary tâtonnements of production are now supposed to be made "no longer effectively, but on bons" (tickets) (1900 preface, per the text layer)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Walras assumed a single auctioneer who cries out prices</td>
+<td>1874: the markets best organized for competition are those where sales and purchases are made by outcry (à la criée) through intermediaries such as "agents de change, courtiers de commerce, crieurs," who centralize them and announce the terms (lesson 9, p. 48). He also says that on large markets, "même sans courtiers ni crieurs," the equilibrium price can be seen to be fixed in a few minutes (lesson 12, p. 69). "commissaire" (auctioneer) does not occur in the whole first edition (search range: OCR of all pages)</td>
+<td>1874 first edition (pp. 1–208)</td>
+<td>⚠️ The model of the text is the many intermediaries of real exchanges. A single person crying out prices is not in this edition. When and from whom the "auctioneer" reading came was not checked on this page</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Rareté (scarcity) is the objective fact that a good is rare in the world</td>
+<td>"l'intensité du dernier besoin satisfait par une quantité possédée de marchandise" (lesson 14, §75, p. 80). "il n'y a rien qui soit la rareté de la marchandise (A)" … "La rareté, pourrait-on dire, est individuelle" (lesson 18, §98, p. 102)</td>
+<td>1874 first edition</td>
+<td>❌ Walras's rareté is not rarity in the world. The definition of Section I (§21) is utility plus limitation in quantity, and §22 states that this is a scientific sense, not the everyday one, and that rareté and abundance are not opposed (p. 24). Even an abundant good is <em>rare</em> in this sense. Rareté as a magnitude of the theory is the intensity of the last want satisfied by the quantity one holder possesses (§75, p. 80); Walras says the two coincide strictly (§98, p. 101), and that there is no rareté common to a good as such: rareté is individual (p. 102). Rendering it only as "scarcity" loses the second sense</td>
+</tr>
+</tbody>
+</table></div>
+<p>The parts on the 4th edition (1900) (rows 1–3) were checked on page images and the text layer, but not compared blind by an independent reviewer. The parts on the 1874–77 first edition were compared blind.</p>
+<h2 id="editions">Edition differences: the 1874 first edition and the 1900 4th edition<a class="hx" href="#editions" aria-label="Link to the section ‘Edition differences: the 1874 first edition and the 1900 4th edition’">#</a></h2>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>Passage</th>
+<th>First edition (1874)</th>
+<th>4th edition (1900)</th>
+<th>Checked</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Definition of rareté (§75)</td>
+<td>"par une quantité <strong>possédée</strong> de marchandise" (p. 80)</td>
+<td>"par une quantité <strong>consommée</strong> de marchandise" (p. 76)</td>
+<td>Images of both editions</td>
+</tr>
+<tr>
+<td>Definition as a derivative</td>
+<td>Lesson 18, §98 (p. 102), with the analogy of velocity</td>
+<td>Moved forward to §75 (p. 76), as the formula r = φ(q) = Φ′(q)</td>
+<td>Images of both editions</td>
+</tr>
+<tr>
+<td>Gossen, Jevons, Menger</td>
+<td>Not in the text. Jevons in the preface</td>
+<td>Paragraphs on Gossen, Jevons and "Grenznutzen" at the end of lesson 16. Footnote: added in the 2nd edition (p. 172)</td>
+<td>Image of the 4th edition</td>
+</tr>
+<tr>
+<td>Year of the second part</td>
+<td>Not marked in this copy</td>
+<td>"parut en 1877" (p. vii)</td>
+<td>Image of the 4th edition</td>
+</tr>
+<tr>
+<td>Occurrences of tâtonnement</td>
+<td>1874 part 1, 1877 part 23</td>
+<td>47 (text layer, including the preface)</td>
+<td>Count in the text layer</td>
+</tr>
+</tbody>
+</table></div>
+<p>The 4th-edition pages in the table are printed pages of the original 4th edition. The 2nd and 3rd editions were not compared (nor were their dates of publication checked on this page). So where a difference seen in the 4th edition arose is not known, except for the last three sections of lesson 16 (Gossen, Jevons, Grenznutzen; 2nd edition) identified by the footnote.</p>
+<p>Lesson 27 says that of three doctrines on the origin of value "the third, which is the right one, is that of Burlamaqui and of my father, A.-A. Walras" (§155, p. 157), and that his father's book of 1831, <em>De la nature de la richesse et de l'origine de la valeur</em>, "truly introduced" the doctrine of rareté into political economy (p. 162). These are sentences of the 1874 first edition (changes in the 4th edition were not compared).</p>
+<h2 id="later">About the numbers<a class="hx" href="#later" aria-label="Link to the section ‘About the numbers’">#</a></h2>
+<p>Walras assumes a unit for measuring the utility of intensity (§74), and says only that the causes of price changes could be brought out by an inquiry questioning the exchangers and are not impossible to determine "in theory" (§99, p. 103). Modern measurements that actually carried out the inquiry he spoke of are not taken up on this page. The computability and stability of general equilibrium are also outside the range of this page.</p>
+<h2 id="related">Related pages on this site<a class="hx" href="#related" aria-label="Link to the section ‘Related pages on this site’">#</a></h2>
+<ul>
+<li><a href="jevons.html">Jevons, <em>The Theory of Political Economy</em>, chapters 3–4: utility and exchange</a></li>
+<li><a href="menger.html">Menger, <em>Grundsätze der Volkswirthschaftslehre</em>, chapter 3: theory of value</a></li>
+<li><a href="pareto.html">Pareto, <em>Cours d'économie politique</em>: the income curve and the maximum of ophélimité</a></li>
+<li><a href="smith-price.html">Smith, <em>The Wealth of Nations</em>, Book I, chapters 5–7: price</a></li>
+<li><a href="method.html">How the editions were chosen</a></li>
+</ul>
+<h2 id="sources">Sources<a class="hx" href="#sources" aria-label="Link to the section ‘Sources’">#</a></h2>
+<p><strong>Texts</strong>
+- Léon Walras, <em>Éléments d'économie politique pure, ou Théorie de la richesse sociale</em>, Lausanne: L. Corbaz; Paris: Guillaumin; Bâle: H. Georg, 1874 (1st edition; lessons 35–64 in the 1877 part). Google scan of the Harvard College Library copy, Internet Archive — <a href="https://archive.org/details/lmentsdconomiep01walrgoog">https://archive.org/details/lmentsdconomiep01walrgoog</a> . Pages vii, 48, 79, 80, 86, 101, 102 and 127 were compared on page images. The OCR text layer of the same copy was used for finding and counting words.
+- The same work, 4th edition ("QUATRIÈME ÉDITION"), Lausanne: F. Rouge; Paris: F. Pichon, 1900. The copy used (microfilm scan of Columbia University Libraries) served only for comparison, and no page images of it are reproduced. The title page and pp. vii, xvi, 76 and 172 were compared on page images.</p>
+<p><strong>Later research</strong>
+- Jaffé, W. (1976). "Menger, Jevons and Walras De-Homogenized." <em>Economic Inquiry</em>, December 1976 issue. doi:10.1111/j.1465-7295.1976.tb00439.x — bibliography and abstract checked.</p>
+<p><strong>Not checked</strong>
+- The dates of publication and the wording of the 2nd and 3rd editions; the page of the 4th edition for the "bons" sentence (the image was not checked).
+- The source of the "auctioneer" reading.
+- A sentence-by-sentence comparison of lessons 16 and 17 (pp. 88–98).
+- The text of Jaffé (1976).</p><a class="totoc" href="#toc" aria-label="Back to the section list of this page">↑ Contents</a></div><nav class="pn"><a rel="prev" href="menger.html"><small>Previous</small>Theory of value — Carl Menger</a><a rel="next" href="marshall.html"><small>Next</small>Two blades — Alfred Marshall</a></nav></main>
+<footer>Economic Classics in the Original · Version 1.0 · built 2026-12-04 · <a href="https://github.com/BowonKwon/Economic-Classics-Original">GitHub</a> · All public materials <a href="https://bowonkwon.github.io/en/">bowonkwon.github.io</a></footer>
+<script>(function(){var k="eco-theme",r=document.documentElement,b=document.getElementById("theme");function ap(v){if(v)r.setAttribute("data-theme",v);else r.removeAttribute("data-theme");if(b)b.textContent=v==="dark"?"\u263E":v==="light"?"\u2600":"\u25D1"}var cur="";try{cur=localStorage.getItem(k)||""}catch(e){}ap(cur);if(b)b.addEventListener("click",function(){cur=cur===""?"light":cur==="light"?"dark":"";try{if(cur)localStorage.setItem(k,cur);else localStorage.removeItem(k)}catch(e){}ap(cur)})})();
+(function(){var f=document.querySelector(".vf");if(!f)return;f.hidden=false;var rows=document.querySelectorAll("#mt tbody tr");f.addEventListener("click",function(e){var t=e.target.closest("button");if(!t)return;var v=t.getAttribute("data-v");f.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===t?"true":"false")});rows.forEach(function(r){r.hidden=!!v&&r.getAttribute("data-v")!==v})})})();(function(){var d=document,r=d.documentElement,h=d.querySelector("header"),SF=900,m=SF&&window.matchMedia?matchMedia("(min-width:"+SF+"px)"):null;r.classList.add("navjs");function gap(){var on=h&&m&&m.matches&&window.CSS&&CSS.supports&&CSS.supports("overflow-x","clip");r.style.setProperty("--hh",on?(h.offsetHeight+12)+"px":".9rem")}gap();addEventListener("resize",gap);addEventListener("load",gap);var c=d.querySelector("nav.toc"),p=d.querySelector(".totoc");function pill(){p.classList.toggle("show",c.getBoundingClientRect().bottom<0)}if(c&&p){addEventListener("scroll",pill,{passive:true});addEventListener("resize",pill);pill()}var hl=d.querySelector("header a.lang,header .lang a");if(h&&hl){var fl=d.createElement("a");fl.className="tolang";fl.href=hl.getAttribute("href");fl.textContent=hl.textContent;d.body.appendChild(fl);function lp(){var off=h.getBoundingClientRect().bottom<0;fl.classList.toggle("show",off);r.style.setProperty("--tocw",p&&p.classList.contains("show")?(p.offsetWidth+8)+"px":"0px")}addEventListener("scroll",lp,{passive:true});addEventListener("resize",lp);lp()}var ls=d.querySelectorAll("header a.lang,header .lang a,a.tolang");for(var i=0;i<ls.length;i++)(function(l){l.addEventListener("click",function(){if(location.hash&&(l.getAttribute("href")||"").indexOf("http")!==0)l.href=l.href.split("#")[0]+location.hash})})(ls[i])})();</script></body></html>

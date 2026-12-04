@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>원전으로 읽는 경제사상사</title><meta name="description" content="경제학 고전 열다섯 사람의 저작 열일곱 대목을 원판에서 읽고, 흔히 도는 통념 70줄을 원문과 맞대 본 사이트의 첫 면이다. 연대표, 통념 70줄 전체, 면 목록이 있다.">
+<script>(function(){var k="eco-theme";try{var q=new URLSearchParams(location.search).get("theme");if(q==="light"||q==="dark"){localStorage.setItem(k,q)}else if(q==="auto"){localStorage.removeItem(k)}var v=localStorage.getItem(k);if(v)document.documentElement.setAttribute("data-theme",v)}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8f7f3;--bg2:#efede6;--card:#ffffff;--line:#ddd9cf;--line2:#ebe7df;--fg:#1d1f24;--fg2:#565a63;--fg3:#7d818b;--accent:#285f86;--accent2:#9a5a2c;--mark:#1d1f24;--life:#c9d6e0;--grid:#e7e3da;--shadow:0 1px 2px rgba(30,32,40,.05),0 6px 18px rgba(30,32,40,.05);
+--display:"Noto Serif KR","Source Serif 4",Georgia,serif;--body:"Noto Sans KR",-apple-system,"Segoe UI","Apple SD Gothic Neo",Roboto,sans-serif;
+--math:"STIX Two Math","Cambria Math","Latin Modern Math","Noto Serif KR",Georgia,serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}
+*{box-sizing:border-box}html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font:16px/1.75 var(--body);background:var(--bg);color:var(--fg);overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:.55rem 1rem;display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap}
+header .brand{font-family:var(--display);font-weight:600;font-size:1.05rem;color:var(--fg)}
+header nav{display:flex;gap:.9rem;flex-wrap:wrap}header nav a{color:var(--fg2);font-size:.92rem;border-bottom:2px solid transparent}header nav a:hover{text-decoration:none;color:var(--fg)}header nav a.on{color:var(--fg);border-bottom-color:var(--accent2)}
+header .right{margin-left:auto;display:flex;gap:.6rem;align-items:center}
+header .hub{display:inline-flex;align-items:center;height:30px;padding:0 .8rem;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);font-size:.84rem;font-weight:600;white-space:nowrap}header .hub:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+header .lang{font-size:.88rem;color:var(--fg2);border:1px solid var(--line);border-radius:999px;padding:.15rem .7rem}header .lang:hover{text-decoration:none;color:var(--fg)}
+.theme{border:1px solid var(--line);background:transparent;color:var(--fg2);border-radius:999px;width:30px;height:30px;cursor:pointer;font-size:.9rem;line-height:1;padding:0}
+main{max-width:980px;margin:0 auto;padding:1.5rem 1rem 4rem;min-width:0}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.3;margin:.3rem 0 .6rem;text-wrap:balance}
+h2{font-family:var(--display);font-weight:600;font-size:1.25rem;line-height:1.35;margin:2.3rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--line);text-wrap:balance}
+h3{font-size:1.02rem;line-height:1.45;margin:1.6rem 0 .4rem}
+.eyebrow{color:var(--fg3);font-size:.86rem;margin:0}
+.hero{padding:.4rem 0 .4rem}.hero h1{font-size:clamp(1.8rem,4vw,2.5rem)}.lead{color:var(--fg2);font-size:1.06rem;max-width:68ch;margin:.2rem 0 .4rem}
+.meta{display:grid;grid-template-columns:max-content 1fr;gap:.15rem .9rem;font-size:.9rem;color:var(--fg2);margin:.3rem 0 .8rem;max-width:72ch}.meta dt{color:var(--fg3)}.meta dd{margin:0}
+.sum{border:1px solid var(--line);border-left:4px solid var(--accent2);border-radius:0 10px 10px 0;background:var(--card);padding:.7rem 1.1rem .75rem;margin:.6rem 0 1.2rem;max-width:76ch;box-shadow:var(--shadow)}
+.sum dl{margin:0}.sum dt{font-weight:700;font-size:.9rem;color:var(--fg);margin-top:.45rem}.sum dt:first-child{margin-top:0}.sum dd{margin:.05rem 0 0;line-height:1.65}
+:lang(ko) p,:lang(ko) li,:lang(ko) .lead,:lang(ko) blockquote,:lang(ko) figcaption,:lang(ko) .sum dd,:lang(ko) .meta dd{word-break:keep-all;overflow-wrap:anywhere}
+.prose p,.prose ul,.prose ol,.prose blockquote{max-width:72ch}.prose p{margin:.8rem 0}.prose ul,.prose ol{padding-left:1.3rem}.prose li{margin:.3rem 0}
+blockquote{border-left:4px solid var(--accent);background:var(--bg2);border-radius:0 10px 10px 0;padding:.75rem 1.1rem;margin:.8rem 0 1rem;font-family:var(--display);font-weight:400}blockquote p{margin:0}
+code{font-size:.88em;background:var(--bg2);border-radius:4px;padding:.05rem .3rem}
+.eq{font-family:var(--math)}p.eqblock{display:flex;align-items:baseline;gap:1rem;justify-content:space-between;max-width:52ch;margin:1rem 0 1rem 1.2rem;padding:.55rem 1rem;background:var(--bg2);border-radius:8px;font-size:1.08rem}p.eqblock .eqno{color:var(--fg3);font-size:.9rem;font-family:var(--body)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.6rem 0}th,td{border-bottom:1px solid var(--line2);padding:.42rem .6rem;text-align:left;vertical-align:top}
+thead th{color:var(--fg2);font-weight:600;font-size:.84rem;border-bottom:1px solid var(--line)}tbody tr:nth-child(even){background:color-mix(in srgb,var(--bg2) 55%,transparent)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td.v{white-space:nowrap}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 .3rem;margin:.6rem 0 1rem}.wrap table{margin:0}.wrap th,.wrap td{overflow-wrap:normal;word-break:normal;min-width:4.5em}:lang(ko) .wrap td{word-break:keep-all}
+.wrap td:first-child,.wrap th:first-child{min-width:0}
+figure{margin:1.2rem 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1rem .8rem;box-shadow:var(--shadow)}
+.chart{overflow-x:auto;-webkit-overflow-scrolling:touch}.chart svg{min-width:860px}
+svg{max-width:100%;height:auto;display:block}svg text{font-family:var(--body);fill:var(--fg2);font-size:13px}svg text.ttl{fill:var(--fg);font-size:15px;font-weight:700}svg text.axt{fill:var(--fg);font-size:13px;font-weight:600}svg text.lg{font-size:12.5px}
+svg .grid{stroke:var(--grid)}svg .ax{stroke:var(--line)}svg .life{fill:var(--life)}svg .mk-first{fill:var(--mark)}svg .mk-cmp{fill:var(--card);stroke:var(--mark);stroke-width:1.6}svg .mk-base{fill:var(--accent2)}
+svg g.m:hover .mk-first,svg g.m:hover .mk-base{stroke:var(--accent);stroke-width:2}svg g.m:hover .mk-cmp{stroke:var(--accent)}
+details{margin-top:.6rem}summary{cursor:pointer;color:var(--fg2);font-size:.88rem}
+.vf{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0 .2rem;font-size:.86rem;align-items:center}.vf span{color:var(--fg3);margin-right:.2rem}
+.vf button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:.15rem .7rem;cursor:pointer}.vf button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.pn{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:2.4rem;padding-top:1rem;font-size:.92rem}.pn a[rel=next]{margin-left:auto;text-align:right}.pn small{display:block;color:var(--fg3)}
+footer{border-top:1px solid var(--line);color:var(--fg3);font-size:.82rem;padding:1.2rem;text-align:center}
+@media(max-width:640px){header{gap:.6rem}header .right{gap:.5rem;margin-left:0}main{padding:1.2rem 1rem 4rem}p.eqblock{margin-left:0}.meta{grid-template-columns:1fr}.meta dt{margin-top:.25rem}}
+
+h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,.9rem)}
+@media(min-width:900px){body{overflow-x:clip}h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,3.9rem)}.sibs{top:var(--hh,3.9rem);max-height:calc(100vh - var(--hh,3.9rem) - .8rem)}}
+.hx{margin-left:.45rem;font-family:var(--body);font-size:.8em;font-weight:400;color:var(--fg3);opacity:0;transition:opacity .15s}.hx:hover{text-decoration:none;color:var(--accent)}
+h2:hover .hx,h3:hover .hx,.hx:focus-visible{opacity:1}@media(hover:none){.hx{opacity:.6}}
+nav.toc{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:.7rem 1rem .8rem;margin:1.3rem 0 .2rem;font-size:.92rem;max-width:72ch}
+nav.toc b{display:block;font-size:.84rem;font-weight:600;color:var(--fg2);margin-bottom:.3rem}
+nav.toc ul{list-style:none;margin:0;padding:0;columns:2;column-gap:1.8rem;max-width:none}nav.toc li{margin:0;padding:.14rem 0;break-inside:avoid;line-height:1.5}
+@media(max-width:640px){nav.toc ul{columns:1}}
+.chlist{margin:.1rem 0 1rem;font-size:.92rem}.chlist summary{font-size:.92rem}.chlist summary small{color:var(--fg3);margin-left:.4rem}
+.chlist ol,.chlist .box{list-style:none;margin:.5rem 0 .4rem;padding:.6rem 1rem .7rem;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:72ch}
+.chlist li{margin:0;padding:.16rem 0;line-height:1.5}.chlist li small{color:var(--fg3);margin-left:.35rem;white-space:nowrap}
+.chlist a[aria-current]{color:var(--fg);font-weight:600}.chlist p{margin:.3rem 0 0;font-size:.88rem}
+.chlist .tree,.chlist .tree ul{list-style:none;margin:0;padding:0}.chlist .tree>li{padding:.3rem 0}.chlist .tree>li>a{font-weight:600}
+.chlist .tree ul{padding-left:1rem;font-size:.95em}.chlist .box b{display:block;margin:.7rem 0 .1rem;font-size:.84rem;font-weight:600;color:var(--fg2);border-top:1px solid var(--line2);padding-top:.6rem}
+.totoc{position:fixed;right:.9rem;bottom:.9rem;z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow)}
+.tolang{position:fixed;bottom:.9rem;right:calc(.9rem + var(--tocw,0px));z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.tolang.show{opacity:1;visibility:visible}.tolang:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.totoc:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.navjs .totoc{opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.navjs .totoc.show{opacity:1;visibility:visible}
+@media print{.totoc,.tolang,.hx{display:none}}
+</style></head><body>
+<header><a class="brand" href="index.html">원전으로 읽는 경제사상사</a><nav><a href="index.html" class="on">처음</a><a href="index.html#pages">면</a><a href="method.html">방법</a></nav>
+<div class="right"><a class="hub" href="https://bowonkwon.github.io/">공개 자료 허브</a><button id="theme" class="theme" type="button" aria-label="테마">◑</button><a class="lang" href="../en/index.html">English</a></div></header>
+<main><section class="hero"><h1>원전으로 읽는 경제사상사</h1><p class="lead">경제학 고전 열일곱 대목을 원판에서 읽고, 흔히 도는 통념을 원문과 맞대 본다</p></section><aside class="sum" aria-label="요약"><dl><dt>무엇을 보는 면인가</dt><dd>경제학 고전 열다섯 사람의 저작 열일곱 대목을 원판에서 읽고, 흔히 도는 통념 70줄을 원문과 맞대 본 사이트의 첫 면이다. 연대표, 통념 70줄 전체, 면 목록이 있다.</dd><dt>무엇이 보이는가</dt><dd>읽은 저작의 초판은 1759년(케네 『경제표』)부터 1942년(슘페터)까지 걸쳐 있다. 통념 70줄 가운데 원문과 맞는 것(✅)은 2줄이고, 41줄(⚠️)은 일부만 맞거나 원문의 한정을 뺐으며, 23줄(❌)은 원문과 반대이거나 원문에 근거가 없다.</dd><dt>조심할 것</dt><dd>판정은 각 면이 읽은 판과 범위 안의 문언에 대한 것이다. 케인스 『일반이론』(1936)은 미국에서 아직 보호될 수 있어 이 판에 넣지 않았다(<a href="method.html">판을 정한 방법</a>).</dd></dl></aside><div class="prose"><nav class="toc" id="toc" aria-label="이 면의 절"><b>이 면의 절</b><ul><li><a href="#about">이 사이트에서 읽는 것</a></li><li><a href="#timeline">연대표 — 저자 열다섯의 생애와 이 사이트가 읽은 판</a></li><li><a href="#myths">통념 대 원문 — 70줄 전체</a></li><li><a href="#pages">면 목록</a></li></ul></nav><h2 id="about">이 사이트에서 읽는 것<a class="hx" href="#about" aria-label="‘이 사이트에서 읽는 것’ 절로 바로 가는 링크">#</a></h2>
+<p>케네의 『경제표』(1759)에서 슘페터의 『자본주의·사회주의·민주주의』(1942)까지, 이름이 널리 알려진 대목을 원판 스캔에서 읽는다(초판이 아닌 판을 기준 본문으로 쓴 면도 있다 — 케네는 Oncken 편 1888, 스미스는 캐넌 편 1904, 리카도는 3판 1821, 밀은 Ashley 편 1909, 마셜은 8판 1920). 면마다 원문을 옮기고 풀이를 붙인 뒤, 그 대목을 두고 흔히 하는 말을 「통념 대 원문」 표로 원문과 맞댄다. 같은 저작의 다른 판을 대조할 수 있으면 무엇이 언제 바뀌었는지도 적는다.</p>
+<p>인용을 어느 사본에서 옮기고 어떻게 확인했는지는 각 면의 「원문」 문단과 출처에 적었다. 번역은 원문에서 직접 했다. 판을 고른 방법, 면 표기, 판정 기호, 판권 기준은 <a href="method.html">판을 정한 방법</a>에 있다.</p>
+<h2 id="timeline">연대표 — 저자 열다섯의 생애와 이 사이트가 읽은 판<a class="hx" href="#timeline" aria-label="‘연대표 — 저자 열다섯의 생애와 이 사이트가 읽은 판’ 절로 바로 가는 링크">#</a></h2>
+<figure id="fig-timeline"><div class="chart"><svg viewBox="0 0 1000 598" role="img" aria-label="저자 열다섯의 생몰 막대와, 이 사이트가 읽은 초판·대조판·기준 본문 판의 연도를 1690년부터 1960년까지 놓은 연대표">
+<text class="ttl" x="0" y="20">저자 열다섯의 생애와 이 사이트가 읽은 판</text>
+<rect class="life" x="0.0" y="41" width="22" height="10" rx="2"/>
+<text class="lg" x="28.0" y="50">옅은 막대: 저자가 산 해</text>
+<circle class="mk-first" cx="207.4" cy="46" r="4.6"/>
+<text class="lg" x="217.4" y="50">속이 찬 점: 읽은 저작의 초판</text>
+<circle class="mk-cmp" cx="428.9" cy="46" r="4.3"/>
+<text class="lg" x="438.9" y="50">빈 동그라미: 대조한 다른 판</text>
+<rect class="mk-base" x="639.0" y="41.5" width="9" height="9"/>
+<text class="lg" x="653.5" y="50">네모: 기준 본문으로 삼은 초판 아닌 판</text>
+<text class="axt" x="141" y="84" text-anchor="end">저자(면 순서)</text>
+<line class="ax" x1="181.6" x2="181.6" y1="92" y2="546"/><text x="181.6" y="564" text-anchor="middle">1700</text>
+<line class="ax" x1="242.9" x2="242.9" y1="92" y2="546"/><text x="242.9" y="564" text-anchor="middle">1720</text>
+<line class="ax" x1="304.1" x2="304.1" y1="92" y2="546"/><text x="304.1" y="564" text-anchor="middle">1740</text>
+<line class="ax" x1="365.4" x2="365.4" y1="92" y2="546"/><text x="365.4" y="564" text-anchor="middle">1760</text>
+<line class="ax" x1="426.7" x2="426.7" y1="92" y2="546"/><text x="426.7" y="564" text-anchor="middle">1780</text>
+<line class="ax" x1="487.9" x2="487.9" y1="92" y2="546"/><text x="487.9" y="564" text-anchor="middle">1800</text>
+<line class="ax" x1="549.2" x2="549.2" y1="92" y2="546"/><text x="549.2" y="564" text-anchor="middle">1820</text>
+<line class="ax" x1="610.4" x2="610.4" y1="92" y2="546"/><text x="610.4" y="564" text-anchor="middle">1840</text>
+<line class="ax" x1="671.7" x2="671.7" y1="92" y2="546"/><text x="671.7" y="564" text-anchor="middle">1860</text>
+<line class="ax" x1="733.0" x2="733.0" y1="92" y2="546"/><text x="733.0" y="564" text-anchor="middle">1880</text>
+<line class="ax" x1="794.2" x2="794.2" y1="92" y2="546"/><text x="794.2" y="564" text-anchor="middle">1900</text>
+<line class="ax" x1="855.5" x2="855.5" y1="92" y2="546"/><text x="855.5" y="564" text-anchor="middle">1920</text>
+<line class="ax" x1="916.7" x2="916.7" y1="92" y2="546"/><text x="916.7" y="564" text-anchor="middle">1940</text>
+<line class="ax" x1="978.0" x2="978.0" y1="92" y2="546"/><text x="978.0" y="564" text-anchor="middle">1960</text>
+<text class="axt" x="564.5" y="592" text-anchor="middle">연도</text>
+<line class="grid" x1="151" x2="978" y1="126.0" y2="126.0"/>
+<a href="quesnay.html"><text x="141" y="115.5" text-anchor="end">프랑수아 케네</text></a>
+<g class="m"><title>프랑수아 케네 1694–1774</title><rect class="life" x="163.3" y="105.5" width="245.0" height="11" rx="2"/></g>
+<g class="m"><title>1759 · 『경제표』(Tableau œconomique) 인쇄본 (초판)</title><circle class="mk-first" cx="362.3" cy="111.0" r="4.6"/></g>
+<g class="m"><title>1766 · 「경제표 분석」 첫 발표(『Journal de l&#x27;agriculture』 1766년 6월호) (대조)</title><circle class="mk-cmp" cx="383.8" cy="111.0" r="4.3"/></g>
+<g class="m"><title>1888 · Oncken 편 저작집 (기준 본문)</title><rect class="mk-base" x="753.0" y="106.5" width="9" height="9"/></g>
+<line class="grid" x1="151" x2="978" y1="156.0" y2="156.0"/>
+<a href="smith-division-of-labour.html"><text x="141" y="145.5" text-anchor="end">애덤 스미스</text></a>
+<g class="m"><title>애덤 스미스 1723–1790</title><rect class="life" x="252.1" y="135.5" width="205.2" height="11" rx="2"/></g>
+<g class="m"><title>1776 · 『국부론』 초판 (초판)</title><circle class="mk-first" cx="414.4" cy="141.0" r="4.6"/></g>
+<g class="m"><title>1904 · 캐넌 편(5판 1789 바탕) (기준 본문)</title><rect class="mk-base" x="802.0" y="136.5" width="9" height="9"/></g>
+<line class="grid" x1="151" x2="978" y1="186.0" y2="186.0"/>
+<a href="malthus.html"><text x="141" y="175.5" text-anchor="end">토머스 로버트 맬서스</text></a>
+<g class="m"><title>토머스 로버트 맬서스 1766–1834</title><rect class="life" x="383.8" y="165.5" width="208.3" height="11" rx="2"/></g>
+<g class="m"><title>1798 · 『인구론』 초판(익명) (초판)</title><circle class="mk-first" cx="481.8" cy="171.0" r="4.6"/></g>
+<g class="m"><title>1803 · 『인구론』 2판(실명, 「A new edition, very much enlarged」) (대조)</title><circle class="mk-cmp" cx="497.1" cy="171.0" r="4.3"/></g>
+<line class="grid" x1="151" x2="978" y1="216.0" y2="216.0"/>
+<a href="say.html"><text x="141" y="205.5" text-anchor="end">장바티스트 세이</text></a>
+<g class="m"><title>장바티스트 세이 1767–1832</title><rect class="life" x="386.8" y="195.5" width="199.1" height="11" rx="2"/></g>
+<g class="m"><title>1803 · 『정치경제학 개론』 초판 (초판)</title><circle class="mk-first" cx="497.1" cy="201.0" r="4.6"/></g>
+<g class="m"><title>1814 · 2판 (대조)</title><circle class="mk-cmp" cx="530.8" cy="201.0" r="4.3"/></g>
+<g class="m"><title>1817 · 3판 (대조)</title><circle class="mk-cmp" cx="540.0" cy="193.0" r="4.3"/></g>
+<g class="m"><title>1819 · 4판 (대조)</title><circle class="mk-cmp" cx="546.1" cy="201.0" r="4.3"/></g>
+<g class="m"><title>1826 · 5판 (대조)</title><circle class="mk-cmp" cx="567.6" cy="201.0" r="4.3"/></g>
+<line class="grid" x1="151" x2="978" y1="246.0" y2="246.0"/>
+<a href="ricardo.html"><text x="141" y="235.5" text-anchor="end">데이비드 리카도</text></a>
+<g class="m"><title>데이비드 리카도 1772–1823</title><rect class="life" x="402.2" y="225.5" width="156.2" height="11" rx="2"/></g>
+<g class="m"><title>1817 · 『정치경제학과 과세의 원리』 초판 (초판)</title><circle class="mk-first" cx="540.0" cy="231.0" r="4.6"/></g>
+<g class="m"><title>1821 · 3판 (기준 본문)</title><rect class="mk-base" x="547.7" y="226.5" width="9" height="9"/></g>
+<line class="grid" x1="151" x2="978" y1="276.0" y2="276.0"/>
+<a href="mill.html"><text x="141" y="265.5" text-anchor="end">존 스튜어트 밀</text></a>
+<g class="m"><title>존 스튜어트 밀 1806–1873</title><rect class="life" x="506.3" y="255.5" width="205.2" height="11" rx="2"/></g>
+<g class="m"><title>1848 · 『정치경제학 원리』 초판 (초판)</title><circle class="mk-first" cx="634.9" cy="261.0" r="4.6"/></g>
+<g class="m"><title>1909 · Ashley 편 (기준 본문)</title><rect class="mk-base" x="817.3" y="256.5" width="9" height="9"/></g>
+<line class="grid" x1="151" x2="978" y1="306.0" y2="306.0"/>
+<a href="marx.html"><text x="141" y="295.5" text-anchor="end">카를 마르크스</text></a>
+<g class="m"><title>카를 마르크스 1818–1883</title><rect class="life" x="543.1" y="285.5" width="199.1" height="11" rx="2"/></g>
+<g class="m"><title>1867 · 『자본』 1권 초판 (초판)</title><circle class="mk-first" cx="693.1" cy="291.0" r="4.6"/></g>
+<g class="m"><title>1872 · 2판(「Zweite verbesserte Auflage」) (대조)</title><circle class="mk-cmp" cx="708.5" cy="291.0" r="4.3"/></g>
+<line class="grid" x1="151" x2="978" y1="336.0" y2="336.0"/>
+<a href="jevons.html"><text x="141" y="325.5" text-anchor="end">윌리엄 스탠리 제번스</text></a>
+<g class="m"><title>윌리엄 스탠리 제번스 1835–1882</title><rect class="life" x="595.1" y="315.5" width="144.0" height="11" rx="2"/></g>
+<g class="m"><title>1871 · 『정치경제학 이론』 초판 (초판)</title><circle class="mk-first" cx="705.4" cy="321.0" r="4.6"/></g>
+<line class="grid" x1="151" x2="978" y1="366.0" y2="366.0"/>
+<a href="menger.html"><text x="141" y="355.5" text-anchor="end">카를 멩거</text></a>
+<g class="m"><title>카를 멩거 1840–1921</title><rect class="life" x="610.4" y="345.5" width="248.1" height="11" rx="2"/></g>
+<g class="m"><title>1871 · 『국민경제학 원리』 초판 (초판)</title><circle class="mk-first" cx="705.4" cy="351.0" r="4.6"/></g>
+<line class="grid" x1="151" x2="978" y1="396.0" y2="396.0"/>
+<a href="walras.html"><text x="141" y="385.5" text-anchor="end">레옹 왈라스</text></a>
+<g class="m"><title>레옹 왈라스 1834–1910</title><rect class="life" x="592.1" y="375.5" width="232.8" height="11" rx="2"/></g>
+<g class="m"><title>1874 · 『순수정치경제학 요론』 초판 (초판)</title><circle class="mk-first" cx="714.6" cy="381.0" r="4.6"/></g>
+<g class="m"><title>1900 · 4판 (대조)</title><circle class="mk-cmp" cx="794.2" cy="381.0" r="4.3"/></g>
+<line class="grid" x1="151" x2="978" y1="426.0" y2="426.0"/>
+<a href="marshall.html"><text x="141" y="415.5" text-anchor="end">앨프리드 마셜</text></a>
+<g class="m"><title>앨프리드 마셜 1842–1924</title><rect class="life" x="616.6" y="405.5" width="251.2" height="11" rx="2"/></g>
+<g class="m"><title>1890 · 『경제학 원리』 초판 (초판)</title><circle class="mk-first" cx="763.6" cy="411.0" r="4.6"/></g>
+<g class="m"><title>1891 · 2판 (대조)</title><circle class="mk-cmp" cx="766.7" cy="403.0" r="4.3"/></g>
+<g class="m"><title>1895 · 3판 (대조)</title><circle class="mk-cmp" cx="778.9" cy="411.0" r="4.3"/></g>
+<g class="m"><title>1907 · 5판 (대조)</title><circle class="mk-cmp" cx="815.7" cy="411.0" r="4.3"/></g>
+<g class="m"><title>1920 · 8판 (기준 본문)</title><rect class="mk-base" x="851.0" y="406.5" width="9" height="9"/></g>
+<line class="grid" x1="151" x2="978" y1="456.0" y2="456.0"/>
+<a href="pareto.html"><text x="141" y="445.5" text-anchor="end">빌프레도 파레토</text></a>
+<g class="m"><title>빌프레도 파레토 1848–1923</title><rect class="life" x="634.9" y="435.5" width="229.7" height="11" rx="2"/></g>
+<g class="m"><title>1896 · 『정치경제학 강의』 1권 (초판)</title><circle class="mk-first" cx="782.0" cy="441.0" r="4.6"/></g>
+<g class="m"><title>1897 · 『정치경제학 강의』 2권 (초판)</title><circle class="mk-first" cx="785.0" cy="433.0" r="4.6"/></g>
+<g class="m"><title>1919 · 『정치경제학 교본』(표제면 연도 없음, 인쇄 표기 1919) (대조)</title><circle class="mk-cmp" cx="852.4" cy="441.0" r="4.3"/></g>
+<line class="grid" x1="151" x2="978" y1="486.0" y2="486.0"/>
+<a href="veblen.html"><text x="141" y="475.5" text-anchor="end">소스타인 베블런</text></a>
+<g class="m"><title>소스타인 베블런 1857–1929</title><rect class="life" x="662.5" y="465.5" width="220.5" height="11" rx="2"/></g>
+<g class="m"><title>1899 · 『유한계급론』 초판 (초판)</title><circle class="mk-first" cx="791.2" cy="471.0" r="4.6"/></g>
+<g class="m"><title>1908 · 재쇄(초판 연판) (대조)</title><circle class="mk-cmp" cx="818.7" cy="471.0" r="4.3"/></g>
+<g class="m"><title>1919 · Huebsch 재쇄(1912 새 판 계열) (대조)</title><circle class="mk-cmp" cx="852.4" cy="471.0" r="4.3"/></g>
+<line class="grid" x1="151" x2="978" y1="516.0" y2="516.0"/>
+<a href="pigou.html"><text x="141" y="505.5" text-anchor="end">아서 세실 피구</text></a>
+<g class="m"><title>아서 세실 피구 1877–1959</title><rect class="life" x="723.8" y="495.5" width="251.2" height="11" rx="2"/></g>
+<g class="m"><title>1912 · 『부와 후생』 (대조)</title><circle class="mk-cmp" cx="831.0" cy="501.0" r="4.3"/></g>
+<g class="m"><title>1920 · 『후생경제학』 초판 (초판)</title><circle class="mk-first" cx="855.5" cy="501.0" r="4.6"/></g>
+<g class="m"><title>1932 · 4판(면 번호와 요약만) (대조)</title><circle class="mk-cmp" cx="892.2" cy="501.0" r="4.3"/></g>
+<line class="grid" x1="151" x2="978" y1="546.0" y2="546.0"/>
+<a href="schumpeter.html"><text x="141" y="535.5" text-anchor="end">조지프 슘페터</text></a>
+<g class="m"><title>조지프 슘페터 1883–1950</title><rect class="life" x="742.2" y="525.5" width="205.2" height="11" rx="2"/></g>
+<g class="m"><title>1942 · 『자본주의·사회주의·민주주의』 (초판)</title><circle class="mk-first" cx="922.9" cy="531.0" r="4.6"/></g>
+</svg></div><figcaption>자료: 생몰 연도는 독일 국립도서관(GND)·미국 의회도서관(LCNAF) 전거, 판 연도는 각 사본의 표제면·판권면(각 면의 출처 절).</figcaption><details><summary>표로 보기</summary><div class="wrap"><table><thead><tr><th>저자</th><th>구분</th><th>연도</th><th>내용</th></tr></thead><tbody><tr><td>프랑수아 케네</td><td>생몰</td><td>1694–1774</td><td></td></tr><tr><td>프랑수아 케네</td><td>초판</td><td>1759</td><td>『경제표』(Tableau œconomique) 인쇄본</td></tr><tr><td>프랑수아 케네</td><td>대조</td><td>1766</td><td>「경제표 분석」 첫 발표(『Journal de l&#x27;agriculture』 1766년 6월호)</td></tr><tr><td>프랑수아 케네</td><td>기준 본문</td><td>1888</td><td>Oncken 편 저작집</td></tr><tr><td>애덤 스미스</td><td>생몰</td><td>1723–1790</td><td></td></tr><tr><td>애덤 스미스</td><td>초판</td><td>1776</td><td>『국부론』 초판</td></tr><tr><td>애덤 스미스</td><td>기준 본문</td><td>1904</td><td>캐넌 편(5판 1789 바탕)</td></tr><tr><td>토머스 로버트 맬서스</td><td>생몰</td><td>1766–1834</td><td></td></tr><tr><td>토머스 로버트 맬서스</td><td>초판</td><td>1798</td><td>『인구론』 초판(익명)</td></tr><tr><td>토머스 로버트 맬서스</td><td>대조</td><td>1803</td><td>『인구론』 2판(실명, 「A new edition, very much enlarged」)</td></tr><tr><td>장바티스트 세이</td><td>생몰</td><td>1767–1832</td><td></td></tr><tr><td>장바티스트 세이</td><td>초판</td><td>1803</td><td>『정치경제학 개론』 초판</td></tr><tr><td>장바티스트 세이</td><td>대조</td><td>1814</td><td>2판</td></tr><tr><td>장바티스트 세이</td><td>대조</td><td>1817</td><td>3판</td></tr><tr><td>장바티스트 세이</td><td>대조</td><td>1819</td><td>4판</td></tr><tr><td>장바티스트 세이</td><td>대조</td><td>1826</td><td>5판</td></tr><tr><td>데이비드 리카도</td><td>생몰</td><td>1772–1823</td><td></td></tr><tr><td>데이비드 리카도</td><td>초판</td><td>1817</td><td>『정치경제학과 과세의 원리』 초판</td></tr><tr><td>데이비드 리카도</td><td>기준 본문</td><td>1821</td><td>3판</td></tr><tr><td>존 스튜어트 밀</td><td>생몰</td><td>1806–1873</td><td></td></tr><tr><td>존 스튜어트 밀</td><td>초판</td><td>1848</td><td>『정치경제학 원리』 초판</td></tr><tr><td>존 스튜어트 밀</td><td>기준 본문</td><td>1909</td><td>Ashley 편</td></tr><tr><td>카를 마르크스</td><td>생몰</td><td>1818–1883</td><td></td></tr><tr><td>카를 마르크스</td><td>초판</td><td>1867</td><td>『자본』 1권 초판</td></tr><tr><td>카를 마르크스</td><td>대조</td><td>1872</td><td>2판(「Zweite verbesserte Auflage」)</td></tr><tr><td>윌리엄 스탠리 제번스</td><td>생몰</td><td>1835–1882</td><td></td></tr><tr><td>윌리엄 스탠리 제번스</td><td>초판</td><td>1871</td><td>『정치경제학 이론』 초판</td></tr><tr><td>카를 멩거</td><td>생몰</td><td>1840–1921</td><td></td></tr><tr><td>카를 멩거</td><td>초판</td><td>1871</td><td>『국민경제학 원리』 초판</td></tr><tr><td>레옹 왈라스</td><td>생몰</td><td>1834–1910</td><td></td></tr><tr><td>레옹 왈라스</td><td>초판</td><td>1874</td><td>『순수정치경제학 요론』 초판</td></tr><tr><td>레옹 왈라스</td><td>대조</td><td>1900</td><td>4판</td></tr><tr><td>앨프리드 마셜</td><td>생몰</td><td>1842–1924</td><td></td></tr><tr><td>앨프리드 마셜</td><td>초판</td><td>1890</td><td>『경제학 원리』 초판</td></tr><tr><td>앨프리드 마셜</td><td>대조</td><td>1891</td><td>2판</td></tr><tr><td>앨프리드 마셜</td><td>대조</td><td>1895</td><td>3판</td></tr><tr><td>앨프리드 마셜</td><td>대조</td><td>1907</td><td>5판</td></tr><tr><td>앨프리드 마셜</td><td>기준 본문</td><td>1920</td><td>8판</td></tr><tr><td>빌프레도 파레토</td><td>생몰</td><td>1848–1923</td><td></td></tr><tr><td>빌프레도 파레토</td><td>초판</td><td>1896</td><td>『정치경제학 강의』 1권</td></tr><tr><td>빌프레도 파레토</td><td>초판</td><td>1897</td><td>『정치경제학 강의』 2권</td></tr><tr><td>빌프레도 파레토</td><td>대조</td><td>1919</td><td>『정치경제학 교본』(표제면 연도 없음, 인쇄 표기 1919)</td></tr><tr><td>소스타인 베블런</td><td>생몰</td><td>1857–1929</td><td></td></tr><tr><td>소스타인 베블런</td><td>초판</td><td>1899</td><td>『유한계급론』 초판</td></tr><tr><td>소스타인 베블런</td><td>대조</td><td>1908</td><td>재쇄(초판 연판)</td></tr><tr><td>소스타인 베블런</td><td>대조</td><td>1919</td><td>Huebsch 재쇄(1912 새 판 계열)</td></tr><tr><td>아서 세실 피구</td><td>생몰</td><td>1877–1959</td><td></td></tr><tr><td>아서 세실 피구</td><td>대조</td><td>1912</td><td>『부와 후생』</td></tr><tr><td>아서 세실 피구</td><td>초판</td><td>1920</td><td>『후생경제학』 초판</td></tr><tr><td>아서 세실 피구</td><td>대조</td><td>1932</td><td>4판(면 번호와 요약만)</td></tr><tr><td>조지프 슘페터</td><td>생몰</td><td>1883–1950</td><td></td></tr><tr><td>조지프 슘페터</td><td>초판</td><td>1942</td><td>『자본주의·사회주의·민주주의』</td></tr></tbody></table></div></details></figure>
+<p><strong>그림 보는 법.</strong> 가로축은 연도(1690–1960년, 눈금 글자는 1700년부터 20년마다)다. 세로로는 저자가 한 줄씩 놓이고, 위에서 아래로 이 사이트의 면 순서(읽은 저작이 처음 나온 순서)를 따른다. 옅은 막대는 저자가 산 해(태어난 해부터 죽은 해까지)다. 속이 찬 점은 이 사이트가 읽은 저작의 초판, 빈 동그라미는 대조한 다른 판, 네모는 초판이 아닌 판을 기준 본문으로 삼은 경우(케네의 Oncken 편 저작집 1888, 스미스의 캐넌 편 1904, 리카도 3판 1821, 밀의 Ashley 편 1909, 마셜 8판 1920)다. 리카도와 마셜의 네모는 저자가 살아 있을 때 나온 판이라 막대 위에 있고, 나머지 셋(케네·스미스·밀)은 저자가 죽은 뒤 다른 사람이 엮은 판이라 막대 밖에 있다.</p>
+<p><strong>하나 읽어 보기.</strong> 마셜 줄을 보면 막대가 1842년에서 1924년까지 이어진다. 그 위에 초판 1890년의 점, 2판 1891·3판 1895·5판 1907의 빈 동그라미, 8판 1920의 네모가 있다. 마셜이 살아 있는 동안 고친 판을 차례로 대조해, 「가위」 문장이 3판에서 5권 3장에 들어온 것을 찾았다는 뜻이다(<a href="marshall.html">마셜</a>).</p>
+<p><strong>이 그림에서 보이는 것.</strong> 초판은 1759년부터 1942년까지 183년에 걸쳐 있고, 대조한 판·책(빈 동그라미) 16개는 모두 저자가 살아 있을 때 나왔다.</p>
+<p><strong>잘못 읽기 쉬운 것.</strong> 점과 동그라미는 이 사이트가 읽거나 대조한 판·책을 나타낼 뿐 그 책이 실제로 낸 판의 수가 아니고, 모두가 같은 대목 전체를 맞대 본 것도 아니다. 낱말 검색에만 쓴 판(마셜 7판 1916 의 OCR)은 그리지 않았고, 세이의 1814년 동그라미는 2판 가운데 2권(목차와 요약)만 본 것이다. 케네 줄의 점(1759)은 인쇄된 표, 동그라미(1766)는 「분석」의 첫 발표다. 피구 줄의 1912년 동그라미는 『후생경제학』의 판이 아니라 그 앞의 책 『부와 후생』이다.</p>
+<h2 id="myths">통념 대 원문 — 70줄 전체<a class="hx" href="#myths" aria-label="‘통념 대 원문 — 70줄 전체’ 절로 바로 가는 링크">#</a></h2>
+<div class="vf" role="group" aria-label="판정으로 거르기" hidden><span>판정으로 거르기</span><button type="button" data-v="" aria-pressed="true">전체 70</button><button type="button" data-v="✅" aria-pressed="false">✅ 2</button><button type="button" data-v="⚠️" aria-pressed="false">⚠️ 41</button><button type="button" data-v="❌" aria-pressed="false">❌ 23</button><button type="button" data-v="❓" aria-pressed="false">❓ 4</button></div><div class="wrap"><table id="mt"><thead><tr><th>면</th><th>번호</th><th>통념</th><th>판정</th><th>위치</th></tr></thead><tbody><tr data-v="⚠️"><td><a href="quesnay.html#myths">경제표</a></td><td class="num">1</td><td>『경제표』는 최초의 거시경제 순환 모형이자 투입산출표다</td><td class="v">⚠️</td><td>Oncken 311면 / Oncken 308면 / Oncken 310면 / 316면 / Oncken 309면</td></tr><tr data-v="❌"><td><a href="quesnay.html#myths">경제표</a></td><td class="num">2</td><td>불임 계급(classe stérile) = 쓸모없는 계급</td><td class="v">❌</td><td>Oncken 309면 / 310–311면 / Oncken 521–522면</td></tr><tr data-v="⚠️"><td><a href="quesnay.html#myths">경제표</a></td><td class="num">3</td><td>『경제표』는 세 계급(생산·지주·불임)의 표다</td><td class="v">⚠️</td><td>1759 표 / Oncken 305면 / Oncken 308면</td></tr><tr data-v="❌"><td><a href="quesnay.html#myths">경제표</a></td><td class="num">4</td><td>케네(중농주의)는 상업을 해로운 것으로 보았다</td><td class="v">❌</td><td>1759 표 / Oncken 318–319면 / Oncken 521면</td></tr><tr data-v="⚠️"><td><a href="smith-division-of-labour.html#myths">분업</a></td><td class="num">1</td><td>핀 공장 4,800개는 스미스가 직접 세어 본 수다 / 아니면 『백과전서』에서 베낀 수다</td><td class="v">⚠️</td><td>I.1.3, 초판 1권 6–7면 / 캐넌 주 21</td></tr><tr data-v="❌"><td><a href="smith-division-of-labour.html#myths">분업</a></td><td class="num">2</td><td>분업은 사람마다 타고난 재능이 달라서 생긴다</td><td class="v">❌</td><td>I.2.4, 초판 1권 19면</td></tr><tr data-v="❌"><td><a href="smith-division-of-labour.html#myths">분업</a></td><td class="num">3</td><td>정육점 문장은 이기심을 예찬한 것이다</td><td class="v">❌</td><td>I.2.2, 초판 1권 17면</td></tr><tr data-v="❓"><td><a href="smith-division-of-labour.html#myths">분업</a></td><td class="num">4</td><td>「분업(division of labour)」은 스미스가 처음 쓴 말이다</td><td class="v">❓</td><td>캐넌 주 16</td></tr><tr data-v="❓"><td><a href="smith-division-of-labour.html#myths">분업</a></td><td class="num">5</td><td>증기기관의 큰 개량은 놀고 싶던 소년이 밸브를 끈으로 묶은 데서 나왔다</td><td class="v">❓</td><td>I.1.8, 초판 1권 12면 / 캐넌 주 37</td></tr><tr data-v="⚠️"><td><a href="smith-price.html#myths">가격</a></td><td class="num">1</td><td>스미스는 「상품의 가치는 들인 노동량이 정한다」는 노동가치설을 세웠다</td><td class="v">⚠️</td><td>I.5.1 / I.6.1 / I.6.10 / I.6.15, 초판 1권 62면 / I.7.4</td></tr><tr data-v="⚠️"><td><a href="smith-price.html#myths">가격</a></td><td class="num">2</td><td>스미스는 노동의 가치가 언제나 변하지 않는다고 단정했다</td><td class="v">⚠️</td><td>초판 1권 38면 / I.5.7(캐넌 주 a8·a9) / I.5.22</td></tr><tr data-v="⚠️"><td><a href="smith-price.html#myths">가격</a></td><td class="num">3</td><td>「노동의 산물 전체는 노동자의 것」이라고 스미스가 말했다</td><td class="v">⚠️</td><td>I.6.4 / I.6.7 / 초판 1권 8장 78면</td></tr><tr data-v="❌"><td><a href="smith-price.html#myths">가격</a></td><td class="num">4</td><td>시장가격을 조정하는 것이 「보이지 않는 손」이다</td><td class="v">❌</td><td>I.7.13–15 / IV.2.9, 초판 2권 35면</td></tr><tr data-v="⚠️"><td><a href="smith-invisible-hand.html#myths">보이지 않는 손</a></td><td class="num">1</td><td>「보이지 않는 손」은 시장 자유 일반의 원리다</td><td class="v">⚠️</td><td>IV.2.9, 초판 2권 35면</td></tr><tr data-v="❌"><td><a href="smith-invisible-hand.html#myths">보이지 않는 손</a></td><td class="num">2</td><td>스미스는 개인의 이익 추구가 언제나 공익을 낳는다고 했다</td><td class="v">❌</td><td>IV.2.9 / IV.2.16 / IV.2.21 / IV.2.43</td></tr><tr data-v="❌"><td><a href="smith-invisible-hand.html#myths">보이지 않는 손</a></td><td class="num">3</td><td>스미스는 무조건적 자유무역론자다</td><td class="v">❌</td><td>IV.2.30, 초판 2권 46면 / IV.2.31 / IV.2.39–40 / IV.2.43</td></tr><tr data-v="⚠️"><td><a href="smith-invisible-hand.html#myths">보이지 않는 손</a></td><td class="num">4</td><td>스미스는 상인·기업가의 편에 섰다</td><td class="v">⚠️</td><td>IV.2.16 / IV.2.21 / IV.2.43</td></tr><tr data-v="⚠️"><td><a href="smith-invisible-hand.html#myths">보이지 않는 손</a></td><td class="num">5</td><td>스미스는 국가·입법을 불신하고 시장에 맡기라고 했다</td><td class="v">⚠️</td><td>IV.2.10 / IV.2.39 / IV.2.44</td></tr><tr data-v="❌"><td><a href="malthus.html#myths">두 비율</a></td><td class="num">1</td><td>맬서스는 식량이 등차급수로 는다는 사실을 관찰했다</td><td class="v">❌</td><td>1798, 2장 22면</td></tr><tr data-v="⚠️"><td><a href="malthus.html#myths">두 비율</a></td><td class="num">2</td><td>인구는 25년마다 두 배로 는다</td><td class="v">⚠️</td><td>1798, 2장 20–21면</td></tr><tr data-v="⚠️"><td><a href="malthus.html#myths">두 비율</a></td><td class="num">3</td><td>맬서스는 인구 폭발로 인한 파국을 예언했다</td><td class="v">⚠️</td><td>1798, 1장 14면 / 2장 29–31면 / 1장 16–17면</td></tr><tr data-v="⚠️"><td><a href="malthus.html#myths">두 비율</a></td><td class="num">4</td><td>초판은 억제를 비참과 악덕 둘로만 보았고, 「도덕적 억제」는 2판에서 처음 나왔다</td><td class="v">⚠️</td><td>1798, 2장 28–29면 / 1798, 4장 62–63면 / 1803, vii면 / 1803, 1권 2장 11면</td></tr><tr data-v="⚠️"><td><a href="malthus.html#myths">두 비율</a></td><td class="num">5</td><td>맬서스의 수열: 두 세기 뒤 인구 대 식량은 256 대 9</td><td class="v">⚠️</td><td>1798, 2장 25–26면 / 1803, 1권 1장 7–8면</td></tr><tr data-v="❌"><td><a href="say.html#myths">판로</a></td><td class="num">1</td><td>「공급은 스스로 수요를 창출한다」는 세이의 문장이다</td><td class="v">❌</td><td>1803 1권 22장 152–155면 / 1803 2권 175–176·191·194–195면 / 1814 2권 45면 / 1817 1권 142·155면 / 1819 1권 164·204면 / 1826 1권 194·242면 / 『일반이론』 18·21–22·25면</td></tr><tr data-v="⚠️"><td><a href="say.html#myths">판로</a></td><td class="num">2</td><td>세이는 전반적 과잉생산(공황)이 일어날 수 없다고 했다</td><td class="v">⚠️</td><td>1803 2권 176·178–179면 / 1803 1권 153면 / 1817 1권 156면 / 1819 1권 156면 / 1826 1권 195–196면</td></tr><tr data-v="⚠️"><td><a href="say.html#myths">판로</a></td><td class="num">3</td><td>판로설은 1803 초판에 이미 완성되어 있었다</td><td class="v">⚠️</td><td>1803 1권 152–155면 / 1803 2권 175–180면 / 1817 1권 141–156면 / 1819 1권 155–156면 / 1826 1권 183·187·194–196면</td></tr><tr data-v="⚠️"><td><a href="ricardo.html#myths">외국 무역</a></td><td class="num">1</td><td>네 숫자는 각국이 직물·포도주 <strong>한 단위</strong>를 만드는 데 드는 노동(단위노동계수)이다</td><td class="v">⚠️</td><td>VII.15–16, 3판 140–141면</td></tr><tr data-v="❌"><td><a href="ricardo.html#myths">외국 무역</a></td><td class="num">2</td><td>「리카도(1817) 7장」: 포르투갈 「80 men … 90 men」</td><td class="v">❌</td><td>초판 158–159면 / 3판 131·141면</td></tr><tr data-v="❌"><td><a href="ricardo.html#myths">외국 무역</a></td><td class="num">3</td><td>리카도는 「비교(comparative)」라는 말을 쓰지 않았다(Seligman 1911, 453면: 「he did not, like Torrens, use the term "comparative."」)</td><td class="v">❌</td><td>3판 19장 307면 / 초판 17장 363–364면</td></tr><tr data-v="⚠️"><td><a href="ricardo.html#myths">외국 무역</a></td><td class="num">4</td><td>이 예의 요점은 「무역으로 두 나라가 모두 이득을 본다」는 비교우위 증명이다</td><td class="v">⚠️</td><td>VII.14 / VII.17 / VII.16 / VII.15</td></tr><tr data-v="⚠️"><td><a href="ricardo.html#myths">외국 무역</a></td><td class="num">5</td><td>리카도는 자유무역이 언제나 모든 당사자에게 최선이라고 했다</td><td class="v">⚠️</td><td>VII.18 / VII.17 / VII.19 / VII.8</td></tr><tr data-v="⚠️"><td><a href="mill.html#myths">소유</a></td><td class="num">1</td><td>밀은 분배를 사회가 마음대로 정할 수 있는 자의적 영역으로 보았다</td><td class="v">⚠️</td><td>II.1.3, Ashley 200–201면</td></tr><tr data-v="⚠️"><td><a href="mill.html#myths">소유</a></td><td class="num">2</td><td>밀은 생산의 법칙을 기술과 무관한 고정 법칙으로 보았다</td><td class="v">⚠️</td><td>II.1.1, Ashley 199면</td></tr><tr data-v="⚠️"><td><a href="mill.html#myths">소유</a></td><td class="num">3</td><td>밀은 분배 규칙을 「공동체의 의견과 감정」이 만든다고 했다</td><td class="v">⚠️</td><td>II.1.2, Ashley 200면</td></tr><tr data-v="⚠️"><td><a href="mill.html#myths">소유</a></td><td class="num">4</td><td>밀은 (만년에) 사회주의자였다 / 공산주의에 반대했다</td><td class="v">⚠️</td><td>초판 250면 / II.1.16, Ashley 208면 / II.1.25, Ashley 216–217면</td></tr><tr data-v="❌"><td><a href="mill.html#myths">소유</a></td><td class="num">5</td><td>사유재산은 효용 때문에 생겼다</td><td class="v">❌</td><td>II.1.5, Ashley 201면</td></tr><tr data-v="❌"><td><a href="marx.html#myths">상품</a></td><td class="num">1</td><td>마르크스에 따르면 들인 노동이면 무엇이든 가치를 만든다 — 오래 걸려 만든 물건일수록 값지다</td><td class="v">❌</td><td>5면 / 7면</td></tr><tr data-v="⚠️"><td><a href="marx.html#myths">상품</a></td><td class="num">2</td><td>상품 물신성은 『자본』 1권 1장 4절 「상품의 물신성격과 그 비밀」에서 다룬다</td><td class="v">⚠️</td><td>1867 35–44·774면 / 1872 47·49면</td></tr><tr data-v="❌"><td><a href="marx.html#myths">상품</a></td><td class="num">3</td><td>가치형태론은 처음부터 1장 3절 한 곳에 정리되어 있다</td><td class="v">❌</td><td>1867 15–34·764–784면 / 1867 서문 Ⅷ면 / 1872 후기 813면</td></tr><tr data-v="❌"><td><a href="jevons.html#myths">효용과 교환</a></td><td class="num">1</td><td>제번스는 「한계효용(marginal utility)」이라는 말로 가치를 설명했다</td><td class="v">❌</td><td>3장 61면 / 4장 157면</td></tr><tr data-v="⚠️"><td><a href="jevons.html#myths">효용과 교환</a></td><td class="num">2</td><td>제번스·멩거·왈라스가 같은 이론을 서로 모른 채 동시에 발견했다</td><td class="v">⚠️</td><td>1장 2–3면 / 60면 / 99–101면 / 63–68면</td></tr><tr data-v="⚠️"><td><a href="jevons.html#myths">효용과 교환</a></td><td class="num">3</td><td>제번스는 노동이 가치와 아무 관계가 없다고 했다</td><td class="v">⚠️</td><td>4장 159–160면 / 1장 2면</td></tr><tr data-v="⚠️"><td><a href="jevons.html#myths">효용과 교환</a></td><td class="num">4</td><td>물과 다이아몬드의 역설을 한계효용으로 푼 것은 제번스다</td><td class="v">⚠️</td><td>3장 62면 / 52면 / 120면</td></tr><tr data-v="❌"><td><a href="jevons.html#myths">효용과 교환</a></td><td class="num">5</td><td>「생산비가 공급을, 공급이 최종 효용도를, 최종 효용도가 가치를 정한다」는 세 줄 공식은 『정치경제학 이론』의 문장이다</td><td class="v">❌</td><td>4장 160면</td></tr><tr data-v="❌"><td><a href="menger.html#myths">가치론</a></td><td class="num">1</td><td>멩거가 「Grenznutzen(한계효용)」이라는 말을 만들었다 / 썼다</td><td class="v">❌</td><td>§2 b) 99면</td></tr><tr data-v="⚠️"><td><a href="menger.html#myths">가치론</a></td><td class="num">2</td><td>멩거의 숫자 표는 재화의 한계효용을 잰 값(체감하는 효용 수치)이다</td><td class="v">⚠️</td><td>§2 a) 94면 / 92–93면</td></tr><tr data-v="⚠️"><td><a href="menger.html#myths">가치론</a></td><td class="num">3</td><td>제번스·멩거·왈라스가 같은 이론을 서로 모른 채 동시에 발견했다</td><td class="v">⚠️</td><td>158면 / 54면 / 4장 153면 / 5장 172면</td></tr><tr data-v="✅"><td><a href="menger.html#myths">가치론</a></td><td class="num">4</td><td>한계 개념으로 물·다이아몬드 역설을 풀었다</td><td class="v">✅</td><td>§2 b) 113–114면</td></tr><tr data-v="⚠️"><td><a href="menger.html#myths">가치론</a></td><td class="num">5</td><td>멩거는 노동이 가치와 무관하다고 했다</td><td class="v">⚠️</td><td>§2 d) 120면</td></tr><tr data-v="❌"><td><a href="walras.html#myths">라레테</a></td><td class="num">1</td><td>왈라스는 「한계효용(utilité marginale)」으로 가치를 설명했다</td><td class="v">❌</td><td>14강 §75, 80면</td></tr><tr data-v="⚠️"><td><a href="walras.html#myths">라레테</a></td><td class="num">2</td><td>제번스·멩거·왈라스가 같은 이론을 서로 모른 채 동시에 발견했다</td><td class="v">⚠️</td><td>1874 vii–viii면 / 1900 vii·xvi면 / 1900 172면</td></tr><tr data-v="⚠️"><td><a href="walras.html#myths">라레테</a></td><td class="num">3</td><td>「모색(tâtonnement)」은 1874 초판의 교환 이론부터 있었다</td><td class="v">⚠️</td><td>1874 127면 / 1874 126면 / 1877 252–379면</td></tr><tr data-v="⚠️"><td><a href="walras.html#myths">라레테</a></td><td class="num">4</td><td>왈라스는 가격을 외치는 경매인(auctioneer) 한 명을 상정했다</td><td class="v">⚠️</td><td>9강, 48면 / 12강, 69면</td></tr><tr data-v="❌"><td><a href="walras.html#myths">라레테</a></td><td class="num">5</td><td>rareté(희소성)는 재화가 세상에 드물다는 객관적 사실이다</td><td class="v">❌</td><td>14강 §75, 80면 / 18강 §98, 102면</td></tr><tr data-v="⚠️"><td><a href="marshall.html#myths">가위의 두 날</a></td><td class="num">1</td><td>마셜은 『경제학 원리』(1890) 5권 3장에서 수요와 공급을 가위의 두 날에 비유했다</td><td class="v">⚠️</td><td>8판 V.iii.7, 348면 / 1890 6권 6장 535면 / 1895 3판 427면 / 1907 5판 348면</td></tr><tr data-v="⚠️"><td><a href="marshall.html#myths">가위의 두 날</a></td><td class="num">2</td><td>마셜에 따르면 가격은 수요와 공급이 언제나 대등하게(반반) 정한다</td><td class="v">⚠️</td><td>8판 V.iii.7, 349면</td></tr><tr data-v="✅"><td><a href="marshall.html#myths">가위의 두 날</a></td><td class="num">3</td><td>표제면 모토 「Natura non facit saltum」은 마셜의 책 모든 판에 있다</td><td class="v">✅</td><td>1890·1891·1895·1907·1920 표제면 / 8판 서문 xiii면</td></tr><tr data-v="❌"><td><a href="pareto.html#myths">소득 곡선</a></td><td class="num">1</td><td>「80/20 법칙(파레토 법칙)」은 파레토가 말했다</td><td class="v">❌</td><td>2권 305면 / 304면 / 312면 / 317·324면</td></tr><tr data-v="⚠️"><td><a href="pareto.html#myths">소득 곡선</a></td><td class="num">2</td><td>파레토는 소득 분포가 어느 나라·시대나 같다(불변)고 했다</td><td class="v">⚠️</td><td>『강의』 2권 §960, 307–308·311–312면 / 『교본』 §16, 367면 / 『교본』 §23, 370면</td></tr><tr data-v="⚠️"><td><a href="pareto.html#myths">소득 곡선</a></td><td class="num">3</td><td>「파레토 최적」은 파레토의 개념이다</td><td class="v">⚠️</td><td>『강의』 1권 27–28면 / 『강의』 2권 92–93·104–105면 / 『교본』 337면</td></tr><tr data-v="❌"><td><a href="veblen.html#myths">과시적 소비</a></td><td class="num">1</td><td>「베블런재 — 값이 오를수록 수요가 는다」는 베블런의 명제다</td><td class="v">❌</td><td>130면 / 156면 / 157면 / 90면 / 128면 / 132면 / 155면 / 158면</td></tr><tr data-v="❓"><td><a href="veblen.html#myths">과시적 소비</a></td><td class="num">2</td><td>「과시적 소비(conspicuous consumption)」는 베블런이 만든 말이다</td><td class="v">❓</td><td>3장 62면 / vii면 / 65면 / 68면 / 35면 / 42면 / 4장 91면 / 85면 / 97면</td></tr><tr data-v="⚠️"><td><a href="veblen.html#myths">과시적 소비</a></td><td class="num">3</td><td>「유한계급 = 놀고먹는 부자」</td><td class="v">⚠️</td><td>1면 / 2면 / 22면 / 43면 / 42면 / 84면 / 85면</td></tr><tr data-v="❌"><td><a href="pigou.html#myths">사회적 순생산물</a></td><td class="num">1</td><td>피구가 「외부효과(externality)」라는 말을 썼다</td><td class="v">❌</td><td>1920 192면 / 1920 부록 940면 / 1920 159–161면</td></tr><tr data-v="⚠️"><td><a href="pigou.html#myths">사회적 순생산물</a></td><td class="num">2</td><td>피구는 오염에 세금을 매기라고 제안했다(「피구세」)</td><td class="v">⚠️</td><td>168면 / 169면 / 160–161면</td></tr><tr data-v="⚠️"><td><a href="pigou.html#myths">사회적 순생산물</a></td><td class="num">3</td><td>원 표현은 「사적 순생산물 대 사회적 순생산물」이다</td><td class="v">⚠️</td><td>1920 149면 / 1912 149면 / 4판 172면</td></tr><tr data-v="⚠️"><td><a href="pigou.html#myths">사회적 순생산물</a></td><td class="num">4</td><td>등대·토끼·철로 불똥·공장 연기는 『후생경제학』 외부효과 장의 예시 목록이다</td><td class="v">⚠️</td><td>1920 115·159–161면 / 1912 159면</td></tr><tr data-v="❓"><td><a href="schumpeter.html#myths">창조적 파괴</a></td><td class="num">1</td><td>「창조적 파괴」는 슘페터가 만든 말이다</td><td class="v">❓</td><td>81면 / v면 / 83면 / 82면 / 32면 / 17면 / 123면 / 380면 / 377–378면</td></tr><tr data-v="⚠️"><td><a href="schumpeter.html#myths">창조적 파괴</a></td><td class="num">2</td><td>슘페터는 독점·대기업이 혁신에 유리하다고 했다(「슘페터 가설」)</td><td class="v">⚠️</td><td>101면 / 106면 / 102면 / 91면 / 107면 / x면</td></tr><tr data-v="❌"><td><a href="schumpeter.html#myths">창조적 파괴</a></td><td class="num">3</td><td>「창조적 파괴 = 시장 경쟁 일반」</td><td class="v">❌</td><td>83면 / 84면 / 85면, 주 5</td></tr></tbody></table></div>
+<p>각 면의 「통념 대 원문」 표를 한데 모은 것이다. 한 줄이 통념 하나다. 「면」 칸을 누르면 그 줄의 원문 인용과 판 대조가 있는 면으로 간다. 「위치」 칸은 판정에 쓴 원문의 주요 위치이고, 면 표기는 그 면의 「위치 표기」를 따른다. 한 칸에 여러 판·권이 섞이면 판(연도)과 권을 앞에 붙였다. 그 밖의 위치는 그 면의 표에 있다.</p>
+<p>판정 기호: ✅ 원문과 맞다 · ⚠️ 일부만 맞거나 원문의 한정이 빠졌다 · ❌ 원문과 반대이거나 원문에 근거가 없다 · ❓ 이 면의 자료로는 판정하지 않는다.</p>
+<p><strong>판정 분포.</strong> 70줄 가운데 ⚠️ 41줄, ❌ 23줄, ✅ 2줄, ❓ 4줄이다. 가장 많은 ⚠️ 는 통념이 일부만 맞거나, 원문이 붙인 한정(판, 범위, 단서)을 뺀 경우다. ✅ 둘은 멩거의 물·다이아몬드 설명과 마셜 표제면의 모토이고, ❓ 넷은 「분업」·「창조적 파괴」·「과시적 소비」라는 말을 누가 처음 썼느냐는 물음 셋과 증기기관 소년 일화다.</p>
+<h2 id="pages">면 목록<a class="hx" href="#pages" aria-label="‘면 목록’ 절로 바로 가는 링크">#</a></h2>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>번호</th>
+<th>면</th>
+<th>저자</th>
+<th>저작</th>
+<th>한 줄</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><a href="quesnay.html">경제표</a></td>
+<td>프랑수아 케네</td>
+<td>『경제표』 1759 · 「경제표의 산술 공식 분석」 1766</td>
+<td>1759년 표의 지출 흐름, 그리고 「불임 계급」이 누구를 가리키는가</td>
+</tr>
+<tr>
+<td>2</td>
+<td><a href="smith-division-of-labour.html">분업</a></td>
+<td>애덤 스미스</td>
+<td>『국부론』 1권 1–3장</td>
+<td>핀 공장의 「하루 4,800개」는 스미스가 문장 안에서 한 계산이다</td>
+</tr>
+<tr>
+<td>3</td>
+<td><a href="smith-price.html">가격</a></td>
+<td>애덤 스미스</td>
+<td>『국부론』 1권 5–7장</td>
+<td>들인 노동이 교환 비율을 정하는 것은 「초기의 미개한 상태」에 한정된다</td>
+</tr>
+<tr>
+<td>4</td>
+<td><a href="smith-invisible-hand.html">보이지 않는 손</a></td>
+<td>애덤 스미스</td>
+<td>『국부론』 4권 2장</td>
+<td>「invisible hand」는 수입 제한을 다루는 이 장에 한 번 나온다</td>
+</tr>
+<tr>
+<td>5</td>
+<td><a href="malthus.html">두 비율</a></td>
+<td>토머스 로버트 맬서스</td>
+<td>『인구론』 초판 1798 1–2장</td>
+<td>「식량은 등차로 는다」는 관찰이 아니라 맬서스 스스로 과하다고 적은 가정이다</td>
+</tr>
+<tr>
+<td>6</td>
+<td><a href="say.html">판로</a></td>
+<td>장바티스트 세이</td>
+<td>『정치경제학 개론』 1803 「판로에 관하여」</td>
+<td>공급이 수요를 만든다는 꼴의 문장은 확인한 네 판의 판로 대목에 없다</td>
+</tr>
+<tr>
+<td>7</td>
+<td><a href="ricardo.html">외국 무역</a></td>
+<td>데이비드 리카도</td>
+<td>『정치경제학과 과세의 원리』 7장(3판) · 6장(초판)</td>
+<td>비교우위의 네 숫자는 표가 아니라 두 문단의 문장이다</td>
+</tr>
+<tr>
+<td>8</td>
+<td><a href="mill.html">소유</a></td>
+<td>존 스튜어트 밀</td>
+<td>『정치경제학 원리』 2권 1장</td>
+<td>「분배는 인간 제도」라는 구분 바로 뒤에 「자의적이지 않다」는 단서가 있다</td>
+</tr>
+<tr>
+<td>9</td>
+<td><a href="marx.html">상품</a></td>
+<td>카를 마르크스</td>
+<td>『자본』 1권 1867 1장 1절</td>
+<td>물신숭배의 정의 문장은 초판에서 본문이 아니라 부록에 있다</td>
+</tr>
+<tr>
+<td>10</td>
+<td><a href="jevons.html">효용과 교환</a></td>
+<td>윌리엄 스탠리 제번스</td>
+<td>『정치경제학 이론』 1871 3–4장</td>
+<td>초판의 말은 「marginal utility」가 아니라 「final degree of utility」다</td>
+</tr>
+<tr>
+<td>11</td>
+<td><a href="menger.html">가치론</a></td>
+<td>카를 멩거</td>
+<td>『국민경제학 원리』 1871 3장 §1–2</td>
+<td>부분량의 가치는 가장 덜 중요한 충족의 중요도이고, 숫자 표는 설명용이다</td>
+</tr>
+<tr>
+<td>12</td>
+<td><a href="walras.html">라레테</a></td>
+<td>레옹 왈라스</td>
+<td>『순수정치경제학 요론』 1874 14·15·18강</td>
+<td>라레테(희소성)는 세상에 드묾이 아니라, 한 사람이 가진 양으로 충족한 마지막 욕구의 강도다</td>
+</tr>
+<tr>
+<td>13</td>
+<td><a href="marshall.html">가위의 두 날</a></td>
+<td>앨프리드 마셜</td>
+<td>『경제학 원리』 5권 3장 §7</td>
+<td>「가위」 문장은 1895년 3판에서 5권 3장에 들어왔다</td>
+</tr>
+<tr>
+<td>14</td>
+<td><a href="pareto.html">소득 곡선</a></td>
+<td>빌프레도 파레토</td>
+<td>『정치경제학 강의』 1896–97 · 『교본』</td>
+<td>파레토가 센 것은 사람 수이고, 「80/20」은 찾아본 범위(두 책 전권 OCR 과 소득 장 본문)에 없다</td>
+</tr>
+<tr>
+<td>15</td>
+<td><a href="veblen.html">과시적 소비</a></td>
+<td>소스타인 베블런</td>
+<td>『유한계급론』 1899 1·3·4·6장</td>
+<td>「값이 오를수록 수요가 는다」는 명제는 초판에 없다</td>
+</tr>
+<tr>
+<td>16</td>
+<td><a href="pigou.html">사회적 순생산물</a></td>
+<td>아서 세실 피구</td>
+<td>『후생경제학』 1920 2부 6장</td>
+<td>「externality」는 원문에 없고, 공장 연기는 연기를 막는 쪽의 예다</td>
+</tr>
+<tr>
+<td>17</td>
+<td><a href="schumpeter.html">창조적 파괴</a></td>
+<td>조지프 슘페터</td>
+<td>『자본주의·사회주의·민주주의』 1942 7–8장</td>
+<td>대규모 통제 단위를 앞세우되 크기는 필요·충분조건이 아니라고 적고, 제한 관행을 다룬 논증이 국가 규제에 반대하는 논거는 아니라고 단서를 단다</td>
+</tr>
+</tbody>
+</table></div>
+<p>번호는 각 면이 읽는 저작이 처음 나온 순서다. 스미스는 세 면을 둔다.</p>
+<ul>
+<li><a href="method.html">판을 정한 방법</a></li>
+</ul><a class="totoc" href="#toc" aria-label="이 면의 절 목록으로">↑ 목차</a></div></main>
+<footer>원전으로 읽는 경제사상사 · 판 1.0 · 생성 2026-12-04 · <a href="https://github.com/BowonKwon/Economic-Classics-Original">GitHub</a> · 공개 자료 허브 <a href="https://bowonkwon.github.io/">bowonkwon.github.io</a></footer>
+<script>(function(){var k="eco-theme",r=document.documentElement,b=document.getElementById("theme");function ap(v){if(v)r.setAttribute("data-theme",v);else r.removeAttribute("data-theme");if(b)b.textContent=v==="dark"?"\u263E":v==="light"?"\u2600":"\u25D1"}var cur="";try{cur=localStorage.getItem(k)||""}catch(e){}ap(cur);if(b)b.addEventListener("click",function(){cur=cur===""?"light":cur==="light"?"dark":"";try{if(cur)localStorage.setItem(k,cur);else localStorage.removeItem(k)}catch(e){}ap(cur)})})();
+(function(){var f=document.querySelector(".vf");if(!f)return;f.hidden=false;var rows=document.querySelectorAll("#mt tbody tr");f.addEventListener("click",function(e){var t=e.target.closest("button");if(!t)return;var v=t.getAttribute("data-v");f.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===t?"true":"false")});rows.forEach(function(r){r.hidden=!!v&&r.getAttribute("data-v")!==v})})})();(function(){var d=document,r=d.documentElement,h=d.querySelector("header"),SF=900,m=SF&&window.matchMedia?matchMedia("(min-width:"+SF+"px)"):null;r.classList.add("navjs");function gap(){var on=h&&m&&m.matches&&window.CSS&&CSS.supports&&CSS.supports("overflow-x","clip");r.style.setProperty("--hh",on?(h.offsetHeight+12)+"px":".9rem")}gap();addEventListener("resize",gap);addEventListener("load",gap);var c=d.querySelector("nav.toc"),p=d.querySelector(".totoc");function pill(){p.classList.toggle("show",c.getBoundingClientRect().bottom<0)}if(c&&p){addEventListener("scroll",pill,{passive:true});addEventListener("resize",pill);pill()}var hl=d.querySelector("header a.lang,header .lang a");if(h&&hl){var fl=d.createElement("a");fl.className="tolang";fl.href=hl.getAttribute("href");fl.textContent=hl.textContent;d.body.appendChild(fl);function lp(){var off=h.getBoundingClientRect().bottom<0;fl.classList.toggle("show",off);r.style.setProperty("--tocw",p&&p.classList.contains("show")?(p.offsetWidth+8)+"px":"0px")}addEventListener("scroll",lp,{passive:true});addEventListener("resize",lp);lp()}var ls=d.querySelectorAll("header a.lang,header .lang a,a.tolang");for(var i=0;i<ls.length;i++)(function(l){l.addEventListener("click",function(){if(location.hash&&(l.getAttribute("href")||"").indexOf("http")!==0)l.href=l.href.split("#")[0]+location.hash})})(ls[i])})();</script></body></html>

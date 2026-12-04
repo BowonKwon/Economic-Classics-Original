@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The income curve and the maximum of ophélimité (Vilfredo Pareto) — Economic Classics in the Original</title><meta name="description" content="The chapter &quot;La courbe des revenus&quot; of Pareto&#x27;s Cours d&#x27;économie politique (1896–97) and the passages on the &quot;maximum d&#x27;ophélimité&quot; scattered over its two volumes, read in the French original and compared with the Italian Manuale, with three common claims about &quot;Pareto&#x27;s law&quot; and &quot;Pareto optimality&quot; set against the text.">
+<script>(function(){var k="eco-theme";try{var q=new URLSearchParams(location.search).get("theme");if(q==="light"||q==="dark"){localStorage.setItem(k,q)}else if(q==="auto"){localStorage.removeItem(k)}var v=localStorage.getItem(k);if(v)document.documentElement.setAttribute("data-theme",v)}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8f7f3;--bg2:#efede6;--card:#ffffff;--line:#ddd9cf;--line2:#ebe7df;--fg:#1d1f24;--fg2:#565a63;--fg3:#7d818b;--accent:#285f86;--accent2:#9a5a2c;--mark:#1d1f24;--life:#c9d6e0;--grid:#e7e3da;--shadow:0 1px 2px rgba(30,32,40,.05),0 6px 18px rgba(30,32,40,.05);
+--display:"Noto Serif KR","Source Serif 4",Georgia,serif;--body:"Noto Sans KR",-apple-system,"Segoe UI","Apple SD Gothic Neo",Roboto,sans-serif;
+--math:"STIX Two Math","Cambria Math","Latin Modern Math","Noto Serif KR",Georgia,serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}
+*{box-sizing:border-box}html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font:16px/1.75 var(--body);background:var(--bg);color:var(--fg);overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:.55rem 1rem;display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap}
+header .brand{font-family:var(--display);font-weight:600;font-size:1.05rem;color:var(--fg)}
+header nav{display:flex;gap:.9rem;flex-wrap:wrap}header nav a{color:var(--fg2);font-size:.92rem;border-bottom:2px solid transparent}header nav a:hover{text-decoration:none;color:var(--fg)}header nav a.on{color:var(--fg);border-bottom-color:var(--accent2)}
+header .right{margin-left:auto;display:flex;gap:.6rem;align-items:center}
+header .hub{display:inline-flex;align-items:center;height:30px;padding:0 .8rem;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);font-size:.84rem;font-weight:600;white-space:nowrap}header .hub:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+header .lang{font-size:.88rem;color:var(--fg2);border:1px solid var(--line);border-radius:999px;padding:.15rem .7rem}header .lang:hover{text-decoration:none;color:var(--fg)}
+.theme{border:1px solid var(--line);background:transparent;color:var(--fg2);border-radius:999px;width:30px;height:30px;cursor:pointer;font-size:.9rem;line-height:1;padding:0}
+main{max-width:980px;margin:0 auto;padding:1.5rem 1rem 4rem;min-width:0}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.3;margin:.3rem 0 .6rem;text-wrap:balance}
+h2{font-family:var(--display);font-weight:600;font-size:1.25rem;line-height:1.35;margin:2.3rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--line);text-wrap:balance}
+h3{font-size:1.02rem;line-height:1.45;margin:1.6rem 0 .4rem}
+.eyebrow{color:var(--fg3);font-size:.86rem;margin:0}
+.hero{padding:.4rem 0 .4rem}.hero h1{font-size:clamp(1.8rem,4vw,2.5rem)}.lead{color:var(--fg2);font-size:1.06rem;max-width:68ch;margin:.2rem 0 .4rem}
+.meta{display:grid;grid-template-columns:max-content 1fr;gap:.15rem .9rem;font-size:.9rem;color:var(--fg2);margin:.3rem 0 .8rem;max-width:72ch}.meta dt{color:var(--fg3)}.meta dd{margin:0}
+.sum{border:1px solid var(--line);border-left:4px solid var(--accent2);border-radius:0 10px 10px 0;background:var(--card);padding:.7rem 1.1rem .75rem;margin:.6rem 0 1.2rem;max-width:76ch;box-shadow:var(--shadow)}
+.sum dl{margin:0}.sum dt{font-weight:700;font-size:.9rem;color:var(--fg);margin-top:.45rem}.sum dt:first-child{margin-top:0}.sum dd{margin:.05rem 0 0;line-height:1.65}
+:lang(ko) p,:lang(ko) li,:lang(ko) .lead,:lang(ko) blockquote,:lang(ko) figcaption,:lang(ko) .sum dd,:lang(ko) .meta dd{word-break:keep-all;overflow-wrap:anywhere}
+.prose p,.prose ul,.prose ol,.prose blockquote{max-width:72ch}.prose p{margin:.8rem 0}.prose ul,.prose ol{padding-left:1.3rem}.prose li{margin:.3rem 0}
+blockquote{border-left:4px solid var(--accent);background:var(--bg2);border-radius:0 10px 10px 0;padding:.75rem 1.1rem;margin:.8rem 0 1rem;font-family:var(--display);font-weight:400}blockquote p{margin:0}
+code{font-size:.88em;background:var(--bg2);border-radius:4px;padding:.05rem .3rem}
+.eq{font-family:var(--math)}p.eqblock{display:flex;align-items:baseline;gap:1rem;justify-content:space-between;max-width:52ch;margin:1rem 0 1rem 1.2rem;padding:.55rem 1rem;background:var(--bg2);border-radius:8px;font-size:1.08rem}p.eqblock .eqno{color:var(--fg3);font-size:.9rem;font-family:var(--body)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.6rem 0}th,td{border-bottom:1px solid var(--line2);padding:.42rem .6rem;text-align:left;vertical-align:top}
+thead th{color:var(--fg2);font-weight:600;font-size:.84rem;border-bottom:1px solid var(--line)}tbody tr:nth-child(even){background:color-mix(in srgb,var(--bg2) 55%,transparent)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td.v{white-space:nowrap}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 .3rem;margin:.6rem 0 1rem}.wrap table{margin:0}.wrap th,.wrap td{overflow-wrap:normal;word-break:normal;min-width:4.5em}:lang(ko) .wrap td{word-break:keep-all}
+.wrap td:first-child,.wrap th:first-child{min-width:0}
+figure{margin:1.2rem 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1rem .8rem;box-shadow:var(--shadow)}
+.chart{overflow-x:auto;-webkit-overflow-scrolling:touch}.chart svg{min-width:860px}
+svg{max-width:100%;height:auto;display:block}svg text{font-family:var(--body);fill:var(--fg2);font-size:13px}svg text.ttl{fill:var(--fg);font-size:15px;font-weight:700}svg text.axt{fill:var(--fg);font-size:13px;font-weight:600}svg text.lg{font-size:12.5px}
+svg .grid{stroke:var(--grid)}svg .ax{stroke:var(--line)}svg .life{fill:var(--life)}svg .mk-first{fill:var(--mark)}svg .mk-cmp{fill:var(--card);stroke:var(--mark);stroke-width:1.6}svg .mk-base{fill:var(--accent2)}
+svg g.m:hover .mk-first,svg g.m:hover .mk-base{stroke:var(--accent);stroke-width:2}svg g.m:hover .mk-cmp{stroke:var(--accent)}
+details{margin-top:.6rem}summary{cursor:pointer;color:var(--fg2);font-size:.88rem}
+.vf{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0 .2rem;font-size:.86rem;align-items:center}.vf span{color:var(--fg3);margin-right:.2rem}
+.vf button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:.15rem .7rem;cursor:pointer}.vf button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.pn{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:2.4rem;padding-top:1rem;font-size:.92rem}.pn a[rel=next]{margin-left:auto;text-align:right}.pn small{display:block;color:var(--fg3)}
+footer{border-top:1px solid var(--line);color:var(--fg3);font-size:.82rem;padding:1.2rem;text-align:center}
+@media(max-width:640px){header{gap:.6rem}header .right{gap:.5rem;margin-left:0}main{padding:1.2rem 1rem 4rem}p.eqblock{margin-left:0}.meta{grid-template-columns:1fr}.meta dt{margin-top:.25rem}}
+
+h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,.9rem)}
+@media(min-width:900px){body{overflow-x:clip}h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,3.9rem)}.sibs{top:var(--hh,3.9rem);max-height:calc(100vh - var(--hh,3.9rem) - .8rem)}}
+.hx{margin-left:.45rem;font-family:var(--body);font-size:.8em;font-weight:400;color:var(--fg3);opacity:0;transition:opacity .15s}.hx:hover{text-decoration:none;color:var(--accent)}
+h2:hover .hx,h3:hover .hx,.hx:focus-visible{opacity:1}@media(hover:none){.hx{opacity:.6}}
+nav.toc{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:.7rem 1rem .8rem;margin:1.3rem 0 .2rem;font-size:.92rem;max-width:72ch}
+nav.toc b{display:block;font-size:.84rem;font-weight:600;color:var(--fg2);margin-bottom:.3rem}
+nav.toc ul{list-style:none;margin:0;padding:0;columns:2;column-gap:1.8rem;max-width:none}nav.toc li{margin:0;padding:.14rem 0;break-inside:avoid;line-height:1.5}
+@media(max-width:640px){nav.toc ul{columns:1}}
+.chlist{margin:.1rem 0 1rem;font-size:.92rem}.chlist summary{font-size:.92rem}.chlist summary small{color:var(--fg3);margin-left:.4rem}
+.chlist ol,.chlist .box{list-style:none;margin:.5rem 0 .4rem;padding:.6rem 1rem .7rem;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:72ch}
+.chlist li{margin:0;padding:.16rem 0;line-height:1.5}.chlist li small{color:var(--fg3);margin-left:.35rem;white-space:nowrap}
+.chlist a[aria-current]{color:var(--fg);font-weight:600}.chlist p{margin:.3rem 0 0;font-size:.88rem}
+.chlist .tree,.chlist .tree ul{list-style:none;margin:0;padding:0}.chlist .tree>li{padding:.3rem 0}.chlist .tree>li>a{font-weight:600}
+.chlist .tree ul{padding-left:1rem;font-size:.95em}.chlist .box b{display:block;margin:.7rem 0 .1rem;font-size:.84rem;font-weight:600;color:var(--fg2);border-top:1px solid var(--line2);padding-top:.6rem}
+.totoc{position:fixed;right:.9rem;bottom:.9rem;z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow)}
+.tolang{position:fixed;bottom:.9rem;right:calc(.9rem + var(--tocw,0px));z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.tolang.show{opacity:1;visibility:visible}.tolang:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.totoc:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.navjs .totoc{opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.navjs .totoc.show{opacity:1;visibility:visible}
+@media print{.totoc,.tolang,.hx{display:none}}
+</style></head><body>
+<header><a class="brand" href="index.html">Economic Classics in the Original</a><nav><a href="index.html">Home</a><a href="index.html#pages" class="on">Pages</a><a href="method.html">Method</a></nav>
+<div class="right"><a class="hub" href="https://bowonkwon.github.io/en/">All public materials</a><button id="theme" class="theme" type="button" aria-label="Theme">◑</button><a class="lang" href="../ko/pareto.html">한국어</a></div></header>
+<main><p class="eyebrow">Page 14 of 17 · Vilfredo Pareto</p><h1>Vilfredo Pareto, *Cours d&#x27;économie politique*: the income curve and the maximum of ophélimité</h1><dl class="meta"><dt>Work</dt><dd>Cours d&#x27;économie politique 1896–97 · Manuale</dd><dt>Base text</dt><dd>Cours d&#x27;économie politique, vol. 1 1896 · vol. 2 1897</dd><dt>Compared</dt><dd>Manuale di economia politica (no year on the title page, printed 1919)</dd></dl><aside class="sum" aria-label="Summary"><dl><dt>What this page looks at</dt><dd>The chapter "La courbe des revenus" of Pareto's <em>Cours d'économie politique</em> (1896–97) and the passages on the "maximum d'ophélimité" scattered over its two volumes, read in the French original and compared with the Italian <em>Manuale</em>, with three common claims about "Pareto's law" and "Pareto optimality" set against the text.</dd><dt>What it shows</dt><dd>What Pareto counted was the number N of taxpayers with an income above x, and his observation was that with both on logarithms the points lie close to a straight line (<span class="eq">log N = log A − α log x</span>, vol. 2, p. 305, note). "80/20" turns up neither in the whole OCR of the <em>Cours</em> and the <em>Manuale</em> nor in the text of the chapter on income distribution, and the slope α was 1.13–1.89 in 22 sets of data (p. 312). The name "Pareto optimal" is not there either; the words of the original are "maximum d'ophélimité" (maximum of ophélimité).</dd><dt>What to watch for</dt><dd>The <em>Manuale</em> was compared in a copy printed in 1919, not with the first edition of 1906. On "invariance," Pareto himself added the qualification that this is a "purely empirical" law and that one must be careful (p. 312).</dd></dl></aside><details class="chlist"><summary>Pages <small>Page 14 of 17</small></summary><ol><li><a href="quesnay.html">1. Tableau économique — François Quesnay</a></li><li><a href="smith-division-of-labour.html">2. Division of labor — Adam Smith</a></li><li><a href="smith-price.html">3. Price — Adam Smith</a></li><li><a href="smith-invisible-hand.html">4. The invisible hand — Adam Smith</a></li><li><a href="malthus.html">5. Two ratios — Thomas Robert Malthus</a></li><li><a href="say.html">6. Outlets — Jean-Baptiste Say</a></li><li><a href="ricardo.html">7. Foreign trade — David Ricardo</a></li><li><a href="mill.html">8. Property — John Stuart Mill</a></li><li><a href="marx.html">9. The commodity — Karl Marx</a></li><li><a href="jevons.html">10. Utility and exchange — William Stanley Jevons</a></li><li><a href="menger.html">11. Theory of value — Carl Menger</a></li><li><a href="walras.html">12. Rareté — Léon Walras</a></li><li><a href="marshall.html">13. Two blades — Alfred Marshall</a></li><li><a href="pareto.html" aria-current="page">14. Income curve — Vilfredo Pareto</a> <small>you are here</small></li><li><a href="veblen.html">15. Conspicuous consumption — Thorstein Veblen</a></li><li><a href="pigou.html">16. Social net product — Arthur Cecil Pigou</a></li><li><a href="schumpeter.html">17. Creative destruction — Joseph A. Schumpeter</a></li></ol><p><a href="index.html#pages">Pages</a></p></details><div class="prose"><nav class="toc" id="toc" aria-label="On this page"><b>On this page</b><ul><li><a href="#about">What this page reads</a></li><li><a href="#measure">What was measured: the number of taxpayers and a straight line in logarithms (§§957–958, vol. 2, pp. 304–308)</a></li><li><a href="#alpha">The slope α: the table and the provisos (§§959–960, vol. 2, pp. 310–312)</a></li><li><a href="#inequality">The definition of inequality and the direction of α (§§964–965, vol. 2, pp. 318–325)</a></li><li><a href="#eighty-twenty">Where is "80/20"?</a></li><li><a href="#optimum">"maximum d'ophélimité": where the optimum appears</a></li><li><a href="#myths">Common claims against the original</a></li><li><a href="#editions">Edition differences: the <em>Cours</em> and the <em>Manuale</em></a></li><li><a href="#later">Later interpretation</a></li><li><a href="#related">Related pages on this site</a></li><li><a href="#sources">Sources</a></li></ul></nav><h2 id="about">What this page reads<a class="hx" href="#about" aria-label="Link to the section ‘What this page reads’">#</a></h2>
+<p>Vilfredo Pareto (1848–1923) gathered the lectures he gave at the University of Lausanne in French as the two volumes of the <em>Cours d'économie politique</em> (vol. 1, 1896; vol. 2, 1897; Lausanne: F. Rouge). Later he published in Italian the <em>Manuale di economia politica</em>. This page reads in the original the passage on the distribution of income in vol. 2, Book III, chapter 1 of the <em>Cours</em>, "La courbe des revenus" (pp. 299 ff.), and the passages on the "maximum d'ophélimité" scattered over the two volumes. Ophélimité is the word Pareto used in place of "utility," for the subjective satisfaction an individual feels (vol. 1, p. 28: "On dit généralement le maximum d'utilité, mais, en réalité, tous les auteurs entendent qu'il s'agit là d'une utilité subjective.").</p>
+<p><strong>Text used.</strong> The base text is the scan of the two volumes of the <em>Cours</em> (title pages "TOME PREMIER … 1896" and "TOME SECOND … 1897"). The <em>Manuale</em> was compared in the University of Toronto copy. Its title page has no year or edition, and after the title page there is the printer's line "1919 — Tip. Mariani." The latest year cited in the text is 1905 (OCR search, leaving aside the printer's 1919), so the copy appears to reprint the text of the first edition of 1906, but it was not compared with a copy of the 1906 first edition. The French edition of 1909, the <em>Manuel</em>, was not used. Translations are made directly from the French and the Italian.</p>
+<p><strong>Locators.</strong> Sections are the § numbers of the original; pages are the printed pages of each book.</p>
+<p><strong>Conventions.</strong> Each quotation from the original is followed by the translation. "OCR" means the text layer read from a scan by machine. Formulas are written in plain text with the symbols of the original (log is the logarithm).</p>
+<h2 id="measure">What was measured: the number of taxpayers and a straight line in logarithms (§§957–958, vol. 2, pp. 304–308)<a class="hx" href="#measure" aria-label="Link to the section ‘What was measured: the number of taxpayers and a straight line in logarithms (§§957–958, vol. 2, pp. 304–308)’">#</a></h2>
+<p>§957 names as causes that determine the distribution of income the nature of men, the organization of society and "chance," and says that observation must sort out their shares. If the distribution varies little across countries, ages and organizations, "we shall have to conclude that, without wishing to neglect the other causes, we must look in the nature of man for the principal cause that determines the phenomenon" (p. 304).</p>
+<blockquote>
+<p>Malgré les incertitudes que comportent les déclarations des contribuables pour l'impôt sur le revenu, c'est encore la base la plus sûre que nous ayons pour connaître, au moins d'une manière approchée, comment se répartit la richesse.</p>
+<p>Dans ce qui suit, nous indiquerons par x un certain revenu, et par N le nombre de contribuables ayant un revenu supérieur à x.</p>
+</blockquote>
+<p><strong>Translation.</strong> Despite the uncertainties attached to taxpayers' declarations for the income tax, they are still the surest basis we have for knowing, at least approximately, how wealth is distributed. In what follows we shall denote by x a certain income, and by N the number of taxpayers having an income greater than x (§958, p. 304).</p>
+<p><strong>Commentary.</strong> With log x and log N on the two axes (logarithmic scales, on which each step by a factor of 10 takes the same distance), the points show "a very marked tendency" to arrange themselves in a straight line. The first example is Great Britain and Ireland under Schedule D (commerce and professions) for 1893–94, and the two lines show "an almost complete parallelism" (pp. 304–305). The formula in the note (p. 305) is as follows.</p>
+<p class="eqblock"><span class="eq">log N = log A − α log x</span><span class="eqno">(1)</span></p>
+<p>A more general formula, <span class="eq">log N = log A − α log (a + x) − βx</span>, is also given (with a and β equal to 0 it becomes formula (1)), but only in one case (Oldenburg) did β show an appreciable value, and "when it is a question of total income, a is also in general very small and, most often, of the order of the errors of observation," so the note comes back to formula (1) (p. 305, note).</p>
+<p>When the lines of several countries are drawn on one sheet, their slopes differ little. "Il semble alors qu'on ait dessiné un grand nombre de cristaux d'une même substance chimique." (p. 306: it looks as if one had drawn a great many crystals of one and the same chemical substance.)</p>
+<p>This line <strong>belongs to total income.</strong> "Lorsqu'il s'agit des revenus du travail ou de ceux des capitaux mobiliers, considérés isolément, on ne trouve plus une ligne droite pour la ligne des logarithmes, au moins dans les rares exemples que nous avons pu examiner." (pp. 307–308: when incomes from labor or from movable capital are considered separately, the line of logarithms is no longer straight, at least in the few examples that could be examined.) In the data of the canton of Vaud for 1892 the curve of movable wealth is convex and that of labor income concave, and when the incomes from movable wealth and from labor are added together with the "rentes et usufruits" (annuities and usufructs), they come close to a straight line (p. 308).</p>
+<h2 id="alpha">The slope α: the table and the provisos (§§959–960, vol. 2, pp. 310–312)<a class="hx" href="#alpha" aria-label="Link to the section ‘The slope α: the table and the provisos (§§959–960, vol. 2, pp. 310–312)’">#</a></h2>
+<p>§959 adds old data. After observing that the curves of wealth of Basel in 1454 and in 1887 do not differ much from each other, Pareto writes:</p>
+<blockquote>
+<p>Mais quand il s'agit de lois empiriques, on ne doit accepter que celles qui sont déduites d'un très grand nombre de faits. La ressemblance que nous observons entre les courbes de la fortune pour le canton de Vaud, actuellement, pour Bâle, actuellement, et pour cette même ville, en 1454, pourrait être fortuite.</p>
+</blockquote>
+<p><strong>Translation.</strong> But when it is a question of empirical laws, one must accept only those that are deduced from a very great number of facts. The resemblance we observe between the curves of wealth for the canton of Vaud at present, for Basel at present, and for the same city in 1454, could be fortuitous (pp. 310–311).</p>
+<p>For Augsburg (the table on p. 312 gives 1471–1526), the figures go back to 1471, but in the later years the distribution changes very rapidly, against all the other known facts, so there may simply have been a rearrangement of the tax classes (classes de l'impôt); and with only three points a precise interpolation (filling in values between the points to draw a curve) is not possible (p. 311).</p>
+<p>Then the table on p. 312 collects the slopes α ("(i)" marks values "deduced from rather uncertain data"). α is the number in front of log x in formula (1) above, that is, how steep the line is in the figure.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>Data</th>
+<th>α</th>
+<th>Data</th>
+<th>α</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>England 1843</td>
+<td>1.50</td>
+<td>Perugia, countryside</td>
+<td>1.37</td>
+</tr>
+<tr>
+<td>England 1879–80</td>
+<td>1.35</td>
+<td>Ancona, Arezzo, Parma, Pisa (together)</td>
+<td>1.32</td>
+</tr>
+<tr>
+<td>Prussia 1852</td>
+<td>1.89</td>
+<td>Italian cities (together)</td>
+<td>1.45</td>
+</tr>
+<tr>
+<td>Prussia 1876</td>
+<td>1.72</td>
+<td>Basel 1887</td>
+<td>1.24</td>
+</tr>
+<tr>
+<td>Prussia 1881</td>
+<td>1.73</td>
+<td>Paris (rents)</td>
+<td>1.57</td>
+</tr>
+<tr>
+<td>Prussia 1886</td>
+<td>1.68</td>
+<td>Augsburg 1471</td>
+<td>1.43 (i)</td>
+</tr>
+<tr>
+<td>Prussia 1890</td>
+<td>1.60</td>
+<td>Augsburg 1498</td>
+<td>1.47 (i)</td>
+</tr>
+<tr>
+<td>Prussia 1894</td>
+<td>1.60</td>
+<td>Augsburg 1512</td>
+<td>1.26 (i)</td>
+</tr>
+<tr>
+<td>Saxony 1880</td>
+<td>1.58</td>
+<td>Augsburg 1526</td>
+<td>1.13 (i)</td>
+</tr>
+<tr>
+<td>Saxony 1886</td>
+<td>1.51</td>
+<td>Peru, end of the 18th century</td>
+<td>1.79 (i)</td>
+</tr>
+<tr>
+<td>Florence</td>
+<td>1.41</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Perugia, city</td>
+<td>1.69</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>The 22 values of the table range over 1.13–1.89, and over 1.24–1.89 without the five (i). The kinds of data are mixed: Basel is wealth (fortune), Paris rents, and Peru the numbers of buyers, by rank, of the "bull of the Crusade" (p. 311). No value comes with a standard error (how much the value could swing from sample to sample) or a goodness of fit (how well the formula fits the points). Instead, the earlier tables show the differences in logarithms between the observed values and those of the formula (pp. 306–307).</p>
+<blockquote>
+<p>Ces résultats sont très remarquables. Il est absolument impossible d'admettre qu'ils sont dus seulement au hasard. Il y a bien certainement une cause qui produit la tendance des revenus à se disposer suivant une certaine courbe. La forme de cette courbe paraît ne dépendre que faiblement des différentes conditions économiques des pays considérés, puisque les effets sont à peu près les mêmes pour des pays dont les conditions économiques sont aussi différentes que celles de l'Angleterre, de l'Irlande, de l'Allemagne, des villes italiennes, et même du Pérou.</p>
+<p>Certes, lorsqu'il s'agit de lois purement empiriques, on ne saurait être trop prudent. En tous cas, les conséquences que nous allons tirer de cette loi seront toujours valables, au moins, pour les peuples pour lesquels nous avons vu qu'elle se vérifie.</p>
+</blockquote>
+<p><strong>Translation.</strong> These results are very remarkable. It is absolutely impossible to admit that they are due to chance alone. There is quite certainly a cause that produces the tendency of incomes to arrange themselves along a certain curve. The form of this curve seems to depend only weakly on the different economic conditions of the countries considered, since the effects are about the same for countries whose economic conditions are as different as those of England, Ireland, Germany, the Italian cities, and even Peru. Certainly, when it is a question of purely empirical laws, one cannot be too careful. In any case, the consequences we are going to draw from this law will always be valid, at least, for the peoples for whom we have seen that it holds (§960, p. 312).</p>
+<p><strong>Commentary.</strong> §962 shows that this distribution differs from the "curve of errors" (the normal distribution). "La répartition des revenus n'est pas l'effet du hasard." (p. 315) The profile that the law of probabilities would give is "much more hollowed out" than that of Fig. 48.</p>
+<h3>The same passage in the <em>Manuale</em></h3>
+<p>The <em>Manuale</em> puts the same content more briefly and narrows its range further.</p>
+<blockquote>
+<p>Inoltre, la statistica ci fa conoscere che la curva b c q, fig. 54, varia pochissimo nel tempo e nello spazio; popoli diversi, ed in tempi diversi dànno curve molto simili.</p>
+<p>I dati che abbiamo per determinare la forma della curva b l c si riferiscono principalmente al secolo XIX ed ai popoli civili; quindi le conclusioni che se ne traggono non possono essere estese oltre a quei limiti. Rimane solo come induzione più o meno probabile che, in altri tempi e presso altri popoli, si ha forse una forma più o meno simile a quella ora trovata.</p>
+</blockquote>
+<p><strong>Translation.</strong> Moreover, statistics shows us that the curve b c q, fig. 54, varies very little in time and in space; different peoples, and at different times, give very similar curves (ch. 7, §16, p. 367). … The data we have for determining the form of the curve b l c relate mainly to the 19th century and to civilized peoples; hence the conclusions drawn from them cannot be extended beyond those limits. It remains only as a more or less probable induction that, in other times and among other peoples, there is perhaps a form more or less similar to the one now found (§23, p. 370).</p>
+<p><strong>Commentary.</strong> The same section adds that if the constitution of society changed radically (for example, if collectivism replaced private property), it cannot be asserted that the form would not change (pp. 370–371).</p>
+<h2 id="inequality">The definition of inequality and the direction of α (§§964–965, vol. 2, pp. 318–325)<a class="hx" href="#inequality" aria-label="Link to the section ‘The definition of inequality and the direction of α (§§964–965, vol. 2, pp. 318–325)’">#</a></h2>
+<p>Pareto defines "inequality diminishes" by numbers of people. Following Leroy-Beaulieu's usage, he takes as a diminution of inequality "the number of the poor going on diminishing relative to the number of the rich" (p. 320). The general definition that follows is printed in the <em>Cours</em> as "lorsque le nombre des personnes ayant un revenu inférieur à x augmente par rapport au nombre des personnes ayant un revenu supérieur à x, nous dirons que l'inégalité des revenus diminue" (p. 320), so that it reads in the opposite direction to the sentence just before. In the <em>Manuale</em>, ch. 7, note to §24, Pareto corrected this as a misprint: "Cours, § 964. Vi è un errore di stampa nel testo, pag. 320, 14.a linea risalendo; invece di: « revenu inférieur a x augmente par rapport », devesi leggere: « revenu inférieur a x diminue par rapport »." (<em>Manuale</em>, p. 371, "a x" as printed) The errata at the front of vol. 2 of the <em>Cours</em> have no such entry (OCR).</p>
+<p>So the sentence below the table on p. 312, "Nous verrons plus loin (965¹) qu'une diminution de l'inclinaison α, indique une moindre inégalité des revenus." (a decrease in the slope α means a smaller inequality of incomes), follows this definition by numbers of people. Note (965)¹ sets <span class="eq">uₓ = Nₓ / Nₕ</span> (h being the minimum income; the number of people with an income above x divided by the number with an income above the minimum), says that "inequality of incomes will go on diminishing when uₓ increases," and derives from uₓ = ((h + a) / (x + a))^α that, since x is greater than h, uₓ increases when α decreases (pp. 320–321). In this definition a small α means that, as the income x is raised, the number of people above x falls off less steeply, so that the poor are fewer relative to the rich; a large α means the opposite. The same note treats separately the case in which a also changes. If α decreases and a increases, inequality diminishes; but if α and a increase together, one can no longer say in general whether inequality increases or decreases, and it would increase for some incomes and diminish for others (p. 321, note).</p>
+<p>The proposition of §965 (in bold) reads: "Les effets suivants : 1° une augmentation du revenu minimum, 2° une diminution de l'inégalité des revenus, ne peuvent se produire, soit isolément, soit cumulativement, que si le total des revenus croît plus vite que la population." (p. 320) An increase in the minimum income and a decrease in the inequality of incomes, whether separately or together, can occur only if total income grows faster than population. Pareto again qualifies this as a statement about "general and average phenomena" (p. 321).</p>
+<p>The conclusion holds optimism and warning together. Since the welfare of the people has in general increased in civilized countries, "it is not true that, in present circumstances, the inequality of fortunes is increasing"; and at once he writes "rien ne nous assure que la diminution de l'inégalité des fortunes ou des revenus doive continuer indéfiniment" (p. 325: nothing assures us that the decrease in the inequality of fortunes or of incomes must continue indefinitely). If customs protection, "the thefts of politicians" and state socialism outrun the growth of wealth, inequality will increase and the minimum income will fall (p. 325).</p>
+<h2 id="eighty-twenty">Where is "80/20"?<a class="hx" href="#eighty-twenty" aria-label="Link to the section ‘Where is &quot;80/20&quot;?’">#</a></h2>
+<p>In this chapter, where Pareto speaks of the distribution of income in percentages or ratios, what he counts is numbers of people. Examples are that in Saxony in 1886 taxpayers were 38.9% of the population (p. 317), and the calculation that with α = 1.5 "of a million individuals, 941,000 had an income below 2,000 marks," and with a hypothetical α = 2, 901,000 (p. 324). A formula for the total of incomes R also appears (p. 313), but there is no sentence saying that the top so many percent hold so many percent of income.</p>
+<p><strong>Full search.</strong> The whole OCR of the two volumes of the <em>Cours</em> and the whole OCR of the <em>Manuale</em> were searched. Search units: the forms in which the numbers "80" or "20" are followed by "%," "pour," "p. 100" or "°/"; places where "80" and "20" occur together within 150 characters (each free-standing number "80" with a free-standing "20" within 150 characters before or after it, counted one by one); "quatre-vingt," "vingt pour" and "cinquième"; and, in the <em>Manuale</em>, "per cento," "ottant-" and "quint-."</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>Book</th>
+<th>Hits</th>
+<th>What they were</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Cours</em>, vol. 1</td>
+<td>"80 %" type, 1</td>
+<td>An OCR fragment of a number column of the table on p. 82</td>
+</tr>
+<tr>
+<td></td>
+<td>"20 %" type, 3</td>
+<td>The OCR of "2° pour" on p. 20; Chaldean interest of 20 % on p. 322; medieval interest of 20 % on p. 332</td>
+</tr>
+<tr>
+<td></td>
+<td>"80" and "20" together, 21</td>
+<td>pp. 79, 82, 84, 124, 135, 147, 149, 216, 273, 336, 340, 425: statistical tables, the source reference "II, 20-80" of a quotation from Cicero, page numbers of the index</td>
+</tr>
+<tr>
+<td></td>
+<td>"quatre-vingt," 1</td>
+<td>A compound-interest calculation on p. 314</td>
+</tr>
+<tr>
+<td></td>
+<td>"cinquième," 3</td>
+<td>Alloys of money on pp. 235 and 245, a share of debt on p. 332</td>
+</tr>
+<tr>
+<td><em>Cours</em>, vol. 2</td>
+<td>"80 %" type, 1</td>
+<td>The OCR of "804" in the index, p. 426</td>
+</tr>
+<tr>
+<td></td>
+<td>"20 pour," 1</td>
+<td>The OCR of the enumeration number "2°" on p. 354</td>
+</tr>
+<tr>
+<td></td>
+<td>Together, 0</td>
+<td>—</td>
+</tr>
+<tr>
+<td></td>
+<td>"quatre-vingt," 1</td>
+<td>On p. 113, rent that rose "quatre-vingts fois"</td>
+</tr>
+<tr>
+<td></td>
+<td>"cinquième," 5</td>
+<td>Population on p. 158, an inscription on p. 243, state revenue on p. 262, consumption on p. 337, gold production on p. 415</td>
+</tr>
+<tr>
+<td><em>Manuale</em></td>
+<td>"80 %," "20 %," "ottant-," 0</td>
+<td>—</td>
+</tr>
+<tr>
+<td></td>
+<td>"80" and "20" together, 3</td>
+<td>The purchase price of a bond in an example on p. 289, quantities sold abroad in an example on p. 342, page numbers of the index on p. 568</td>
+</tr>
+<tr>
+<td></td>
+<td>"quint-," 3</td>
+<td>On p. 214 an OCR misreading of "quantità"; on pp. 467–468 "un quinto" and "sei quinti" in an example of comparative advantage</td>
+</tr>
+</tbody>
+</table></div>
+<p>None of them is about the distribution of income. The OCR often breaks the numbers in tables (it reads "4" as "%"). So the results above are results "in the OCR," and the chapter on the distribution of income (vol. 2, pp. 299–345) was checked by reading the text through.</p>
+<h2 id="optimum">"maximum d'ophélimité": where the optimum appears<a class="hx" href="#optimum" aria-label="Link to the section ‘&quot;maximum d&#x27;ophélimité&quot;: where the optimum appears’">#</a></h2>
+<h3><em>Cours</em>, vol. 1, §§64–68 (pp. 27–28)</h3>
+<p>This is the "second, very important consequence" drawn from the equations of exchange.</p>
+<blockquote>
+<p>sous le régime de la libre concurrence, les prix s'établissent de manière à procurer à chaque échangeur le maximum d'ophélimité.</p>
+</blockquote>
+<p><strong>Translation.</strong> under the regime of free competition, prices are established so as to procure for each exchanger the maximum of ophélimité (pp. 27–28, italics in the original).</p>
+<p><strong>Commentary.</strong> Three provisos follow at once. Since the proof assumed that goods are appropriated, to draw from it that "the appropriation of economic goods produces a maximum of well-being" would be a "pétition de principes" (begging the question: putting into the premises what is to be proved) (§65); "il ne s'agit ici que d'un état limite" (§67: it is only a limiting state); "la théorie ne donne de préceptes ni en faveur ni contre la libre concurrence" (§68: the theory gives no precepts either for or against free competition).</p>
+<h3><em>Cours</em>, vol. 2, §§720–722 (pp. 91–93)</h3>
+<p>From the question of how the minister of production of a socialist state should fix the coefficients of production comes a rule of judgment for society as a whole. The sentence is in note (721)².</p>
+<blockquote>
+<p>On continuera ainsi jusqu'à ce que tous les dλ₁, dλ₂… cessent d'être du même signe.</p>
+<p>Quand quelques-uns sont positifs, d'autres, négatifs, nous ne pouvons plus suivre la même règle qui nous a servi jusqu'ici ; car, en faisant croître le bien-être de certains individus, nous faisons diminuer celui de certains autres.</p>
+</blockquote>
+<p><strong>Translation.</strong> One will go on in this way until all the <span class="eq">dλ₁, dλ₂, …</span> cease to be of the same sign. When some are positive and others negative, we can no longer follow the same rule that has served us so far; for, in increasing the well-being of certain individuals, we diminish that of certain others (p. 92).</p>
+<p><strong>Commentary.</strong> dλ is each individual's change, the increase in consumption less the sacrifice of services of capital, written as a quantity of the commodity that serves as money (equation (2) of the note, p. 92). The change in ophélimité is dU; the formula of the note is dU₁ = μ₁ dλ₁, and since μ is by its nature positive, the sign of dU follows the sign of dλ (pp. 92–93). The same note says that the changes in ophélimité dU can be "neither compared nor summed" ("Nous ne pouvons ni comparer (642) ni sommer celles-ci," p. 93), and so moves the problem over to "the quantity of commodities" dλ, which can be compared and summed: what coefficients of production give each person the maximum of ophélimité if the sum of the commodities obtained is "distributed in a suitable manner" (p. 93)? The answer is "precisely the same" coefficients as free competition determines (p. 92).</p>
+<h3><em>Cours</em>, vol. 2, §§743–745 (pp. 104–105)</h3>
+<p>"le maximum d'ophélimité pour la société était atteint quand on produisait des biens économiques qui, étant convenablement distribués, procuraient à chaque individu le maximum d'ophélimité" (p. 104: the maximum of ophélimité for society was reached when economic goods were produced which, being suitably distributed, procured for each individual the maximum of ophélimité). If that redistribution is not made when the economic state changes, "certain individuals will be favored and others sacrificed" (p. 104). If no natural or artificial obstacle hinders the transformation of savings into each kind of capital, competition will remove those differences (§744); of that state, in which each reaches the maximum of ophélimité, he writes "C'est là un état limite qui ne s'observe jamais." (§745, p. 105: it is a limiting state that is never observed).</p>
+<h3><em>Manuale</em>, ch. 6, §33 (p. 337): the defining sentence</h3>
+<blockquote>
+<p>Diremo che i componenti di una collettività godono, in una certa posizione, del MASSIMO DI OFELIMITÀ, quando è impossibile allontanarsi pochissimo da quella posizione giovando, o nuocendo, a tutti i componenti la collettività; ogni piccolissimo spostamento da quella posizione avendo necessariamente per effetto di giovare a parte dei componenti la collettività e di nuocere ad altri.</p>
+</blockquote>
+<p><strong>Translation.</strong> We shall say that the members of a collectivity enjoy, in a certain position, the maximum of ophélimité (capitals in the original) when it is impossible to move away very slightly from that position so as to benefit all the members of the collectivity, or to harm them all; every very small displacement from that position necessarily having the effect of benefiting some of the members of the collectivity and harming others.</p>
+<p><strong>Commentary.</strong> §33 introduces this as "a term which it is convenient to use in order to avoid lengthiness," and §34 ("Equilibrio del baratto," the equilibrium of barter) passes on to a theorem: for phenomena of type (I), when equilibrium takes place at a point where the indifference curves of the contracting parties are tangent, the members of the collectivity obtain the maximum of ophélimité.</p>
+<p><strong>The name.</strong> In the whole OCR of the two volumes of the <em>Cours</em> and of the <em>Manuale</em>, "optim-" occurs only as "optimiste(s)," "optimisme" and in Latin quotations ("optimi," "optimo"). The word "Pareto" occurs only in the signature at the end of the preface of vol. 1 ("Vilfredo PARETO. Lausanne, janvier 1896") and on the title page of the <em>Manuale</em>. The words Pareto used are "maximum d'ophélimité" (<em>Cours</em>) and "massimo di ofelimità" (<em>Manuale</em>).</p>
+<h2 id="myths">Common claims against the original<a class="hx" href="#myths" aria-label="Link to the section ‘Common claims against the original’">#</a></h2>
+<p>Verdict symbols: ✅ matches the original · ⚠️ only partly right, or a qualification in the original is dropped · ❌ contrary to the original, or without basis in it · ❓ not judged on the material of this page. The "Edition" column states the book used for the verdict and how it was checked (page image, text layer or OCR search).</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>No.</th>
+<th>Common claim</th>
+<th>Original (location)</th>
+<th>Edition</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Pareto stated the "80/20 rule" (Pareto's law)</td>
+<td>The formula is <span class="eq">log N = log A − α log x</span> (vol. 2, p. 305, note), N being the number of taxpayers with an income above x (p. 304). α is 1.13–1.89 in 22 sets of data, 1.24–1.89 in the 17 left without the five (i) (table, p. 312). Ratios of numbers of people appear (pp. 317, 324), but there is no sentence saying that the top so many % hold so many % of income</td>
+<td>The whole OCR of the two volumes of the <em>Cours</em>, 1896 and 1897 (search units: number + "%/pour/p. 100/°/," "80" and "20" together within 150 characters, "quatre-vingt," "vingt pour," "cinquième"), the text of the chapter on income distribution, pp. 299–345, read through, images of pp. 305, 312, 320 and 321. The whole OCR of the <em>Manuale</em> (printed 1919) (including "per cento," "ottant-," "quint-")</td>
+<td>❌ In the range searched (the whole OCR of the three books and the text of the chapter on income distribution) there is no 80/20, and no sentence to the same effect. What the original has is the log-log straight line of numbers of people in the upper tail of incomes (the high-income end), and the values of its slope</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Pareto said the distribution of income is the same in every country and age (invariant)</td>
+<td>"La forme de cette courbe paraît ne dépendre que faiblement des différentes conditions économiques des pays considérés" and "lorsqu'il s'agit de lois purement empiriques, on ne saurait être trop prudent … au moins, pour les peuples pour lesquels nous avons vu qu'elle se vérifie" (§960, p. 312). The resemblance between the present curves of wealth of the canton of Vaud and of Basel and the Basel curve of 1454 "pourrait être fortuite" (p. 311). Labor income and movable income taken separately do not give a straight line (pp. 307–308, in the few examples examined). <em>Manuale</em>: "varia pochissimo nel tempo e nello spazio" (§16, p. 367) and "non possono essere estese oltre a quei limiti" (§23, p. 370, because the data are "principalmente" of the 19th century and of civilized peoples). The same section leaves the likeness in other times and peoples as an "induzione più o meno probabile"</td>
+<td><em>Cours</em>, vol. 2 (images and text layer of pp. 304–312, image of p. 312), <em>Manuale</em> (images of pp. 367 and 370–371)</td>
+<td>⚠️ The words "depends only weakly" and "varies very little" are in the original. But the original treats this as an empirical law of total income; the <em>Cours</em> guarantees only that the conclusions hold "at least" for the peoples in whom the law was verified (it does not assert that it fails elsewhere), and the <em>Manuale</em>, saying that the data are mainly of 19th-century civilized countries and the conclusions cannot be extended beyond them, leaves the likeness in other times and peoples as a "più o meno probabile" induction. It also says that the resemblance in the old data could be fortuitous. The values of α are spread over 1.13–1.89, and Pareto himself reads their changes as changes in inequality (§965, with a unchanged)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>"Pareto optimality" is Pareto's concept</td>
+<td><em>Cours</em>, vol. 1, §64 (pp. 27–28): under free competition, prices give "each exchanger" the maximum of ophélimité, with the provisos of §65, §67 and §68. Vol. 2, §721, note 2 (pp. 92–93): go on as long as the changes of all individuals have the same sign; when they diverge, that rule can go no further; ophélimités cannot be compared or summed. §743, §745 (pp. 104–105): "état limite qui ne s'observe jamais". <em>Manuale</em>, ch. 6, §33 (p. 337): the definition of the "massimo di ofelimità" of a collectivity</td>
+<td>The two volumes of the <em>Cours</em> (images and text layer of pp. 28, 91, 92, 104, 105), <em>Manuale</em> (image of p. 337). The search for "optim-" covered the whole OCR of the three books (word beginnings)</td>
+<td>⚠️ The idea is in the original. The <em>Cours</em> gives it as a rule of judgment (go on while the signs are the same) and as a limiting state, the <em>Manuale</em> as a defining sentence. The names in the original are "maximum d'ophélimité / massimo di ofelimità," and the name "Pareto optimal" is not there. The rule of the <em>Cours</em> comes from the premise that individuals' ophélimités cannot be compared or summed (vol. 2, p. 93), and the definition in the <em>Manuale</em> contains a local condition, a "very small displacement"</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="editions">Edition differences: the <em>Cours</em> and the <em>Manuale</em><a class="hx" href="#editions" aria-label="Link to the section ‘Edition differences: the Cours and the Manuale’">#</a></h2>
+<p>The comparison of editions on this page is limited to the <em>Cours</em> (1896–97) and the <em>Manuale</em> (printed 1919; apparently the text of the first edition of 1906). The 1906 first edition of the <em>Manuale</em>, the French edition of 1909, and other printings of the <em>Cours</em> were not compared.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th><em>Cours</em> 1896–97</th>
+<th><em>Manuale</em></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Place of the income curve</td>
+<td>Vol. 2, Book III, chapter 1, §§950–989 (the distribution of income from §957), with many tables, formulas and notes</td>
+<td>Ch. 7, "La popolazione," §§11–25, three figures and short paragraphs. For the data it refers to "Cours, lib. III, cap. I" and to the <em>Giornale degli economisti</em> of January 1897 (p. 366, note)</td>
+</tr>
+<tr>
+<td>Qualification of "invariance"</td>
+<td>§960: an empirical law, valid "at least" for the peoples in whom it was verified (p. 312)</td>
+<td>§16 "varia pochissimo"; §23 the data being mainly of the 19th century and of civilized countries, no extension beyond them, other times and peoples left as a "più o meno probabile" induction (pp. 367, 370)</td>
+</tr>
+<tr>
+<td>Definition of decreasing inequality</td>
+<td>Misprint "augmente" in the general definition of §964 (p. 320)</td>
+<td>Written "scema" (diminishes) in §24, and the misprint on p. 320 of the <em>Cours</em> corrected in a note (p. 371)</td>
+</tr>
+<tr>
+<td>Maximum of ophélimité</td>
+<td>Rule of judgment (§721, note 2) and "état limite" (§67, §745)</td>
+<td>Defining sentence for a collectivity (ch. 6, §33) and theorem (§34)</td>
+</tr>
+</tbody>
+</table></div>
+<p>The content cells of the table are summaries in units of sense; the words quoted are those of the original.</p>
+<h2 id="later">Later interpretation<a class="hx" href="#later" aria-label="Link to the section ‘Later interpretation’">#</a></h2>
+<p>"80/20" is a name used later in management and quality control; when and from whom it got that name is outside the range of this page. The present-day formulation that computes top shares from α in a Pareto-type tail, its example values, and the papers it comes from are also not taken up on this page. Modern measurements bearing directly on the original (modern estimates of the Pareto index) would have to be carried over from the original papers with their samples and uncertainty, so they are not given on this page. The discussions that use "Pareto efficiency" as a criterion in welfare economics and in law and economics (the Kaldor–Hicks criterion, the debates of Calabresi and of Kaplow and Shavell) are also kept apart from the verdicts of this page.</p>
+<h2 id="related">Related pages on this site<a class="hx" href="#related" aria-label="Link to the section ‘Related pages on this site’">#</a></h2>
+<ul>
+<li><a href="walras.html">Walras, <em>Éléments d'économie politique pure</em>, lessons 14–18: rareté</a></li>
+<li><a href="pigou.html">Pigou, <em>The Economics of Welfare</em>, Part II, chapter 6: social net product</a></li>
+<li><a href="say.html">Say, <em>Traité d'économie politique</em>: outlets</a></li>
+<li><a href="method.html">How the editions were chosen</a></li>
+</ul>
+<h2 id="sources">Sources<a class="hx" href="#sources" aria-label="Link to the section ‘Sources’">#</a></h2>
+<p><strong>Texts</strong>
+- Vilfredo Pareto, <em>Cours d'économie politique professé à l'Université de Lausanne</em>, Tome premier, Lausanne: F. Rouge, 1896. Internet Archive — <a href="https://archive.org/details/fp-0148-1">https://archive.org/details/fp-0148-1</a> . The title page and p. 28 were seen on page images; the whole volume was searched in OCR.
+- The same work, Tome second, 1897. Internet Archive — <a href="https://archive.org/details/fp-0148-2">https://archive.org/details/fp-0148-2</a> . The title page and pp. 91, 92, 305, 312, 320 and 321 were seen on page images; Book III, chapter 1 (pp. 299–345) was read in the text layer.
+- Vilfredo Pareto, <em>Manuale di economia politica con una introduzione alla scienza sociale</em>, Milano: Società Editrice Libraria (no year on the title page, printer's line 1919). Scan of the University of Toronto copy, Internet Archive — <a href="https://archive.org/details/manualedieconomi00pareuoft">https://archive.org/details/manualedieconomi00pareuoft</a> . The title page and pp. 337, 367, 370 and 371 were compared on page images.</p>
+<p><strong>Not checked</strong>
+- Differences of wording between the 1906 first edition of the <em>Manuale</em> and this copy (printed 1919).
+- The article in the <em>Giornale degli Economisti</em> of January 1895 (where Pareto says he first gave the formula, vol. 2, p. 314, note) and the issue of January 1897 to which the <em>Manuale</em> refers.
+- The original papers of modern estimates of the Pareto index.</p><a class="totoc" href="#toc" aria-label="Back to the section list of this page">↑ Contents</a></div><nav class="pn"><a rel="prev" href="marshall.html"><small>Previous</small>Two blades — Alfred Marshall</a><a rel="next" href="veblen.html"><small>Next</small>Conspicuous consumption — Thorstein Veblen</a></nav></main>
+<footer>Economic Classics in the Original · Version 1.0 · built 2026-12-04 · <a href="https://github.com/BowonKwon/Economic-Classics-Original">GitHub</a> · All public materials <a href="https://bowonkwon.github.io/en/">bowonkwon.github.io</a></footer>
+<script>(function(){var k="eco-theme",r=document.documentElement,b=document.getElementById("theme");function ap(v){if(v)r.setAttribute("data-theme",v);else r.removeAttribute("data-theme");if(b)b.textContent=v==="dark"?"\u263E":v==="light"?"\u2600":"\u25D1"}var cur="";try{cur=localStorage.getItem(k)||""}catch(e){}ap(cur);if(b)b.addEventListener("click",function(){cur=cur===""?"light":cur==="light"?"dark":"";try{if(cur)localStorage.setItem(k,cur);else localStorage.removeItem(k)}catch(e){}ap(cur)})})();
+(function(){var f=document.querySelector(".vf");if(!f)return;f.hidden=false;var rows=document.querySelectorAll("#mt tbody tr");f.addEventListener("click",function(e){var t=e.target.closest("button");if(!t)return;var v=t.getAttribute("data-v");f.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===t?"true":"false")});rows.forEach(function(r){r.hidden=!!v&&r.getAttribute("data-v")!==v})})})();(function(){var d=document,r=d.documentElement,h=d.querySelector("header"),SF=900,m=SF&&window.matchMedia?matchMedia("(min-width:"+SF+"px)"):null;r.classList.add("navjs");function gap(){var on=h&&m&&m.matches&&window.CSS&&CSS.supports&&CSS.supports("overflow-x","clip");r.style.setProperty("--hh",on?(h.offsetHeight+12)+"px":".9rem")}gap();addEventListener("resize",gap);addEventListener("load",gap);var c=d.querySelector("nav.toc"),p=d.querySelector(".totoc");function pill(){p.classList.toggle("show",c.getBoundingClientRect().bottom<0)}if(c&&p){addEventListener("scroll",pill,{passive:true});addEventListener("resize",pill);pill()}var hl=d.querySelector("header a.lang,header .lang a");if(h&&hl){var fl=d.createElement("a");fl.className="tolang";fl.href=hl.getAttribute("href");fl.textContent=hl.textContent;d.body.appendChild(fl);function lp(){var off=h.getBoundingClientRect().bottom<0;fl.classList.toggle("show",off);r.style.setProperty("--tocw",p&&p.classList.contains("show")?(p.offsetWidth+8)+"px":"0px")}addEventListener("scroll",lp,{passive:true});addEventListener("resize",lp);lp()}var ls=d.querySelectorAll("header a.lang,header .lang a,a.tolang");for(var i=0;i<ls.length;i++)(function(l){l.addEventListener("click",function(){if(location.hash&&(l.getAttribute("href")||"").indexOf("http")!==0)l.href=l.href.split("#")[0]+location.hash})})(ls[i])})();</script></body></html>

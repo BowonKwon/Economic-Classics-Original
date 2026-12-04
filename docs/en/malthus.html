@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Two ratios: population and food (Thomas Robert Malthus) — Economic Classics in the Original</title><meta name="description" content="Chapters 1–2 of the anonymous first edition (1798) of Malthus&#x27;s Essay on the Principle of Population, read in the original and compared with the 2nd edition of 1803, with five common claims set against the text.">
+<script>(function(){var k="eco-theme";try{var q=new URLSearchParams(location.search).get("theme");if(q==="light"||q==="dark"){localStorage.setItem(k,q)}else if(q==="auto"){localStorage.removeItem(k)}var v=localStorage.getItem(k);if(v)document.documentElement.setAttribute("data-theme",v)}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8f7f3;--bg2:#efede6;--card:#ffffff;--line:#ddd9cf;--line2:#ebe7df;--fg:#1d1f24;--fg2:#565a63;--fg3:#7d818b;--accent:#285f86;--accent2:#9a5a2c;--mark:#1d1f24;--life:#c9d6e0;--grid:#e7e3da;--shadow:0 1px 2px rgba(30,32,40,.05),0 6px 18px rgba(30,32,40,.05);
+--display:"Noto Serif KR","Source Serif 4",Georgia,serif;--body:"Noto Sans KR",-apple-system,"Segoe UI","Apple SD Gothic Neo",Roboto,sans-serif;
+--math:"STIX Two Math","Cambria Math","Latin Modern Math","Noto Serif KR",Georgia,serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}
+*{box-sizing:border-box}html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font:16px/1.75 var(--body);background:var(--bg);color:var(--fg);overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:.55rem 1rem;display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap}
+header .brand{font-family:var(--display);font-weight:600;font-size:1.05rem;color:var(--fg)}
+header nav{display:flex;gap:.9rem;flex-wrap:wrap}header nav a{color:var(--fg2);font-size:.92rem;border-bottom:2px solid transparent}header nav a:hover{text-decoration:none;color:var(--fg)}header nav a.on{color:var(--fg);border-bottom-color:var(--accent2)}
+header .right{margin-left:auto;display:flex;gap:.6rem;align-items:center}
+header .hub{display:inline-flex;align-items:center;height:30px;padding:0 .8rem;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);font-size:.84rem;font-weight:600;white-space:nowrap}header .hub:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+header .lang{font-size:.88rem;color:var(--fg2);border:1px solid var(--line);border-radius:999px;padding:.15rem .7rem}header .lang:hover{text-decoration:none;color:var(--fg)}
+.theme{border:1px solid var(--line);background:transparent;color:var(--fg2);border-radius:999px;width:30px;height:30px;cursor:pointer;font-size:.9rem;line-height:1;padding:0}
+main{max-width:980px;margin:0 auto;padding:1.5rem 1rem 4rem;min-width:0}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.3;margin:.3rem 0 .6rem;text-wrap:balance}
+h2{font-family:var(--display);font-weight:600;font-size:1.25rem;line-height:1.35;margin:2.3rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--line);text-wrap:balance}
+h3{font-size:1.02rem;line-height:1.45;margin:1.6rem 0 .4rem}
+.eyebrow{color:var(--fg3);font-size:.86rem;margin:0}
+.hero{padding:.4rem 0 .4rem}.hero h1{font-size:clamp(1.8rem,4vw,2.5rem)}.lead{color:var(--fg2);font-size:1.06rem;max-width:68ch;margin:.2rem 0 .4rem}
+.meta{display:grid;grid-template-columns:max-content 1fr;gap:.15rem .9rem;font-size:.9rem;color:var(--fg2);margin:.3rem 0 .8rem;max-width:72ch}.meta dt{color:var(--fg3)}.meta dd{margin:0}
+.sum{border:1px solid var(--line);border-left:4px solid var(--accent2);border-radius:0 10px 10px 0;background:var(--card);padding:.7rem 1.1rem .75rem;margin:.6rem 0 1.2rem;max-width:76ch;box-shadow:var(--shadow)}
+.sum dl{margin:0}.sum dt{font-weight:700;font-size:.9rem;color:var(--fg);margin-top:.45rem}.sum dt:first-child{margin-top:0}.sum dd{margin:.05rem 0 0;line-height:1.65}
+:lang(ko) p,:lang(ko) li,:lang(ko) .lead,:lang(ko) blockquote,:lang(ko) figcaption,:lang(ko) .sum dd,:lang(ko) .meta dd{word-break:keep-all;overflow-wrap:anywhere}
+.prose p,.prose ul,.prose ol,.prose blockquote{max-width:72ch}.prose p{margin:.8rem 0}.prose ul,.prose ol{padding-left:1.3rem}.prose li{margin:.3rem 0}
+blockquote{border-left:4px solid var(--accent);background:var(--bg2);border-radius:0 10px 10px 0;padding:.75rem 1.1rem;margin:.8rem 0 1rem;font-family:var(--display);font-weight:400}blockquote p{margin:0}
+code{font-size:.88em;background:var(--bg2);border-radius:4px;padding:.05rem .3rem}
+.eq{font-family:var(--math)}p.eqblock{display:flex;align-items:baseline;gap:1rem;justify-content:space-between;max-width:52ch;margin:1rem 0 1rem 1.2rem;padding:.55rem 1rem;background:var(--bg2);border-radius:8px;font-size:1.08rem}p.eqblock .eqno{color:var(--fg3);font-size:.9rem;font-family:var(--body)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.6rem 0}th,td{border-bottom:1px solid var(--line2);padding:.42rem .6rem;text-align:left;vertical-align:top}
+thead th{color:var(--fg2);font-weight:600;font-size:.84rem;border-bottom:1px solid var(--line)}tbody tr:nth-child(even){background:color-mix(in srgb,var(--bg2) 55%,transparent)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td.v{white-space:nowrap}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 .3rem;margin:.6rem 0 1rem}.wrap table{margin:0}.wrap th,.wrap td{overflow-wrap:normal;word-break:normal;min-width:4.5em}:lang(ko) .wrap td{word-break:keep-all}
+.wrap td:first-child,.wrap th:first-child{min-width:0}
+figure{margin:1.2rem 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1rem .8rem;box-shadow:var(--shadow)}
+.chart{overflow-x:auto;-webkit-overflow-scrolling:touch}.chart svg{min-width:860px}
+svg{max-width:100%;height:auto;display:block}svg text{font-family:var(--body);fill:var(--fg2);font-size:13px}svg text.ttl{fill:var(--fg);font-size:15px;font-weight:700}svg text.axt{fill:var(--fg);font-size:13px;font-weight:600}svg text.lg{font-size:12.5px}
+svg .grid{stroke:var(--grid)}svg .ax{stroke:var(--line)}svg .life{fill:var(--life)}svg .mk-first{fill:var(--mark)}svg .mk-cmp{fill:var(--card);stroke:var(--mark);stroke-width:1.6}svg .mk-base{fill:var(--accent2)}
+svg g.m:hover .mk-first,svg g.m:hover .mk-base{stroke:var(--accent);stroke-width:2}svg g.m:hover .mk-cmp{stroke:var(--accent)}
+details{margin-top:.6rem}summary{cursor:pointer;color:var(--fg2);font-size:.88rem}
+.vf{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0 .2rem;font-size:.86rem;align-items:center}.vf span{color:var(--fg3);margin-right:.2rem}
+.vf button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:.15rem .7rem;cursor:pointer}.vf button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.pn{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:2.4rem;padding-top:1rem;font-size:.92rem}.pn a[rel=next]{margin-left:auto;text-align:right}.pn small{display:block;color:var(--fg3)}
+footer{border-top:1px solid var(--line);color:var(--fg3);font-size:.82rem;padding:1.2rem;text-align:center}
+@media(max-width:640px){header{gap:.6rem}header .right{gap:.5rem;margin-left:0}main{padding:1.2rem 1rem 4rem}p.eqblock{margin-left:0}.meta{grid-template-columns:1fr}.meta dt{margin-top:.25rem}}
+
+h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,.9rem)}
+@media(min-width:900px){body{overflow-x:clip}h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,3.9rem)}.sibs{top:var(--hh,3.9rem);max-height:calc(100vh - var(--hh,3.9rem) - .8rem)}}
+.hx{margin-left:.45rem;font-family:var(--body);font-size:.8em;font-weight:400;color:var(--fg3);opacity:0;transition:opacity .15s}.hx:hover{text-decoration:none;color:var(--accent)}
+h2:hover .hx,h3:hover .hx,.hx:focus-visible{opacity:1}@media(hover:none){.hx{opacity:.6}}
+nav.toc{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:.7rem 1rem .8rem;margin:1.3rem 0 .2rem;font-size:.92rem;max-width:72ch}
+nav.toc b{display:block;font-size:.84rem;font-weight:600;color:var(--fg2);margin-bottom:.3rem}
+nav.toc ul{list-style:none;margin:0;padding:0;columns:2;column-gap:1.8rem;max-width:none}nav.toc li{margin:0;padding:.14rem 0;break-inside:avoid;line-height:1.5}
+@media(max-width:640px){nav.toc ul{columns:1}}
+.chlist{margin:.1rem 0 1rem;font-size:.92rem}.chlist summary{font-size:.92rem}.chlist summary small{color:var(--fg3);margin-left:.4rem}
+.chlist ol,.chlist .box{list-style:none;margin:.5rem 0 .4rem;padding:.6rem 1rem .7rem;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:72ch}
+.chlist li{margin:0;padding:.16rem 0;line-height:1.5}.chlist li small{color:var(--fg3);margin-left:.35rem;white-space:nowrap}
+.chlist a[aria-current]{color:var(--fg);font-weight:600}.chlist p{margin:.3rem 0 0;font-size:.88rem}
+.chlist .tree,.chlist .tree ul{list-style:none;margin:0;padding:0}.chlist .tree>li{padding:.3rem 0}.chlist .tree>li>a{font-weight:600}
+.chlist .tree ul{padding-left:1rem;font-size:.95em}.chlist .box b{display:block;margin:.7rem 0 .1rem;font-size:.84rem;font-weight:600;color:var(--fg2);border-top:1px solid var(--line2);padding-top:.6rem}
+.totoc{position:fixed;right:.9rem;bottom:.9rem;z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow)}
+.tolang{position:fixed;bottom:.9rem;right:calc(.9rem + var(--tocw,0px));z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.tolang.show{opacity:1;visibility:visible}.tolang:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.totoc:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.navjs .totoc{opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.navjs .totoc.show{opacity:1;visibility:visible}
+@media print{.totoc,.tolang,.hx{display:none}}
+</style></head><body>
+<header><a class="brand" href="index.html">Economic Classics in the Original</a><nav><a href="index.html">Home</a><a href="index.html#pages" class="on">Pages</a><a href="method.html">Method</a></nav>
+<div class="right"><a class="hub" href="https://bowonkwon.github.io/en/">All public materials</a><button id="theme" class="theme" type="button" aria-label="Theme">◑</button><a class="lang" href="../ko/malthus.html">한국어</a></div></header>
+<main><p class="eyebrow">Page 5 of 17 · Thomas Robert Malthus</p><h1>Thomas Robert Malthus, *An Essay on the Principle of Population*, 1798, chapters 1–2: two ratios</h1><dl class="meta"><dt>Work</dt><dd>An Essay on the Principle of Population, 1st edition 1798, chapters 1–2</dd><dt>Base text</dt><dd>1st edition 1798</dd><dt>Compared</dt><dd>2nd edition 1803</dd></dl><aside class="sum" aria-label="Summary"><dl><dt>What this page looks at</dt><dd>Chapters 1–2 of the anonymous first edition (1798) of Malthus's <em>Essay on the Principle of Population</em>, read in the original and compared with the 2nd edition of 1803, with five common claims set against the text.</dd><dt>What it shows</dt><dd>"Food increases in an arithmetical ratio" is not an observation but an assumption. Assuming that the produce of the island of Britain could increase every 25 years by a quantity equal to its present produce, Malthus himself wrote "though certainly far beyond the truth" (1798, ch. 2, p. 22). The series run to 512 against 10 after 225 years in the first edition, and to 256 against 9 after 200 years in the second.</dd><dt>What to watch for</dt><dd>The name "moral restraint" belongs to the 2nd edition, but the check of delaying marriage is already in the first. The 3rd to 6th editions were not compared.</dd></dl></aside><details class="chlist"><summary>Pages <small>Page 5 of 17</small></summary><ol><li><a href="quesnay.html">1. Tableau économique — François Quesnay</a></li><li><a href="smith-division-of-labour.html">2. Division of labor — Adam Smith</a></li><li><a href="smith-price.html">3. Price — Adam Smith</a></li><li><a href="smith-invisible-hand.html">4. The invisible hand — Adam Smith</a></li><li><a href="malthus.html" aria-current="page">5. Two ratios — Thomas Robert Malthus</a> <small>you are here</small></li><li><a href="say.html">6. Outlets — Jean-Baptiste Say</a></li><li><a href="ricardo.html">7. Foreign trade — David Ricardo</a></li><li><a href="mill.html">8. Property — John Stuart Mill</a></li><li><a href="marx.html">9. The commodity — Karl Marx</a></li><li><a href="jevons.html">10. Utility and exchange — William Stanley Jevons</a></li><li><a href="menger.html">11. Theory of value — Carl Menger</a></li><li><a href="walras.html">12. Rareté — Léon Walras</a></li><li><a href="marshall.html">13. Two blades — Alfred Marshall</a></li><li><a href="pareto.html">14. Income curve — Vilfredo Pareto</a></li><li><a href="veblen.html">15. Conspicuous consumption — Thorstein Veblen</a></li><li><a href="pigou.html">16. Social net product — Arthur Cecil Pigou</a></li><li><a href="schumpeter.html">17. Creative destruction — Joseph A. Schumpeter</a></li></ol><p><a href="index.html#pages">Pages</a></p></details><div class="prose"><nav class="toc" id="toc" aria-label="On this page"><b>On this page</b><ul><li><a href="#about">What this page reads</a></li><li><a href="#structure">How the argument is built</a></li><li><a href="#ch1">Chapter 1, the question and the two ratios (1798, pp. 1–17)</a></li><li><a href="#ch2">Chapter 2, the grounds of the ratios and their consequences (1798, pp. 18–38)</a></li><li><a href="#propositions">Three propositions (1798, ch. 2, pp. 37–38)</a></li><li><a href="#myths">Common claims against the original</a></li><li><a href="#editions">Edition differences: the 1798 first edition and the 1803 second</a></li><li><a href="#later">About the numbers</a></li><li><a href="#related">Related pages on this site</a></li><li><a href="#sources">Sources</a></li></ul></nav><h2 id="about">What this page reads<a class="hx" href="#about" aria-label="Link to the section ‘What this page reads’">#</a></h2>
+<p>The page reads chapter 1 (pp. 1–17) and chapter 2 (pp. 18–38) of the anonymous first edition (1798) of Thomas Robert Malthus's <em>An Essay on the Principle of Population</em>, paragraph by paragraph, and compares the preface and Book I, chapters 1–2 of the signed 2nd edition of 1803. Chapter 1 of the first edition sets the question (a reply to Godwin's and Condorcet's arguments for perfectibility) and the two postulates and two ratios; chapter 2 deals with the grounds and calculation of the two ratios and their consequence (oscillation).</p>
+<p><strong>Text used.</strong> The base edition is the first (London: J. Johnson, 1798, anonymous; scan of the University of Toronto copy). The compared edition is the second ("A New Edition, Very Much Enlarged," London: J. Johnson, 1803; scan of the University of California copy). The Wikisource transcription was not used (its chapter pages show only template-call strings in place of the text).</p>
+<p><strong>Locators.</strong> The 1798 edition is cited by chapter and page ("1798, ch. 2, p. 22"). This edition has no standard paragraph numbering to compare against, so paragraphs are not numbered. The 1803 edition is cited by book, chapter and page ("1803, Book I, ch. 1, p. 5").</p>
+<p><strong>Conventions.</strong> Each passage is given in the original, followed by a commentary; since the original is English, there is no translation. Both editions use the long s (ſ), which is given as s in quotations ("fubfiftence" → "subsistence"). Other spellings ("shew") are kept. Numbers were checked on the page images. The text layer of the scans misreads numbers in places (on p. 8 of 1803, "32" as "33").</p>
+<p><strong>Key terms.</strong></p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>Term</th>
+<th>Where</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>postulata</td>
+<td>1798, ch. 1, p. 11</td>
+<td>The necessity of food; the constancy of the passion between the sexes</td>
+</tr>
+<tr>
+<td>geometrical ratio / arithmetical ratio</td>
+<td>1798, ch. 1, p. 14</td>
+<td>In today's words, geometric and arithmetic progression</td>
+</tr>
+<tr>
+<td>check</td>
+<td>1798, ch. 1, p. 14</td>
+<td>"strong and constantly operating check"</td>
+</tr>
+<tr>
+<td>misery and vice</td>
+<td>1798, ch. 1, p. 15</td>
+<td>The two consequences in the first edition</td>
+</tr>
+<tr>
+<td>oscillation</td>
+<td>1798, ch. 2, p. 31</td>
+<td>The cycle of population, wages and cultivation</td>
+</tr>
+<tr>
+<td>preventive / positive checks</td>
+<td>1803, Book I, ch. 2, p. 9</td>
+<td>Absent from chapters 1–3 of the first edition. "Preventive check" first appears in the chapter 4 summary (p. 53) and the contents entry for chapter 4, and in the text on p. 62; "positive check" first appears in the text on p. 63 (chapter 4), and in the contents under chapter 5. The 2nd edition classifies the checks under these two heads in Book I, chapter 2</td>
+</tr>
+<tr>
+<td>moral restraint</td>
+<td>1803, Book I, ch. 2, p. 11</td>
+<td>Defined in the 2nd edition</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="structure">How the argument is built<a class="hx" href="#structure" aria-label="Link to the section ‘How the argument is built’">#</a></h2>
+<p>Malthus joins the steps below with "Assuming then," "Consequently" and "This implies."</p>
+<ol>
+<li><strong>Two postulates.</strong> Food is necessary. The passion between the sexes will remain as it is.</li>
+<li><strong>Therefore</strong> the power of population is indefinitely greater than the power to produce subsistence (1798, p. 13).</li>
+<li><strong>Two ratios.</strong> Population, when unchecked, increases in a geometrical ratio; the ground is the doubling in 25 years in America (pp. 20–21). Subsistence increases at most in an arithmetical ratio; the ground is an assumption "far beyond the truth" (pp. 21–22).</li>
+<li><strong>Since the effects of the two powers must be kept equal,</strong> a check operates. Its consequences are misery (necessary) and vice (probable) (p. 15). As population grows, wages fall and the price of food rises, so that marriages decrease and cultivation increases: an oscillation (pp. 29–31).</li>
+<li><strong>Conclusion.</strong> A perfected society of equality is impossible (pp. 16–17).</li>
+</ol>
+<p>There is one asymmetry in the structure. In step 3 the ground on the population side is an observation, and only the ground for the arithmetical ratio is not an observation but an assumption.</p>
+<h2 id="ch1">Chapter 1, the question and the two ratios (1798, pp. 1–17)<a class="hx" href="#ch1" aria-label="Link to the section ‘Chapter 1, the question and the two ratios (1798, pp. 1–17)’">#</a></h2>
+<h3>Whom he is arguing with (1798, ch. 1, pp. 1–10)</h3>
+<blockquote>
+<p>The most important argument that I shall adduce is certainly not new. The principles on which it depends have been explained in part by Hume, and more at large by Dr. Adam Smith. It has been advanced and applied to the present subject, though not with its proper weight, or in the most forcible point of view, by Mr. Wallace …</p>
+</blockquote>
+<p><strong>Location.</strong> 1798, ch. 1, p. 8.</p>
+<p><strong>Commentary.</strong> Malthus claims no originality. His targets are Godwin and Condorcet, and the background is the controversy after the French Revolution over the "perfectibility" of man and society (ch. 1, pp. 1–3). The passage where, insisting that groundless conjectures must be set aside, he gives the example of a writer who "thinks man will ultimately become an ostrich" (p. 10) shows the tone of the controversy.</p>
+<h3>Two postulates (1798, ch. 1, pp. 11–13)</h3>
+<blockquote>
+<p>I think I may fairly make two postulata. First, That food is necessary to the existence of man. Secondly, That the passion between the sexes is necessary, and will remain nearly in its present state.</p>
+<p>Assuming then, my postulata as granted, I say, that the power of population is indefinitely greater than the power in the earth to produce subsistence for man.</p>
+</blockquote>
+<p><strong>Location.</strong> 1798, ch. 1, p. 11 (first quotation) · p. 13 (second).</p>
+<p><strong>Commentary.</strong> The second postulate answers Godwin's conjecture that the passion between the sexes might one day be extinguished (p. 12). Malthus replies that toward that extinction "no progress whatever has hitherto been made" (p. 13).</p>
+<h3>The two ratios (1798, ch. 1, p. 14)</h3>
+<blockquote>
+<p>Population, when unchecked, increases in a geometrical ratio. Subsistence increases only in an arithmetical ratio. A slight acquaintance with numbers will shew the immensity of the first power in comparison of the second.</p>
+</blockquote>
+<p><strong>Commentary.</strong> A geometrical ratio grows by the same multiple in each period (1, 2, 4, 8 …), an arithmetical ratio by the same amount (1, 2, 3, 4 …). The two propositions are asymmetric. The population side carries the condition "when unchecked," the subsistence side "only." The first states a <strong>maximum potential</strong>, the second <strong>the most that is actually possible.</strong> Immediately afterward, "a strong and constantly operating check" follows from these propositions (p. 14).</p>
+<h3>Misery and vice (1798, ch. 1, pp. 15–17)</h3>
+<blockquote>
+<p>Among plants and animals its effects are waste of seed, sickness, and premature death. Among mankind, misery and vice. The former, misery, is an absolutely necessary consequence of it. Vice is a highly probable consequence, and we therefore see it abundantly prevail; but it ought not, perhaps, to be called an absolutely necessary consequence.</p>
+</blockquote>
+<p><strong>Location.</strong> 1798, ch. 1, pp. 15–16.</p>
+<p><strong>Commentary.</strong> The conclusion of chapter 1 is not a policy forecast but a rebuttal: "No fancied equality, no agrarian regulations in their utmost extent, could remove the pressure of it even for a single century" (p. 16). A society in which all members live in ease is therefore impossible (pp. 16–17). At the end of chapter 1 Malthus writes that experience, "the true source and foundation of all knowledge," will confirm the argument (p. 17).</p>
+<h2 id="ch2">Chapter 2, the grounds of the ratios and their consequences (1798, pp. 18–38)<a class="hx" href="#ch2" aria-label="Link to the section ‘Chapter 2, the grounds of the ratios and their consequences (1798, pp. 18–38)’">#</a></h2>
+<h3>Population: America's twenty-five years (1798, ch. 2, pp. 18–21)</h3>
+<blockquote>
+<p>In the United States of America, where the means of subsistence have been more ample, the manners of the people more pure, and consequently the checks to early marriages fewer, than in any of the modern states of Europe, the population has been found to double itself in twenty-five years.</p>
+<p>This ratio of increase, though short of the utmost power of population, yet as the result of actual experience, we will take as our rule; and say,</p>
+<p>That population, when unchecked, goes on doubling itself every twenty-five years, or increases in a geometrical ratio.</p>
+</blockquote>
+<p><strong>Location.</strong> 1798, ch. 2, pp. 20–21.</p>
+<p><strong>Commentary.</strong> The source of "has been found" is not given in this edition. The 1803 edition footnotes Price's book at the same place and adds figures (see "Edition differences" below).</p>
+<h3>Subsistence: an assumption "far beyond the truth" (1798, ch. 2, pp. 21–23)</h3>
+<blockquote>
+<p>If I allow that by the best possible policy, by breaking up more land, and by great encouragements to agriculture, the produce of this Island may be doubled in the first twenty-five years, I think it will be allowing as much as any person can well demand.</p>
+<p>Let us then take this for our rule, though certainly far beyond the truth; and allow that by great exertion, the whole produce of the Island might be increased every twenty-five years, by a quantity of subsistence equal to what it at present produces. The most enthusiastic speculator cannot suppose a greater increase than this.</p>
+</blockquote>
+<p><strong>Location.</strong> 1798, ch. 2, p. 21 (first quotation) · p. 22 (second).</p>
+<p><strong>Commentary.</strong> <strong>The arithmetical ratio is not an observed value but an upper bound conceded to the other side.</strong> For population Malthus uses "the result of actual experience"; for subsistence, a generous assumption "far beyond the truth." The form of the argument is: even granted this much, food cannot keep up with population. So the rebuttal that agricultural output in fact grew faster than an arithmetical progression, and so Malthus was wrong, rests on reading Malthus's assumption as a proposition of observation. Whether or not that rebuttal is right, what the original claims is an upper bound.</p>
+<h3>The figures for the island and the world (1798, ch. 2, pp. 23–26)</h3>
+<blockquote>
+<p>Taking the population of the world at any number, a thousand millions, for instance, the human species would increase in the ratio of—1, 2, 4, 8, 16, 32, 64, 128, 256, 512, &amp;c. and subsistence as—1, 2, 3, 4, 5, 6, 7, 8, 9, 10, &amp;c. In two centuries and a quarter, the population would be to the means of subsistence as 512 to 10: in three centuries as 4096 to 13; and in two thousand years the difference would be almost incalculable, though the produce in that time would have increased to an immense extent.</p>
+</blockquote>
+<p><strong>Location.</strong> 1798, ch. 2, pp. 25–26.</p>
+<p><strong>Commentary.</strong> The figures for the island (Britain) and the world are put in one table. An "index" is a multiple with the initial value set to 1.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>Time (in 25-year steps)</th>
+<th>Island population (1798, pp. 23–24)</th>
+<th>Population the island's food can feed</th>
+<th>World population index</th>
+<th>World food index</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>7 million</td>
+<td>7 million</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>25 years</td>
+<td>14 million</td>
+<td>14 million</td>
+<td>2</td>
+<td>2</td>
+</tr>
+<tr>
+<td>50 years</td>
+<td>28 million</td>
+<td>21 million</td>
+<td>4</td>
+<td>3</td>
+</tr>
+<tr>
+<td>75 years</td>
+<td>56 million</td>
+<td>28 million</td>
+<td>8</td>
+<td>4</td>
+</tr>
+<tr>
+<td>100 years</td>
+<td>112 million</td>
+<td>35 million (77 million unprovided for)</td>
+<td>16</td>
+<td>5</td>
+</tr>
+<tr>
+<td>225 years</td>
+<td>—</td>
+<td>—</td>
+<td>512</td>
+<td>10</td>
+</tr>
+<tr>
+<td>300 years</td>
+<td>—</td>
+<td>—</td>
+<td>4,096</td>
+<td>13</td>
+</tr>
+</tbody>
+</table></div>
+<p>The island columns are the numbers Malthus gives in the text. In the world columns, 225 and 300 years are figures in the text; the rest are read off the series. Recomputation: 225 years = 9 periods → 2⁹ = 512, 1 + 9 = 10. 300 years = 12 periods → 2¹² = 4,096, 1 + 12 = 13. For the island after 100 years, 112 million − 35 million = 77 million. All correct. The slash marks between numbers of the series on p. 25 ("8,/16") are not reproduced (whether they are printed or written by hand was not determined).</p>
+<h3>The check on marriage, and vice (1798, ch. 2, pp. 27–29)</h3>
+<blockquote>
+<p>These considerations are calculated to prevent, and certainly do prevent, a very great number in all civilized nations from pursuing the dictate of nature in an early attachment to one woman. And this restraint almost necessarily, though not absolutely so, produces vice.</p>
+</blockquote>
+<p><strong>Location.</strong> 1798, ch. 2, pp. 28–29. "These considerations" are the questions just before: whether a man would sink in station, have to labor harder, see his children in rags crying for bread.</p>
+<p><strong>Commentary.</strong> The name "preventive check" does not yet appear in this chapter (the first edition first uses it in chapter 4: the chapter summary on p. 53, and p. 62 in the text), but its content (delaying marriage out of prudent judgment) is in the first edition. The first edition treats it as almost inseparable from vice. It is precisely this link that the 2nd edition breaks (see "The classification of checks" below).</p>
+<h3>Oscillation and "an unjust conspiracy" of the rich (1798, ch. 2, pp. 29–36)</h3>
+<blockquote>
+<p>But the want of freedom in the market of labour, which occurs more or less in all communities, either from parish laws, or the more general cause of the facility of combination among the rich, and its difficulty among the poor, operates to prevent the price of labour from rising at the natural period …</p>
+</blockquote>
+<p><strong>Location.</strong> 1798, ch. 2, p. 35.</p>
+<p><strong>Commentary.</strong> The mechanism of oscillation is this. When population grows ahead of food (the food that fed 7 million now divided among 7,500,000 to 8,000,000), the price of labor tends to fall and the price of provisions tends to rise. While marriages decrease and population stops growing, cultivation increases with cheap labor; when the balance returns, the restraints are again loosened "in some degree" (pp. 29–31). Malthus adds that from various transverse causes the actual vibration is much less marked and much more irregular than this (p. 31). As reasons why this cycle is hard to see, Malthus gives that "the histories of mankind that we possess" are histories only of the higher classes, and the difference between nominal and real wages (pp. 31–34). The sentence above is one of those reasons and points to the institutional want of freedom in the labor market. Malthus goes on to say that in a year of scarcity the rich affect to grant a rise in wages "as an act of compassion and favour to the poor," and when plenty returns complain that the price does not fall again, and he speaks of "an unjust conspiracy of their own" (p. 36). But the conclusion is that "no possible form of society" could prevent the almost constant action of misery: upon a great part of mankind in a state of inequality, and upon all if all were equal (p. 36).</p>
+<h2 id="propositions">Three propositions (1798, ch. 2, pp. 37–38)<a class="hx" href="#propositions" aria-label="Link to the section ‘Three propositions (1798, ch. 2, pp. 37–38)’">#</a></h2>
+<blockquote>
+<p>That population cannot increase without the means of subsistence, is a proposition so evident, that it needs no illustration.</p>
+<p>That population does invariably increase, where there are the means of subsistence, the history of every people that have ever existed will abundantly prove.</p>
+<p>And, that the superior power of population cannot be checked, without producing misery or vice, the ample portion of these too bitter ingredients in the cup of human life, and the continuance of the physical causes that seem to have produced them, bear too convincing a testimony.</p>
+</blockquote>
+<p><strong>Commentary.</strong> From chapter 3 on, these three propositions are "examined" in turn for societies of hunters, of shepherds, and civilized nations. The 2nd edition expanded this examination into the whole of Books I and II (a comparison of the checks by region).</p>
+<h2 id="myths">Common claims against the original<a class="hx" href="#myths" aria-label="Link to the section ‘Common claims against the original’">#</a></h2>
+<p>Verdict symbols: ✅ matches the original · ⚠️ only partly right, or a qualification in the original is dropped · ❌ contrary to the original, or without basis in it · ❓ not judged on the material of this page. The "Edition" column states how the 2nd edition (1803) gives the same passage.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>No.</th>
+<th>Common claim</th>
+<th>Original (location)</th>
+<th>Edition</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Malthus observed that food increases in an arithmetical progression</td>
+<td>"Let us then take this for our rule, though certainly far beyond the truth" (1798, ch. 2, p. 22). "The most enthusiastic speculator cannot suppose a greater increase than this." (same page)</td>
+<td>1803, Book I, ch. 1, p. 7 is to the same effect: "a supposition, which, without pretending to accuracy, is clearly more favourable to the power of production in the earth, than any experience … will warrant"</td>
+<td>❌ Not an observation but an upper-bound assumption conceded to the other side</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Population doubles every 25 years</td>
+<td>"That population, when unchecked, goes on doubling itself every twenty-five years": America's experience is taken as "our rule," with the addition "short of the utmost power" (1798, ch. 2, pp. 20–21)</td>
+<td>1803 (Book I, ch. 1, pp. 4–5) gives 25 years for the northern states of America, 15 years for the back settlements, 12⅘ years from Euler's table and 10 years from Petty, and takes 25 years as "the slowest"</td>
+<td>⚠️ It is the potential rate "when unchecked," not a proposition that actual populations grow that fast</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Malthus prophesied a catastrophe from a population explosion</td>
+<td>Checks operate "constantly" to hold population to the level of food (1798, ch. 1, p. 14), and population, wages and cultivation oscillate (ch. 2, pp. 29–31). The conclusion is that a perfected society of equality is impossible (ch. 1, pp. 16–17)</td>
+<td>1803, ch. 2, pp. 12–13, gives the same account of oscillation</td>
+<td>⚠️ The original speaks not of a collapse at a particular time but of checks always in operation and of oscillation</td>
+</tr>
+<tr>
+<td>4</td>
+<td>The first edition saw only two checks, misery and vice, and "moral restraint" first appeared in the 2nd edition</td>
+<td>The first edition also has the check of delaying marriage. But "this restraint almost necessarily, though not absolutely so, produces vice" (1798, ch. 2, pp. 28–29). Preface to the 2nd edition: "another check to population possible, which does not strictly come under the head either of vice or misery" (1803, p. vii). Definition: "Of the preventive checks, that which is not followed by irregular gratifications, may properly be termed moral restraint." (1803, Book I, ch. 2, p. 11). Chapter 4 of the first edition also uses the names "preventive check" and "positive check" (1798, pp. 62–63)</td>
+<td>1798 ↔ 1803</td>
+<td>⚠️ The category and the name do belong to the 2nd edition. The content of the check was in the first; what changed was the classification that separated it from vice</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Malthus's series: after two centuries, population to food is 256 to 9</td>
+<td>1798: "1, 2, 4, … 512, &amp;c." against "1, … 10, &amp;c.," "In two centuries and a quarter … as 512 to 10" (ch. 2, pp. 25–26)</td>
+<td>1803: "1, 2, 4, 8, 16, 32, 64, 128, 256" against "1, … 9," "In two centuries … as 256 to 9" (Book I, ch. 1, p. 8). 4096 to 13 at 300 years is the same in both editions</td>
+<td>⚠️ The ratio itself follows in both editions (the ninth term of the first edition's series is also population 256, food 9). But it is the 2nd edition that states "256 to 9 after two centuries" in a sentence; the comparison the first edition states in a sentence is "two centuries and a quarter, 512 to 10"</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="editions">Edition differences: the 1798 first edition and the 1803 second<a class="hx" href="#editions" aria-label="Link to the section ‘Edition differences: the 1798 first edition and the 1803 second’">#</a></h2>
+<h3>The author's own assessment (1803, preface, pp. v and vii)</h3>
+<blockquote>
+<p>In its present shape, it may be considered as a new work …</p>
+<p>Throughout the whole of the present work, I have so far differed in principle from the former, as to suppose another check to population possible, which does not strictly come under the head either of vice or misery ; and, in the latter part, I have endeavoured to soften some of the harshest conclusions of the first essay.</p>
+</blockquote>
+<p><strong>Location.</strong> 1803, preface, p. v (first quotation) · p. vii (second).</p>
+<p><strong>Commentary.</strong> The words "in principle" are Malthus's own. The preface is dated "London, June 8, 1803" (p. viii, image checked).</p>
+<h3>The figures of Book I, chapter 1 (1803, pp. 1–8)</h3>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>1798 first edition</th>
+<th>1803 second edition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>American ground</td>
+<td>"United States of America," doubling in 25 years, no source given (ch. 2, p. 20)</td>
+<td>"northern states of America," doubling in 25 years; the back settlements 15 years; the proviso that in some towns deaths exceeded births; a footnote to Price (p. 4)</td>
+</tr>
+<tr>
+<td>Further estimates</td>
+<td>None</td>
+<td>Euler's table: with mortality of 1 in 36 and births to deaths of 3:1, 12⅘ years. Petty: 10 years. "to be perfectly sure that we are far within the truth, we will take the slowest of these rates of increase" (p. 5)</td>
+</tr>
+<tr>
+<td>Island population</td>
+<td>7 million → after 100 years 112 million against 35 million (77 million unprovided for)</td>
+<td>11 million → after 100 years 176 million against 55 million (121 million unprovided for) (p. 8)</td>
+</tr>
+<tr>
+<td>World series</td>
+<td>Up to 512 against 10, "&amp;c.," "two centuries and a quarter"</td>
+<td>Up to 256 against 9, "In two centuries" (p. 8)</td>
+</tr>
+<tr>
+<td>Assumption about food</td>
+<td>"though certainly far beyond the truth" (p. 22)</td>
+<td>"without pretending to accuracy, is clearly more favourable … than any experience … will warrant" (p. 7)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Recomputation of the island in the 2nd edition: 11 million × 2⁴ = 176 million, 11 million × 5 = 55 million, difference 121 million. Correct.</p>
+<h3>The classification of checks (1803, Book I, ch. 2, pp. 9–11)</h3>
+<blockquote>
+<p>On examining these obstacles to the increase of population which I have classed under the heads of preventive, and positive checks, it will appear that they are all resolvable into moral restraint, vice, and misery. Of the preventive checks, that which is not followed by irregular gratifications, may properly be termed moral restraint.</p>
+</blockquote>
+<p><strong>Location.</strong> 1803, Book I, ch. 2, p. 11.</p>
+<p><strong>Commentary.</strong> After much the same list of questions as in the first edition (pp. 28–29: station, harder labor, children in rags, depending on charity), the 2nd edition attaches a different judgment. If this restraint does not produce vice, "it is undoubtedly the least evil that can arise from the principle of population" (1803, p. 10). It says the restraint in many instances does not produce vice, and very generally so among "the middle and higher classes of women"; as the case where it does, it names "most frequently among men, and among a numerous class of females" (same page).</p>
+<h3>Differences outside the range of this page</h3>
+<p>Book IV, chapter 6 of the 2nd edition (p. 531) has the phrase "At nature's mighty feast there is no vacant cover for him." The first edition does not have it ("vacant" does not occur once in the first-edition text layer). The common view that it was dropped from the 3rd edition on was not checked on this page.</p>
+<h2 id="later">About the numbers<a class="hx" href="#later" aria-label="Link to the section ‘About the numbers’">#</a></h2>
+<p>The figures in these two chapters are Malthus's own assumptions and calculations, or observations and estimates he took over (the American doubling in 25 years; in the 2nd edition, Price, Euler and Petty). The internal arithmetic of the figures in this page's tables is correct (the recomputations in the tables "The figures for the island and the world" and "The figures of Book I, chapter 1"). The observations and estimates taken over were not themselves checked. Some figures, such as the doubling of the American population in 25 years, could be set against contemporary observations, but this page did not compare them with census sources. Modern studies measuring the long-run relation between population growth and food production are not measurements that bear directly on the original, so this page does not take them up.</p>
+<h2 id="related">Related pages on this site<a class="hx" href="#related" aria-label="Link to the section ‘Related pages on this site’">#</a></h2>
+<ul>
+<li><a href="smith-division-of-labour.html">Smith, <em>The Wealth of Nations</em>, Book I, chapters 1–3: division of labor</a></li>
+<li><a href="ricardo.html">Ricardo, <em>Principles</em>, chapter 7: foreign trade</a></li>
+<li><a href="mill.html">Mill, <em>Principles of Political Economy</em>, Book II, chapter 1: property</a></li>
+<li><a href="method.html">How the editions were chosen</a></li>
+</ul>
+<h2 id="sources">Sources<a class="hx" href="#sources" aria-label="Link to the section ‘Sources’">#</a></h2>
+<p><strong>Texts</strong>
+- [T. R. Malthus], <em>An Essay on the Principle of Population, as it affects the Future Improvement of Society</em>, London: J. Johnson, 1798 (1st edition, anonymous). Scan of the University of Toronto copy, Internet Archive — <a href="https://archive.org/details/essayonprincipl00malt">https://archive.org/details/essayonprincipl00malt</a> . Pages 14 and 25 were checked on the page images.
+- T. R. Malthus, <em>An Essay on the Principle of Population; or, A View of its Past and Present Effects on Human Happiness</em>, a new edition, very much enlarged, London: J. Johnson, 1803 (2nd edition). Scan of the University of California copy, Internet Archive — <a href="https://archive.org/details/principleessayon00maltrich">https://archive.org/details/principleessayon00maltrich</a> . Pages 5 and 8 and the date at the end of the preface were checked on the page images.</p>
+<p><strong>Not checked</strong>
+- The corresponding passages of the 3rd to 6th editions (1806–1826).
+- The common view that the "mighty feast" phrase was dropped from the 3rd edition on.
+- The data on which the 1798 edition based the American doubling in 25 years (the edition gives no source).
+- Whether the slash marks in the series on p. 25 are printed.</p><a class="totoc" href="#toc" aria-label="Back to the section list of this page">↑ Contents</a></div><nav class="pn"><a rel="prev" href="smith-invisible-hand.html"><small>Previous</small>The invisible hand — Adam Smith</a><a rel="next" href="say.html"><small>Next</small>Outlets — Jean-Baptiste Say</a></nav></main>
+<footer>Economic Classics in the Original · Version 1.0 · built 2026-12-04 · <a href="https://github.com/BowonKwon/Economic-Classics-Original">GitHub</a> · All public materials <a href="https://bowonkwon.github.io/en/">bowonkwon.github.io</a></footer>
+<script>(function(){var k="eco-theme",r=document.documentElement,b=document.getElementById("theme");function ap(v){if(v)r.setAttribute("data-theme",v);else r.removeAttribute("data-theme");if(b)b.textContent=v==="dark"?"\u263E":v==="light"?"\u2600":"\u25D1"}var cur="";try{cur=localStorage.getItem(k)||""}catch(e){}ap(cur);if(b)b.addEventListener("click",function(){cur=cur===""?"light":cur==="light"?"dark":"";try{if(cur)localStorage.setItem(k,cur);else localStorage.removeItem(k)}catch(e){}ap(cur)})})();
+(function(){var f=document.querySelector(".vf");if(!f)return;f.hidden=false;var rows=document.querySelectorAll("#mt tbody tr");f.addEventListener("click",function(e){var t=e.target.closest("button");if(!t)return;var v=t.getAttribute("data-v");f.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===t?"true":"false")});rows.forEach(function(r){r.hidden=!!v&&r.getAttribute("data-v")!==v})})})();(function(){var d=document,r=d.documentElement,h=d.querySelector("header"),SF=900,m=SF&&window.matchMedia?matchMedia("(min-width:"+SF+"px)"):null;r.classList.add("navjs");function gap(){var on=h&&m&&m.matches&&window.CSS&&CSS.supports&&CSS.supports("overflow-x","clip");r.style.setProperty("--hh",on?(h.offsetHeight+12)+"px":".9rem")}gap();addEventListener("resize",gap);addEventListener("load",gap);var c=d.querySelector("nav.toc"),p=d.querySelector(".totoc");function pill(){p.classList.toggle("show",c.getBoundingClientRect().bottom<0)}if(c&&p){addEventListener("scroll",pill,{passive:true});addEventListener("resize",pill);pill()}var hl=d.querySelector("header a.lang,header .lang a");if(h&&hl){var fl=d.createElement("a");fl.className="tolang";fl.href=hl.getAttribute("href");fl.textContent=hl.textContent;d.body.appendChild(fl);function lp(){var off=h.getBoundingClientRect().bottom<0;fl.classList.toggle("show",off);r.style.setProperty("--tocw",p&&p.classList.contains("show")?(p.offsetWidth+8)+"px":"0px")}addEventListener("scroll",lp,{passive:true});addEventListener("resize",lp);lp()}var ls=d.querySelectorAll("header a.lang,header .lang a,a.tolang");for(var i=0;i<ls.length;i++)(function(l){l.addEventListener("click",function(){if(location.hash&&(l.getAttribute("href")||"").indexOf("http")!==0)l.href=l.href.split("#")[0]+location.hash})})(ls[i])})();</script></body></html>

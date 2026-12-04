@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>상품 — 사회적으로 필요한 노동시간 (카를 마르크스) — 원전으로 읽는 경제사상사</title><meta name="description" content="마르크스 『자본』 1권 초판(1867)의 1장 1절 「상품(Die Waare)」을 독일어 원문으로 읽고 2판(1872)과 대조해, 흔히 도는 통념 세 줄을 원문과 맞대 본다.">
+<script>(function(){var k="eco-theme";try{var q=new URLSearchParams(location.search).get("theme");if(q==="light"||q==="dark"){localStorage.setItem(k,q)}else if(q==="auto"){localStorage.removeItem(k)}var v=localStorage.getItem(k);if(v)document.documentElement.setAttribute("data-theme",v)}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8f7f3;--bg2:#efede6;--card:#ffffff;--line:#ddd9cf;--line2:#ebe7df;--fg:#1d1f24;--fg2:#565a63;--fg3:#7d818b;--accent:#285f86;--accent2:#9a5a2c;--mark:#1d1f24;--life:#c9d6e0;--grid:#e7e3da;--shadow:0 1px 2px rgba(30,32,40,.05),0 6px 18px rgba(30,32,40,.05);
+--display:"Noto Serif KR","Source Serif 4",Georgia,serif;--body:"Noto Sans KR",-apple-system,"Segoe UI","Apple SD Gothic Neo",Roboto,sans-serif;
+--math:"STIX Two Math","Cambria Math","Latin Modern Math","Noto Serif KR",Georgia,serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}
+*{box-sizing:border-box}html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font:16px/1.75 var(--body);background:var(--bg);color:var(--fg);overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:.55rem 1rem;display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap}
+header .brand{font-family:var(--display);font-weight:600;font-size:1.05rem;color:var(--fg)}
+header nav{display:flex;gap:.9rem;flex-wrap:wrap}header nav a{color:var(--fg2);font-size:.92rem;border-bottom:2px solid transparent}header nav a:hover{text-decoration:none;color:var(--fg)}header nav a.on{color:var(--fg);border-bottom-color:var(--accent2)}
+header .right{margin-left:auto;display:flex;gap:.6rem;align-items:center}
+header .hub{display:inline-flex;align-items:center;height:30px;padding:0 .8rem;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);font-size:.84rem;font-weight:600;white-space:nowrap}header .hub:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+header .lang{font-size:.88rem;color:var(--fg2);border:1px solid var(--line);border-radius:999px;padding:.15rem .7rem}header .lang:hover{text-decoration:none;color:var(--fg)}
+.theme{border:1px solid var(--line);background:transparent;color:var(--fg2);border-radius:999px;width:30px;height:30px;cursor:pointer;font-size:.9rem;line-height:1;padding:0}
+main{max-width:980px;margin:0 auto;padding:1.5rem 1rem 4rem;min-width:0}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.3;margin:.3rem 0 .6rem;text-wrap:balance}
+h2{font-family:var(--display);font-weight:600;font-size:1.25rem;line-height:1.35;margin:2.3rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--line);text-wrap:balance}
+h3{font-size:1.02rem;line-height:1.45;margin:1.6rem 0 .4rem}
+.eyebrow{color:var(--fg3);font-size:.86rem;margin:0}
+.hero{padding:.4rem 0 .4rem}.hero h1{font-size:clamp(1.8rem,4vw,2.5rem)}.lead{color:var(--fg2);font-size:1.06rem;max-width:68ch;margin:.2rem 0 .4rem}
+.meta{display:grid;grid-template-columns:max-content 1fr;gap:.15rem .9rem;font-size:.9rem;color:var(--fg2);margin:.3rem 0 .8rem;max-width:72ch}.meta dt{color:var(--fg3)}.meta dd{margin:0}
+.sum{border:1px solid var(--line);border-left:4px solid var(--accent2);border-radius:0 10px 10px 0;background:var(--card);padding:.7rem 1.1rem .75rem;margin:.6rem 0 1.2rem;max-width:76ch;box-shadow:var(--shadow)}
+.sum dl{margin:0}.sum dt{font-weight:700;font-size:.9rem;color:var(--fg);margin-top:.45rem}.sum dt:first-child{margin-top:0}.sum dd{margin:.05rem 0 0;line-height:1.65}
+:lang(ko) p,:lang(ko) li,:lang(ko) .lead,:lang(ko) blockquote,:lang(ko) figcaption,:lang(ko) .sum dd,:lang(ko) .meta dd{word-break:keep-all;overflow-wrap:anywhere}
+.prose p,.prose ul,.prose ol,.prose blockquote{max-width:72ch}.prose p{margin:.8rem 0}.prose ul,.prose ol{padding-left:1.3rem}.prose li{margin:.3rem 0}
+blockquote{border-left:4px solid var(--accent);background:var(--bg2);border-radius:0 10px 10px 0;padding:.75rem 1.1rem;margin:.8rem 0 1rem;font-family:var(--display);font-weight:400}blockquote p{margin:0}
+code{font-size:.88em;background:var(--bg2);border-radius:4px;padding:.05rem .3rem}
+.eq{font-family:var(--math)}p.eqblock{display:flex;align-items:baseline;gap:1rem;justify-content:space-between;max-width:52ch;margin:1rem 0 1rem 1.2rem;padding:.55rem 1rem;background:var(--bg2);border-radius:8px;font-size:1.08rem}p.eqblock .eqno{color:var(--fg3);font-size:.9rem;font-family:var(--body)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.6rem 0}th,td{border-bottom:1px solid var(--line2);padding:.42rem .6rem;text-align:left;vertical-align:top}
+thead th{color:var(--fg2);font-weight:600;font-size:.84rem;border-bottom:1px solid var(--line)}tbody tr:nth-child(even){background:color-mix(in srgb,var(--bg2) 55%,transparent)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td.v{white-space:nowrap}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 .3rem;margin:.6rem 0 1rem}.wrap table{margin:0}.wrap th,.wrap td{overflow-wrap:normal;word-break:normal;min-width:4.5em}:lang(ko) .wrap td{word-break:keep-all}
+.wrap td:first-child,.wrap th:first-child{min-width:0}
+figure{margin:1.2rem 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1rem .8rem;box-shadow:var(--shadow)}
+.chart{overflow-x:auto;-webkit-overflow-scrolling:touch}.chart svg{min-width:860px}
+svg{max-width:100%;height:auto;display:block}svg text{font-family:var(--body);fill:var(--fg2);font-size:13px}svg text.ttl{fill:var(--fg);font-size:15px;font-weight:700}svg text.axt{fill:var(--fg);font-size:13px;font-weight:600}svg text.lg{font-size:12.5px}
+svg .grid{stroke:var(--grid)}svg .ax{stroke:var(--line)}svg .life{fill:var(--life)}svg .mk-first{fill:var(--mark)}svg .mk-cmp{fill:var(--card);stroke:var(--mark);stroke-width:1.6}svg .mk-base{fill:var(--accent2)}
+svg g.m:hover .mk-first,svg g.m:hover .mk-base{stroke:var(--accent);stroke-width:2}svg g.m:hover .mk-cmp{stroke:var(--accent)}
+details{margin-top:.6rem}summary{cursor:pointer;color:var(--fg2);font-size:.88rem}
+.vf{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0 .2rem;font-size:.86rem;align-items:center}.vf span{color:var(--fg3);margin-right:.2rem}
+.vf button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:.15rem .7rem;cursor:pointer}.vf button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.pn{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:2.4rem;padding-top:1rem;font-size:.92rem}.pn a[rel=next]{margin-left:auto;text-align:right}.pn small{display:block;color:var(--fg3)}
+footer{border-top:1px solid var(--line);color:var(--fg3);font-size:.82rem;padding:1.2rem;text-align:center}
+@media(max-width:640px){header{gap:.6rem}header .right{gap:.5rem;margin-left:0}main{padding:1.2rem 1rem 4rem}p.eqblock{margin-left:0}.meta{grid-template-columns:1fr}.meta dt{margin-top:.25rem}}
+
+h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,.9rem)}
+@media(min-width:900px){body{overflow-x:clip}h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,3.9rem)}.sibs{top:var(--hh,3.9rem);max-height:calc(100vh - var(--hh,3.9rem) - .8rem)}}
+.hx{margin-left:.45rem;font-family:var(--body);font-size:.8em;font-weight:400;color:var(--fg3);opacity:0;transition:opacity .15s}.hx:hover{text-decoration:none;color:var(--accent)}
+h2:hover .hx,h3:hover .hx,.hx:focus-visible{opacity:1}@media(hover:none){.hx{opacity:.6}}
+nav.toc{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:.7rem 1rem .8rem;margin:1.3rem 0 .2rem;font-size:.92rem;max-width:72ch}
+nav.toc b{display:block;font-size:.84rem;font-weight:600;color:var(--fg2);margin-bottom:.3rem}
+nav.toc ul{list-style:none;margin:0;padding:0;columns:2;column-gap:1.8rem;max-width:none}nav.toc li{margin:0;padding:.14rem 0;break-inside:avoid;line-height:1.5}
+@media(max-width:640px){nav.toc ul{columns:1}}
+.chlist{margin:.1rem 0 1rem;font-size:.92rem}.chlist summary{font-size:.92rem}.chlist summary small{color:var(--fg3);margin-left:.4rem}
+.chlist ol,.chlist .box{list-style:none;margin:.5rem 0 .4rem;padding:.6rem 1rem .7rem;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:72ch}
+.chlist li{margin:0;padding:.16rem 0;line-height:1.5}.chlist li small{color:var(--fg3);margin-left:.35rem;white-space:nowrap}
+.chlist a[aria-current]{color:var(--fg);font-weight:600}.chlist p{margin:.3rem 0 0;font-size:.88rem}
+.chlist .tree,.chlist .tree ul{list-style:none;margin:0;padding:0}.chlist .tree>li{padding:.3rem 0}.chlist .tree>li>a{font-weight:600}
+.chlist .tree ul{padding-left:1rem;font-size:.95em}.chlist .box b{display:block;margin:.7rem 0 .1rem;font-size:.84rem;font-weight:600;color:var(--fg2);border-top:1px solid var(--line2);padding-top:.6rem}
+.totoc{position:fixed;right:.9rem;bottom:.9rem;z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow)}
+.tolang{position:fixed;bottom:.9rem;right:calc(.9rem + var(--tocw,0px));z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.tolang.show{opacity:1;visibility:visible}.tolang:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.totoc:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.navjs .totoc{opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.navjs .totoc.show{opacity:1;visibility:visible}
+@media print{.totoc,.tolang,.hx{display:none}}
+</style></head><body>
+<header><a class="brand" href="index.html">원전으로 읽는 경제사상사</a><nav><a href="index.html">처음</a><a href="index.html#pages" class="on">면</a><a href="method.html">방법</a></nav>
+<div class="right"><a class="hub" href="https://bowonkwon.github.io/">공개 자료 허브</a><button id="theme" class="theme" type="button" aria-label="테마">◑</button><a class="lang" href="../en/marx.html">English</a></div></header>
+<main><p class="eyebrow">17면 가운데 9번째 · 카를 마르크스</p><h1>카를 마르크스 『자본』 1권 1장 1절 — 상품</h1><dl class="meta"><dt>저작</dt><dd>『자본』 1권 1867 1장 1절</dd><dt>기준 본문</dt><dd>초판 1867</dd><dt>대조</dt><dd>2판 1872</dd></dl><aside class="sum" aria-label="요약"><dl><dt>무엇을 보는 면인가</dt><dd>마르크스 『자본』 1권 초판(1867)의 1장 1절 「상품(Die Waare)」을 독일어 원문으로 읽고 2판(1872)과 대조해, 흔히 도는 통념 세 줄을 원문과 맞대 본다.</dd><dt>무엇이 보이는가</dt><dd>초판 5면은 「게으른 사람의 상품일수록 값지다」는 반론을 스스로 세우고 바로 막는다. 가치를 만드는 것은 「사회적으로 필요한 노동시간」뿐이고, 쓸모없는 물건에 든 노동은 「노동으로 치지 않는다」(7면). 「물신숭배(Fetischismus)라고 부른다」는 정의 문장은 초판에서는 본문이 아니라 책 끝 부록 774면에 있고, 「상품의 물신성격과 그 비밀」이라는 절 제목은 2판(1872, 47면)에서 처음 붙는다.</dd><dt>조심할 것</dt><dd>초판 35–44면과 2판 4절은 문장 단위로 대조하지 않았고, 정의 문장·제목·구성만 견주었다.</dd></dl></aside><details class="chlist"><summary>면 목록 <small>17면 가운데 9번째</small></summary><ol><li><a href="quesnay.html">1. 경제표 — 프랑수아 케네</a></li><li><a href="smith-division-of-labour.html">2. 분업 — 애덤 스미스</a></li><li><a href="smith-price.html">3. 가격 — 애덤 스미스</a></li><li><a href="smith-invisible-hand.html">4. 보이지 않는 손 — 애덤 스미스</a></li><li><a href="malthus.html">5. 두 비율 — 토머스 로버트 맬서스</a></li><li><a href="say.html">6. 판로 — 장바티스트 세이</a></li><li><a href="ricardo.html">7. 외국 무역 — 데이비드 리카도</a></li><li><a href="mill.html">8. 소유 — 존 스튜어트 밀</a></li><li><a href="marx.html" aria-current="page">9. 상품 — 카를 마르크스</a> <small>지금 읽는 면</small></li><li><a href="jevons.html">10. 효용과 교환 — 윌리엄 스탠리 제번스</a></li><li><a href="menger.html">11. 가치론 — 카를 멩거</a></li><li><a href="walras.html">12. 라레테 — 레옹 왈라스</a></li><li><a href="marshall.html">13. 가위의 두 날 — 앨프리드 마셜</a></li><li><a href="pareto.html">14. 소득 곡선 — 빌프레도 파레토</a></li><li><a href="veblen.html">15. 과시적 소비 — 소스타인 베블런</a></li><li><a href="pigou.html">16. 사회적 순생산물 — 아서 세실 피구</a></li><li><a href="schumpeter.html">17. 창조적 파괴 — 조지프 슘페터</a></li></ol><p><a href="index.html#pages">면 목록</a></p></details><div class="prose"><nav class="toc" id="toc" aria-label="이 면의 절"><b>이 면의 절</b><ul><li><a href="#about">이 면에서 읽는 것</a></li><li><a href="#structure">초판 1장 1절의 짜임</a></li><li><a href="#wealth">부의 기본 형태 (1867, 1면)</a></li><li><a href="#substance">가치의 실체와 크기 (1867, 4–6면)</a></li><li><a href="#useless">쓸모없는 노동 (1867, 7면)</a></li><li><a href="#mystery">상품의 신비한 성격 — 제목 없는 마지막 부분 (1867, 35–44면)</a></li><li><a href="#appendix">부록 「가치형태」 — 물신숭배의 정의 문장이 있는 곳 (1867, 764–784면)</a></li><li><a href="#myths">통념 대 원문</a></li><li><a href="#editions">판 차이 — 1867 초판과 1872 2판</a></li><li><a href="#later">수치에 대하여</a></li><li><a href="#related">같은 사이트의 면</a></li><li><a href="#sources">출처</a></li></ul></nav><h2 id="about">이 면에서 읽는 것<a class="hx" href="#about" aria-label="‘이 면에서 읽는 것’ 절로 바로 가는 링크">#</a></h2>
+<p>마르크스(Karl Marx, 1818–1883)의 『자본. 정치경제학 비판』(Das Kapital. Kritik der politischen Oekonomie) 1권 초판(1867) 1장 「상품과 화폐(Waare und Geld)」의 1절 「상품(Die Waare)」(1–44면)을 읽는다. 같은 사이트의 <a href="menger.html">멩거</a> 면은 4년 뒤(1871) 멩거가 「노동의 양은 가치와 필연적·직접적 관계가 없다」고 쓴 대목을 읽는다.</p>
+<p><strong>원문.</strong> 기준 판은 초판이다(Hamburg: Otto Meissner, 1867). 본문은 독일 텍스트 아카이브(Deutsches Textarchiv, DTA)의 TEI 전사본(이중 입력, CC BY-SA 4.0)에서 옮겼고, 면은 Internet Archive 의 스캔(Boston Public Library 소장본) 면 머리로 확인했다. DTA 의 면 번호와 스캔 면 머리는 [1]·5·35·[764]·774면에서 모두 맞았다. 대조본은 2판(「Zweite verbesserte Auflage」, Hamburg: Otto Meissner, 1872, Harvard 소장본 스캔)이다. 1887년 영역(Moore·Aveling 역)은 공역자 Samuel Moore 의 사망 연도를 확인하지 못해 쓰지 않았다. 번역은 독일어 원문에서 직접 했다.</p>
+<p><strong>위치 표기.</strong> 초판은 「1867, 면」, 2판은 「1872, 면」이다. 초판의 「1장 1절」은 목차의 「Erstes Kapitel. Waare und Geld. 1) Die Waare」다.</p>
+<p><strong>표기.</strong> 각 대목은 원문 · 옮김 · 풀이 순서다. 철자는 원판대로 둔다(「Waare」「Werth」「nothwendig」). 원문의 자간 강조(띄어 찍기)와 인용 안의 각주 표지는 옮기지 않았다.</p>
+<p><strong>핵심 용어.</strong></p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>원어</th>
+<th>옮김</th>
+<th>위치(1867)</th>
+<th>메모</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gebrauchswerth / Tauschwerth / Werth</td>
+<td>사용가치 / 교환가치 / 가치</td>
+<td>2–4면</td>
+<td>초판은 「Werth」를 따로 쓸 때 「언제나 교환가치」라고 각주에서 정한다(4면 각주)</td>
+</tr>
+<tr>
+<td>gesellschaftlich nothwendige Arbeitszeit</td>
+<td>사회적으로 필요한 노동시간</td>
+<td>5면</td>
+<td>이 면의 중심 개념</td>
+</tr>
+<tr>
+<td>einfache Durchschnittsarbeit</td>
+<td>단순한 평균 노동</td>
+<td>4면</td>
+<td>복잡한 노동은 「몇 배 된 단순 노동」으로 친다</td>
+</tr>
+<tr>
+<td>Produktivkraft der Arbeit</td>
+<td>노동생산력</td>
+<td>6면</td>
+<td>가치 크기는 이것과 반비례</td>
+</tr>
+<tr>
+<td>Fetischismus</td>
+<td>물신숭배</td>
+<td>42·43면(본문), 773·774면(부록)</td>
+<td>초판 본문에는 절 제목이 없다</td>
+</tr>
+<tr>
+<td>Werthform</td>
+<td>가치형태</td>
+<td>15–34면, 부록 764–784면</td>
+<td>서문이 두 번 쓴 까닭을 밝힌다</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="structure">초판 1장 1절의 짜임<a class="hx" href="#structure" aria-label="‘초판 1장 1절의 짜임’ 절로 바로 가는 링크">#</a></h2>
+<ol>
+<li>부는 「거대한 상품 집적」으로 나타난다(1867, 1면).</li>
+<li>상품은 사용가치이면서 교환가치다(1–3면).</li>
+<li>교환가치의 공통 실체는 노동이고, 가치는 결정(結晶)된 노동이다(4면).</li>
+<li>가치의 크기는 사회적으로 필요한 노동시간이 정한다(5–6면).</li>
+<li>노동은 이중성을 띤다(7면 이하).</li>
+<li>가치형태(15–34면, 부록 764–784면).</li>
+<li>제목 없는 마지막 부분: 상품의 신비한 성격(35–44면).</li>
+</ol>
+<p>초판 목차는 1장 안에 「1) 상품」 「2) 상품의 교환과정」 「3) 화폐와 상품유통」을 두고(55면 본문 제목은 「화폐 또는 상품유통」), 1)을 다시 나누지 않는다. 2판은 같은 내용을 1장 「상품」의 네 절(① 두 요인 ② 노동의 이중성 ③ 가치형태 ④ 물신성격)로 나누고, 1장·2장·3장을 「1편 상품과 화폐」로 묶는다(1872 목차, 823면).</p>
+<h2 id="wealth">부의 기본 형태 (1867, 1면)<a class="hx" href="#wealth" aria-label="‘부의 기본 형태 (1867, 1면)’ 절로 바로 가는 링크">#</a></h2>
+<blockquote>
+<p>Der Reichthum der Gesellschaften, in welchen kapitalistische Produktionsweise herrscht, erscheint als eine „ungeheure Waarensammlung“, die einzelne Waare als seine Elementarform. Unsere Untersuchung beginnt daher mit der Analyse der Waare.</p>
+</blockquote>
+<p><strong>옮김.</strong> 자본주의적 생산양식이 지배하는 사회의 부는 「거대한 상품 집적」으로 나타나고, 낱낱의 상품은 그 부의 기본 형태로 나타난다. 그러므로 우리의 연구는 상품의 분석에서 시작한다.</p>
+<p><strong>풀이.</strong> 「거대한 상품 집적」에는 각주가 붙어 있고, 각주는 그 말이 마르크스 자신의 『정치경제학 비판을 위하여』(1859) 4면에서 왔다고 밝힌다. 초판 서문도 「그 앞 책의 내용을 이 책 1장에 요약했다」고 쓴다(1867, Ⅶ면).</p>
+<h2 id="substance">가치의 실체와 크기 (1867, 4–6면)<a class="hx" href="#substance" aria-label="‘가치의 실체와 크기 (1867, 4–6면)’ 절로 바로 가는 링크">#</a></h2>
+<blockquote>
+<p>Die gemeinsame gesellschaftliche Substanz, die sich in verschiednen Gebrauchswerthen nur verschieden darstellt, ist — die Arbeit. Als Werthe sind die Waaren nichts als krystallisirte Arbeit.</p>
+</blockquote>
+<p><strong>옮김.</strong> 여러 사용가치에서 다르게만 나타나는 공통의 사회적 실체는 — 노동이다. 가치로서 상품은 결정(結晶: 굳어 엉긴 것)된 노동일 뿐이다(4면).</p>
+<blockquote>
+<p>Es könnte scheinen, dass wenn der Werth einer Waare durch das während ihrer Produktion verausgabte Arbeitsquantum bestimmt ist, je fauler oder ungeschickter ein Mann, desto werthvoller seine Waare, weil er desto mehr Arbeitszeit zu ihrer Verfertigung braucht. Aber nur die gesellschaftlich nothwendige Arbeitszeit zählt als werthbildend. Gesellschaftlich nothwendige Arbeitszeit ist Arbeitszeit, erheischt um irgend einen Gebrauchswerth mit den vorhandnen gesellschaftlich-normalen Produktionsbedingungen und dem gesellschaftlichen Durchschnittsgrad von Geschick und Intensivität der Arbeit herzustellen.</p>
+</blockquote>
+<p><strong>옮김.</strong> 상품의 가치가 그 생산에 든 노동량으로 정해진다면, 사람이 게으르거나 서툴수록 그 상품을 만드는 데 노동시간이 더 들므로 상품이 더 값질 것처럼 보일 수 있다. 그러나 가치를 만드는 것으로 치는 것은 사회적으로 필요한 노동시간뿐이다. 사회적으로 필요한 노동시간이란, 주어진 사회적·정상적 생산조건 아래서, 사회적 평균 정도의 숙련과 노동 강도로 어떤 사용가치를 만드는 데 요구되는 노동시간이다(5면).</p>
+<p><strong>풀이.</strong> 이어서 증기 직기가 들어온 뒤의 영국 수직공(手織工: 손으로 베를 짜는 사람)을 예로 든다. 그는 여전히 같은 시간을 들이지만 「그의 개인적 노동 한 시간의 생산물은 이제 사회적 노동 반 시간을 나타낼 뿐」이어서 이전 가치의 절반으로 떨어진다(5면). 6면은 결론을 이렇게 맺는다. 「Die Werthgrösse einer Waare wechselt also direkt wie das Quantum und umgekehrt wie die Produktivkraft der sich in ihr verwirklichenden Arbeit.」(그러므로 상품의 가치 크기는 그 안에 실현되는 노동의 양에 정비례하고 그 노동의 생산력에 반비례해 변한다.) 다이아몬드는 드물어 찾는 데 「평균적으로」 노동시간이 많이 들기 때문에 적은 부피에 많은 노동을 나타낸다고 쓴다(6면). 같은 돌을 두고 멩거는 4년 뒤 정반대로 쓴다(<a href="menger.html">멩거</a>).</p>
+<h2 id="useless">쓸모없는 노동 (1867, 7면)<a class="hx" href="#useless" aria-label="‘쓸모없는 노동 (1867, 7면)’ 절로 바로 가는 링크">#</a></h2>
+<blockquote>
+<p>Endlich kann kein Ding Werth sein, ohne Gebrauchsgegenstand zu sein. Ist es nutzlos, so ist auch die in ihm enthaltene Arbeit nutzlos, zählt nicht als Arbeit und bildet daher keinen Werth.</p>
+</blockquote>
+<p><strong>옮김.</strong> 끝으로, 어떤 물건도 사용 대상이 아니면서 가치일 수는 없다. 그것이 쓸모없으면 그 안에 든 노동도 쓸모없고, 노동으로 치지 않으며, 따라서 가치를 만들지 않는다.</p>
+<p><strong>풀이.</strong> 같은 면 앞쪽에서 두 가지를 더 가른다. 공기·처녀지처럼 노동을 거치지 않은 것은 가치 없이 사용가치일 수 있고, 자기 쓸 것을 만든 사람은 사용가치를 만들 뿐 상품을 만들지 않는다. 상품이 되려면 「남을 위한 사용가치, 사회적 사용가치」를 만들어야 한다(7면). 가치의 조건으로 「사회적으로 필요한 시간」(5면)과 「남에게 쓸모 있음」(7면)이 함께 걸린다.</p>
+<h2 id="mystery">상품의 신비한 성격 — 제목 없는 마지막 부분 (1867, 35–44면)<a class="hx" href="#mystery" aria-label="‘상품의 신비한 성격 — 제목 없는 마지막 부분 (1867, 35–44면)’ 절로 바로 가는 링크">#</a></h2>
+<blockquote>
+<p>Eine Waare scheint auf den ersten Blick ein selbstverständliches, triviales Ding. Ihre Analyse ergiebt, dass sie ein sehr vertracktes Ding ist, voller metaphysischer Spitzfindigkeit und theologischer Mucken.</p>
+</blockquote>
+<p><strong>옮김.</strong> 상품은 첫눈에는 뻔하고 하찮은 물건처럼 보인다. 분석해 보면 그것은 형이상학적 궤변과 신학적 변덕으로 가득한, 몹시 까다로운 물건이다(35면).</p>
+<blockquote>
+<p>Es steht daher dem Werth nicht auf der Stirn geschrieben, was er ist. … Sie wissen das nicht, aber sie thun es, indem sie das materielle Ding auf die Abstraktion Werth reduciren.</p>
+</blockquote>
+<p><strong>옮김.</strong> 그러므로 가치의 이마에 그것이 무엇인지 적혀 있지는 않다. … 그들은 그것을 알지 못하지만, 물질적 사물을 가치라는 추상으로 환원함으로써 그렇게 한다(38면).</p>
+<blockquote>
+<p>Der Mysticismus der Waare entspringt also daraus, dass den Privatproduzenten die gesellschaftlichen Bestimmungen ihrer Privatarbeiten als gesellschaftliche Naturbestimmtheiten der Arbeitsprodukte, dass die gesellschaftlichen Produktionsverhältnisse der Personen als gesellschaftliche Verhältnisse der Sachen zu einander und zu den Personen erscheinen.</p>
+</blockquote>
+<p><strong>옮김.</strong> 그러므로 상품의 신비주의는, 사적 생산자들에게 그들의 사적 노동의 사회적 규정이 노동생산물의 사회적 자연 속성으로, 사람들 사이의 사회적 생산관계가 사물들끼리 그리고 사물과 사람 사이의 사회적 관계로 나타난다는 데서 생긴다(39–40면).</p>
+<p><strong>풀이.</strong> 35면은 앞 면(34면)에서 이어지는 새 단락으로 시작하고, 절 제목이 없다(스캔 그림 확인). 이 부분에서 「Fetischismus」라는 낱말은 두 번 나온다. 「상품 세계에 달라붙은 물신숭배」(42면)와 「고전파 경제학의 물신숭배」(43면)다. 로빈슨 크루소의 섬(36–37면), 「자유로운 사람들의 연합(Verein freier Menschen)」(37면), 「상품이 말할 수 있다면」(43면)도 이 부분에 있다.</p>
+<h2 id="appendix">부록 「가치형태」 — 물신숭배의 정의 문장이 있는 곳 (1867, 764–784면)<a class="hx" href="#appendix" aria-label="‘부록 「가치형태」 — 물신숭배의 정의 문장이 있는 곳 (1867, 764–784면)’ 절로 바로 가는 링크">#</a></h2>
+<blockquote>
+<p>Um daher eine Analogie zu finden, müssen wir in die Nebelregion der religiösen Welt flüchten. Hier erscheinen die Produkte des menschlichen Kopfes als mit eignem Leben begabte, unter einander und mit den Menschen in Verhältniss stehende selbstständige Gestalten. So in der Waarenwelt die Produkte der menschlichen Hand. Diess nenne ich den Fetischismus, der sich an die Arbeitsprodukte anklebt, sobald sie als Waaren producirt werden, der also von der Waarenproduktion unzertrennlich ist.</p>
+</blockquote>
+<p><strong>옮김.</strong> 그러므로 비슷한 것을 찾으려면 우리는 종교 세계의 안개 지대로 달아나야 한다. 여기서는 사람 머리의 산물이 제 생명을 지닌 채, 서로 그리고 사람과 관계를 맺는 독립된 형상으로 나타난다. 상품 세계에서는 사람 손의 산물이 그렇다. 나는 이것을 물신숭배라고 부른다. 노동생산물이 상품으로 생산되자마자 거기 달라붙고, 그래서 상품 생산과 떼어 놓을 수 없는 물신숭배다(1867 부록, 774면).</p>
+<p><strong>풀이.</strong> 이 문장은 부록의 「등가형태의 넷째 특성(Vierte Eigenthümlichkeit der Aequivalentform)」 안에 있다(773–774면). 초판 서문은 본문의 가치형태 분석이 이해하기 어렵다고 하고(변증법이 앞선 서술보다 훨씬 날카롭기 때문이다), 「변증법적 사고에 아주 익숙하지는 않은 독자」에게 이렇게 권한다. 「den Abschnitt von p. 15 (Zeile 19 von oben) bis Ende p. 34 ganz zu überschlagen, und statt dessen den dem Buch zugefügten Anhang: „Die Werthform“ zu lesen」(15면 19행부터 34면 끝까지를 통째로 건너뛰고 대신 책에 붙인 부록 「가치형태」를 읽으라)(1867, Ⅷ면). 그 뒤의 말은 「Nach Beendigung des Anhangs kann der Leser dann im Text wieder fortfahren mit p. 35」(부록을 마치면 독자는 본문 35면으로 다시 이어 갈 수 있다)이다. 이 권고를 따르는 초판 독자는 물신숭배의 정의를 부록에서 먼저 만난다.</p>
+<h2 id="myths">통념 대 원문<a class="hx" href="#myths" aria-label="‘통념 대 원문’ 절로 바로 가는 링크">#</a></h2>
+<p>판정 기호: ✅ 원문과 맞다 · ⚠️ 일부만 맞거나 원문의 한정이 빠졌다 · ❌ 원문과 반대이거나 원문에 근거가 없다 · ❓ 이 면의 자료로는 판정하지 않는다. 「판」 칸은 초판(1867)과 2판(1872)에서 같은 대목이 어떻게 있는지를 적는다.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>번호</th>
+<th>통념</th>
+<th>원문 (위치)</th>
+<th>판</th>
+<th>판정</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>마르크스에 따르면 들인 노동이면 무엇이든 가치를 만든다 — 오래 걸려 만든 물건일수록 값지다</td>
+<td>「je fauler oder ungeschickter ein Mann, desto werthvoller seine Waare」라는 반론을 세운 뒤 「Aber nur die gesellschaftlich nothwendige Arbeitszeit zählt als werthbildend」(5면). 「Ist es nutzlos, so ist auch die in ihm enthaltene Arbeit nutzlos, zählt nicht als Arbeit und bildet daher keinen Werth」(7면)</td>
+<td>1867 초판 기준. 1872 2판은 13면에 같은 반론(「Arbeitszeit」가 「Zeit」로 바뀜), 14면에 정의 문장이 있으나(끝 동사가 「herzustellen」에서 「darzustellen」으로 바뀜) 「Aber nur … zählt als werthbildend」 문장은 없고 그 자리에 「같은 인간 노동」 단락이 들어간다. 7면 문장은 2판 15–16면에 걸쳐 있다(인용 낱말만 대조, 철자·구두점은 대조하지 않음). 같은 뜻의 문장 「Denn nur die gesellschaftlich nothwendige Arbeitszeit zählt als werthbildend」는 두 판 모두 가치증식 과정을 다루는 곳에 있다(1867, 155면 · 1872, 177면)</td>
+<td>❌ 원문은 그 반론을 스스로 세우고 물리친다. 가치를 만드는 것은 사회적 평균 조건·숙련·강도에서 필요한 시간이고, 쓸모없는 물건에 든 노동은 가치를 만들지 않는다</td>
+</tr>
+<tr>
+<td>2</td>
+<td>상품 물신성은 『자본』 1권 1장 4절 「상품의 물신성격과 그 비밀」에서 다룬다</td>
+<td>초판은 1장 1절 「Die Waare」의 마지막 부분(35–44면)에서 다루고 절 제목이 없다. 이 부분에 「Fetischismus」는 두 번(42·43면). 「Diess nenne ich den Fetischismus …」라는 정의 문장은 부록 「Die Werthform」 774면에 있다. 2판에서 「4. Der Fetischcharakter der Waare und sein Geheimniss」(47면)로 제목이 붙고 정의 문장이 본문 49면에 들어온다</td>
+<td>1867 초판과 1872 2판의 목차·면 그림 대조. 검색 범위: 초판 DTA 전사본 전 면(각주·부록 포함). 「Fetisch」로 시작하는 낱말(Fetischismus·Fetischcharakter)은 본문 42·43면, 부록 773·774면뿐이다. 합성어까지 세면 2절·3절의 「Geldfetischs」「Waarenfetischs」(55면)·「Goldfetisch」(94면)가 더 있다</td>
+<td>⚠️ 2판 이후로는 맞다. 초판에는 그 절 제목이 없고 정의 문장이 부록에 있다. 마르크스 자신이 2판 후기에서 이 부분을 「대부분 바꿨다」고 적는다(1872, 813면)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>가치형태론은 처음부터 1장 3절 한 곳에 정리되어 있다</td>
+<td>초판은 본문(15–34면)과 부록 「Die Werthform」(764–784면)에 두 번 쓰고, 서문에서 본문 15면 19행부터 34면 끝까지를 건너뛰고 부록을 읽으라고 권한다(Ⅷ면). 2판 후기: 「Kapitel I, 3 (die Werthform) ist gänzlich umgearbeitet, was schon die doppelte Darstellung der ersten Ausgabe gebot」(813면)</td>
+<td>1867 초판(목차 Ⅵ면·서문 Ⅷ면·부록 764면)과 1872 2판(목차 823면·후기 813면)</td>
+<td>❌ 초판에는 두 서술이 있고, 3절 하나로 합친 것은 2판이다</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="editions">판 차이 — 1867 초판과 1872 2판<a class="hx" href="#editions" aria-label="‘판 차이 — 1867 초판과 1872 2판’ 절로 바로 가는 링크">#</a></h2>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>항목</th>
+<th>1867 초판</th>
+<th>1872 2판</th>
+<th>근거</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>구성</td>
+<td>1장 「Waare und Geld」의 「1) Die Waare」(1–44면) 한 덩어리</td>
+<td>1편 「Waare und Geld」 1장 「Die Waare」, 네 절(9·16·22·47면)</td>
+<td>1867 목차 Ⅴ면, 1872 목차 823면</td>
+</tr>
+<tr>
+<td>물신성 부분</td>
+<td>제목 없음(35–44면)</td>
+<td>「4. Der Fetischcharakter der Waare und sein Geheimniss」(47면)</td>
+<td>1872, 47면 그림</td>
+</tr>
+<tr>
+<td>「Diess(Dies) nenne ich den Fetischismus …」</td>
+<td>부록 774면</td>
+<td>본문 4절 49면(「… der den Arbeitsprodukten anklebt, sobald sie als Waaren producirt werden, und daher von der Waarenproduktion unzertrennlich ist」)</td>
+<td>두 판 대조</td>
+</tr>
+<tr>
+<td>가치형태</td>
+<td>본문 15–34면 + 부록 764–784면, 두 번 서술</td>
+<td>3절 하나로 「전부 다시 썼다」</td>
+<td>1872 후기(아래)</td>
+</tr>
+<tr>
+<td>사회적 필요 노동시간</td>
+<td>반론 뒤에 「Aber nur die gesellschaftlich nothwendige Arbeitszeit zählt als werthbildend」, 이어서 정의(5면)</td>
+<td>반론 뒤 그 문장 자리에 「Die Arbeit jedoch, welche die Substanz der Werthe bildet, ist gleiche menschliche Arbeit …」 단락을 넣고, 정의(14면, 끝 동사 「darzustellen」)로 이어진다(13–14면)</td>
+<td>1867, 5면 · 1872, 13–14면</td>
+</tr>
+</tbody>
+</table></div>
+<h3>마르크스 자신의 설명 — 2판 후기 (1872, 813면)</h3>
+<p>마르크스는 2판 끝 「후기(Nachwort)」에서 바뀐 곳을 스스로 적는다(1872, 813–822면. 822면 끝에 「London, 24. Januar 1873」).</p>
+<blockquote>
+<p>Kapitel I, 1 ist die Ableitung des Werths durch Analyse der Gleichungen, worin sich jeder Tauschwerth ausdrückt, wissenschaftlich strenger durchgeführt, ebenso der in der ersten Ausgabe nur angedeutete Zusammenhang zwischen der Werthsubstanz und der Bestimmung der Werthgrösse durch gesellschaftlich-nothwendige Arbeitszeit ausdrücklich hervorgehoben. Kapitel I, 3 (die Werthform) ist gänzlich umgearbeitet, was schon die doppelte Darstellung der ersten Ausgabe gebot.</p>
+<p>Der letzte Abschnitt des ersten Kapitels „Der Fetischcharakter der Waare etc.“ ist grossentheils verändert.</p>
+</blockquote>
+<p><strong>옮김.</strong> 1장 1절에서는 모든 교환가치를 나타내는 등식을 분석해 가치를 끌어내는 일을 학문적으로 더 엄밀하게 했고, 초판에서는 넌지시만 내비쳤던 가치 실체와, 사회적으로 필요한 노동시간에 의한 가치 크기의 결정 사이의 연관도 분명히 드러냈다. 1장 3절(가치형태)은 전부 다시 썼는데, 초판의 이중 서술이 이미 그렇게 하라고 요구했다. … 1장의 마지막 절 「상품의 물신성격 등」은 대부분 바뀌었다.</p>
+<p><strong>풀이.</strong> 같은 후기는 이중 서술이 쿠겔만(L. Kugelmann)의 권유로 생겼다고 적는다. 1867년 봄 첫 교정쇄가 왔을 때 「대부분의 독자에게는 가치형태에 대해 뒤에 덧붙이는, 더 교육적인 설명이 필요하다」고 그가 설득했다는 것이다(813면). 주의할 점이 하나 있다. 후기가 초판에서 「넌지시만 내비쳤다」고 한 것은 실체와 크기의 <strong>연관</strong>이고, 「사회적으로 필요한 노동시간」이라는 말과 정의는 초판 5면에 이미 있다.</p>
+<h2 id="later">수치에 대하여<a class="hx" href="#later" aria-label="‘수치에 대하여’ 절로 바로 가는 링크">#</a></h2>
+<p>이 절의 주장은 가치의 실체와 크기를 개념으로 정하는 것이고, 마르크스는 여기서 자기가 잰 자료를 내놓지 않는다. 5–6면의 직기·다이아몬드는 예시이고, 6면은 브라질 다이아몬드 광산의 80년 산출이 1823년까지 브라질 설탕 또는 커피 농장(Zucker- oder Kaffeepflanzungen) 1½년 평균 생산물의 가치에 못 미쳤다는 에슈베게(Eschwege)의 보고를 인용한다. 노동가치론과 가격의 관계를 재는 현대 실증 연구는 있지만, 이 면이 읽은 문장(정의)과 직접 맞닿지 않으므로 이 면에서 다루지 않는다.</p>
+<h2 id="related">같은 사이트의 면<a class="hx" href="#related" aria-label="‘같은 사이트의 면’ 절로 바로 가는 링크">#</a></h2>
+<ul>
+<li><a href="smith-price.html">스미스 『국부론』 1권 5–7장 — 가격</a></li>
+<li><a href="ricardo.html">리카도 『원리』 7장 — 외국무역</a></li>
+<li><a href="menger.html">멩거 『국민경제학 원리』 3장 — 가치론</a></li>
+<li><a href="quesnay.html">케네 『경제표』 — 1759년 표와 「분석」</a></li>
+<li><a href="method.html">판을 정한 방법</a></li>
+</ul>
+<h2 id="sources">출처<a class="hx" href="#sources" aria-label="‘출처’ 절로 바로 가는 링크">#</a></h2>
+<p><strong>원문</strong>
+- Karl Marx, <em>Das Kapital. Kritik der politischen Oekonomie</em>. Erster Band. Buch I: Der Produktionsprocess des Kapitals. Hamburg: Otto Meissner, 1867(초판). Boston Public Library 소장본 스캔, Internet Archive — <a href="https://archive.org/details/daskapitalkritik67marx">https://archive.org/details/daskapitalkritik67marx</a> . 5·35면 문언과 Ⅷ면은 면 그림으로 대조했다.
+- 독일어 원문 인용은 Deutsches Textarchiv(BBAW) 전사 <code>marx_kapital01_1867</code>(<a href="https://www.deutschestextarchiv.de/marx_kapital01_1867">https://www.deutschestextarchiv.de/marx_kapital01_1867</a>)에서 옮겼고 위 1867년 초판 스캔과 대조했다. 전사는 CC BY-SA 4.0(<a href="https://creativecommons.org/licenses/by-sa/4.0/">https://creativecommons.org/licenses/by-sa/4.0/</a>). 옮기면서 원문의 자간 강조(띄어 찍기) 표시를 뺐고, 그 밖의 전사 문자열은 고치지 않았다.
+- 같은 책 2판(Zweite verbesserte Auflage), Hamburg: Otto Meissner, 1872. Harvard 소장본 Google 스캔(공유, PDM 1.0), Internet Archive — <a href="https://archive.org/details/bub_gb_xCMpAAAAYAAJ">https://archive.org/details/bub_gb_xCMpAAAAYAAJ</a> . 1872년 인용은 이 스캔에서 옮겼다. 47면 절 제목과 813면 후기는 면 그림으로 대조했다.</p>
+<p><strong>대조하지 않은 것</strong>
+- 1867 초판 35–44면과 1872 2판 4절(47–61면, 2장은 62면에서 시작)의 문장 단위 대조(이 면은 정의 문장·제목·구성만 대조했다).
+- 1872 2판 13면의 추가 단락이 정확히 어디서 끝나는지(13–14면만 보았다).</p><a class="totoc" href="#toc" aria-label="이 면의 절 목록으로">↑ 목차</a></div><nav class="pn"><a rel="prev" href="mill.html"><small>앞 면</small>소유 — 존 스튜어트 밀</a><a rel="next" href="jevons.html"><small>다음 면</small>효용과 교환 — 윌리엄 스탠리 제번스</a></nav></main>
+<footer>원전으로 읽는 경제사상사 · 판 1.0 · 생성 2026-12-04 · <a href="https://github.com/BowonKwon/Economic-Classics-Original">GitHub</a> · 공개 자료 허브 <a href="https://bowonkwon.github.io/">bowonkwon.github.io</a></footer>
+<script>(function(){var k="eco-theme",r=document.documentElement,b=document.getElementById("theme");function ap(v){if(v)r.setAttribute("data-theme",v);else r.removeAttribute("data-theme");if(b)b.textContent=v==="dark"?"\u263E":v==="light"?"\u2600":"\u25D1"}var cur="";try{cur=localStorage.getItem(k)||""}catch(e){}ap(cur);if(b)b.addEventListener("click",function(){cur=cur===""?"light":cur==="light"?"dark":"";try{if(cur)localStorage.setItem(k,cur);else localStorage.removeItem(k)}catch(e){}ap(cur)})})();
+(function(){var f=document.querySelector(".vf");if(!f)return;f.hidden=false;var rows=document.querySelectorAll("#mt tbody tr");f.addEventListener("click",function(e){var t=e.target.closest("button");if(!t)return;var v=t.getAttribute("data-v");f.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===t?"true":"false")});rows.forEach(function(r){r.hidden=!!v&&r.getAttribute("data-v")!==v})})})();(function(){var d=document,r=d.documentElement,h=d.querySelector("header"),SF=900,m=SF&&window.matchMedia?matchMedia("(min-width:"+SF+"px)"):null;r.classList.add("navjs");function gap(){var on=h&&m&&m.matches&&window.CSS&&CSS.supports&&CSS.supports("overflow-x","clip");r.style.setProperty("--hh",on?(h.offsetHeight+12)+"px":".9rem")}gap();addEventListener("resize",gap);addEventListener("load",gap);var c=d.querySelector("nav.toc"),p=d.querySelector(".totoc");function pill(){p.classList.toggle("show",c.getBoundingClientRect().bottom<0)}if(c&&p){addEventListener("scroll",pill,{passive:true});addEventListener("resize",pill);pill()}var hl=d.querySelector("header a.lang,header .lang a");if(h&&hl){var fl=d.createElement("a");fl.className="tolang";fl.href=hl.getAttribute("href");fl.textContent=hl.textContent;d.body.appendChild(fl);function lp(){var off=h.getBoundingClientRect().bottom<0;fl.classList.toggle("show",off);r.style.setProperty("--tocw",p&&p.classList.contains("show")?(p.offsetWidth+8)+"px":"0px")}addEventListener("scroll",lp,{passive:true});addEventListener("resize",lp);lp()}var ls=d.querySelectorAll("header a.lang,header .lang a,a.tolang");for(var i=0;i<ls.length;i++)(function(l){l.addEventListener("click",function(){if(location.hash&&(l.getAttribute("href")||"").indexOf("http")!==0)l.href=l.href.split("#")[0]+location.hash})})(ls[i])})();</script></body></html>

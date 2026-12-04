@@ -1,0 +1,53 @@
+kind,author,author_ko,author_en,page,year,year_end,label_ko,label_en,source
+life,quesnay,프랑수아 케네,François Quesnay,,1694,1774,생몰,life,LCNAF n50050536; GND 118743163
+life,smith,애덤 스미스,Adam Smith,,1723,1790,생몰,life,LCNAF n80032761; GND 118615033
+life,malthus,토머스 로버트 맬서스,Thomas Robert Malthus,,1766,1834,생몰,life,LCNAF n79021716; GND 118576860
+life,say,장바티스트 세이,Jean-Baptiste Say,,1767,1832,생몰,life,LCNAF n50016910; GND 118820281
+life,ricardo,데이비드 리카도,David Ricardo,,1772,1823,생몰,life,LCNAF n78095325; GND 118600214
+life,mill,존 스튜어트 밀,John Stuart Mill,,1806,1873,생몰,life,LCNAF n79007044; GND 118582461
+life,marx,카를 마르크스,Karl Marx,,1818,1883,생몰,life,LCNAF n79006935; GND 118578537
+life,jevons,윌리엄 스탠리 제번스,William Stanley Jevons,,1835,1882,생몰,life,LCNAF n80024350; GND 118984357
+life,menger,카를 멩거,Carl Menger,,1840,1921,생몰,life,LCNAF n80132076; GND 118580841
+life,walras,레옹 왈라스,Léon Walras,,1834,1910,생몰,life,LCNAF n50024510; GND 118806068
+life,marshall,앨프리드 마셜,Alfred Marshall,,1842,1924,생몰,life,LCNAF n50040963; GND 118782126
+life,pareto,빌프레도 파레토,Vilfredo Pareto,,1848,1923,생몰,life,LCNAF n79018804; GND 118591711
+life,veblen,소스타인 베블런,Thorstein Veblen,,1857,1929,생몰,life,LCNAF n79055669; GND 118643126
+life,pigou,아서 세실 피구,Arthur Cecil Pigou,,1877,1959,생몰,life,LCNAF n79054454; GND 119107023
+life,schumpeter,조지프 슘페터,Joseph A. Schumpeter,,1883,1950,생몰,life,LCNAF n50003171; GND 118611682
+first,quesnay,프랑수아 케네,François Quesnay,quesnay,1759,,『경제표』(Tableau œconomique) 인쇄본,"Tableau œconomique, printed","Wikimedia Commons, Versailles 1759"
+compared,quesnay,프랑수아 케네,François Quesnay,quesnay,1766,,「경제표 분석」 첫 발표(『Journal de l'agriculture』 1766년 6월호),"Analyse, first published (Journal de l'agriculture, June 1766)","Wikimedia Commons, Tome V 3e partie"
+base,quesnay,프랑수아 케네,François Quesnay,quesnay,1888,,Oncken 편 저작집,Oncken's edition of the works,"archive.org oeuvresconomiq00ques, 표제면 1888"
+first,smith,애덤 스미스,Adam Smith,smith-division-of-labour,1776,,『국부론』 초판,"Wealth of Nations, 1st ed.","archive.org inquiryintonatur01smit_0 · 02smit_0, 표제면 1776"
+base,smith,애덤 스미스,Adam Smith,smith-division-of-labour,1904,,캐넌 편(5판 1789 바탕),"Cannan's edition (from the 5th ed., 1789)","Econlib, Methuen 1904"
+first,malthus,토머스 로버트 맬서스,Thomas Robert Malthus,malthus,1798,,『인구론』 초판(익명),"Essay on Population, 1st ed. (anonymous)","archive.org essayonprincipl00malt, 표제면 1798"
+compared,malthus,토머스 로버트 맬서스,Thomas Robert Malthus,malthus,1803,,"『인구론』 2판(실명, 「A new edition, very much enlarged」)","Essay on Population, 2nd ed.","archive.org principleessayon00maltrich, 표제면 1803"
+first,say,장바티스트 세이,Jean-Baptiste Say,say,1803,,『정치경제학 개론』 초판,"Traité d'économie politique, 1st ed.","archive.org bub_gb_LWhDAAAAcAAJ · bub_gb_N7JDAAAAcAAJ, 표제면 An XI — 1803"
+compared,say,장바티스트 세이,Jean-Baptiste Say,say,1814,,2판,2nd ed.,archive.org traitdconomiepo04saygoog
+compared,say,장바티스트 세이,Jean-Baptiste Say,say,1817,,3판,3rd ed.,archive.org bub_gb_0gnSzOYRlSYC
+compared,say,장바티스트 세이,Jean-Baptiste Say,say,1819,,4판,4th ed.,archive.org india.history.resource.18529
+compared,say,장바티스트 세이,Jean-Baptiste Say,say,1826,,5판,5th ed.,archive.org traitdconomiepo03saygoog
+first,ricardo,데이비드 리카도,David Ricardo,ricardo,1817,,『정치경제학과 과세의 원리』 초판,"Principles of Political Economy, and Taxation, 1st ed.","archive.org on-the-principles-of-political-economy, 표제면 1817"
+base,ricardo,데이비드 리카도,David Ricardo,ricardo,1821,,3판,3rd ed.,"archive.org onprinciplespol00ricagoog, 표제면 「THIRD EDITION」 1821"
+first,mill,존 스튜어트 밀,John Stuart Mill,mill,1848,,『정치경제학 원리』 초판,"Principles of Political Economy, 1st ed.","archive.org bub_gb_rB5SAAAAcAAJ · bub_gb_5B5SAAAAcAAJ, 표제면 M.DCCC.XLVIII"
+base,mill,존 스튜어트 밀,John Stuart Mill,mill,1909,,Ashley 편,Ashley's edition,"archive.org principlesofpol00mill, 표제면 1909"
+first,marx,카를 마르크스,Karl Marx,marx,1867,,『자본』 1권 초판,"Das Kapital vol. 1, 1st ed.","archive.org daskapitalkritik67marx, 표제면 1867"
+compared,marx,카를 마르크스,Karl Marx,marx,1872,,2판(「Zweite verbesserte Auflage」),2nd ed.,"archive.org bub_gb_xCMpAAAAYAAJ, 표제면 1872"
+first,jevons,윌리엄 스탠리 제번스,William Stanley Jevons,jevons,1871,,『정치경제학 이론』 초판,"Theory of Political Economy, 1st ed.","archive.org bub_gb_Sw8ZAAAAYAAJ · theoryofpolitica00jevouoft, 표제면 1871"
+first,menger,카를 멩거,Carl Menger,menger,1871,,『국민경제학 원리』 초판,"Grundsätze der Volkswirthschaftslehre, 1st ed.","archive.org grundstzedervol01menggoog, 표제면 1871"
+first,walras,레옹 왈라스,Léon Walras,walras,1874,,『순수정치경제학 요론』 초판,"Éléments d'économie politique pure, 1st ed.","archive.org lmentsdconomiep01walrgoog, 표제면 1874"
+compared,walras,레옹 왈라스,Léon Walras,walras,1900,,4판,4th ed.,"표제면 「QUATRIÈME ÉDITION」 1900, Columbia University Libraries 마이크로필름 스캔(대조용)"
+first,marshall,앨프리드 마셜,Alfred Marshall,marshall,1890,,『경제학 원리』 초판,"Principles of Economics, 1st ed.","archive.org principlesecono00marsgoog, 표제면 1890"
+compared,marshall,앨프리드 마셜,Alfred Marshall,marshall,1891,,2판,2nd ed.,표제면 「VOL. I. SECOND EDITION」 1891
+compared,marshall,앨프리드 마셜,Alfred Marshall,marshall,1895,,3판,3rd ed.,표제면 「VOL. I. THIRD EDITION」 1895
+compared,marshall,앨프리드 마셜,Alfred Marshall,marshall,1907,,5판,5th ed.,표제면 「VOL. I. FIFTH EDITION」 1907
+base,marshall,앨프리드 마셜,Alfred Marshall,marshall,1920,,8판,8th ed.,"archive.org bmshri.principlesofecon0000alfr_f4w9edition-8, 표제면 「EIGHTH EDITION」 1920"
+first,pareto,빌프레도 파레토,Vilfredo Pareto,pareto,1896,,『정치경제학 강의』 1권,"Cours d'économie politique, vol. 1","archive.org fp-0148-1, 표제면 1896"
+first,pareto,빌프레도 파레토,Vilfredo Pareto,pareto,1897,,『정치경제학 강의』 2권,"Cours d'économie politique, vol. 2","archive.org fp-0148-2, 표제면 1897"
+compared,pareto,빌프레도 파레토,Vilfredo Pareto,pareto,1919,,"『정치경제학 교본』(표제면 연도 없음, 인쇄 표기 1919)",Manuale di economia politica (no date on title page; printed 1919),archive.org manualedieconomi00pareuoft
+first,veblen,소스타인 베블런,Thorstein Veblen,veblen,1899,,『유한계급론』 초판,"Theory of the Leisure Class, 1st ed.","archive.org theoryofleisurec00vebl_2, 표제면 1899"
+compared,veblen,소스타인 베블런,Thorstein Veblen,veblen,1908,,재쇄(초판 연판),reprint from the 1899 plates,"archive.org theoryofleisurec00vebl_3, 표제면 1908"
+compared,veblen,소스타인 베블런,Thorstein Veblen,veblen,1919,,Huebsch 재쇄(1912 새 판 계열),Huebsch reprint (1912 new edition),"archive.org theoryleisurecl00thorgoog, 표제면 MCMXIX"
+compared,pigou,아서 세실 피구,Arthur Cecil Pigou,pigou,1912,,『부와 후생』,Wealth and Welfare,"archive.org cu31924032613386, 표제면 1912"
+first,pigou,아서 세실 피구,Arthur Cecil Pigou,pigou,1920,,『후생경제학』 초판,"Economics of Welfare, 1st ed.","archive.org economicsofwelfa00pigouoft · cu31924073868113, 표제면 1920"
+compared,pigou,아서 세실 피구,Arthur Cecil Pigou,pigou,1932,,4판(면 번호와 요약만),4th ed. (page numbers and summary only),"archive.org in.ernet.dli.2015.460552, 판권면 「Fourth Edition 1932」"
+first,schumpeter,조지프 슘페터,Joseph A. Schumpeter,schumpeter,1942,,『자본주의·사회주의·민주주의』,"Capitalism, Socialism and Democracy","archive.org in.ernet.dli.2015.190072, 판권면 「Copyright, 1942」(표제면 연도 없음)"

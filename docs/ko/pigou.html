@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>사회적 순생산물과 거래 순생산물 (아서 세실 피구) — 원전으로 읽는 경제사상사</title><meta name="description" content="피구 『후생경제학』 초판(1920) 2부 6장 「한계 사회적 순생산물과 한계 거래 순생산물의 괴리」를 영어 원문으로 읽고 1912년 『부와 후생』·4판과 대조해, 「외부효과」 「피구세」를 둘러싼 통념 네 줄을 원문과 맞대 본다.">
+<script>(function(){var k="eco-theme";try{var q=new URLSearchParams(location.search).get("theme");if(q==="light"||q==="dark"){localStorage.setItem(k,q)}else if(q==="auto"){localStorage.removeItem(k)}var v=localStorage.getItem(k);if(v)document.documentElement.setAttribute("data-theme",v)}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8f7f3;--bg2:#efede6;--card:#ffffff;--line:#ddd9cf;--line2:#ebe7df;--fg:#1d1f24;--fg2:#565a63;--fg3:#7d818b;--accent:#285f86;--accent2:#9a5a2c;--mark:#1d1f24;--life:#c9d6e0;--grid:#e7e3da;--shadow:0 1px 2px rgba(30,32,40,.05),0 6px 18px rgba(30,32,40,.05);
+--display:"Noto Serif KR","Source Serif 4",Georgia,serif;--body:"Noto Sans KR",-apple-system,"Segoe UI","Apple SD Gothic Neo",Roboto,sans-serif;
+--math:"STIX Two Math","Cambria Math","Latin Modern Math","Noto Serif KR",Georgia,serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}
+*{box-sizing:border-box}html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font:16px/1.75 var(--body);background:var(--bg);color:var(--fg);overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:.55rem 1rem;display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap}
+header .brand{font-family:var(--display);font-weight:600;font-size:1.05rem;color:var(--fg)}
+header nav{display:flex;gap:.9rem;flex-wrap:wrap}header nav a{color:var(--fg2);font-size:.92rem;border-bottom:2px solid transparent}header nav a:hover{text-decoration:none;color:var(--fg)}header nav a.on{color:var(--fg);border-bottom-color:var(--accent2)}
+header .right{margin-left:auto;display:flex;gap:.6rem;align-items:center}
+header .hub{display:inline-flex;align-items:center;height:30px;padding:0 .8rem;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);font-size:.84rem;font-weight:600;white-space:nowrap}header .hub:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+header .lang{font-size:.88rem;color:var(--fg2);border:1px solid var(--line);border-radius:999px;padding:.15rem .7rem}header .lang:hover{text-decoration:none;color:var(--fg)}
+.theme{border:1px solid var(--line);background:transparent;color:var(--fg2);border-radius:999px;width:30px;height:30px;cursor:pointer;font-size:.9rem;line-height:1;padding:0}
+main{max-width:980px;margin:0 auto;padding:1.5rem 1rem 4rem;min-width:0}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.3;margin:.3rem 0 .6rem;text-wrap:balance}
+h2{font-family:var(--display);font-weight:600;font-size:1.25rem;line-height:1.35;margin:2.3rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--line);text-wrap:balance}
+h3{font-size:1.02rem;line-height:1.45;margin:1.6rem 0 .4rem}
+.eyebrow{color:var(--fg3);font-size:.86rem;margin:0}
+.hero{padding:.4rem 0 .4rem}.hero h1{font-size:clamp(1.8rem,4vw,2.5rem)}.lead{color:var(--fg2);font-size:1.06rem;max-width:68ch;margin:.2rem 0 .4rem}
+.meta{display:grid;grid-template-columns:max-content 1fr;gap:.15rem .9rem;font-size:.9rem;color:var(--fg2);margin:.3rem 0 .8rem;max-width:72ch}.meta dt{color:var(--fg3)}.meta dd{margin:0}
+.sum{border:1px solid var(--line);border-left:4px solid var(--accent2);border-radius:0 10px 10px 0;background:var(--card);padding:.7rem 1.1rem .75rem;margin:.6rem 0 1.2rem;max-width:76ch;box-shadow:var(--shadow)}
+.sum dl{margin:0}.sum dt{font-weight:700;font-size:.9rem;color:var(--fg);margin-top:.45rem}.sum dt:first-child{margin-top:0}.sum dd{margin:.05rem 0 0;line-height:1.65}
+:lang(ko) p,:lang(ko) li,:lang(ko) .lead,:lang(ko) blockquote,:lang(ko) figcaption,:lang(ko) .sum dd,:lang(ko) .meta dd{word-break:keep-all;overflow-wrap:anywhere}
+.prose p,.prose ul,.prose ol,.prose blockquote{max-width:72ch}.prose p{margin:.8rem 0}.prose ul,.prose ol{padding-left:1.3rem}.prose li{margin:.3rem 0}
+blockquote{border-left:4px solid var(--accent);background:var(--bg2);border-radius:0 10px 10px 0;padding:.75rem 1.1rem;margin:.8rem 0 1rem;font-family:var(--display);font-weight:400}blockquote p{margin:0}
+code{font-size:.88em;background:var(--bg2);border-radius:4px;padding:.05rem .3rem}
+.eq{font-family:var(--math)}p.eqblock{display:flex;align-items:baseline;gap:1rem;justify-content:space-between;max-width:52ch;margin:1rem 0 1rem 1.2rem;padding:.55rem 1rem;background:var(--bg2);border-radius:8px;font-size:1.08rem}p.eqblock .eqno{color:var(--fg3);font-size:.9rem;font-family:var(--body)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.6rem 0}th,td{border-bottom:1px solid var(--line2);padding:.42rem .6rem;text-align:left;vertical-align:top}
+thead th{color:var(--fg2);font-weight:600;font-size:.84rem;border-bottom:1px solid var(--line)}tbody tr:nth-child(even){background:color-mix(in srgb,var(--bg2) 55%,transparent)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td.v{white-space:nowrap}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 .3rem;margin:.6rem 0 1rem}.wrap table{margin:0}.wrap th,.wrap td{overflow-wrap:normal;word-break:normal;min-width:4.5em}:lang(ko) .wrap td{word-break:keep-all}
+.wrap td:first-child,.wrap th:first-child{min-width:0}
+figure{margin:1.2rem 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1rem .8rem;box-shadow:var(--shadow)}
+.chart{overflow-x:auto;-webkit-overflow-scrolling:touch}.chart svg{min-width:860px}
+svg{max-width:100%;height:auto;display:block}svg text{font-family:var(--body);fill:var(--fg2);font-size:13px}svg text.ttl{fill:var(--fg);font-size:15px;font-weight:700}svg text.axt{fill:var(--fg);font-size:13px;font-weight:600}svg text.lg{font-size:12.5px}
+svg .grid{stroke:var(--grid)}svg .ax{stroke:var(--line)}svg .life{fill:var(--life)}svg .mk-first{fill:var(--mark)}svg .mk-cmp{fill:var(--card);stroke:var(--mark);stroke-width:1.6}svg .mk-base{fill:var(--accent2)}
+svg g.m:hover .mk-first,svg g.m:hover .mk-base{stroke:var(--accent);stroke-width:2}svg g.m:hover .mk-cmp{stroke:var(--accent)}
+details{margin-top:.6rem}summary{cursor:pointer;color:var(--fg2);font-size:.88rem}
+.vf{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0 .2rem;font-size:.86rem;align-items:center}.vf span{color:var(--fg3);margin-right:.2rem}
+.vf button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:.15rem .7rem;cursor:pointer}.vf button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.pn{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:2.4rem;padding-top:1rem;font-size:.92rem}.pn a[rel=next]{margin-left:auto;text-align:right}.pn small{display:block;color:var(--fg3)}
+footer{border-top:1px solid var(--line);color:var(--fg3);font-size:.82rem;padding:1.2rem;text-align:center}
+@media(max-width:640px){header{gap:.6rem}header .right{gap:.5rem;margin-left:0}main{padding:1.2rem 1rem 4rem}p.eqblock{margin-left:0}.meta{grid-template-columns:1fr}.meta dt{margin-top:.25rem}}
+
+h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,.9rem)}
+@media(min-width:900px){body{overflow-x:clip}h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,3.9rem)}.sibs{top:var(--hh,3.9rem);max-height:calc(100vh - var(--hh,3.9rem) - .8rem)}}
+.hx{margin-left:.45rem;font-family:var(--body);font-size:.8em;font-weight:400;color:var(--fg3);opacity:0;transition:opacity .15s}.hx:hover{text-decoration:none;color:var(--accent)}
+h2:hover .hx,h3:hover .hx,.hx:focus-visible{opacity:1}@media(hover:none){.hx{opacity:.6}}
+nav.toc{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:.7rem 1rem .8rem;margin:1.3rem 0 .2rem;font-size:.92rem;max-width:72ch}
+nav.toc b{display:block;font-size:.84rem;font-weight:600;color:var(--fg2);margin-bottom:.3rem}
+nav.toc ul{list-style:none;margin:0;padding:0;columns:2;column-gap:1.8rem;max-width:none}nav.toc li{margin:0;padding:.14rem 0;break-inside:avoid;line-height:1.5}
+@media(max-width:640px){nav.toc ul{columns:1}}
+.chlist{margin:.1rem 0 1rem;font-size:.92rem}.chlist summary{font-size:.92rem}.chlist summary small{color:var(--fg3);margin-left:.4rem}
+.chlist ol,.chlist .box{list-style:none;margin:.5rem 0 .4rem;padding:.6rem 1rem .7rem;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:72ch}
+.chlist li{margin:0;padding:.16rem 0;line-height:1.5}.chlist li small{color:var(--fg3);margin-left:.35rem;white-space:nowrap}
+.chlist a[aria-current]{color:var(--fg);font-weight:600}.chlist p{margin:.3rem 0 0;font-size:.88rem}
+.chlist .tree,.chlist .tree ul{list-style:none;margin:0;padding:0}.chlist .tree>li{padding:.3rem 0}.chlist .tree>li>a{font-weight:600}
+.chlist .tree ul{padding-left:1rem;font-size:.95em}.chlist .box b{display:block;margin:.7rem 0 .1rem;font-size:.84rem;font-weight:600;color:var(--fg2);border-top:1px solid var(--line2);padding-top:.6rem}
+.totoc{position:fixed;right:.9rem;bottom:.9rem;z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow)}
+.tolang{position:fixed;bottom:.9rem;right:calc(.9rem + var(--tocw,0px));z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.tolang.show{opacity:1;visibility:visible}.tolang:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.totoc:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.navjs .totoc{opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.navjs .totoc.show{opacity:1;visibility:visible}
+@media print{.totoc,.tolang,.hx{display:none}}
+</style></head><body>
+<header><a class="brand" href="index.html">원전으로 읽는 경제사상사</a><nav><a href="index.html">처음</a><a href="index.html#pages" class="on">면</a><a href="method.html">방법</a></nav>
+<div class="right"><a class="hub" href="https://bowonkwon.github.io/">공개 자료 허브</a><button id="theme" class="theme" type="button" aria-label="테마">◑</button><a class="lang" href="../en/pigou.html">English</a></div></header>
+<main><p class="eyebrow">17면 가운데 16번째 · 아서 세실 피구</p><h1>아서 세실 피구 『후생경제학』 2부 6장 — 사회적 순생산물</h1><dl class="meta"><dt>저작</dt><dd>『후생경제학』 1920 2부 6장</dd><dt>기준 본문</dt><dd>초판 1920</dd><dt>대조</dt><dd>『부와 후생』 1912 · 「Third Edition」 표제 사본 · 4판 1932(1952 재쇄, 면 번호와 요지만)</dd></dl><aside class="sum" aria-label="요약"><dl><dt>무엇을 보는 면인가</dt><dd>피구 『후생경제학』 초판(1920) 2부 6장 「한계 사회적 순생산물과 한계 거래 순생산물의 괴리」를 영어 원문으로 읽고 1912년 『부와 후생』·4판과 대조해, 「외부효과」 「피구세」를 둘러싼 통념 네 줄을 원문과 맞대 본다.</dd><dt>무엇이 보이는가</dt><dd>초판에 「externality」는 한 번도 나오지 않고(초판·1912·4판 OCR 전 권 0회), 6장에는 오염세 제안도 없다. 공장 연기는 <strong>연기를 막는 데 쓴 자원이</strong> 이웃에게 값을 받지 못하는 이익을 준다는 예로 나오고(160–161면), 「장려금과 조세」의 적용 예는 주류세·과밀 지역 건축자의 놀이터 부담(마셜의 제안)·휘발유세(168면)와 국민보험법의 비용 전가(169면)다. 짝을 이루는 말도 초판은 「사회적 순생산물 대 <strong>거래(trade)</strong> 순생산물」이다(149면).</dd><dt>조심할 것</dt><dd>「사적(private)」은 1912년 책과 「Third Edition」 표제 사본·4판의 말이다. 2판(1924)은 보지 못해 말이 바뀐 판을 정하지 못했다. 4판은 문장을 옮기지 않고 면 번호와 요지만 적는다.</dd></dl></aside><details class="chlist"><summary>면 목록 <small>17면 가운데 16번째</small></summary><ol><li><a href="quesnay.html">1. 경제표 — 프랑수아 케네</a></li><li><a href="smith-division-of-labour.html">2. 분업 — 애덤 스미스</a></li><li><a href="smith-price.html">3. 가격 — 애덤 스미스</a></li><li><a href="smith-invisible-hand.html">4. 보이지 않는 손 — 애덤 스미스</a></li><li><a href="malthus.html">5. 두 비율 — 토머스 로버트 맬서스</a></li><li><a href="say.html">6. 판로 — 장바티스트 세이</a></li><li><a href="ricardo.html">7. 외국 무역 — 데이비드 리카도</a></li><li><a href="mill.html">8. 소유 — 존 스튜어트 밀</a></li><li><a href="marx.html">9. 상품 — 카를 마르크스</a></li><li><a href="jevons.html">10. 효용과 교환 — 윌리엄 스탠리 제번스</a></li><li><a href="menger.html">11. 가치론 — 카를 멩거</a></li><li><a href="walras.html">12. 라레테 — 레옹 왈라스</a></li><li><a href="marshall.html">13. 가위의 두 날 — 앨프리드 마셜</a></li><li><a href="pareto.html">14. 소득 곡선 — 빌프레도 파레토</a></li><li><a href="veblen.html">15. 과시적 소비 — 소스타인 베블런</a></li><li><a href="pigou.html" aria-current="page">16. 사회적 순생산물 — 아서 세실 피구</a> <small>지금 읽는 면</small></li><li><a href="schumpeter.html">17. 창조적 파괴 — 조지프 슘페터</a></li></ol><p><a href="index.html#pages">면 목록</a></p></details><div class="prose"><nav class="toc" id="toc" aria-label="이 면의 절"><b>이 면의 절</b><ul><li><a href="#about">이 면에서 읽는 것</a></li><li><a href="#definition">두 순생산물 (1920, §1, 149면)</a></li><li><a href="#uncharged-services">값을 받지 못하는 이익 — 등대에서 연구까지 (1920, §8, 159–161면)</a></li><li><a href="#uncharged-disservices">보상받지 못하는 손해 — 토끼와 공장 (1920, §8, 161–163면)</a></li><li><a href="#bounties-and-taxes">「특별한 장려」와 「특별한 제한」 (1920, §11, 168–171면)</a></li><li><a href="#editions">판 차이 — 1912, 1920, 「Third Edition」 표제 사본, 4판</a></li><li><a href="#myths">통념 대 원문</a></li><li><a href="#later">뒤의 해석 — 「피구세」와 코스</a></li><li><a href="#numbers">수치에 대하여</a></li><li><a href="#related">같은 사이트의 면</a></li><li><a href="#sources">출처</a></li></ul></nav><h2 id="about">이 면에서 읽는 것<a class="hx" href="#about" aria-label="‘이 면에서 읽는 것’ 절로 바로 가는 링크">#</a></h2>
+<p>피구(Arthur Cecil Pigou, 1877–1959)는 마셜의 뒤를 이은 케임브리지 경제학 교수다. 『후생경제학(The Economics of Welfare)』은 1920년에 나왔고, 피구는 서문 첫머리에서 이 책을 1912년 『부와 후생(Wealth and Welfare)』의 개정판으로 구상했으나 「본질적으로 독립된 책」이 되었다고 밝힌다(1920 서문). 이 면은 초판 2부 「국민배당의 크기와 용도별 자원 배분」의 6장(149–179면) 가운데 두 순생산물의 정의(§1), 값을 받지 못하는 이익과 보상받지 못하는 손해의 예(§8), 국가의 「특별한 장려와 제한」(§11)을 읽는다.</p>
+<p><strong>원문.</strong> 기준 본문은 초판(London: Macmillan and Co., Limited, 1920, University of Toronto Robarts 소장본 스캔)이고, Cornell 소장본을 둘째 증인으로 두었다. 대조본은 1912년 『Wealth and Welfare』(Cornell 스캔), 그리고 4판(1932)의 1952년 재쇄(Digital Library of India 스캔 — 판권면 「Fourth Edition 1932 / Reprinted 1938, 1946, 1948, 1950 / (with eight new Appendices), 1952」)다. 「Third Edition」 표제의 DLI 사본도 OCR(스캔에서 기계로 읽어 낸 글자층)로 보았지만 판권면 연도가 4판 사본과 어긋나 판 연도의 근거로는 쓰지 않는다. 2판(1924)은 공개 스캔을 찾지 못했다. Econlib 의 4판 면은 Copyright 칸이 「copyright © 1932 … Transaction Publishers」라 쓰지 않았다. 4판의 문장은 옮기지 않고 면 번호와 요지만 적는다(<a href="method.html">판을 정한 방법</a>). 번역은 직접 했다.</p>
+<p><strong>위치 표기.</strong> 「1920, 면」, 「1912, 면」, 「4판, 면」. 4판의 면은 1952 재쇄 사본의 면이다.</p>
+<p><strong>표기.</strong> 각 대목은 원문 · 옮김 · 풀이 순서다.</p>
+<h2 id="definition">두 순생산물 (1920, §1, 149면)<a class="hx" href="#definition" aria-label="‘두 순생산물 (1920, §1, 149면)’ 절로 바로 가는 링크">#</a></h2>
+<blockquote>
+<p>By the "social net product" is meant the aggregate contribution made to the national dividend; by the "trade net product," the contribution (which may be either greater or less than the above) that is capable of being sold and the proceeds added to the earnings of those responsible for the industry under review. It is evident that, in general, industrialists are interested, not in the social, but only in the trade, net product of their operations.</p>
+</blockquote>
+<p><strong>옮김.</strong> 「사회적 순생산물」이란 국민배당에 보태는 기여의 총량을 뜻하고, 「거래 순생산물」이란 (앞의 것보다 클 수도 작을 수도 있는) 기여로서 팔 수 있어서 그 대금이 해당 산업을 책임진 사람들의 소득에 더해지는 기여를 뜻한다. 산업가들이 대체로 자기 사업의 사회적 순생산물이 아니라 거래 순생산물에만 관심을 둔다는 것은 분명하다(1920, 149면).</p>
+<p><strong>풀이.</strong> 「trade」는 「팔 수 있다(capable of being sold)」는 정의의 한 구절과 짝을 이룬다. 자기 이익이 한계 거래 순생산물의 가치를 산업 사이에 같게 만들 것이라고 기대할 이유는 있어 보이지만(어느 쓰임에서든 그 가치가 「prima facie」 거기서 얻는 단위당 수익과 같아야 하기 때문이고, 피구는 이 장에서 실제로 그렇다고 잠정적으로 가정한다, 149–150면), 두 순생산물의 가치가 어긋나는 산업에서 한계 사회적 순생산물의 가치까지 같게 만들 것이라고 기대할 이유는 없다. 그래서 「일반적인 경제 과정에 대한 특정한 간섭」이 국민배당을 줄이지 않고 늘릴 수 있다는 것이 이 장의 출발점이다(149면). 피구는 괴리를 셋으로 나눈다. 단순 경쟁에서도 생기는 것, 독점적 경쟁에서 더해지는 것, 쌍방 독점에서 더해지는 것이다(150면).</p>
+<p>초판에는 셋째 말 「individual net product(개별 순생산물)」도 있다. 8장 「한계 거래 순생산물과 한계 개별 순생산물의 괴리」(189면부터)는 수확 체증·체감 산업에서 투자자 한 사람이 거두는 몫과 산업 전체의 거래 순생산물이 어긋나는 경우다.</p>
+<h2 id="uncharged-services">값을 받지 못하는 이익 — 등대에서 연구까지 (1920, §8, 159–161면)<a class="hx" href="#uncharged-services" aria-label="‘값을 받지 못하는 이익 — 등대에서 연구까지 (1920, §8, 159–161면)’ 절로 바로 가는 링크">#</a></h2>
+<p>§2–7 은 임차인이 남의 토지·설비에 투자할 때 생기는 괴리를 다룬다. 계약 조건을 고쳐 줄일 수 있는 괴리다. §8 은 다른 부류로 넘어간다.</p>
+<blockquote>
+<p>one person A, in the course of rendering some service, for which payment is made, to a second person B, incidentally also renders services or disservices to other persons C, D and E, of such a sort that technical considerations prevent payment being exacted from the benefited parties or compensation being enforced on behalf of the injured parties.</p>
+</blockquote>
+<p><strong>옮김.</strong> 어떤 사람 A 가 값을 받고 두 번째 사람 B 에게 서비스를 제공하는 과정에서, 다른 사람들 C·D·E 에게도 부수적으로 서비스나 손해를 주는데, 그것이 기술적 사정 때문에 이익을 본 사람에게서 값을 받아 낼 수도, 손해를 본 사람을 위해 보상을 강제할 수도 없는 종류인 경우다(1920, 159면).</p>
+<p>이어서 거래 순생산물이 사회적 순생산물에 못 미치는 예를 든다(160–161면). 순서대로 적으면 이렇다.</p>
+<ol>
+<li><strong>등대.</strong> 「Thus, as Sidgwick observes, "it may easily happen that the benefits of a well-placed lighthouse must be largely enjoyed by ships on which no toll could be conveniently levied."」(160면) 시지윅(Sidgwick)의 『정치경제학 원리』 406면을 인용한 문장이다(각주). 잘 놓인 등대의 이익은 대개 통행료를 편하게 걷을 수 없는 배들이 누리게 될 수 있다.</li>
+<li><strong>공원·도로·조림·문 앞의 등.</strong> 도시의 사설 공원(공중이 들어가지 못해도 주변 공기를 낫게 한다), 인접지 값을 올리는 도로·궤도(다른 곳에 생기는 손해는 감안해야 하고, 개발이익 부담금을 걷는 경우는 빼고), 조림, 집 문 앞의 등(길도 비춘다).</li>
+<li><strong>공장 굴뚝의 연기를 막는 데 쓴 자원.</strong> 「It is true of resources devoted to the prevention of smoke from factory chimneys: for this smoke in large towns inflicts a heavy uncharged loss on the community, in injury to buildings and vegetables, expenses for washing clothes and cleaning rooms, expenses for the provision of extra artificial light, and in many other ways.」(160–161면) 공장 굴뚝의 연기를 막는 데 쓰는 자원도 그렇다. 큰 도시에서 이 연기는 건물과 채소에 입히는 피해, 빨래와 방 청소 비용, 추가 인공조명 비용 등으로 공동체에 값을 치르지 않은 큰 손실을 입히기 때문이다.</li>
+<li><strong>기초 과학 연구와 발명·공정 개량.</strong> 마지막으로 「가장 중요한」 것이다. 여기서 특허법이 나온다. 「The patent laws aim, in effect, at bringing marginal trade net product and marginal social net product more closely together.」(161면) 특허법은 사실상 한계 거래 순생산물과 한계 사회적 순생산물을 더 가깝게 하려는 것이다. 피구는 바로 이어 특허법이 발명 활동을 「눈에 띄게 자극하지는」 않으며(발명은 대부분 자발적이다) 그 방향을 「일반적 유용성의 길로」 돌린다고 덧붙인다(161면).</li>
+</ol>
+<p><strong>풀이.</strong> 연기는 이 목록에서 <strong>오염을 일으키는 쪽이 아니라 막는 쪽에</strong> 놓여 있다. 연기를 막는 장치에 투자한 사람은 이웃이 얻는 이익의 값을 받지 못하므로, 그 투자가 사회적으로 바람직한 수준보다 적게 이루어진다는 논리다. 각주는 런던의 일조량이 천문학적으로 가능한 양의 12퍼센트뿐이라는 말, 다섯 번의 안개 가운데 한 번은 연기만으로 직접 생긴다는 말을 J. W. Graham 의 책(6·24면)에서 옮기고, 「일반의 이익은 이 장치들이 『수지가 맞는』 지점을 넘어서까지 쓰이기를 요구한다」고 쓰고, 알칼리 공장의 유독 가스는 연기보다 법이 더 엄하게 억제한다고 덧붙인다(160면 각주 3). 이 대목에 조세는 나오지 않는다.</p>
+<h2 id="uncharged-disservices">보상받지 못하는 손해 — 토끼와 공장 (1920, §8, 161–163면)<a class="hx" href="#uncharged-disservices" aria-label="‘보상받지 못하는 손해 — 토끼와 공장 (1920, §8, 161–163면)’ 절로 바로 가는 링크">#</a></h2>
+<blockquote>
+<p>Thus, incidental uncharged disservices are rendered to third parties when the game-preserving activities of one occupier involve the overrunning of a neighbouring occupier's land by rabbits—unless, indeed, the two occupiers stand in the relation of landlord and tenant, so that compensation is given in an adjustment of the rent.</p>
+</blockquote>
+<p><strong>옮김.</strong> 그리하여 한 점유자가 사냥감을 기르는 활동이 이웃 점유자의 땅을 토끼 떼가 휩쓸게 만들 때, 제3자에게 값을 치르지 않은 부수적 손해가 생긴다. 다만 두 점유자가 지주와 임차인의 관계에 있어 차임 조정으로 보상이 이루어진다면 그렇지 않다(1920, 161면).</p>
+<p><strong>풀이.</strong> 이어지는 예는 주거 지역에 공장을 지어 이웃 땅의 쾌적함을 크게 망치는 경우, 맞은편 집의 채광을 해치는 경우, 붐비는 중심가에 건물을 올려 공기와 놀이 공간을 줄이는 경우, 도로 표면을 닳게 하는 자동차, 경찰·감옥 비용을 늘리는 주류 생산(대중의 취향을 주어진 것으로 두고, 버나드 쇼 인용), 전쟁이나 그 대비를 부르는 해외 투자와 외국 정부 차관, 그리고 피구가 아마도 「가장 두드러진 예」일 것이라고 한 출산 전후 여성의 공장 노동이 아이 건강에 입히는 손해다(161–163면). 토끼 예의 단서는 짧지만, 두 점유자가 지주와 임차인이면 손해가 차임 조정으로 보상된다는 것을 피구가 이 자리에서 이미 적어 두었음을 보여 준다.</p>
+<p><strong>철로 불똥은 이 장에 없다.</strong> 「uncompensated damage done to surrounding woods by sparks from railway engines」(철도 기관차의 불똥이 주변 숲에 입히는 보상되지 않는 손해)는 2부 2장 §3 의 정의 대목에 한 번 나온다(1920, 115면). 피구는 거기서 「뒤의 장에서 더 자세히 설명하겠다(as will be explained more fully in a later chapter)」고 쓰지만, 초판 OCR 전 권에서 「sparks from railway」는 115면 한 곳뿐이다(4판도 2부 2장 §5, 134면 한 곳).</p>
+<h2 id="bounties-and-taxes">「특별한 장려」와 「특별한 제한」 (1920, §11, 168–171면)<a class="hx" href="#bounties-and-taxes" aria-label="‘「특별한 장려」와 「특별한 제한」 (1920, §11, 168–171면)’ 절로 바로 가는 링크">#</a></h2>
+<blockquote>
+<p>It is, however, possible for the State, if it so chooses, to remove the divergence in any field by "extraordinary encouragements" or "extraordinary restraints" upon investments in that field. The most obvious forms, which these encouragements and restraints may assume, are, of course, those of bounties and taxes.</p>
+</blockquote>
+<p><strong>옮김.</strong> 그러나 국가는 원한다면 어떤 분야든 그 분야의 투자에 「특별한 장려」나 「특별한 제한」을 가해 괴리를 없앨 수 있다. 이 장려와 제한이 띨 수 있는 가장 분명한 형태는 물론 장려금과 조세다(1920, 168면).</p>
+<p><strong>풀이.</strong> 이 단락 바로 앞 문장이 전제를 정한다. §8 부류의 괴리는 임대차법으로 생기는 괴리와 달리 <strong>두 계약 당사자의 계약을 고쳐서는 줄일 수 없다.</strong> 괴리가 계약 당사자가 아닌 사람에게 가는 서비스나 손해에서 생기기 때문이다(168면). 이 원리를 적용한 예는 다음과 같다.</p>
+<ol>
+<li><strong>주류.</strong> 「The trade net product of any unit of investment is unduly large relatively to the social net product in the businesses of producing and distributing alcoholic drinks. Consequently, in nearly all countries, special taxes are placed upon these businesses.」(168면) 주류의 생산·유통 사업에서는 투자 단위의 거래 순생산물이 사회적 순생산물보다 지나치게 크다. 그래서 거의 모든 나라가 이 사업에 특별세를 매긴다.</li>
+<li><strong>놀이터 부담.</strong> 마셜이 왕립 노동위원회 증인에게 제안한 것이다. 과밀 지역에 집을 짓는 사람은 모두 「free playgrounds」 마련에 돈을 내게 하자(168면, 각주 「Royal Commission on Labour, Q. 8665」).</li>
+<li><strong>휘발유세.</strong> 영국의 휘발유세와 자동차 면허세. 다만 그 수입을 새 도로 개량에만 쓰게 해 적용이 「매우 불완전하고 부분적」이라고 평한다(168면과 각주 2).</li>
+<li><strong>국민보험법.</strong> 어느 지역의 질병률이 유난히 높고 그것이 고용주·지방 당국·수도 회사의 태만 때문임이 드러나면 그 초과 비용을 그들에게 지운다(169면). 해외 투자 소득에 대한 차별 과세안은 § 8 의 불이익이 일부 투자에만 있다는 이유로 받아들이지 않는다(169면).</li>
+</ol>
+<p>장려금 쪽 예는 군사 훈련에 맞는 시민을 기른다는 농업(독일의 보호관세), 먼 장래에 수익이 나는 투자에 대한 무이자 국가 대부나 정부의 이자 보증(이자 보증의 예가 인도 철도), 도시계획·경찰, 때로는 빈민가 정리처럼 정부가 비용 전부를 대는 「극단적 형태」, 농업 정보 보급이다(169–170면). 그리고 도시계획에 와서 피구는 스미스의 말을 뒤집어 쓴다.</p>
+<blockquote>
+<p>No "invisible hand" can be relied on to produce a good arrangement of the whole from a combination of separate treatments of the parts.</p>
+</blockquote>
+<p><strong>옮김.</strong> 부분들을 따로 다룬 것을 합쳐 전체의 좋은 배치를 만들어 낸다고 기댈 수 있는 「보이지 않는 손」은 없다(1920, 170면).</p>
+<p><strong>풀이.</strong> 이 문장은 1912년판에는 없고 4판에도 있다(4판 195면). 스미스의 그 말은 <a href="smith-invisible-hand.html">보이지 않는 손</a> 면에서 읽는다. 조세의 예에 공장 연기는 없다. 초판 6장 안에서 「smoke」가 나오는 곳은 160–161면의 연기 방지 투자 대목과 그 각주뿐이다(초판 전 권 OCR 의 「smoke」는 그 밖에 32면과 색인이다. 614면에 걸리는 것은 흡연자를 뜻하는 「smoker(s)」다).</p>
+<h2 id="editions">판 차이 — 1912, 1920, 「Third Edition」 표제 사본, 4판<a class="hx" href="#editions" aria-label="‘판 차이 — 1912, 1920, 「Third Edition」 표제 사본, 4판’ 절로 바로 가는 링크">#</a></h2>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>항목</th>
+<th>1912 『Wealth and Welfare』</th>
+<th>1920 초판</th>
+<th>「Third Edition」 표제 사본</th>
+<th>4판(1932, 1952 재쇄)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>장</td>
+<td>2부 7장 「Hindrances to Equality of Marginal Net Products due to Divergence between Marginal Social Net Product and Marginal Private Net Product」(148면부터)</td>
+<td>2부 6장 「…Marginal Social Net Product and Marginal Trade Net Product」(149면부터)</td>
+<td>2부 9장 「…Marginal Private Net Product」(172면부터)</td>
+<td>2부 9장 「…Marginal Private Net Product」(172면부터)</td>
+</tr>
+<tr>
+<td>둘째 순생산물의 이름</td>
+<td>private — 「the contribution made to the earnings of those responsible for the industry under review」(149면)</td>
+<td>trade — 「capable of being sold」 구절이 붙는다(149면)</td>
+<td>private</td>
+<td>private — 정의는 2부 2장 §5(134면)</td>
+</tr>
+<tr>
+<td>「trade net product」 / 「private net product」 / 「individual net product」 (OCR 전 권, 구 단위 — 낱말 사이 공백만 허용하고 「the trade, net product」처럼 쉼표가 낀 곳은 세지 않음, 단수 「product」와 복수 「products」를 함께 셈, 줄 끝 하이픈으로 끊긴 낱말은 이어 붙여 셈, 목차·색인 포함)</td>
+<td>0 / 47 / 0</td>
+<td>142 / 0 / 24</td>
+<td>0 / 111 / 0</td>
+<td>0 / 104 / 0</td>
+</tr>
+<tr>
+<td>등대(시지윅)</td>
+<td>없음</td>
+<td>160면</td>
+<td>184면</td>
+<td>184면</td>
+</tr>
+<tr>
+<td>토끼</td>
+<td>없음</td>
+<td>161면</td>
+<td>185면</td>
+<td>185면</td>
+</tr>
+<tr>
+<td>공장 연기 방지</td>
+<td>159면(1920 과 같은 각주 — 런던 일조·안개)</td>
+<td>160–161면</td>
+<td>184면</td>
+<td>184면. 184–185면 각주에 연기 손실 조사(1912년 피츠버그 추정 등)가 더해진다</td>
+</tr>
+<tr>
+<td>철로 불똥</td>
+<td>없음</td>
+<td>2부 2장 §3, 115면</td>
+<td>134면(OCR)</td>
+<td>2부 2장 §5, 134면</td>
+</tr>
+<tr>
+<td>「bounties and taxes」 단락</td>
+<td>§10, 164면</td>
+<td>§11, 168면</td>
+<td>§13, 192면</td>
+<td>§13, 192면</td>
+</tr>
+<tr>
+<td>「No "invisible hand"」</td>
+<td>없음</td>
+<td>170면</td>
+<td>195면(OCR)</td>
+<td>195면</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>「trade」에서 「private」로.</strong> 확인한 판에서는 1912 이 private, 1920 초판이 trade, 「Third Edition」 표제 사본과 4판(1952 재쇄)이 private 다. 2판(1924)은 보지 못했다. 「Third Edition」 표제 사본을 3판(1929)으로 보면 말이 private 로 돌아간 판은 2판 또는 3판이지만, 그 사본의 판권면 연도가 어긋나므로 이 결론도 그 사본에 기댄 것이다. 4판 사본에 실린 3판 서문(1928)은 바뀐 장으로 1부 4장, 2부 8장, 3부 16장, 4부 7장(새 장)과 2부 11장(다시 씀)을 들고, 「Note to the Fourth Edition」(1932)은 1부 4장·6장 §§12–13, 2부 11장 §2·15장, 3부 9장 §§2–3·14장 §1 을 든다. 둘 다 2부 9장과 이 용어 변경은 말하지 않는다.</p>
+<p><strong>§8 첫머리의 문언.</strong> 1920 은 「other persons C, D and E, of such a sort that technical considerations prevent payment being exacted …」(159면)다. 4판 §10(183면)은 다른 사람들 뒤에 「같은 서비스를 생산하는 사람이 아닌」이라는 괄호 한정을 넣고, 「기술적 사정」 때문이라는 이유 구절을 빼서 값을 받아 낼 수 없는 종류라고만 쓴다.</p>
+<p><strong>마셜 제안의 시제.</strong> 1920 은 「Dr. Marshall has proposed to treat in the same way」(168면)다. 4판(192면)은 같은 자리에서 마셜이 그렇게 다루는 쪽을 지지했다고 과거로 적는다. 마셜은 1924년에 죽었다.</p>
+<p>「Third Edition」 표제 사본의 2부 9장은 4판 사본과 면 배치가 같아(172·184·192면) 이 표의 「Third Edition」 칸은 그 사본에서 읽은 것이다. 판권면 연도는 쓰지 않는다(위 「원문」).</p>
+<h2 id="myths">통념 대 원문<a class="hx" href="#myths" aria-label="‘통념 대 원문’ 절로 바로 가는 링크">#</a></h2>
+<p>판정 기호: ✅ 원문과 맞다 · ⚠️ 일부만 맞거나 원문의 한정이 빠졌다 · ❌ 원문과 반대이거나 원문에 근거가 없다 · ❓ 이 면의 자료로는 판정하지 않는다. 「판」 칸은 판정에 쓴 판과 사본, 그리고 확인 방법을 적는다.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>번호</th>
+<th>통념</th>
+<th>원문 (위치)</th>
+<th>판</th>
+<th>판정</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>피구가 「외부효과(externality)」라는 말을 썼다</td>
+<td>1920 OCR 전 권에서 「externalit-」 0회. 가까운 말은 「external economies」(192면)뿐이고, 부록 940면은 인쇄가 「“external economics,”」다(그림 확인). 6장의 말은 「uncompensated services」「uncharged disservices」(159–161면)</td>
+<td>1920(Robarts·Cornell 두 사본 OCR), 1912·4판(1952 재쇄) OCR 전 권. 검색 단위는 낱말 머리 「externalit」·구 「external econom」「external diseconom」</td>
+<td>❌ 확인한 세 판의 OCR 전 권에서 「externality」는 나오지 않는다. 연속 구 「external diseconomies」도 0회다. 다만 4판 부록 Ⅲ 791면에는 외부 경제(external economies)와 외부 비경제(diseconomies)를 한 문장에 나란히 적은 곳이 있어, 외부 비경제라는 개념은 4판에 병렬 표현으로 나온다(1920 초판 6장에는 없다)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>피구는 오염에 세금을 매기라고 제안했다(「피구세」)</td>
+<td>조세의 원리: 「extraordinary encouragements」·「extraordinary restraints」, 「bounties and taxes」(168면). 적용 예는 주류 특별세, 과밀 지역 건축자의 놀이터 부담(마셜), 휘발유세·자동차 면허세(168면), 국민보험법의 비용 전가(169면). 공장 연기는 연기 <strong>방지</strong> 투자가 값을 받지 못하는 이익을 준다는 예(160–161면)</td>
+<td>1920. 1912(164–165면)·4판(192–193면)의 해당 단락도 같은 예들</td>
+<td>⚠️ 괴리를 조세·장려금으로 없앨 수 있다는 원리는 원문에 있다. 그러나 오염에 세금을 매기자는 문장은 이 장에 없고, 연기는 조세의 예가 아니다. 「피구세(Pigovian tax)」라는 이름도 확인한 판에 없다(「Pigovian」「Pigouvian」 0회)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>원 표현은 「사적 순생산물 대 사회적 순생산물」이다</td>
+<td>「social net product」와 「trade net product」(1920, 149면). 「private net product」는 1912(149면)와 4판(172면)</td>
+<td>1912·1920·「Third Edition」 표제 사본·4판(1952 재쇄). 2판(1924)은 확인하지 않음</td>
+<td>⚠️ 1912 과 4판에서는 맞다. 1920 초판의 말은 「trade net product」이고, 정의에 「팔 수 있다」는 구절이 붙는다. 「Third Edition」 표제 사본을 3판으로 보면 private 로 돌아간 판은 2판 또는 3판이다(그 사본의 판권면 연도는 어긋나고, 2판은 보지 못해 어느 판인지는 확인하지 못했다)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>등대·토끼·철로 불똥·공장 연기는 『후생경제학』 외부효과 장의 예시 목록이다</td>
+<td>1920 6장: 등대(160면), 공장 연기 방지(160–161면), 토끼(161면). 철로 불똥은 2부 2장 §3(115면)에만 있다. 1912 은 연기 방지(159면)만 있고 등대·토끼·불똥이 없다</td>
+<td>1912·1920·4판(1952 재쇄) 면 그림과 OCR 전 권</td>
+<td>⚠️ 셋은 초판 6장에 있다. 철로 불똥은 같은 책의 다른 장(정의 대목)이고, 6장에는 없다. 등대·토끼·불똥은 1920 초판에서 처음 보인다(1912 에 없음)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="later">뒤의 해석 — 「피구세」와 코스<a class="hx" href="#later" aria-label="‘뒤의 해석 — 「피구세」와 코스’ 절로 바로 가는 링크">#</a></h2>
+<p>이 면의 판정은 원문이 무엇을 말했는지까지다. 「외부효과」를 오염세로 교정한다는 교과서의 「피구」, 그리고 피해가 상호적이며 거래비용에 따라 조세·책임·협상 가운데 무엇이 나은지가 갈린다는 코스(Ronald H. Coase)의 1960년 비판과 그 뒤 재평가는 원문 판정과 다른 층의 이야기다. 이 면은 코스 논문 원문을 대조하지 않았다. 원문에서 한 가지만 짚어 둔다. 계약으로 고칠 수 있는 괴리(임대차, §2–7)와 계약 밖 제3자에게 가는 괴리(§8)를 가르고, 토끼 예에 「지주와 임차인이면 차임으로 보상된다」는 단서를 단 것은 피구 자신이다(161·168면).</p>
+<h2 id="numbers">수치에 대하여<a class="hx" href="#numbers" aria-label="‘수치에 대하여’ 절로 바로 가는 링크">#</a></h2>
+<p>6장은 피구 자신의 측정치를 내놓지 않는다. 나오는 수치는 남의 책에서 옮긴 것이다. 연기 대목의 수치(런던 일조 12퍼센트, 안개 다섯 번에 한 번)는 J. W. Graham 의 책에서(160면 각주 3), 159면의 차임 감액률(7½퍼센트와 17½퍼센트)은 Bonn 의 책에서 옮겼다. 환경 외부비용을 재는 현대 연구는 많지만, 이 면이 판정한 것은 용어와 예시의 위치라서 그 수치를 여기에 붙이면 판정과 무관한 숫자가 된다.</p>
+<h2 id="related">같은 사이트의 면<a class="hx" href="#related" aria-label="‘같은 사이트의 면’ 절로 바로 가는 링크">#</a></h2>
+<ul>
+<li><a href="marshall.html">마셜 『경제학 원리』 5권 3장 §7 — 가위의 두 날</a></li>
+<li><a href="smith-invisible-hand.html">스미스 『국부론』 4권 2장 — 보이지 않는 손</a></li>
+<li><a href="pareto.html">파레토 『정치경제학 강의』 — 소득 곡선과 오펠리미테 최대</a></li>
+<li><a href="method.html">판을 정한 방법</a></li>
+</ul>
+<h2 id="sources">출처<a class="hx" href="#sources" aria-label="‘출처’ 절로 바로 가는 링크">#</a></h2>
+<p><strong>원문</strong>
+- A. C. Pigou, <em>The Economics of Welfare</em>, London: Macmillan and Co., Limited, 1920(초판). University of Toronto Robarts 소장본 스캔, Internet Archive — <a href="https://archive.org/details/economicsofwelfa00pigouoft">https://archive.org/details/economicsofwelfa00pigouoft</a> . 표제면·149·160·161·168면은 면 그림으로, 115·150·159·163·169·170면은 글자층으로 대조했다.
+- 같은 책 Cornell 소장본 스캔, Internet Archive — <a href="https://archive.org/details/cu31924073868113">https://archive.org/details/cu31924073868113</a> . 표제면 그림, OCR 전 권 대조.
+- A. C. Pigou, <em>Wealth and Welfare</em>, London: Macmillan and Co., Limited, 1912. Cornell 소장본 스캔, Internet Archive — <a href="https://archive.org/details/cu31924032613386">https://archive.org/details/cu31924032613386</a> . 표제면·149면 그림, 148·159·164–165면 글자층.
+- 같은 책(『The Economics of Welfare』) 「Fourth Edition」(4판 1932 의 1952 재쇄). Digital Library of India 스캔, Internet Archive — <a href="https://archive.org/details/in.ernet.dli.2015.460552">https://archive.org/details/in.ernet.dli.2015.460552</a> . 표제면·판권면·172·183·184·192면 그림. 4판은 미국에서 아직 보호될 수 있어 문장을 옮기지 않고 면 번호·낱말 수·요지만 적었다.
+- 「Third Edition」 표제 사본(Digital Library of India), Internet Archive — <a href="https://archive.org/details/in.ernet.dli.2015.459946">https://archive.org/details/in.ernet.dli.2015.459946</a> . OCR 과 면 그림. 판권면 연도가 어긋나 판 연도의 근거로 쓰지 않고, 이 사본에서는 낱말 집계, 면 번호와 면 배치, 장 제목과 「private」 판독에만 썼다.</p>
+<p><strong>대조하지 않은 것</strong>
+- 2판(1924)의 용어 — 「trade」가 「private」로 바뀐 판이 2판인지 3판인지.
+- 3판(1929) 정본. 「Third Edition」 표제 사본은 판권면 연도가 어긋난다.
+- 코스(1960)가 피구의 철로 불똥 예를 다룬 대목의 원문.</p><a class="totoc" href="#toc" aria-label="이 면의 절 목록으로">↑ 목차</a></div><nav class="pn"><a rel="prev" href="veblen.html"><small>앞 면</small>과시적 소비 — 소스타인 베블런</a><a rel="next" href="schumpeter.html"><small>다음 면</small>창조적 파괴 — 조지프 슘페터</a></nav></main>
+<footer>원전으로 읽는 경제사상사 · 판 1.0 · 생성 2026-12-04 · <a href="https://github.com/BowonKwon/Economic-Classics-Original">GitHub</a> · 공개 자료 허브 <a href="https://bowonkwon.github.io/">bowonkwon.github.io</a></footer>
+<script>(function(){var k="eco-theme",r=document.documentElement,b=document.getElementById("theme");function ap(v){if(v)r.setAttribute("data-theme",v);else r.removeAttribute("data-theme");if(b)b.textContent=v==="dark"?"\u263E":v==="light"?"\u2600":"\u25D1"}var cur="";try{cur=localStorage.getItem(k)||""}catch(e){}ap(cur);if(b)b.addEventListener("click",function(){cur=cur===""?"light":cur==="light"?"dark":"";try{if(cur)localStorage.setItem(k,cur);else localStorage.removeItem(k)}catch(e){}ap(cur)})})();
+(function(){var f=document.querySelector(".vf");if(!f)return;f.hidden=false;var rows=document.querySelectorAll("#mt tbody tr");f.addEventListener("click",function(e){var t=e.target.closest("button");if(!t)return;var v=t.getAttribute("data-v");f.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===t?"true":"false")});rows.forEach(function(r){r.hidden=!!v&&r.getAttribute("data-v")!==v})})})();(function(){var d=document,r=d.documentElement,h=d.querySelector("header"),SF=900,m=SF&&window.matchMedia?matchMedia("(min-width:"+SF+"px)"):null;r.classList.add("navjs");function gap(){var on=h&&m&&m.matches&&window.CSS&&CSS.supports&&CSS.supports("overflow-x","clip");r.style.setProperty("--hh",on?(h.offsetHeight+12)+"px":".9rem")}gap();addEventListener("resize",gap);addEventListener("load",gap);var c=d.querySelector("nav.toc"),p=d.querySelector(".totoc");function pill(){p.classList.toggle("show",c.getBoundingClientRect().bottom<0)}if(c&&p){addEventListener("scroll",pill,{passive:true});addEventListener("resize",pill);pill()}var hl=d.querySelector("header a.lang,header .lang a");if(h&&hl){var fl=d.createElement("a");fl.className="tolang";fl.href=hl.getAttribute("href");fl.textContent=hl.textContent;d.body.appendChild(fl);function lp(){var off=h.getBoundingClientRect().bottom<0;fl.classList.toggle("show",off);r.style.setProperty("--tocw",p&&p.classList.contains("show")?(p.offsetWidth+8)+"px":"0px")}addEventListener("scroll",lp,{passive:true});addEventListener("resize",lp);lp()}var ls=d.querySelectorAll("header a.lang,header .lang a,a.tolang");for(var i=0;i<ls.length;i++)(function(l){l.addEventListener("click",function(){if(location.hash&&(l.getAttribute("href")||"").indexOf("http")!==0)l.href=l.href.split("#")[0]+location.hash})})(ls[i])})();</script></body></html>

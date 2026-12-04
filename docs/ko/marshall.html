@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>가위의 두 날 — 기간에 따라 다른 몫 (앨프리드 마셜) — 원전으로 읽는 경제사상사</title><meta name="description" content="마셜 『경제학 원리』 8판(1920) 5권 3장의 마지막 §7(348–350면)을 영어 원문으로 읽고, 가위 비유와 표제면 모토가 판마다 어디에 있었는지를 초판(1890)부터 대조해 통념 세 줄을 원문과 맞대 본다.">
+<script>(function(){var k="eco-theme";try{var q=new URLSearchParams(location.search).get("theme");if(q==="light"||q==="dark"){localStorage.setItem(k,q)}else if(q==="auto"){localStorage.removeItem(k)}var v=localStorage.getItem(k);if(v)document.documentElement.setAttribute("data-theme",v)}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8f7f3;--bg2:#efede6;--card:#ffffff;--line:#ddd9cf;--line2:#ebe7df;--fg:#1d1f24;--fg2:#565a63;--fg3:#7d818b;--accent:#285f86;--accent2:#9a5a2c;--mark:#1d1f24;--life:#c9d6e0;--grid:#e7e3da;--shadow:0 1px 2px rgba(30,32,40,.05),0 6px 18px rgba(30,32,40,.05);
+--display:"Noto Serif KR","Source Serif 4",Georgia,serif;--body:"Noto Sans KR",-apple-system,"Segoe UI","Apple SD Gothic Neo",Roboto,sans-serif;
+--math:"STIX Two Math","Cambria Math","Latin Modern Math","Noto Serif KR",Georgia,serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}
+*{box-sizing:border-box}html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font:16px/1.75 var(--body);background:var(--bg);color:var(--fg);overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:.55rem 1rem;display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap}
+header .brand{font-family:var(--display);font-weight:600;font-size:1.05rem;color:var(--fg)}
+header nav{display:flex;gap:.9rem;flex-wrap:wrap}header nav a{color:var(--fg2);font-size:.92rem;border-bottom:2px solid transparent}header nav a:hover{text-decoration:none;color:var(--fg)}header nav a.on{color:var(--fg);border-bottom-color:var(--accent2)}
+header .right{margin-left:auto;display:flex;gap:.6rem;align-items:center}
+header .hub{display:inline-flex;align-items:center;height:30px;padding:0 .8rem;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);font-size:.84rem;font-weight:600;white-space:nowrap}header .hub:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+header .lang{font-size:.88rem;color:var(--fg2);border:1px solid var(--line);border-radius:999px;padding:.15rem .7rem}header .lang:hover{text-decoration:none;color:var(--fg)}
+.theme{border:1px solid var(--line);background:transparent;color:var(--fg2);border-radius:999px;width:30px;height:30px;cursor:pointer;font-size:.9rem;line-height:1;padding:0}
+main{max-width:980px;margin:0 auto;padding:1.5rem 1rem 4rem;min-width:0}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.3;margin:.3rem 0 .6rem;text-wrap:balance}
+h2{font-family:var(--display);font-weight:600;font-size:1.25rem;line-height:1.35;margin:2.3rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--line);text-wrap:balance}
+h3{font-size:1.02rem;line-height:1.45;margin:1.6rem 0 .4rem}
+.eyebrow{color:var(--fg3);font-size:.86rem;margin:0}
+.hero{padding:.4rem 0 .4rem}.hero h1{font-size:clamp(1.8rem,4vw,2.5rem)}.lead{color:var(--fg2);font-size:1.06rem;max-width:68ch;margin:.2rem 0 .4rem}
+.meta{display:grid;grid-template-columns:max-content 1fr;gap:.15rem .9rem;font-size:.9rem;color:var(--fg2);margin:.3rem 0 .8rem;max-width:72ch}.meta dt{color:var(--fg3)}.meta dd{margin:0}
+.sum{border:1px solid var(--line);border-left:4px solid var(--accent2);border-radius:0 10px 10px 0;background:var(--card);padding:.7rem 1.1rem .75rem;margin:.6rem 0 1.2rem;max-width:76ch;box-shadow:var(--shadow)}
+.sum dl{margin:0}.sum dt{font-weight:700;font-size:.9rem;color:var(--fg);margin-top:.45rem}.sum dt:first-child{margin-top:0}.sum dd{margin:.05rem 0 0;line-height:1.65}
+:lang(ko) p,:lang(ko) li,:lang(ko) .lead,:lang(ko) blockquote,:lang(ko) figcaption,:lang(ko) .sum dd,:lang(ko) .meta dd{word-break:keep-all;overflow-wrap:anywhere}
+.prose p,.prose ul,.prose ol,.prose blockquote{max-width:72ch}.prose p{margin:.8rem 0}.prose ul,.prose ol{padding-left:1.3rem}.prose li{margin:.3rem 0}
+blockquote{border-left:4px solid var(--accent);background:var(--bg2);border-radius:0 10px 10px 0;padding:.75rem 1.1rem;margin:.8rem 0 1rem;font-family:var(--display);font-weight:400}blockquote p{margin:0}
+code{font-size:.88em;background:var(--bg2);border-radius:4px;padding:.05rem .3rem}
+.eq{font-family:var(--math)}p.eqblock{display:flex;align-items:baseline;gap:1rem;justify-content:space-between;max-width:52ch;margin:1rem 0 1rem 1.2rem;padding:.55rem 1rem;background:var(--bg2);border-radius:8px;font-size:1.08rem}p.eqblock .eqno{color:var(--fg3);font-size:.9rem;font-family:var(--body)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.6rem 0}th,td{border-bottom:1px solid var(--line2);padding:.42rem .6rem;text-align:left;vertical-align:top}
+thead th{color:var(--fg2);font-weight:600;font-size:.84rem;border-bottom:1px solid var(--line)}tbody tr:nth-child(even){background:color-mix(in srgb,var(--bg2) 55%,transparent)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td.v{white-space:nowrap}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 .3rem;margin:.6rem 0 1rem}.wrap table{margin:0}.wrap th,.wrap td{overflow-wrap:normal;word-break:normal;min-width:4.5em}:lang(ko) .wrap td{word-break:keep-all}
+.wrap td:first-child,.wrap th:first-child{min-width:0}
+figure{margin:1.2rem 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1rem .8rem;box-shadow:var(--shadow)}
+.chart{overflow-x:auto;-webkit-overflow-scrolling:touch}.chart svg{min-width:860px}
+svg{max-width:100%;height:auto;display:block}svg text{font-family:var(--body);fill:var(--fg2);font-size:13px}svg text.ttl{fill:var(--fg);font-size:15px;font-weight:700}svg text.axt{fill:var(--fg);font-size:13px;font-weight:600}svg text.lg{font-size:12.5px}
+svg .grid{stroke:var(--grid)}svg .ax{stroke:var(--line)}svg .life{fill:var(--life)}svg .mk-first{fill:var(--mark)}svg .mk-cmp{fill:var(--card);stroke:var(--mark);stroke-width:1.6}svg .mk-base{fill:var(--accent2)}
+svg g.m:hover .mk-first,svg g.m:hover .mk-base{stroke:var(--accent);stroke-width:2}svg g.m:hover .mk-cmp{stroke:var(--accent)}
+details{margin-top:.6rem}summary{cursor:pointer;color:var(--fg2);font-size:.88rem}
+.vf{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0 .2rem;font-size:.86rem;align-items:center}.vf span{color:var(--fg3);margin-right:.2rem}
+.vf button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:.15rem .7rem;cursor:pointer}.vf button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.pn{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:2.4rem;padding-top:1rem;font-size:.92rem}.pn a[rel=next]{margin-left:auto;text-align:right}.pn small{display:block;color:var(--fg3)}
+footer{border-top:1px solid var(--line);color:var(--fg3);font-size:.82rem;padding:1.2rem;text-align:center}
+@media(max-width:640px){header{gap:.6rem}header .right{gap:.5rem;margin-left:0}main{padding:1.2rem 1rem 4rem}p.eqblock{margin-left:0}.meta{grid-template-columns:1fr}.meta dt{margin-top:.25rem}}
+
+h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,.9rem)}
+@media(min-width:900px){body{overflow-x:clip}h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,3.9rem)}.sibs{top:var(--hh,3.9rem);max-height:calc(100vh - var(--hh,3.9rem) - .8rem)}}
+.hx{margin-left:.45rem;font-family:var(--body);font-size:.8em;font-weight:400;color:var(--fg3);opacity:0;transition:opacity .15s}.hx:hover{text-decoration:none;color:var(--accent)}
+h2:hover .hx,h3:hover .hx,.hx:focus-visible{opacity:1}@media(hover:none){.hx{opacity:.6}}
+nav.toc{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:.7rem 1rem .8rem;margin:1.3rem 0 .2rem;font-size:.92rem;max-width:72ch}
+nav.toc b{display:block;font-size:.84rem;font-weight:600;color:var(--fg2);margin-bottom:.3rem}
+nav.toc ul{list-style:none;margin:0;padding:0;columns:2;column-gap:1.8rem;max-width:none}nav.toc li{margin:0;padding:.14rem 0;break-inside:avoid;line-height:1.5}
+@media(max-width:640px){nav.toc ul{columns:1}}
+.chlist{margin:.1rem 0 1rem;font-size:.92rem}.chlist summary{font-size:.92rem}.chlist summary small{color:var(--fg3);margin-left:.4rem}
+.chlist ol,.chlist .box{list-style:none;margin:.5rem 0 .4rem;padding:.6rem 1rem .7rem;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:72ch}
+.chlist li{margin:0;padding:.16rem 0;line-height:1.5}.chlist li small{color:var(--fg3);margin-left:.35rem;white-space:nowrap}
+.chlist a[aria-current]{color:var(--fg);font-weight:600}.chlist p{margin:.3rem 0 0;font-size:.88rem}
+.chlist .tree,.chlist .tree ul{list-style:none;margin:0;padding:0}.chlist .tree>li{padding:.3rem 0}.chlist .tree>li>a{font-weight:600}
+.chlist .tree ul{padding-left:1rem;font-size:.95em}.chlist .box b{display:block;margin:.7rem 0 .1rem;font-size:.84rem;font-weight:600;color:var(--fg2);border-top:1px solid var(--line2);padding-top:.6rem}
+.totoc{position:fixed;right:.9rem;bottom:.9rem;z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow)}
+.tolang{position:fixed;bottom:.9rem;right:calc(.9rem + var(--tocw,0px));z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.tolang.show{opacity:1;visibility:visible}.tolang:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.totoc:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.navjs .totoc{opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.navjs .totoc.show{opacity:1;visibility:visible}
+@media print{.totoc,.tolang,.hx{display:none}}
+</style></head><body>
+<header><a class="brand" href="index.html">원전으로 읽는 경제사상사</a><nav><a href="index.html">처음</a><a href="index.html#pages" class="on">면</a><a href="method.html">방법</a></nav>
+<div class="right"><a class="hub" href="https://bowonkwon.github.io/">공개 자료 허브</a><button id="theme" class="theme" type="button" aria-label="테마">◑</button><a class="lang" href="../en/marshall.html">English</a></div></header>
+<main><p class="eyebrow">17면 가운데 13번째 · 앨프리드 마셜</p><h1>앨프리드 마셜 『경제학 원리』 5권 3장 §7 — 가위의 두 날</h1><dl class="meta"><dt>저작</dt><dd>『경제학 원리』 5권 3장 §7</dd><dt>기준 본문</dt><dd>8판 1920</dd><dt>대조</dt><dd>초판 1890 · 2판 1891 · 3판 1895 · 5판 1907</dd></dl><aside class="sum" aria-label="요약"><dl><dt>무엇을 보는 면인가</dt><dd>마셜 『경제학 원리』 8판(1920) 5권 3장의 마지막 §7(348–350면)을 영어 원문으로 읽고, 가위 비유와 표제면 모토가 판마다 어디에 있었는지를 초판(1890)부터 대조해 통념 세 줄을 원문과 맞대 본다.</dd><dt>무엇이 보이는가</dt><dd>효용이냐 생산비냐를 다투는 것은 가위의 윗날이냐 아랫날이냐를 다투는 것과 같다는 문장(8판 348면)은 1890년 초판의 그 자리에 없다. 초판에서 가위는 6권 6장에 「한쪽 날」의 비유로 나오고(535면, OCR 검색으로 찾은 유일한 자리), 5권 3장 §7의 문장은 1895년 3판 427면에 「lower blade」로 처음 보인다. 같은 절의 결론은 「일반 규칙으로서」 기간이 짧을수록 수요의 영향에 더 주의를 기울여야 하고, 길수록 생산비의 영향이 더 중요하다는 것이다(349면).</dd><dt>조심할 것</dt><dd>확인한 판에서 「under」는 5판(1907)에 처음 보인다. 그 앞의 4판(1898)과 뒤의 6판(1910)은 보지 않았으므로, 「lower」가 「under」로 실제로 바뀐 판은 4판일 수도 5판일 수도 있다.</dd></dl></aside><details class="chlist"><summary>면 목록 <small>17면 가운데 13번째</small></summary><ol><li><a href="quesnay.html">1. 경제표 — 프랑수아 케네</a></li><li><a href="smith-division-of-labour.html">2. 분업 — 애덤 스미스</a></li><li><a href="smith-price.html">3. 가격 — 애덤 스미스</a></li><li><a href="smith-invisible-hand.html">4. 보이지 않는 손 — 애덤 스미스</a></li><li><a href="malthus.html">5. 두 비율 — 토머스 로버트 맬서스</a></li><li><a href="say.html">6. 판로 — 장바티스트 세이</a></li><li><a href="ricardo.html">7. 외국 무역 — 데이비드 리카도</a></li><li><a href="mill.html">8. 소유 — 존 스튜어트 밀</a></li><li><a href="marx.html">9. 상품 — 카를 마르크스</a></li><li><a href="jevons.html">10. 효용과 교환 — 윌리엄 스탠리 제번스</a></li><li><a href="menger.html">11. 가치론 — 카를 멩거</a></li><li><a href="walras.html">12. 라레테 — 레옹 왈라스</a></li><li><a href="marshall.html" aria-current="page">13. 가위의 두 날 — 앨프리드 마셜</a> <small>지금 읽는 면</small></li><li><a href="pareto.html">14. 소득 곡선 — 빌프레도 파레토</a></li><li><a href="veblen.html">15. 과시적 소비 — 소스타인 베블런</a></li><li><a href="pigou.html">16. 사회적 순생산물 — 아서 세실 피구</a></li><li><a href="schumpeter.html">17. 창조적 파괴 — 조지프 슘페터</a></li></ol><p><a href="index.html#pages">면 목록</a></p></details><div class="prose"><nav class="toc" id="toc" aria-label="이 면의 절"><b>이 면의 절</b><ul><li><a href="#about">이 면에서 읽는 것</a></li><li><a href="#place">§7의 자리</a></li><li><a href="#scissors">가위 (8판, 348면)</a></li><li><a href="#periods">기간에 따라 한쪽 날이 더 움직인다 (8판, 348–349면)</a></li><li><a href="#editions">판 차이 — 가위는 언제 이 자리에 왔나</a></li><li><a href="#motto">표제면 모토 「Natura non facit saltum」</a></li><li><a href="#myths">통념 대 원문</a></li><li><a href="#later">수치에 대하여</a></li><li><a href="#related">같은 사이트의 면</a></li><li><a href="#sources">출처</a></li></ul></nav><h2 id="about">이 면에서 읽는 것<a class="hx" href="#about" aria-label="‘이 면에서 읽는 것’ 절로 바로 가는 링크">#</a></h2>
+<p>마셜(Alfred Marshall, 1842–1924)의 『경제학 원리(Principles of Economics)』는 1890년에 1권으로 나와 생전에 8판(1920)까지 고쳐졌다. 이 면은 8판 5권 「수요·공급·가치의 일반 관계(General Relations of Demand, Supply, and Value)」 3장 「정상 수요와 공급의 균형(Equilibrium of normal demand and supply)」(337–350면)의 마지막 §7(348–350면)을 읽고, 같은 비유와 표제면 모토가 판마다 어디에 있었는지를 대조한다.</p>
+<p><strong>원문.</strong> 기준 본문은 8판(London: Macmillan and Co., Limited, 1920, Servants of Knowledge 스캔)이다. 가위 비유의 「통념」이 가리키는 문장이 8판의 5권 3장 §7에 있으므로 그 판을 기준으로 두고, 초판(1890)의 면을 함께 적는다. 초판을 기준으로 삼지 않은 이유는 초판의 해당 자리에 이 문장이 없기 때문이다(아래 「판 차이」). 중간 판(1891 2판·1895 3판·1907 5판)은 OCR(스캔에서 기계로 읽어 낸 글자층)과 필요한 면 그림만 보았다. 8판 후보였던 다른 사본(DLI <code>in.ernet.dli.2015.149776</code>)은 표제면과 본문에 위첨자 표지(a·b·c·d)가 붙어 1961년 Guillebaud 변이판(variorum edition — 판마다 달라진 문언을 표시해 한데 모은 판)의 재인쇄로 보여 쓰지 않았다. 번역은 직접 했다.</p>
+<p><strong>위치 표기.</strong> 「8판, 면」 또는 「1890, 면」. 권·장·절은 「V.iii.7」처럼 쓴다.</p>
+<p><strong>표기.</strong> 각 대목은 원문 · 옮김 · 풀이 순서다.</p>
+<h2 id="place">§7의 자리<a class="hx" href="#place" aria-label="‘§7의 자리’ 절로 바로 가는 링크">#</a></h2>
+<p>8판 목차는 §7을 이렇게 요약한다. 「The influence of utility on value preponderates during short periods, but that of cost of production in the long run.」(효용이 가치에 미치는 영향은 짧은 기간에 우세하고, 생산비의 영향은 긴 기간에 우세하다)(8판 목차). §7 앞의 §1–6은 실질 생산비와 화폐 생산비, 대체의 원리(생산자는 같은 목적에 더 싼 생산요소·방법이 있으면 그쪽으로 바꾼다, §3), 대표 기업(공급가격을 그 생산비로 재는, 그 산업을 대표하는 기업, §4), 공급표, 균형량과 균형가격, 「장기적으로(in the long run)」라는 말의 뜻을 다룬다.</p>
+<h2 id="scissors">가위 (8판, 348면)<a class="hx" href="#scissors" aria-label="‘가위 (8판, 348면)’ 절로 바로 가는 링크">#</a></h2>
+<blockquote>
+<p>We might as reasonably dispute whether it is the upper or the under blade of a pair of scissors that cuts a piece of paper, as whether value is governed by utility or cost of production. It is true that when one blade is held still, and the cutting is effected by moving the other, we may say with careless brevity that the cutting is done by the second; but the statement is not strictly accurate, and is to be excused only so long as it claims to be merely a popular and not a strictly scientific account of what happens.</p>
+</blockquote>
+<p><strong>옮김.</strong> 가치가 효용으로 정해지느냐 생산비로 정해지느냐를 다투는 것은, 종이 한 장을 자르는 것이 가위의 윗날이냐 아랫날이냐를 다투는 것만큼이나 일리가 있다. 한쪽 날을 고정하고 다른 날을 움직여 자를 때, 우리는 무심한 줄임말로 두 번째 날이 자른다고 말할 수 있다. 그러나 그 말은 엄밀히 정확하지 않으며, 일어나는 일을 엄밀한 과학이 아니라 그저 대중적으로 설명하는 것이라고 할 때에만 용서된다(8판 V.iii.7, 348면).</p>
+<p><strong>풀이.</strong> 「as reasonably … as」는 반어다. 두 다툼이 똑같이 「부질없다」는 뜻으로 읽는다. 이 단락 바로 앞에서 마셜은 「cost of production」인가 「utility」인가의 논쟁은 부록 I 에서 다룬다고 미리 알린다(348면).</p>
+<h2 id="periods">기간에 따라 한쪽 날이 더 움직인다 (8판, 348–349면)<a class="hx" href="#periods" aria-label="‘기간에 따라 한쪽 날이 더 움직인다 (8판, 348–349면)’ 절로 바로 가는 링크">#</a></h2>
+<blockquote>
+<p>This, for instance, is the case with a fish market, in which the value of fish for the day is governed almost exclusively by the stock on the slabs in relation to the demand …</p>
+<p>Thus we may conclude that, as a general rule, the shorter the period which we are considering, the greater must be the share of our attention which is given to the influence of demand on value; and the longer the period, the more important will be the influence of cost of production on value.</p>
+</blockquote>
+<p><strong>옮김.</strong> 예컨대 어시장이 그렇다. 그날 생선의 가치는 수요에 견준 진열대 위의 재고로 거의 전적으로 정해진다(348면). … 그러므로 일반 규칙으로서, 우리가 다루는 기간이 짧을수록 가치에 대한 수요의 영향에 더 많은 주의를 기울여야 하고, 기간이 길수록 가치에 대한 생산비의 영향이 더 중요해진다고 결론지을 수 있다(349면).</p>
+<p><strong>풀이.</strong> 마셜은 두 극단을 나란히 둔다. 팔 재고가 사실상 고정된 어시장(수요 쪽, 348면)과, 수확 불변 법칙(적게 만들든 많이 만들든 평균 생산비가 거의 같다)을 꽤 가깝게 따라 시장가격이 일정한 (화폐) 생산비라는 정상 수준을 중심으로 오르내리는 상품(생산비 쪽, 349면)이다. 이런 상품에서 시장 변동을 무시하고, 이 생산비와 같은 값에 얼마간은 살 사람이 있을 만큼 수요가 어쨌든 충분하리라고 전제한다면, 수요의 영향을 빼고 (정상) 가격이 생산비로 정해진다고 말해도 용서된다. 다만 과학적 정확성을 내세우지 않고 수요의 영향을 제자리에서 설명해야 한다(349면). 크리스티 경매장에서 팔리고 다시 팔리는 희귀본의 값이 「오로지 수요로 정해진다」고 말하는 것도 「용서될 수는 있으나 엄밀하지 않다」고 한다(349면). 「as a general rule」은 원문 이탤릭이다. (편자의 비유) 가위는 두 날이 모두 있어야 자르지만, 어느 날이 더 움직이는지는 기간에 따라 다르다.</p>
+<h2 id="editions">판 차이 — 가위는 언제 이 자리에 왔나<a class="hx" href="#editions" aria-label="‘판 차이 — 가위는 언제 이 자리에 왔나’ 절로 바로 가는 링크">#</a></h2>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>판(연도)</th>
+<th>5권 3장 §7 자리</th>
+<th>다른 자리의 가위</th>
+<th>근거</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1890 초판</td>
+<td>이 문장 없음. 5권 3·4장은 「blade」 없이 끝난다</td>
+<td>6권 6장 「Cost of production in relation to value」 535면: 「each may be compared to one blade of a pair of scissors」(제번스의 밀 비판을 논평하며)</td>
+<td>535면 그림. OCR 전 권 검색에서 「blade(s)」가 나오는 면은 476면(칼날, 결합 수요)·535면·744면(수학 부록, 칼날 「blades」) 셋뿐이고 가위는 535면뿐. 407·418면 그림 확인</td>
+</tr>
+<tr>
+<td>1891 2판</td>
+<td>없음(OCR)</td>
+<td>「one blade of a pair of scissors」 1곳. 5권 끝 「Note on Ricardo's Theory of Value」 544면</td>
+<td>OCR 전 권 검색, 표제면 그림</td>
+</tr>
+<tr>
+<td>1895 3판</td>
+<td>「we might as reasonably dispute whether it is the upper or the lower blade of a pair of scissors that cuts a piece of paper」(5권 3장 §7, 427면). 논쟁은 「the Note at the end of this Book」에서 다룬다고 쓴다</td>
+<td>「one blade」(OCR, 스캔 602쪽), 임금 논의의 「either blade of a pair of scissors, or either pier of an arch」(OCR, 스캔 635쪽)</td>
+<td>427면 그림, 표제면 그림</td>
+</tr>
+<tr>
+<td>1907 5판</td>
+<td>「the upper or the under blade」(348면). 논쟁은 「Appendix I」에서 다룬다</td>
+<td>「one blade」·「pier of an arch」(OCR)</td>
+<td>348면 그림, 표제면 그림</td>
+</tr>
+<tr>
+<td>1920 8판</td>
+<td>5판과 같은 문장(348면. 5판 그림은 「cost of」에서 면이 끝나 끝 낱말 「production.」은 OCR 로 확인)</td>
+<td>부록 I 「Ricardo's theory of value」 820면 「each may be compared to one blade of a pair of scissors」(각주 「See V. III. 7.」, III 은 작은 대문자), 6권 2장 532면 「either blade of a pair of scissors, or either pier of an arch」</td>
+<td>348·349·820·532면 그림</td>
+</tr>
+</tbody>
+</table></div>
+<h3>1890년 535면의 문장</h3>
+<blockquote>
+<p>The "cost of production principle" and the "final utility" principle are undoubtedly component parts of the one all-ruling law of supply and demand; each may be compared to one blade of a pair of scissors. When one blade is held still, and the cutting is effected by moving the other, we may say with careless brevity that the cutting is done by the second; but the statement is not one to be made formally, and defended deliberately.</p>
+</blockquote>
+<p><strong>옮김.</strong> 「생산비 원리」와 「최종 효용」 원리는 틀림없이 모든 것을 다스리는 하나의 수요·공급 법칙의 구성 부분이다. 각각을 가위의 한쪽 날에 비길 수 있다. 한쪽 날을 고정하고 다른 날을 움직여 자를 때 무심한 줄임말로 두 번째 날이 자른다고 말할 수는 있지만, 그것은 정식으로 내세워 일부러 변호할 말은 아니다(1890, 6권 6장, 535면).</p>
+<p><strong>풀이.</strong> 이 단락은 8판에서 부록 I(820면)에 거의 같은 말로 있다. 두 판 모두 가위 문장을 「not one to be made formally, and defended deliberately」로 맺는다. 8판은 단락을 거기서 끝내고 각주 「See V. III. 7.」로 5권 3장 §7을 가리키며, 1890년판은 같은 단락이 「In like manner it may be …」로 이어진다(535면). 마셜이 「final utility」라고 부른 제번스의 개념(제번스 자신의 말은 「final degree of utility」)은 <a href="jevons.html">제번스</a> 면에서 읽는다.</p>
+<p><strong>「lower」에서 「under」로.</strong> 3판(1895) 427면은 「lower blade」다. 확인한 판 가운데 「under blade」가 처음 보이는 것은 5판(1907) 348면이고, 확인한 8판(그리고 OCR 로만 본 7판)도 「under」다. 그 사이의 4판(1898)은 보지 않았으므로, 실제로 바뀐 판은 4판일 수도 5판일 수도 있다(6판(1910)도 보지 않았다).</p>
+<p><strong>1907 5판과 8판의 작은 차이.</strong> 가위 문장 바로 앞 단락(§7 첫 단락)에서 5판은 균형을 「chapters V. and XI.」에서 더 다룬다고 하고 8판은 「chapters V. and XII.」라고 한다(5판 348면·8판 348면 그림. 장 번호는 원문에서 작은 대문자).</p>
+<h2 id="motto">표제면 모토 「Natura non facit saltum」<a class="hx" href="#motto" aria-label="‘표제면 모토 「Natura non facit saltum」’ 절로 바로 가는 링크">#</a></h2>
+<p>초판(1890)부터 표제면에 있다. 「Natura non facit saltum.」(자연은 비약하지 않는다)(1890 표제면 그림). 2판(1891)·3판(1895)·5판(1907)·8판(1920)의 표제면 그림에도 같은 모토가 있다. 7판(1916)은 OCR 로만 확인했다.</p>
+<p>초판 서문은 모토를 풀어 말하지 않고, 이 책에 그 나름의 특징이 있다면 아마 「the prominence which it gives to this and other applications of the Principle of Continuity」(연속성 원리의 이 적용과 그 밖의 적용들에 두는 무게)에 있다고 할 수 있으리라고 쓴다(1890 서문 ⅵ면).</p>
+<p>8판에는 모토를 풀어 쓴 문장이 두 곳 있다(서문 문장은 7판 OCR 에도 보인다). 「the motto Natura non facit saltum is specially appropriate to a volume on Economic Foundations」(모토 「자연은 비약하지 않는다」는 경제학의 기초를 다루는 책에 특히 걸맞다)(8판 서문 ⅹⅲ면), 그리고 본문 「in the economic world, Natura non facit saltum」(8판 4권 8장 §5, 249면)이다.</p>
+<h2 id="myths">통념 대 원문<a class="hx" href="#myths" aria-label="‘통념 대 원문’ 절로 바로 가는 링크">#</a></h2>
+<p>판정 기호: ✅ 원문과 맞다 · ⚠️ 일부만 맞거나 원문의 한정이 빠졌다 · ❌ 원문과 반대이거나 원문에 근거가 없다 · ❓ 이 면의 자료로는 판정하지 않는다. 「판」 칸은 판정에 쓴 판과 확인 방법(면 그림 또는 OCR 검색)을 적는다.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>번호</th>
+<th>통념</th>
+<th>원문 (위치)</th>
+<th>판</th>
+<th>판정</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>마셜은 『경제학 원리』(1890) 5권 3장에서 수요와 공급을 가위의 두 날에 비유했다</td>
+<td>8판 V.iii.7(348면)에 「the upper or the under blade of a pair of scissors」. 1890 초판의 5권 3·4장에는 이 문장이 없고, 가위는 6권 6장 535면에 「one blade of a pair of scissors」로 나온다. 5권 3장 §7 의 문장은 1895 3판 427면에 「the upper or the lower blade」로 처음 보이고, 1907 5판 348면에서는 「under blade」(7판 OCR·8판도 같다)</td>
+<td>1890·1895·1907·1920 면 그림, 1891·1890 OCR 전 권 검색(1890 OCR 은 질이 낮아 「scissors」를 놓친다. 「blade」로 검색)</td>
+<td>⚠️ 비유는 초판부터 있다. 그러나 「5권 3장」의 지금 문장은 3판(1895)에서 들어왔다. 초판의 자리는 6권 6장이다</td>
+</tr>
+<tr>
+<td>2</td>
+<td>마셜에 따르면 가격은 수요와 공급이 언제나 대등하게(반반) 정한다</td>
+<td>「as a general rule, the shorter the period … the greater … the influence of demand on value; and the longer the period, the more important will be the influence of cost of production on value」(8판 V.iii.7, 349면). 목차 요약 「The influence of utility on value preponderates during short periods, but that of cost of production in the long run」</td>
+<td>8판(349면 그림·목차 OCR)</td>
+<td>⚠️ 두 날 모두 필요하다는 데까지는 같다. 어느 쪽 영향이 큰지는 기간에 따라 달라진다는 것이 같은 절의 결론이다</td>
+</tr>
+<tr>
+<td>3</td>
+<td>표제면 모토 「Natura non facit saltum」은 마셜의 책 모든 판에 있다</td>
+<td>「Natura non facit saltum」 — 1890 표제면, 1891·1895·1907·1920 표제면(끝의 마침표는 1920 표제면에만 없다). 8판 서문 ⅹⅲ면이 그 뜻을 「a volume on Economic Foundations」에 걸맞다고 푼다</td>
+<td>1·2·3·5·8판 표제면 그림, 7판 OCR. 4·6판은 확인하지 않음</td>
+<td>✅ 확인한 다섯 판(1890·1891·1895·1907·1920 표제면 그림)에서는 모두 같다(모토 낱말 대조). 4·6판은 보지 않았고 7판은 OCR 만 보았다. 모토를 풀어 쓴 서문 문장은 8판 서문 ⅹⅲ면에서 인용했다. 7판 OCR 에도 같은 문장이 보이므로 8판에만 있는 문장은 아니다</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="later">수치에 대하여<a class="hx" href="#later" aria-label="‘수치에 대하여’ 절로 바로 가는 링크">#</a></h2>
+<p>§7 은 「효용이냐 생산비냐」라는 이론 논쟁을 기간이라는 축으로 정리하는 문장이다. 마셜은 여기서 측정치를 내놓지 않는다(어시장·경매·수확 불변 상품은 예시). 단기·장기 탄력성(값이 변할 때 사거나 내놓는 양이 얼마나 따라 변하는가)을 재는 현대 실증은 많지만, 이 면이 읽은 문장과 직접 맞닿는 측정은 이 면에서 다루지 않는다.</p>
+<h2 id="related">같은 사이트의 면<a class="hx" href="#related" aria-label="‘같은 사이트의 면’ 절로 바로 가는 링크">#</a></h2>
+<ul>
+<li><a href="jevons.html">제번스 『정치경제학 이론』 3–4장 — 효용과 교환</a></li>
+<li><a href="mill.html">밀 『정치경제학 원리』 2권 1장 — 소유</a></li>
+<li><a href="ricardo.html">리카도 『원리』 7장 — 외국무역</a></li>
+<li><a href="pigou.html">피구 『후생경제학』 2부 6장 — 사회적 순생산물</a></li>
+<li><a href="method.html">판을 정한 방법</a></li>
+</ul>
+<h2 id="sources">출처<a class="hx" href="#sources" aria-label="‘출처’ 절로 바로 가는 링크">#</a></h2>
+<p><strong>원문</strong>
+- Alfred Marshall, <em>Principles of Economics. An introductory volume</em>. Eighth edition. London: Macmillan and Co., Limited, 1920. Servants of Knowledge 스캔, Internet Archive — <a href="https://archive.org/details/bmshri.principlesofecon0000alfr_f4w9edition-8">https://archive.org/details/bmshri.principlesofecon0000alfr_f4w9edition-8</a> . 348·349·532·820면, 서문 ⅹⅲ면, 표제면은 면 그림으로 대조했다.
+- 같은 책 초판, Vol. I, London: Macmillan and Co., 1890. Internet Archive — <a href="https://archive.org/details/principlesecono00marsgoog">https://archive.org/details/principlesecono00marsgoog</a> . 표제면·서문 ⅵ면·407·418·535면은 면 그림으로 대조했다.
+- 같은 책 2판(「VOL. I. SECOND EDITION」, 1891), Internet Archive — <a href="https://archive.org/details/principlesecono01marsgoog">https://archive.org/details/principlesecono01marsgoog</a> . 표제면 그림과 OCR.
+- 같은 책 3판(「VOL. I. THIRD EDITION」, 1895), Cornell 소장본 스캔, Internet Archive — <a href="https://archive.org/details/cu31924096161975">https://archive.org/details/cu31924096161975</a> . 표제면·427면 그림과 OCR.
+- 같은 책 5판(「VOL. I. FIFTH EDITION」, 1907), Toronto 소장본 스캔, Internet Archive — <a href="https://archive.org/details/principlesofecon01marsuoft">https://archive.org/details/principlesofecon01marsuoft</a> . 표제면·348면 그림과 OCR.
+- 같은 책 7판(1916)은 OCR 글자층만 검색에 썼다(마이크로필름 스캔 — 면 그림은 보지 않았다).</p>
+<p><strong>대조하지 않은 것</strong>
+- 4판(1898)·6판(1910)의 V.iii.7 문언(「lower」→「under」가 바뀐 판).
+- 1890 초판 5권 3장 399–404면의 그림 대조(이 면은 OCR 검색과 407·418면 그림으로 「없음」을 판정했다).
+- 가위 비유를 마셜보다 먼저 쓴 사람이 있는지.</p><a class="totoc" href="#toc" aria-label="이 면의 절 목록으로">↑ 목차</a></div><nav class="pn"><a rel="prev" href="walras.html"><small>앞 면</small>라레테 — 레옹 왈라스</a><a rel="next" href="pareto.html"><small>다음 면</small>소득 곡선 — 빌프레도 파레토</a></nav></main>
+<footer>원전으로 읽는 경제사상사 · 판 1.0 · 생성 2026-12-04 · <a href="https://github.com/BowonKwon/Economic-Classics-Original">GitHub</a> · 공개 자료 허브 <a href="https://bowonkwon.github.io/">bowonkwon.github.io</a></footer>
+<script>(function(){var k="eco-theme",r=document.documentElement,b=document.getElementById("theme");function ap(v){if(v)r.setAttribute("data-theme",v);else r.removeAttribute("data-theme");if(b)b.textContent=v==="dark"?"\u263E":v==="light"?"\u2600":"\u25D1"}var cur="";try{cur=localStorage.getItem(k)||""}catch(e){}ap(cur);if(b)b.addEventListener("click",function(){cur=cur===""?"light":cur==="light"?"dark":"";try{if(cur)localStorage.setItem(k,cur);else localStorage.removeItem(k)}catch(e){}ap(cur)})})();
+(function(){var f=document.querySelector(".vf");if(!f)return;f.hidden=false;var rows=document.querySelectorAll("#mt tbody tr");f.addEventListener("click",function(e){var t=e.target.closest("button");if(!t)return;var v=t.getAttribute("data-v");f.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===t?"true":"false")});rows.forEach(function(r){r.hidden=!!v&&r.getAttribute("data-v")!==v})})})();(function(){var d=document,r=d.documentElement,h=d.querySelector("header"),SF=900,m=SF&&window.matchMedia?matchMedia("(min-width:"+SF+"px)"):null;r.classList.add("navjs");function gap(){var on=h&&m&&m.matches&&window.CSS&&CSS.supports&&CSS.supports("overflow-x","clip");r.style.setProperty("--hh",on?(h.offsetHeight+12)+"px":".9rem")}gap();addEventListener("resize",gap);addEventListener("load",gap);var c=d.querySelector("nav.toc"),p=d.querySelector(".totoc");function pill(){p.classList.toggle("show",c.getBoundingClientRect().bottom<0)}if(c&&p){addEventListener("scroll",pill,{passive:true});addEventListener("resize",pill);pill()}var hl=d.querySelector("header a.lang,header .lang a");if(h&&hl){var fl=d.createElement("a");fl.className="tolang";fl.href=hl.getAttribute("href");fl.textContent=hl.textContent;d.body.appendChild(fl);function lp(){var off=h.getBoundingClientRect().bottom<0;fl.classList.toggle("show",off);r.style.setProperty("--tocw",p&&p.classList.contains("show")?(p.offsetWidth+8)+"px":"0px")}addEventListener("scroll",lp,{passive:true});addEventListener("resize",lp);lp()}var ls=d.querySelectorAll("header a.lang,header .lang a,a.tolang");for(var i=0;i<ls.length;i++)(function(l){l.addEventListener("click",function(){if(location.hash&&(l.getAttribute("href")||"").indexOf("http")!==0)l.href=l.href.split("#")[0]+location.hash})})(ls[i])})();</script></body></html>

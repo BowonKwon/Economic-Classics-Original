@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>판로 — 생산물은 생산물로 산다 (장바티스트 세이) — 원전으로 읽는 경제사상사</title><meta name="description" content="세이 『정치경제학 개론』의 판로(débouchés) 대목을 1803 초판에서 읽고 3·4·5판(1817·1819·1826)의 15장과 대조해, 흔히 도는 통념 세 줄을 원문과 맞대 본다.">
+<script>(function(){var k="eco-theme";try{var q=new URLSearchParams(location.search).get("theme");if(q==="light"||q==="dark"){localStorage.setItem(k,q)}else if(q==="auto"){localStorage.removeItem(k)}var v=localStorage.getItem(k);if(v)document.documentElement.setAttribute("data-theme",v)}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8f7f3;--bg2:#efede6;--card:#ffffff;--line:#ddd9cf;--line2:#ebe7df;--fg:#1d1f24;--fg2:#565a63;--fg3:#7d818b;--accent:#285f86;--accent2:#9a5a2c;--mark:#1d1f24;--life:#c9d6e0;--grid:#e7e3da;--shadow:0 1px 2px rgba(30,32,40,.05),0 6px 18px rgba(30,32,40,.05);
+--display:"Noto Serif KR","Source Serif 4",Georgia,serif;--body:"Noto Sans KR",-apple-system,"Segoe UI","Apple SD Gothic Neo",Roboto,sans-serif;
+--math:"STIX Two Math","Cambria Math","Latin Modern Math","Noto Serif KR",Georgia,serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}
+*{box-sizing:border-box}html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font:16px/1.75 var(--body);background:var(--bg);color:var(--fg);overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:.55rem 1rem;display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap}
+header .brand{font-family:var(--display);font-weight:600;font-size:1.05rem;color:var(--fg)}
+header nav{display:flex;gap:.9rem;flex-wrap:wrap}header nav a{color:var(--fg2);font-size:.92rem;border-bottom:2px solid transparent}header nav a:hover{text-decoration:none;color:var(--fg)}header nav a.on{color:var(--fg);border-bottom-color:var(--accent2)}
+header .right{margin-left:auto;display:flex;gap:.6rem;align-items:center}
+header .hub{display:inline-flex;align-items:center;height:30px;padding:0 .8rem;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);font-size:.84rem;font-weight:600;white-space:nowrap}header .hub:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+header .lang{font-size:.88rem;color:var(--fg2);border:1px solid var(--line);border-radius:999px;padding:.15rem .7rem}header .lang:hover{text-decoration:none;color:var(--fg)}
+.theme{border:1px solid var(--line);background:transparent;color:var(--fg2);border-radius:999px;width:30px;height:30px;cursor:pointer;font-size:.9rem;line-height:1;padding:0}
+main{max-width:980px;margin:0 auto;padding:1.5rem 1rem 4rem;min-width:0}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.3;margin:.3rem 0 .6rem;text-wrap:balance}
+h2{font-family:var(--display);font-weight:600;font-size:1.25rem;line-height:1.35;margin:2.3rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--line);text-wrap:balance}
+h3{font-size:1.02rem;line-height:1.45;margin:1.6rem 0 .4rem}
+.eyebrow{color:var(--fg3);font-size:.86rem;margin:0}
+.hero{padding:.4rem 0 .4rem}.hero h1{font-size:clamp(1.8rem,4vw,2.5rem)}.lead{color:var(--fg2);font-size:1.06rem;max-width:68ch;margin:.2rem 0 .4rem}
+.meta{display:grid;grid-template-columns:max-content 1fr;gap:.15rem .9rem;font-size:.9rem;color:var(--fg2);margin:.3rem 0 .8rem;max-width:72ch}.meta dt{color:var(--fg3)}.meta dd{margin:0}
+.sum{border:1px solid var(--line);border-left:4px solid var(--accent2);border-radius:0 10px 10px 0;background:var(--card);padding:.7rem 1.1rem .75rem;margin:.6rem 0 1.2rem;max-width:76ch;box-shadow:var(--shadow)}
+.sum dl{margin:0}.sum dt{font-weight:700;font-size:.9rem;color:var(--fg);margin-top:.45rem}.sum dt:first-child{margin-top:0}.sum dd{margin:.05rem 0 0;line-height:1.65}
+:lang(ko) p,:lang(ko) li,:lang(ko) .lead,:lang(ko) blockquote,:lang(ko) figcaption,:lang(ko) .sum dd,:lang(ko) .meta dd{word-break:keep-all;overflow-wrap:anywhere}
+.prose p,.prose ul,.prose ol,.prose blockquote{max-width:72ch}.prose p{margin:.8rem 0}.prose ul,.prose ol{padding-left:1.3rem}.prose li{margin:.3rem 0}
+blockquote{border-left:4px solid var(--accent);background:var(--bg2);border-radius:0 10px 10px 0;padding:.75rem 1.1rem;margin:.8rem 0 1rem;font-family:var(--display);font-weight:400}blockquote p{margin:0}
+code{font-size:.88em;background:var(--bg2);border-radius:4px;padding:.05rem .3rem}
+.eq{font-family:var(--math)}p.eqblock{display:flex;align-items:baseline;gap:1rem;justify-content:space-between;max-width:52ch;margin:1rem 0 1rem 1.2rem;padding:.55rem 1rem;background:var(--bg2);border-radius:8px;font-size:1.08rem}p.eqblock .eqno{color:var(--fg3);font-size:.9rem;font-family:var(--body)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.6rem 0}th,td{border-bottom:1px solid var(--line2);padding:.42rem .6rem;text-align:left;vertical-align:top}
+thead th{color:var(--fg2);font-weight:600;font-size:.84rem;border-bottom:1px solid var(--line)}tbody tr:nth-child(even){background:color-mix(in srgb,var(--bg2) 55%,transparent)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td.v{white-space:nowrap}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 .3rem;margin:.6rem 0 1rem}.wrap table{margin:0}.wrap th,.wrap td{overflow-wrap:normal;word-break:normal;min-width:4.5em}:lang(ko) .wrap td{word-break:keep-all}
+.wrap td:first-child,.wrap th:first-child{min-width:0}
+figure{margin:1.2rem 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1rem .8rem;box-shadow:var(--shadow)}
+.chart{overflow-x:auto;-webkit-overflow-scrolling:touch}.chart svg{min-width:860px}
+svg{max-width:100%;height:auto;display:block}svg text{font-family:var(--body);fill:var(--fg2);font-size:13px}svg text.ttl{fill:var(--fg);font-size:15px;font-weight:700}svg text.axt{fill:var(--fg);font-size:13px;font-weight:600}svg text.lg{font-size:12.5px}
+svg .grid{stroke:var(--grid)}svg .ax{stroke:var(--line)}svg .life{fill:var(--life)}svg .mk-first{fill:var(--mark)}svg .mk-cmp{fill:var(--card);stroke:var(--mark);stroke-width:1.6}svg .mk-base{fill:var(--accent2)}
+svg g.m:hover .mk-first,svg g.m:hover .mk-base{stroke:var(--accent);stroke-width:2}svg g.m:hover .mk-cmp{stroke:var(--accent)}
+details{margin-top:.6rem}summary{cursor:pointer;color:var(--fg2);font-size:.88rem}
+.vf{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0 .2rem;font-size:.86rem;align-items:center}.vf span{color:var(--fg3);margin-right:.2rem}
+.vf button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:.15rem .7rem;cursor:pointer}.vf button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.pn{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:2.4rem;padding-top:1rem;font-size:.92rem}.pn a[rel=next]{margin-left:auto;text-align:right}.pn small{display:block;color:var(--fg3)}
+footer{border-top:1px solid var(--line);color:var(--fg3);font-size:.82rem;padding:1.2rem;text-align:center}
+@media(max-width:640px){header{gap:.6rem}header .right{gap:.5rem;margin-left:0}main{padding:1.2rem 1rem 4rem}p.eqblock{margin-left:0}.meta{grid-template-columns:1fr}.meta dt{margin-top:.25rem}}
+
+h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,.9rem)}
+@media(min-width:900px){body{overflow-x:clip}h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,3.9rem)}.sibs{top:var(--hh,3.9rem);max-height:calc(100vh - var(--hh,3.9rem) - .8rem)}}
+.hx{margin-left:.45rem;font-family:var(--body);font-size:.8em;font-weight:400;color:var(--fg3);opacity:0;transition:opacity .15s}.hx:hover{text-decoration:none;color:var(--accent)}
+h2:hover .hx,h3:hover .hx,.hx:focus-visible{opacity:1}@media(hover:none){.hx{opacity:.6}}
+nav.toc{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:.7rem 1rem .8rem;margin:1.3rem 0 .2rem;font-size:.92rem;max-width:72ch}
+nav.toc b{display:block;font-size:.84rem;font-weight:600;color:var(--fg2);margin-bottom:.3rem}
+nav.toc ul{list-style:none;margin:0;padding:0;columns:2;column-gap:1.8rem;max-width:none}nav.toc li{margin:0;padding:.14rem 0;break-inside:avoid;line-height:1.5}
+@media(max-width:640px){nav.toc ul{columns:1}}
+.chlist{margin:.1rem 0 1rem;font-size:.92rem}.chlist summary{font-size:.92rem}.chlist summary small{color:var(--fg3);margin-left:.4rem}
+.chlist ol,.chlist .box{list-style:none;margin:.5rem 0 .4rem;padding:.6rem 1rem .7rem;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:72ch}
+.chlist li{margin:0;padding:.16rem 0;line-height:1.5}.chlist li small{color:var(--fg3);margin-left:.35rem;white-space:nowrap}
+.chlist a[aria-current]{color:var(--fg);font-weight:600}.chlist p{margin:.3rem 0 0;font-size:.88rem}
+.chlist .tree,.chlist .tree ul{list-style:none;margin:0;padding:0}.chlist .tree>li{padding:.3rem 0}.chlist .tree>li>a{font-weight:600}
+.chlist .tree ul{padding-left:1rem;font-size:.95em}.chlist .box b{display:block;margin:.7rem 0 .1rem;font-size:.84rem;font-weight:600;color:var(--fg2);border-top:1px solid var(--line2);padding-top:.6rem}
+.totoc{position:fixed;right:.9rem;bottom:.9rem;z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow)}
+.tolang{position:fixed;bottom:.9rem;right:calc(.9rem + var(--tocw,0px));z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.tolang.show{opacity:1;visibility:visible}.tolang:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.totoc:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.navjs .totoc{opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.navjs .totoc.show{opacity:1;visibility:visible}
+@media print{.totoc,.tolang,.hx{display:none}}
+</style></head><body>
+<header><a class="brand" href="index.html">원전으로 읽는 경제사상사</a><nav><a href="index.html">처음</a><a href="index.html#pages" class="on">면</a><a href="method.html">방법</a></nav>
+<div class="right"><a class="hub" href="https://bowonkwon.github.io/">공개 자료 허브</a><button id="theme" class="theme" type="button" aria-label="테마">◑</button><a class="lang" href="../en/say.html">English</a></div></header>
+<main><p class="eyebrow">17면 가운데 6번째 · 장바티스트 세이</p><h1>장바티스트 세이 『정치경제학 개론』 — 판로</h1><dl class="meta"><dt>저작</dt><dd>『정치경제학 개론』 1803 「판로에 관하여」</dd><dt>기준 본문</dt><dd>초판 1803(2권)</dd><dt>대조</dt><dd>3판 1817 · 4판 1819 · 5판 1826(2판 1814 은 2권 목차만)</dd></dl><aside class="sum" aria-label="요약"><dl><dt>무엇을 보는 면인가</dt><dd>세이 『정치경제학 개론』의 판로(débouchés) 대목을 1803 초판에서 읽고 3·4·5판(1817·1819·1826)의 15장과 대조해, 흔히 도는 통념 세 줄을 원문과 맞대 본다.</dd><dt>무엇이 보이는가</dt><dd>확인한 네 판(1803·1817·1819·1826)의 판로 대목에 공급(offre)이 수요를 만든다는 꼴의 문장은 없다. 1803 초판은 「생산물 일반에 대한 수요는 언제나 생산물의 합과 같다」(2권 175–176면)고 쓰고, 「생산이 판로를 연다」는 문장은 3판(1817) 142면에서, 생산물이 「여러 수요를 낳는다(font naître des demandes diverses)」는 문장은 같은 판 155면에서 확인된다. 그 영어 구는 케인스 『일반이론』(1936) 18면에서 세이와 리카도 이래 고전파가 가르친 것으로 나온다.</dd><dt>조심할 것</dt><dd>2판(1814) 15장 본문은 보지 못해 2권 목차 요약으로만 적었다. 세이는 특정 상품이 남아도는 일은 처음부터 인정했고, 「생각할 수 없다」고 한 것은 한 나라 생산물이 「일반적으로」 너무 많아지는 경우다(1803 2권 179면).</dd></dl></aside><details class="chlist"><summary>면 목록 <small>17면 가운데 6번째</small></summary><ol><li><a href="quesnay.html">1. 경제표 — 프랑수아 케네</a></li><li><a href="smith-division-of-labour.html">2. 분업 — 애덤 스미스</a></li><li><a href="smith-price.html">3. 가격 — 애덤 스미스</a></li><li><a href="smith-invisible-hand.html">4. 보이지 않는 손 — 애덤 스미스</a></li><li><a href="malthus.html">5. 두 비율 — 토머스 로버트 맬서스</a></li><li><a href="say.html" aria-current="page">6. 판로 — 장바티스트 세이</a> <small>지금 읽는 면</small></li><li><a href="ricardo.html">7. 외국 무역 — 데이비드 리카도</a></li><li><a href="mill.html">8. 소유 — 존 스튜어트 밀</a></li><li><a href="marx.html">9. 상품 — 카를 마르크스</a></li><li><a href="jevons.html">10. 효용과 교환 — 윌리엄 스탠리 제번스</a></li><li><a href="menger.html">11. 가치론 — 카를 멩거</a></li><li><a href="walras.html">12. 라레테 — 레옹 왈라스</a></li><li><a href="marshall.html">13. 가위의 두 날 — 앨프리드 마셜</a></li><li><a href="pareto.html">14. 소득 곡선 — 빌프레도 파레토</a></li><li><a href="veblen.html">15. 과시적 소비 — 소스타인 베블런</a></li><li><a href="pigou.html">16. 사회적 순생산물 — 아서 세실 피구</a></li><li><a href="schumpeter.html">17. 창조적 파괴 — 조지프 슘페터</a></li></ol><p><a href="index.html#pages">면 목록</a></p></details><div class="prose"><nav class="toc" id="toc" aria-label="이 면의 절"><b>이 면의 절</b><ul><li><a href="#about">이 면에서 읽는 것</a></li><li><a href="#ed1803-ch22">1803 초판 1편 22장 「Des Débouchés」 (1권 152–155면)</a></li><li><a href="#ed1803-ch5">1803 초판 4편 5장 — 판로설의 다른 절반 (2권 173–180면)</a></li><li><a href="#ch15">2~5판의 15장 — 무엇이 들어왔나</a></li><li><a href="#keynes">『일반이론』은 세이를 어떻게 요약했나 (1936 런던판, 면 단위)</a></li><li><a href="#myths">통념 대 원문</a></li><li><a href="#editions">판 차이</a></li><li><a href="#later">뒤의 해석</a></li><li><a href="#related">같은 사이트의 면</a></li><li><a href="#sources">출처</a></li></ul></nav><h2 id="about">이 면에서 읽는 것<a class="hx" href="#about" aria-label="‘이 면에서 읽는 것’ 절로 바로 가는 링크">#</a></h2>
+<p>장바티스트 세이(Jean-Baptiste Say, 1767–1832)의 『정치경제학 개론(Traité d'économie politique)』은 1803년 파리 Deterville 에서 두 권으로 나왔다. 이 면은 「판로(débouchés)」 대목을 원판에서 읽고, 판마다 무엇이 들어오고 빠졌는지를 적는다. 『일반이론』이 세이를 어떻게 요약했는지는 면 단위로만 적는다(그 영어 구의 첫 출처를 찾는 일은 이 면의 범위 밖이다).</p>
+<p>1803 초판에서 판로설은 두 권에 나뉘어 있다. 1권 1편 22장(3면 반)이 「생산물은 생산물로 산다」를, 2권 4편 5장이 수요와 생산의 관계와 과잉 문제를 다룬다. 2판(1814)부터는 1편 15장 「Des débouchés」가 판로를 맡는다.</p>
+<p><strong>원문.</strong> 기준 본문은 1803 초판 두 권의 스캔이다. 1권은 겐트 대학 사본(표제면 「TOME I … AN XI — 1803」), 2권은 로잔 대학 사본(「TOME II」)이다. 1권 22장의 인용은 이 사본 하나의 면 그림으로 확정했다. 대조한 뒤 판은 3판(1817, 나폴리 국립도서관 사본 1권), 4판(1819, 1권), 5판(1826, 미시간 대학 사본 1권)의 15장이다. 2판(1814)은 Internet Archive 에 2권만 있어 15장 본문을 보지 못했고, 2권 끝 분석 목차와 「Épitome」 항목만 읽었다. 1841년 사후판은 쓰지 않았다. 판은 표제면 그림으로 정했다. 번역은 직접 했다.</p>
+<p><strong>위치 표기.</strong> 1803 초판은 「1권 1편 22장」·「2권 4편 5장」, 3~5판은 「1권 1편 15장」이다. 면은 각 판의 인쇄 면이다.</p>
+<p><strong>표기.</strong> 원문 인용은 면 그림으로 확정한 것이다. 「OCR」은 스캔에서 기계로 읽어 낸 글자층을 말한다. 3판 사본은 번짐이 심해 OCR 이 많이 깨지므로, 「없다」는 판정은 OCR 검색만으로 하지 않고 면 그림을 본 것만 쓴다.</p>
+<h2 id="ed1803-ch22">1803 초판 1편 22장 「Des Débouchés」 (1권 152–155면)<a class="hx" href="#ed1803-ch22" aria-label="‘1803 초판 1편 22장 「Des Débouchés」 (1권 152–155면)’ 절로 바로 가는 링크">#</a></h2>
+<p>장은 152면에서 시작해 155면 다섯째 줄에서 끝난다(각주 하나).</p>
+<p>출발점은 분업이다. 「Chaque producteur produit d'une certaine marchandise une quantité fort supérieure à sa consommation.」(152면) — 모든 생산자는 어떤 상품을 자기 소비보다 훨씬 많이 생산한다. 농부·모자 장수·식료품 도매상의 예를 든 뒤, 자기 생산물을 남의 생산물과 바꾸는 교환이 「판로라고 부르는 것」을 그 생산물에 제공한다고 정의한다(152면). 화폐는 큰 도시의 벽보나 광고지처럼 거래할 사람들을 이어 줄 뿐이고, 한 해가 끝나면 생산자 손에 남는 현금은 처음과 거의 같다(152–153면).</p>
+<blockquote>
+<p>Ceci montre, j'espère, que ce n'est point tant l'abondance de l'argent qui rend les débouchés faciles, que l'abondance des autres produits en général. C'est une des vérités les plus importantes de l'Économie politique.</p>
+</blockquote>
+<p><strong>옮김.</strong> 이것으로 판로를 쉽게 하는 것은 돈이 많은 것이라기보다 다른 생산물 일반이 많은 것임이 드러났으리라 본다. 정치경제학에서 가장 중요한 진리의 하나다(153면).</p>
+<p>미개한 부족 가운데 혼자 부지런한 사람은 거친 식량만 사고 남는 것을 처분할 데가 없지만, 그 나라 생산이 늘고 다양해지면 모든 생산물이 자리를 찾는다(153–154면).</p>
+<blockquote>
+<p>L'argent ne remplit qu'un office passager dans ce double échange. Les échanges terminés, il se trouve qu'on a payé des produits avec des produits.</p>
+<p>En conséquence quand une nation a trop de produits dans un genre, le moyen de les écouler est d'en créer d'un autre genre.</p>
+</blockquote>
+<p><strong>옮김.</strong> 돈은 이 이중 교환에서 잠깐의 역할만 한다. 교환이 끝나고 보면 생산물로 생산물을 치른 것이다. 그러므로 한 나라가 어떤 종류의 생산물을 너무 많이 가졌으면, 그것을 처분하는 방법은 다른 종류의 생산물을 만드는 것이다(154면).</p>
+<p><strong>풀이.</strong> 「너무 많은(trop de produits)」 상태가 이 장 안에 이미 있다. 다만 「한 종류에서」다. 장의 나머지는 수출을 다룬다. 교환할 물건을 더 만들 수 없을 때, 그리고 국내가 대지 못하는 생산물(다른 기후의 과일)을 사는 수단일 때는 수출이 이롭다고 하면서도, 수출은 「국내 소비의 보충일 뿐이며 그보다 덜 이롭다」고 본다(154–155면, 스튜어트·포르보네를 비판하는 각주).</p>
+<h2 id="ed1803-ch5">1803 초판 4편 5장 — 판로설의 다른 절반 (2권 173–180면)<a class="hx" href="#ed1803-ch5" aria-label="‘1803 초판 4편 5장 — 판로설의 다른 절반 (2권 173–180면)’ 절로 바로 가는 링크">#</a></h2>
+<p>2권 4편 「Des revenus」의 5장 「Suivant quelles proportions la valeur des produits se distribue entre les trois sources de production」(173면)은 노동·자본·토지라는 생산수단에 대한 수요를 묻다가 판로 문제로 넘어간다. 2권 찾아보기의 「Écoulement (défaut d')」 항목도 이 자리(177면)를 가리킨다.</p>
+<h3>소비는 결과다 (175–176면)</h3>
+<blockquote>
+<p>La consommation n'est point une cause : elle est un effet. Pour consommer il faut acheter ; or on n'achète qu'avec ce qu'on a produit.</p>
+</blockquote>
+<p><strong>옮김.</strong> 소비는 원인이 아니라 결과다. 소비하려면 사야 하고, 사는 것은 자기가 생산한 것으로만 한다(175면).</p>
+<blockquote>
+<p>La demande des produits en général est donc toujours égale à la somme des produits</p>
+<p>Un produit consommé par son auteur est un produit qui a été offert et demandé par la même personne. Il fait partie du total des produits offerts, et du total des produits demandés.</p>
+</blockquote>
+<p><strong>옮김.</strong> 그러므로 생산물 일반에 대한 수요는 언제나 생산물의 합과 같다(175–176면). (이 문장에 붙은 각주) 자기가 만든 것을 자기가 소비하면 그 생산물은 같은 사람이 내놓고 같은 사람이 원한 것이다. 내놓은 생산물 합계에도, 원한 생산물 합계에도 들어간다(176면).</p>
+<p><strong>풀이.</strong> 이 판에서 공급·수요 항등(언제나 같다는 관계)에 가장 가까운 문장이다. 「offert(내놓은)」와 「demandé(원한)」가 짝을 이루고, 말하는 것은 「수요 = 생산물의 합」이다. 각주가 밝히듯 만든 사람이 스스로 소비하는 생산물도 내놓은 합계와 원한 합계에 함께 든다. 그러니 이 항등은 개별 상품의 값과 수량에서 공급과 수요가 늘 같다는 말이 아니라, 생산물 전체를 모은 합계에 관한 말이다. 그 앞에서는 방향까지 적는다. 「La quantité de produits demandés, est-elle donc déterminée par la quantité de produits créés ? Sans aucun doute.」(175면 — 그렇다면 수요되는 생산물의 양은 만들어진 생산물의 양이 정하는가? 의심할 여지가 없다.) 「공급이 수요를 창출한다」는 꼴의 문장은 아니지만, 생산이 수요를 정한다는 뜻은 원문에 있다. 177면에는 「c'est en ouvrir de nouveaux que de favoriser la production」도 있다. 앞 문장과 함께 옮기면 「소비를 줄인다고 판로를 닫는 것이 아니다. 생산을 북돋는 것이 새 판로를 여는 것이다.」 같은 177면의 각주(다음 단락 첫 문장 「Si la production n'est pas bornée par l'étendue de la consommation」에 붙는다)는 여기서 말하는 소비가 비생산적 소비뿐이라고 밝힌다.</p>
+<p>같은 면은 두 가지를 덧붙인다. 「On voit que le meilleur moyen d'ouvrir des débouchés aux produits est de les multiplier et non de les détruire.」(176면 — 생산물에 판로를 여는 가장 좋은 방법은 생산물을 늘리는 것이지 없애는 것이 아니다.) 그리고 「Il ne serait pas vrai de dire que la somme des productions ne peut pas excéder celle des consommations.」(176면 — 생산의 합이 소비의 합을 넘을 수 없다고 말하면 틀린다.) 생산물의 일부를 쌓아 둘(accumuler) 수 있고, 쌓아 두는 것도 판로라는 것이다.</p>
+<h3>팔리지 않는 상품이 있다면 (178면)</h3>
+<p>반론을 받는다. 팔리지 않는 상품이 있다면 생산수단이 소비 능력보다 많이 쓰인 것 아니냐.</p>
+<blockquote>
+<p>Nullement; l'engorgement n'a lieu que lorsqu'il y a trop de moyens de production appliqués à un genre de production et pas assez à un autre.</p>
+<p>Le défaut d'écoulement vient donc non de la surabondance, mais d'un emploi défectueux des moyens de production.</p>
+</blockquote>
+<p><strong>옮김.</strong> 전혀 그렇지 않다. 과잉 적체는 생산수단이 한 생산 부문에는 너무 많이, 다른 부문에는 너무 적게 쓰일 때에만 생긴다. 판로가 막히는 것은 남아돌아서가 아니라 생산수단을 잘못 썼기 때문이다(178면).</p>
+<p><strong>풀이.</strong> 예는 내륙의 밀이다. 그곳에 공장이 들어서 자금과 일손 일부가 그리로 가면 밀과 공산품이 모두 쉽게 팔린다(178면).</p>
+<h3>「일반적으로」 너무 많아질 수는 없다 (178–180면)</h3>
+<p>가르니에(스미스 프랑스어 역자)가 오래된 나라에서는 해마다의 생산물이 비례하는 소비에 흡수되지 않으면 유통을 막을 것이라고 한 데 대한 답이다(178–179면).</p>
+<blockquote>
+<p>Je conçois que la circulation peut être obstruée par de certains produits trop abondans; c'est un mal qui ne peut jamais être que passager, car on cesse bientôt de se livrer à une production, dont les produits excèdent les besoins et tombent dans l'avilissement, pour s'occuper de la production des denrées recherchées; mais je ne conçois pas que les produits de l'industrie d'une nation en général, puissent jamais être trop abondans, car l'un donne les moyens d'acheter l'autre.</p>
+</blockquote>
+<p><strong>옮김.</strong> 유통이 어떤 생산물이 너무 많아서 막힐 수 있다는 것은 나도 안다. 그것은 지나가는 해악일 수밖에 없다. 생산물이 필요를 넘어 값이 떨어지는 생산은 곧 그만두고 찾는 재화의 생산으로 옮겨 가기 때문이다. 그러나 한 나라 산업의 생산물이 일반적으로 너무 많아질 수 있다는 것은 생각할 수 없다. 하나가 다른 하나를 살 수단을 주기 때문이다(179면).</p>
+<p><strong>풀이.</strong> 이 대목의 결론은 생산수단에 대한 수요가 생산의 크기에 달렸다는 것이고, 그 말을 「qu'une nation a toujours les moyens d'acheter tout ce qu'elle produit」(180면 — 한 나라는 언제나 자기가 생산하는 것을 모두 살 수단을 가진다)로 바꿔 말한다. 샤를 6세 치세보다 적어도 「두세 배」 더 사는 오늘의 프랑스가 그 증거로 나온다(180면).</p>
+<h2 id="ch15">2~5판의 15장 — 무엇이 들어왔나<a class="hx" href="#ch15" aria-label="‘2~5판의 15장 — 무엇이 들어왔나’ 절로 바로 가는 링크">#</a></h2>
+<p>2판부터는 「1편 15장 Des débouchés」가 판로를 맡는다. 1803 2권 4편 5장에 있던 샤를 6세 치세와의 비교도 15장으로 옮겨 왔다(「적어도 두세 배」가 「여섯이나 여덟 배」로 바뀜. 3판은 143면 각주, 4판은 150–151면 본문). 장의 길이는 OCR 낱말 수로 1803 22장 약 790, 3판 약 4,400, 4판 약 4,900, 5판 약 5,200 이다(면 머리·각주 포함, 장 경계 면의 앞뒤 장 일부 포함 — 크기 비교용 근사).</p>
+<h3>2판(1814)</h3>
+<p>15장 본문은 보지 못했다(1권이 없다). 2권 끝 「Table analytique」(382면)가 1권 15장을 이렇게 요약한다. 「Chap. 15. Des Débouchés … 143」, 「On n'achète des produits qu'avec des produits.」, 「Le défaut d'écoulement de plusieurs produits vient de la rareté de plusieurs autres.」, 그리고 「1re·2e·3e·4e Conséquence」 넷(생산이 활발할수록 판로가 쉽다 / 모두가 모두의 번영에 이해가 걸린다 / 외국 생산물을 사도 국내 산업에 해가 없다 / 소비와 파괴를 부추기는 것은 상업을 돕는 것이 아니다)과 「Tableau des progrès et du déclin d'une nation」. 다음 장이 160면에서 시작하므로 15장은 143–159면, 17면에 걸쳤을 것이다(목차 쪽수에서 센 것이고 본문은 대조하지 않았다). 같은 권의 「Épitome」 「DÉBOUCHÉS」 항목(444–445면)도 같은 내용을 적는다.</p>
+<h3>3판(1817, 141–156면)</h3>
+<p>지금 인용되는 문장들이 여기서 확인된다.</p>
+<blockquote>
+<p>que c'est la production qui ouvre des débouchés aux produits</p>
+</blockquote>
+<p><strong>옮김.</strong> 생산이 생산물에 판로를 연다(142면, 「첫눈에는 역설로 보이지만」이라는 단서와 함께).</p>
+<blockquote>
+<p>Il est bon de remarquer qu'un produit créé offre, dès cet instant, un débouché à d'autres produits pour tout le montant de sa valeur.</p>
+</blockquote>
+<p><strong>옮김.</strong> 만들어진 생산물은 그 순간부터 자기 가치 전액만큼 다른 생산물에 판로를 제공한다는 점을 짚어 둘 만하다(145면).</p>
+<p><strong>풀이.</strong> 과잉에 대한 대답은 1803 과 같은 방향이다. 「un défaut d'écoulement d'un produit, ou même d'un grand nombre de produits, n'est que le résultat d'un engorgement dans un ou plusieurs des canaux de l'industrie」(146면 — 한 생산물, 또는 많은 생산물의 판로 막힘도 하나나 여러 산업 경로의 적체 결과일 뿐이다)이고, 모자라는 생산물의 생산이 타격을 입어서 남는 생산물이 팔리지 않는다고 한다(146면). 잘 팔리지 않는 시기가 다른 재화의 값이 치솟는 시기라는 관찰과 1811·1812·1813년 프랑스의 예(각주)도 3판에 이미 있다(147면). 장 끝 「쇠퇴하는 나라」 단락에는 「il y a toujours plus de marchandise offerte que de marchandise vendue」(156면 — 내놓은 상품이 팔린 상품보다 언제나 많다)라는 문장이 있다. 생산이 소비된 가치를 메우지 못하는 나라의 모습이다.</p>
+<h3>4판(1819, 148–165면)</h3>
+<p>과잉 대목이 「Certains produits surabondent, parce que d'autres sont venus à manquer.」(154면 — 어떤 생산물이 남는 것은 다른 생산물이 모자라게 되었기 때문이다)로 짧아진다. 시스몽디 『신원리』가 영국 상품의 해외 과잉을 「너무 생산할 수 있다」는 증거로 든 데 대한 반박 각주(155–156면)가 새로 들어왔고(3판의 같은 각주는 시스몽디 없이 147–148면에서 끝난다), 그 끝에 이 장의 범위를 스스로 좁히는 문장이 있다.</p>
+<blockquote>
+<p>Le sens de ce chapitre-ci n'est pas qu'on ne puisse pas produire d'une certaine marchandise trop en proportion des autres; mais seulement que ce qui favorise le plus le débit d'une marchandise, c'est la production d'une autre …</p>
+</blockquote>
+<p><strong>옮김.</strong> 이 장의 뜻은 어떤 상품을 다른 상품에 비해 너무 많이 생산할 수 없다는 것이 아니라, 한 상품의 판매를 가장 잘 돕는 것이 다른 상품의 생산이라는 것뿐이다(156면, 「trop」은 원문에서 기울임).</p>
+<p><strong>풀이.</strong> 소비한 생산물은 닫힌 판로라는 문장, 곧 「La même raison, qui fait qu'un nouveau produit créé est un débouché ouvert, veut qu'un produit consommé ou détruit soit un débouché fermé.」(163면)는 3판에도 있다(OCR, 154면). 장 끝에 쇠퇴하는 생산의 결과와 처방(「Économie, activité intelligente et liberté」, 165면)이 있다.</p>
+<h3>5판(1826, 175–196면)</h3>
+<p>「un produit créé」가 「un produit terminé」로 바뀌었다(183면). 시스몽디 각주의 범위 문장은 「trop en proportion des besoins」(필요에 비해 너무 많이)로 바뀌고 「le plus」가 빠졌다(187면). 그 아래에 영역자 프린셉(C. R. Prinsep)의 주를 옮겨, 시스몽디의 견해를 맬서스가, 세이의 견해를 리카도가 받아들였고 세이와 맬서스 사이에 논쟁이 생겼으며 이 장의 논거가 확인이 필요하면 『맬서스에게 보내는 편지』(1820)에서 찾을 수 있다고 적는다(187면). 넷째 귀결은 「la consommation pure et simple, celle qui n'a d'autre objet que de provoquer de nouveaux produits, ne contribue point à la richesse du pays」(191면, OCR)로 고쳐지고, 나폴레옹의 수놓은 궁정복과 대영국 밀무역 허가(licences)의 예가 붙었다(191–193면). 4판 끝의 「쇠퇴하는 생산」 단락은 이 판의 15장에서 보이지 않는다(OCR 전권에서 「barbarie prennent」 0회, 194–196면 그림). 대신 생산이 끝없이 늘 수 있느냐는 물음에 답하는 단락이 들어왔다(194–196면).</p>
+<blockquote>
+<p>L'expérience ne nous a jamais offert encore l'exemple d'une nation complétement pourvue de tous les produits qu'elle est en état de créer et de consommer …</p>
+<p>Au-delà d'un certain point, les difficultés qui accompagnent la production, et qui sont en général surmontées par les services productifs, s'accroissent dans une proportion plus rapide, et ne tardent pas à surpasser la satisfaction qui peut résulter de l'usage qu'on fait du produit.</p>
+<p>c'est-à-dire qu'il serait de plus en plus difficile de trouver dans le prix des produits une juste indemnité de leurs frais de production.</p>
+</blockquote>
+<p><strong>옮김.</strong> 경험은 한 나라가 자기가 만들고 소비할 수 있는 모든 생산물을 다 갖춘 예를 아직 보여 준 적이 없다(195면). … 어떤 지점을 넘으면 생산에 따르고 일반적으로 생산적 서비스가 이겨 내는 어려움이 더 빠른 비율로 커져, 생산물을 써서 얻는 만족을 곧 넘어선다(195면). … 곧 생산물의 값에서 생산비에 맞는 보상을 찾기가 점점 어려워질 것이다(196면).</p>
+<p><strong>풀이.</strong> 그래도 결론은 「생산물은 나라들이 필요가 많고 교환에 내놓을 것이 많을수록 잘 팔린다」이다(196면).</p>
+<h2 id="keynes">『일반이론』은 세이를 어떻게 요약했나 (1936 런던판, 면 단위)<a class="hx" href="#keynes" aria-label="‘『일반이론』은 세이를 어떻게 요약했나 (1936 런던판, 면 단위)’ 절로 바로 가는 링크">#</a></h2>
+<p>이 절은 케인스 『고용·이자·화폐의 일반이론』(1936)의 문장을 옮기지 않고 면과 요지만 적는다(판권 기준은 <a href="method.html">판을 정한 방법</a>).</p>
+<ul>
+<li><strong>18면(2장 Ⅵ절).</strong> 세이와 리카도 이래 고전파 경제학자들이 공급은 스스로 수요를 창출한다고 가르쳤다고 쓴다. 그 뜻은 생산비 전체가 총계로, 직접이든 간접이든, 반드시 그 생산물을 사는 데 쓰인다는 것이고, 케인스는 이것이 중요하지만 분명히 정의되지 않은 의미라고 단서를 붙인다. 이어서 인용하는 원문은 세이가 아니라 밀 『정치경제학 원리』 3권 14장 2절이다.</li>
+<li><strong>21–22면(2장 Ⅶ절).</strong> 고전파 이론이 기대는 가정의 셋째로, 공급이 스스로 수요를 창출한다는 것을 총수요가격이 모든 산출·고용 수준에서 총공급가격과 같다는 뜻으로 든다.</li>
+<li><strong>25–26면(3장).</strong> 25면은 고전파 교설이 예전에 「Supply creates its own Demand」라는 진술로 단정적으로 표현되곤 했다고 쓰면서, 대문자로 쓴 따옴표 속 문장의 주인을 밝히지 않는다. 26면은 「Say's law」를 산출 전체의 총수요가격이 모든 산출량에서 총공급가격과 같다는 것으로 정의하고, 그것이 완전고용에 장애가 없다는 명제와 같다고 한다. 「Say's law」는 케인스 자신의 정식화로 정의된다.</li>
+<li>두 스캔의 글자층 모두에서 본문의 「Say」는 세 곳(18·26·363면)이다. 찾아보기는 「Say, J. B., 3 n., 18, 363」·「Say's Law, 26」인데, 3면 각주(1장 주 1, 「classical economists」의 정의)에는 세이의 이름이 없다(그림 확인).</li>
+</ul>
+<h2 id="myths">통념 대 원문<a class="hx" href="#myths" aria-label="‘통념 대 원문’ 절로 바로 가는 링크">#</a></h2>
+<p>판정 기호: ✅ 원문과 맞다 · ⚠️ 일부만 맞거나 원문의 한정이 빠졌다 · ❌ 원문과 반대이거나 원문에 근거가 없다 · ❓ 이 면의 자료로는 판정하지 않는다. 「판」 칸은 판정에 쓴 판과 사본, 그리고 확인 방법(면 그림·OCR 검색)을 적는다.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>번호</th>
+<th>통념</th>
+<th>원문 (위치)</th>
+<th>판</th>
+<th>판정</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>「공급은 스스로 수요를 창출한다」는 세이의 문장이다</td>
+<td>1803 22장에는 명사 offre 가 없다(152–155면 그림). 가장 가까운 문장은 「La demande des produits en général est donc toujours égale à la somme des produits」(1803 2권 175–176면)와 그 각주의 「offert et demandé par la même personne」(176면). 3판 이후는 「c'est la production qui ouvre des débouchés aux produits」(1817 142면)와 「Les produits créés font naître des demandes diverses」(1817 155면, 1819 164면, 1826 194면). OCR 검색과 그림에 잡힌, offre·demande 를 짝지은 다른 자리(1803 2권 175면 첫머리 「l'offre totale et de la demande totale de chacun de ces moyens de production」, 191면 「l'offre des capitaux … relativement à la demande」, 194면 끝·195면(생산 서비스와 생산물의 공급·수요), 1814 2권 45면, 1819 204면, 1826 242면 — 뒤 셋은 OCR 로만 보았고 면 그림은 보지 않았다)는 공급·수요가 값을 움직이는 관계나 자본·생산 서비스의 공급·수요를 말한다. 영어 구는 『일반이론』 18면, 21면(22면으로 이어지는 문장), 25면(2회)이고, 25면은 따옴표 속 문장의 주인을 밝히지 않는다</td>
+<td>1803 초판 두 권(1권 <code>LWhDAAAAcAAJ</code>, 2권 <code>N7JDAAAAcAAJ</code>) OCR 전체 + 152–155·173–180면 그림, 3판(1817) 1권·4판(1819) 1권·5판(1826) 1권 OCR 전체와 15장 면 그림. 검색 단위: 낱말 머리 offr-·demand-·débouch-, 명사 「l'offre/la offre/d'offre/une offre」와 demand- 의 100자 안 동시 출현. OCR 이 깨뜨린 낱말(예: 1803 2권 175면 「l'offre totale」 → 「Tofifre」)은 그림을 본 장 범위에서만 보완했다. 2판(1814) 15장 본문은 대조하지 않았다</td>
+<td>❌ 확인한 판의 판로 대목에 「공급(offre)이 수요를 창출한다」는 꼴의 문장은 없다. 가장 가까운 꼴은 3판 이후의 「만들어진 생산물이 여러 수요를 낳는다」이다. 이 판정은 그 문장이 세이의 문언이라는 통념에 대한 것이다. 뜻은 가깝다. 1803 2권 175면은 「La quantité de produits demandés, est-elle donc déterminée par la quantité de produits créés ? Sans aucun doute.」라고 만들어진 생산물의 양이 수요되는 양을 정한다고 하고, 이어 「수요 = 생산물의 합」(175–176면)과 「c'est en ouvrir de nouveaux que de favoriser la production」(177면 — 생산을 북돋는 것이 새 판로를 여는 것이다)을 말한다</td>
+</tr>
+<tr>
+<td>2</td>
+<td>세이는 전반적 과잉생산(공황)이 일어날 수 없다고 했다</td>
+<td>「je ne conçois pas que les produits de l'industrie d'une nation en général, puissent jamais être trop abondans」(1803 2권 179면). 같은 문장 앞에서 특정 생산물의 과잉은 「passager」한 해악으로 인정하고, 원인을 생산수단의 잘못된 배분으로 본다(178–179면). 화폐: 판로를 쉽게 하는 것은 돈이 많은 것이라기보다 다른 생산물이 많은 것(1803 1권 153면). 생산 합이 소비 합을 넘을 수 없다는 말은 틀렸다(축적, 176면). 4판: 「Le sens de ce chapitre-ci n'est pas qu'on ne puisse pas produire d'une certaine marchandise trop en proportion des autres」(156면). 5판: 어떤 지점을 넘으면 값이 생산비를 갚기 어려워진다(195–196면). 3판 156면의 「plus de marchandise offerte que de marchandise vendue」는 쇠퇴하는 나라의 서술</td>
+<td>1803 초판 1권 152–155면·2권 173–180면 그림, 1817 145–146·156면 그림, 1819 153·156면 그림, 1826 183–184·187·195–196면 그림. 낱말 「crise」는 1803 두 권 OCR 에서 0회(1803 판 문맥상 「공황」에 해당하는 말은 「engorgement」「défaut d'écoulement」)</td>
+<td>⚠️ 1803 의 문장은 통념과 가깝다. 한 나라 생산물이 「일반적으로」 너무 많아지는 것을 「생각할 수 없다」고 했다. 그러나 원문은 특정 상품의 과잉과 판로 막힘을 처음부터 인정하고 그것을 부문 사이 배분의 잘못으로 설명한다. 4판은 이 장의 범위를 스스로 좁히고, 5판은 생산 증가의 한계를 인정한다. 쇠퇴하는 나라에서 가난한 계층이 늘 일거리를 찾지는 못한다는 서술은 있으나(3판 156면, 4판 165면), 그 원인은 생산의 쇠퇴로 설명된다</td>
+</tr>
+<tr>
+<td>3</td>
+<td>판로설은 1803 초판에 이미 완성되어 있었다</td>
+<td>1803: 1권 22장(152–155면, OCR 약 790 낱말)과 2권 4편 5장(175–180면)에 나뉘어 있다 — 생산물로 생산물을 산다(154면), 수요 = 생산물의 합(175–176면), 과잉은 배분의 잘못(178면), 한 나라는 생산한 것을 모두 살 수단을 가진다(180면). 3판 15장(141–156면, 약 4,400): 「c'est la production qui ouvre des débouchés」(142면), 「un produit créé offre, dès cet instant, un débouché」(145면), 네 귀결. 4판(약 4,900): 시스몽디 반박과 범위 문장(155–156면). 5판(약 5,200): 「produit terminé」(183면), 프린셉 주(187면), 생산 증가의 한계(194–196면)</td>
+<td>1803 초판 두 권, 2판(1814) 2권 분석 목차 382면(15장 143–159면, 네 귀결이 이미 보임 — 목차에서 센 것이고 본문은 대조하지 않았다), 3·4·5판 1권 15장. 낱말 수는 OCR 근사(면 머리·각주·경계 면 포함)</td>
+<td>⚠️ 명제들은 1803 에 있으나 두 권에 흩어져 있고 22장 자체는 3면 반이다. 「생산이 판로를 연다」「만들어진 생산물은 그 순간 판로를 연다」는 두 문장은 본문을 확인한 판 가운데 3판(1817)이 처음이다(2판 1권 본문은 대조하지 않았다). 네 귀결은 2판(1814) 2권 분석 목차(382면)에 이미 있고, 그 첫째가 「Plus la production est active, et plus les débouchés sont faciles.」다. 그 뒤에도 4·5판에서 범위 문장과 한계 단락이 더해졌다</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="editions">판 차이<a class="hx" href="#editions" aria-label="‘판 차이’ 절로 바로 가는 링크">#</a></h2>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>항목</th>
+<th>1803 초판</th>
+<th>2판 1814</th>
+<th>3판 1817</th>
+<th>4판 1819</th>
+<th>5판 1826</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>자리</td>
+<td>1권 1편 22장 + 2권 4편 5장</td>
+<td>1권 1편 15장(143–159면, 목차로)</td>
+<td>1편 15장 141–156면</td>
+<td>148–165면</td>
+<td>175–196면</td>
+</tr>
+<tr>
+<td>「생산물로 생산물을 산다」</td>
+<td>154면</td>
+<td>목차 「On n'achète des produits qu'avec des produits」</td>
+<td>145면</td>
+<td>153면</td>
+<td>183면</td>
+</tr>
+<tr>
+<td>「수요 = 생산물의 합」</td>
+<td>2권 175–176면</td>
+<td>대조하지 않음</td>
+<td>15장에서 이 문언은 찾지 못함(OCR)</td>
+<td>찾지 못함</td>
+<td>찾지 못함</td>
+</tr>
+<tr>
+<td>「생산이 판로를 연다」</td>
+<td>같은 문언 없음(2권 176면 「le meilleur moyen d'ouvrir des débouchés aux produits est de les multiplier」, 177면 「c'est en ouvrir de nouveaux que de favoriser la production」)</td>
+<td>대조하지 않음</td>
+<td>142면</td>
+<td>149면</td>
+<td>176면</td>
+</tr>
+<tr>
+<td>「만들어진 생산물은 그 순간 판로를 연다」</td>
+<td>없음</td>
+<td>대조하지 않음(Épitome 445면에 「ouvre dès ce moment un débouché」, 곧바로 소비로 없어지지 않는 한이라는 단서와 함께)</td>
+<td>145면 「produit créé」</td>
+<td>153면 「produit créé」</td>
+<td>183면 「produit terminé」</td>
+</tr>
+<tr>
+<td>과잉의 설명</td>
+<td>부문 사이 배분의 잘못(2권 178면)</td>
+<td>목차 「Le défaut d'écoulement … vient de la rareté de plusieurs autres」</td>
+<td>「engorgement dans un ou plusieurs des canaux」(146면)</td>
+<td>「Certains produits surabondent, parce que d'autres sont venus à manquer」(154면)</td>
+<td>같은 문장(184면)</td>
+</tr>
+<tr>
+<td>범위를 좁히는 문장</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>「trop en proportion des autres」(156면)</td>
+<td>「trop en proportion des besoins」, 「le plus」 빠짐(187면)</td>
+</tr>
+<tr>
+<td>생산 증가의 한계</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>194–196면 새 단락</td>
+</tr>
+</tbody>
+</table></div>
+<p>비교 단위: 「같은 문장」은 인용 낱말 단위이고 구두점은 따지지 않았다. 3판은 OCR 이 많이 깨져 표의 3판 칸은 면 그림을 본 문장만 적었다. 2판 15장 본문, 1841년 사후판, 미국판·영역은 대조하지 않았다.</p>
+<h2 id="later">뒤의 해석<a class="hx" href="#later" aria-label="‘뒤의 해석’ 절로 바로 가는 링크">#</a></h2>
+<p>케인스는 이 명제를 「총수요가격 = 총공급가격」으로 정식화한 뒤 유효수요 이론으로 비판했고, 랑게의 「세이 항등식」, 베커·보멀의 「세이 등식」, 「세이의 여러 법칙」 논의가 뒤따랐다. 이 면은 그 논의를 대조하지 않았다. 위 표의 판정은 원문에 그 문장이 있느냐만 다룬다. 1820년 무렵의 과잉생산 논쟁(맬서스·시스몽디 대 세이·리카도)은 5판 각주가 그 존재를 적는 데까지만 확인했다. 원문과 직접 맞닿는 현대 측정은 이 면에서 다루지 않는다.</p>
+<h2 id="related">같은 사이트의 면<a class="hx" href="#related" aria-label="‘같은 사이트의 면’ 절로 바로 가는 링크">#</a></h2>
+<ul>
+<li><a href="malthus.html">맬서스 『인구론』 1798 1–2장 — 두 비율</a></li>
+<li><a href="ricardo.html">리카도 『원리』 7장 — 외국무역</a></li>
+<li><a href="mill.html">밀 『정치경제학 원리』 2권 1장 — 소유</a></li>
+<li><a href="method.html">판을 정한 방법</a></li>
+</ul>
+<h2 id="sources">출처<a class="hx" href="#sources" aria-label="‘출처’ 절로 바로 가는 링크">#</a></h2>
+<p><strong>원문</strong>
+- Jean-Batiste Say, <em>Traité d'économie politique, ou simple exposition de la manière dont se forment, se distribuent, et se consomment les richesses</em>, Tome I, Paris: Deterville, An XI — 1803(초판). Ghent University 사본 스캔, Internet Archive — <a href="https://archive.org/details/bub_gb_LWhDAAAAcAAJ">https://archive.org/details/bub_gb_LWhDAAAAcAAJ</a> . 표제면·152–155면은 면 그림으로, 1권 전체는 OCR 로 보았다.
+- 같은 책 Tome II(초판). University of Lausanne 사본 스캔, Internet Archive — <a href="https://archive.org/details/bub_gb_N7JDAAAAcAAJ">https://archive.org/details/bub_gb_N7JDAAAAcAAJ</a> . 표제면·173·175·176·178·179·180면은 면 그림으로 보았다.
+- 같은 책 2판(Seconde édition entièrement refondue et augmentée d'un épitome …), Tome second, Paris: Antoine-Augustin Renouard, 1814. Complutense 사본 스캔, Internet Archive — <a href="https://archive.org/details/traitdconomiepo04saygoog">https://archive.org/details/traitdconomiepo04saygoog</a> . 분석 목차 382면·Épitome 444–445면.
+- 같은 책 3판(Troisième édition), Tome premier, Paris: Deterville, 1817. Biblioteca Nazionale di Napoli 사본 스캔, Internet Archive — <a href="https://archive.org/details/bub_gb_0gnSzOYRlSYC">https://archive.org/details/bub_gb_0gnSzOYRlSYC</a> . 1편 15장 141–156면.
+- 같은 책 4판(Quatrième édition corrigée et augmentée), Tome premier, Paris: Deterville, 1819. Internet Archive — <a href="https://archive.org/details/india.history.resource.18529">https://archive.org/details/india.history.resource.18529</a> . 1편 15장 148–165면.
+- 같은 책 5판(Cinquième édition, augmentée d'un volume), Tome premier, Paris: Rapilly, 1826. University of Michigan 사본 스캔, Internet Archive — <a href="https://archive.org/details/traitdconomiepo03saygoog">https://archive.org/details/traitdconomiepo03saygoog</a> . 1편 15장 175–196면.</p>
+<p><strong>면 번호와 요지만 적은 것</strong>
+- J. M. Keynes, <em>The General Theory of Employment, Interest and Money</em>, London: Macmillan, 1936. 3·18·21–22·25–26면. 문장은 옮기지 않았고, 구절 「Supply creates its own Demand」(25면)와 「Say's law」(26면), 3면 각주의 「classical economists」, 찾아보기의 두 표제만 적었다.</p>
+<p><strong>대조하지 않은 것</strong>
+- 2판(1814) 1권 15장 본문. 15장이 2판에서 이미 지금의 꼴이었는지는 목차 요약으로만 추정했다.
+- 1803 1권 22장의 둘째 사본.
+- 3판 15장 가운데 면 그림을 보지 않은 면의 문언(OCR 품질이 나쁘다).
+- 1841년 사후판, 『맬서스에게 보내는 편지』(1820), 시스몽디 『신원리』(1819)의 해당 대목.</p><a class="totoc" href="#toc" aria-label="이 면의 절 목록으로">↑ 목차</a></div><nav class="pn"><a rel="prev" href="malthus.html"><small>앞 면</small>두 비율 — 토머스 로버트 맬서스</a><a rel="next" href="ricardo.html"><small>다음 면</small>외국 무역 — 데이비드 리카도</a></nav></main>
+<footer>원전으로 읽는 경제사상사 · 판 1.0 · 생성 2026-12-04 · <a href="https://github.com/BowonKwon/Economic-Classics-Original">GitHub</a> · 공개 자료 허브 <a href="https://bowonkwon.github.io/">bowonkwon.github.io</a></footer>
+<script>(function(){var k="eco-theme",r=document.documentElement,b=document.getElementById("theme");function ap(v){if(v)r.setAttribute("data-theme",v);else r.removeAttribute("data-theme");if(b)b.textContent=v==="dark"?"\u263E":v==="light"?"\u2600":"\u25D1"}var cur="";try{cur=localStorage.getItem(k)||""}catch(e){}ap(cur);if(b)b.addEventListener("click",function(){cur=cur===""?"light":cur==="light"?"dark":"";try{if(cur)localStorage.setItem(k,cur);else localStorage.removeItem(k)}catch(e){}ap(cur)})})();
+(function(){var f=document.querySelector(".vf");if(!f)return;f.hidden=false;var rows=document.querySelectorAll("#mt tbody tr");f.addEventListener("click",function(e){var t=e.target.closest("button");if(!t)return;var v=t.getAttribute("data-v");f.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===t?"true":"false")});rows.forEach(function(r){r.hidden=!!v&&r.getAttribute("data-v")!==v})})})();(function(){var d=document,r=d.documentElement,h=d.querySelector("header"),SF=900,m=SF&&window.matchMedia?matchMedia("(min-width:"+SF+"px)"):null;r.classList.add("navjs");function gap(){var on=h&&m&&m.matches&&window.CSS&&CSS.supports&&CSS.supports("overflow-x","clip");r.style.setProperty("--hh",on?(h.offsetHeight+12)+"px":".9rem")}gap();addEventListener("resize",gap);addEventListener("load",gap);var c=d.querySelector("nav.toc"),p=d.querySelector(".totoc");function pill(){p.classList.toggle("show",c.getBoundingClientRect().bottom<0)}if(c&&p){addEventListener("scroll",pill,{passive:true});addEventListener("resize",pill);pill()}var hl=d.querySelector("header a.lang,header .lang a");if(h&&hl){var fl=d.createElement("a");fl.className="tolang";fl.href=hl.getAttribute("href");fl.textContent=hl.textContent;d.body.appendChild(fl);function lp(){var off=h.getBoundingClientRect().bottom<0;fl.classList.toggle("show",off);r.style.setProperty("--tocw",p&&p.classList.contains("show")?(p.offsetWidth+8)+"px":"0px")}addEventListener("scroll",lp,{passive:true});addEventListener("resize",lp);lp()}var ls=d.querySelectorAll("header a.lang,header .lang a,a.tolang");for(var i=0;i<ls.length;i++)(function(l){l.addEventListener("click",function(){if(location.hash&&(l.getAttribute("href")||"").indexOf("http")!==0)l.href=l.href.split("#")[0]+location.hash})})(ls[i])})();</script></body></html>

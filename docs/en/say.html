@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Outlets: products are bought with products (Jean-Baptiste Say) — Economic Classics in the Original</title><meta name="description" content="The passages on outlets (débouchés) in Say&#x27;s Traité d&#x27;économie politique, read in the first edition of 1803 and compared with chapter 15 of the 3rd, 4th and 5th editions (1817, 1819, 1826), with three common claims set against the text.">
+<script>(function(){var k="eco-theme";try{var q=new URLSearchParams(location.search).get("theme");if(q==="light"||q==="dark"){localStorage.setItem(k,q)}else if(q==="auto"){localStorage.removeItem(k)}var v=localStorage.getItem(k);if(v)document.documentElement.setAttribute("data-theme",v)}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8f7f3;--bg2:#efede6;--card:#ffffff;--line:#ddd9cf;--line2:#ebe7df;--fg:#1d1f24;--fg2:#565a63;--fg3:#7d818b;--accent:#285f86;--accent2:#9a5a2c;--mark:#1d1f24;--life:#c9d6e0;--grid:#e7e3da;--shadow:0 1px 2px rgba(30,32,40,.05),0 6px 18px rgba(30,32,40,.05);
+--display:"Noto Serif KR","Source Serif 4",Georgia,serif;--body:"Noto Sans KR",-apple-system,"Segoe UI","Apple SD Gothic Neo",Roboto,sans-serif;
+--math:"STIX Two Math","Cambria Math","Latin Modern Math","Noto Serif KR",Georgia,serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}
+*{box-sizing:border-box}html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font:16px/1.75 var(--body);background:var(--bg);color:var(--fg);overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:.55rem 1rem;display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap}
+header .brand{font-family:var(--display);font-weight:600;font-size:1.05rem;color:var(--fg)}
+header nav{display:flex;gap:.9rem;flex-wrap:wrap}header nav a{color:var(--fg2);font-size:.92rem;border-bottom:2px solid transparent}header nav a:hover{text-decoration:none;color:var(--fg)}header nav a.on{color:var(--fg);border-bottom-color:var(--accent2)}
+header .right{margin-left:auto;display:flex;gap:.6rem;align-items:center}
+header .hub{display:inline-flex;align-items:center;height:30px;padding:0 .8rem;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);font-size:.84rem;font-weight:600;white-space:nowrap}header .hub:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+header .lang{font-size:.88rem;color:var(--fg2);border:1px solid var(--line);border-radius:999px;padding:.15rem .7rem}header .lang:hover{text-decoration:none;color:var(--fg)}
+.theme{border:1px solid var(--line);background:transparent;color:var(--fg2);border-radius:999px;width:30px;height:30px;cursor:pointer;font-size:.9rem;line-height:1;padding:0}
+main{max-width:980px;margin:0 auto;padding:1.5rem 1rem 4rem;min-width:0}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.3;margin:.3rem 0 .6rem;text-wrap:balance}
+h2{font-family:var(--display);font-weight:600;font-size:1.25rem;line-height:1.35;margin:2.3rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--line);text-wrap:balance}
+h3{font-size:1.02rem;line-height:1.45;margin:1.6rem 0 .4rem}
+.eyebrow{color:var(--fg3);font-size:.86rem;margin:0}
+.hero{padding:.4rem 0 .4rem}.hero h1{font-size:clamp(1.8rem,4vw,2.5rem)}.lead{color:var(--fg2);font-size:1.06rem;max-width:68ch;margin:.2rem 0 .4rem}
+.meta{display:grid;grid-template-columns:max-content 1fr;gap:.15rem .9rem;font-size:.9rem;color:var(--fg2);margin:.3rem 0 .8rem;max-width:72ch}.meta dt{color:var(--fg3)}.meta dd{margin:0}
+.sum{border:1px solid var(--line);border-left:4px solid var(--accent2);border-radius:0 10px 10px 0;background:var(--card);padding:.7rem 1.1rem .75rem;margin:.6rem 0 1.2rem;max-width:76ch;box-shadow:var(--shadow)}
+.sum dl{margin:0}.sum dt{font-weight:700;font-size:.9rem;color:var(--fg);margin-top:.45rem}.sum dt:first-child{margin-top:0}.sum dd{margin:.05rem 0 0;line-height:1.65}
+:lang(ko) p,:lang(ko) li,:lang(ko) .lead,:lang(ko) blockquote,:lang(ko) figcaption,:lang(ko) .sum dd,:lang(ko) .meta dd{word-break:keep-all;overflow-wrap:anywhere}
+.prose p,.prose ul,.prose ol,.prose blockquote{max-width:72ch}.prose p{margin:.8rem 0}.prose ul,.prose ol{padding-left:1.3rem}.prose li{margin:.3rem 0}
+blockquote{border-left:4px solid var(--accent);background:var(--bg2);border-radius:0 10px 10px 0;padding:.75rem 1.1rem;margin:.8rem 0 1rem;font-family:var(--display);font-weight:400}blockquote p{margin:0}
+code{font-size:.88em;background:var(--bg2);border-radius:4px;padding:.05rem .3rem}
+.eq{font-family:var(--math)}p.eqblock{display:flex;align-items:baseline;gap:1rem;justify-content:space-between;max-width:52ch;margin:1rem 0 1rem 1.2rem;padding:.55rem 1rem;background:var(--bg2);border-radius:8px;font-size:1.08rem}p.eqblock .eqno{color:var(--fg3);font-size:.9rem;font-family:var(--body)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.6rem 0}th,td{border-bottom:1px solid var(--line2);padding:.42rem .6rem;text-align:left;vertical-align:top}
+thead th{color:var(--fg2);font-weight:600;font-size:.84rem;border-bottom:1px solid var(--line)}tbody tr:nth-child(even){background:color-mix(in srgb,var(--bg2) 55%,transparent)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td.v{white-space:nowrap}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 .3rem;margin:.6rem 0 1rem}.wrap table{margin:0}.wrap th,.wrap td{overflow-wrap:normal;word-break:normal;min-width:4.5em}:lang(ko) .wrap td{word-break:keep-all}
+.wrap td:first-child,.wrap th:first-child{min-width:0}
+figure{margin:1.2rem 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1rem .8rem;box-shadow:var(--shadow)}
+.chart{overflow-x:auto;-webkit-overflow-scrolling:touch}.chart svg{min-width:860px}
+svg{max-width:100%;height:auto;display:block}svg text{font-family:var(--body);fill:var(--fg2);font-size:13px}svg text.ttl{fill:var(--fg);font-size:15px;font-weight:700}svg text.axt{fill:var(--fg);font-size:13px;font-weight:600}svg text.lg{font-size:12.5px}
+svg .grid{stroke:var(--grid)}svg .ax{stroke:var(--line)}svg .life{fill:var(--life)}svg .mk-first{fill:var(--mark)}svg .mk-cmp{fill:var(--card);stroke:var(--mark);stroke-width:1.6}svg .mk-base{fill:var(--accent2)}
+svg g.m:hover .mk-first,svg g.m:hover .mk-base{stroke:var(--accent);stroke-width:2}svg g.m:hover .mk-cmp{stroke:var(--accent)}
+details{margin-top:.6rem}summary{cursor:pointer;color:var(--fg2);font-size:.88rem}
+.vf{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0 .2rem;font-size:.86rem;align-items:center}.vf span{color:var(--fg3);margin-right:.2rem}
+.vf button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:.15rem .7rem;cursor:pointer}.vf button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.pn{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:2.4rem;padding-top:1rem;font-size:.92rem}.pn a[rel=next]{margin-left:auto;text-align:right}.pn small{display:block;color:var(--fg3)}
+footer{border-top:1px solid var(--line);color:var(--fg3);font-size:.82rem;padding:1.2rem;text-align:center}
+@media(max-width:640px){header{gap:.6rem}header .right{gap:.5rem;margin-left:0}main{padding:1.2rem 1rem 4rem}p.eqblock{margin-left:0}.meta{grid-template-columns:1fr}.meta dt{margin-top:.25rem}}
+
+h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,.9rem)}
+@media(min-width:900px){body{overflow-x:clip}h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,3.9rem)}.sibs{top:var(--hh,3.9rem);max-height:calc(100vh - var(--hh,3.9rem) - .8rem)}}
+.hx{margin-left:.45rem;font-family:var(--body);font-size:.8em;font-weight:400;color:var(--fg3);opacity:0;transition:opacity .15s}.hx:hover{text-decoration:none;color:var(--accent)}
+h2:hover .hx,h3:hover .hx,.hx:focus-visible{opacity:1}@media(hover:none){.hx{opacity:.6}}
+nav.toc{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:.7rem 1rem .8rem;margin:1.3rem 0 .2rem;font-size:.92rem;max-width:72ch}
+nav.toc b{display:block;font-size:.84rem;font-weight:600;color:var(--fg2);margin-bottom:.3rem}
+nav.toc ul{list-style:none;margin:0;padding:0;columns:2;column-gap:1.8rem;max-width:none}nav.toc li{margin:0;padding:.14rem 0;break-inside:avoid;line-height:1.5}
+@media(max-width:640px){nav.toc ul{columns:1}}
+.chlist{margin:.1rem 0 1rem;font-size:.92rem}.chlist summary{font-size:.92rem}.chlist summary small{color:var(--fg3);margin-left:.4rem}
+.chlist ol,.chlist .box{list-style:none;margin:.5rem 0 .4rem;padding:.6rem 1rem .7rem;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:72ch}
+.chlist li{margin:0;padding:.16rem 0;line-height:1.5}.chlist li small{color:var(--fg3);margin-left:.35rem;white-space:nowrap}
+.chlist a[aria-current]{color:var(--fg);font-weight:600}.chlist p{margin:.3rem 0 0;font-size:.88rem}
+.chlist .tree,.chlist .tree ul{list-style:none;margin:0;padding:0}.chlist .tree>li{padding:.3rem 0}.chlist .tree>li>a{font-weight:600}
+.chlist .tree ul{padding-left:1rem;font-size:.95em}.chlist .box b{display:block;margin:.7rem 0 .1rem;font-size:.84rem;font-weight:600;color:var(--fg2);border-top:1px solid var(--line2);padding-top:.6rem}
+.totoc{position:fixed;right:.9rem;bottom:.9rem;z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow)}
+.tolang{position:fixed;bottom:.9rem;right:calc(.9rem + var(--tocw,0px));z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.tolang.show{opacity:1;visibility:visible}.tolang:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.totoc:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.navjs .totoc{opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.navjs .totoc.show{opacity:1;visibility:visible}
+@media print{.totoc,.tolang,.hx{display:none}}
+</style></head><body>
+<header><a class="brand" href="index.html">Economic Classics in the Original</a><nav><a href="index.html">Home</a><a href="index.html#pages" class="on">Pages</a><a href="method.html">Method</a></nav>
+<div class="right"><a class="hub" href="https://bowonkwon.github.io/en/">All public materials</a><button id="theme" class="theme" type="button" aria-label="Theme">◑</button><a class="lang" href="../ko/say.html">한국어</a></div></header>
+<main><p class="eyebrow">Page 6 of 17 · Jean-Baptiste Say</p><h1>Jean-Baptiste Say, *Traité d&#x27;économie politique*: outlets</h1><dl class="meta"><dt>Work</dt><dd>Traité d&#x27;économie politique 1803, &quot;Des Débouchés&quot;</dd><dt>Base text</dt><dd>1st edition 1803 (2 vols.)</dd><dt>Compared</dt><dd>3rd edition 1817 · 4th edition 1819 · 5th edition 1826 (2nd edition 1814: contents of vol. 2 only)</dd></dl><aside class="sum" aria-label="Summary"><dl><dt>What this page looks at</dt><dd>The passages on outlets (débouchés) in Say's <em>Traité d'économie politique</em>, read in the first edition of 1803 and compared with chapter 15 of the 3rd, 4th and 5th editions (1817, 1819, 1826), with three common claims set against the text.</dd><dt>What it shows</dt><dd>In the passages on outlets in the four editions checked (1803, 1817, 1819, 1826) there is no sentence of the form "supply (offre) creates demand." The first edition of 1803 writes that "the demand for products in general is always equal to the sum of products" (vol. 2, pp. 175–176), the sentence "it is production which opens outlets" is found on p. 142 of the 3rd edition (1817), and the sentence that created products "give rise to various demands" (font naître des demandes diverses) on p. 155 of the same edition. The English phrase appears on p. 18 of Keynes's <em>General Theory</em> (1936), as what the classical economists had taught since Say and Ricardo.</dd><dt>What to watch for</dt><dd>The text of chapter 15 of the 2nd edition (1814) was not seen and is described only from the summary in the contents of vol. 2. Say granted from the start that particular commodities can be in surplus; what he called "inconceivable" is the case where a nation's products as a whole become "in general" too abundant (1803, vol. 2, p. 179).</dd></dl></aside><details class="chlist"><summary>Pages <small>Page 6 of 17</small></summary><ol><li><a href="quesnay.html">1. Tableau économique — François Quesnay</a></li><li><a href="smith-division-of-labour.html">2. Division of labor — Adam Smith</a></li><li><a href="smith-price.html">3. Price — Adam Smith</a></li><li><a href="smith-invisible-hand.html">4. The invisible hand — Adam Smith</a></li><li><a href="malthus.html">5. Two ratios — Thomas Robert Malthus</a></li><li><a href="say.html" aria-current="page">6. Outlets — Jean-Baptiste Say</a> <small>you are here</small></li><li><a href="ricardo.html">7. Foreign trade — David Ricardo</a></li><li><a href="mill.html">8. Property — John Stuart Mill</a></li><li><a href="marx.html">9. The commodity — Karl Marx</a></li><li><a href="jevons.html">10. Utility and exchange — William Stanley Jevons</a></li><li><a href="menger.html">11. Theory of value — Carl Menger</a></li><li><a href="walras.html">12. Rareté — Léon Walras</a></li><li><a href="marshall.html">13. Two blades — Alfred Marshall</a></li><li><a href="pareto.html">14. Income curve — Vilfredo Pareto</a></li><li><a href="veblen.html">15. Conspicuous consumption — Thorstein Veblen</a></li><li><a href="pigou.html">16. Social net product — Arthur Cecil Pigou</a></li><li><a href="schumpeter.html">17. Creative destruction — Joseph A. Schumpeter</a></li></ol><p><a href="index.html#pages">Pages</a></p></details><div class="prose"><nav class="toc" id="toc" aria-label="On this page"><b>On this page</b><ul><li><a href="#about">What this page reads</a></li><li><a href="#ed1803-ch22">The 1803 first edition, Book I, chapter 22, "Des Débouchés" (vol. 1, pp. 152–155)</a></li><li><a href="#ed1803-ch5">The 1803 first edition, Book IV, chapter 5: the other half of the theory of outlets (vol. 2, pp. 173–180)</a></li><li><a href="#ch15">Chapter 15 of the 2nd to 5th editions: what came in</a></li><li><a href="#keynes">How the <em>General Theory</em> summarized Say (London edition 1936, by page)</a></li><li><a href="#myths">Common claims against the original</a></li><li><a href="#editions">Edition differences</a></li><li><a href="#later">Later interpretation</a></li><li><a href="#related">Related pages on this site</a></li><li><a href="#sources">Sources</a></li></ul></nav><h2 id="about">What this page reads<a class="hx" href="#about" aria-label="Link to the section ‘What this page reads’">#</a></h2>
+<p>Jean-Baptiste Say's (1767–1832) <em>Traité d'économie politique</em> appeared in two volumes in Paris from Deterville in 1803. This page reads the passages on "outlets" (débouchés) in the original edition and records what came in and went out from edition to edition. How the <em>General Theory</em> summarized Say is given by page only (finding the first source of the English phrase is outside the range of this page).</p>
+<p>In the first edition of 1803 the theory of outlets is divided between the two volumes. Book I, chapter 22 of vol. 1 (three and a half pages) deals with "products are bought with products," and Book IV, chapter 5 of vol. 2 with the relation between demand and production and the problem of surplus. From the 2nd edition (1814) on, Book I, chapter 15, "Des débouchés," takes up outlets.</p>
+<p><strong>Text used.</strong> The base text is the scan of the two volumes of the first edition of 1803. Vol. 1 is the Ghent University copy (title page "TOME I … AN XI — 1803"), vol. 2 the University of Lausanne copy ("TOME II"). The quotations from chapter 22 of vol. 1 were fixed on the page images of this single copy. The later editions compared are chapter 15 of the 3rd edition (1817, vol. 1 of the copy in the Biblioteca Nazionale di Napoli), the 4th edition (1819, vol. 1) and the 5th edition (1826, vol. 1 of the University of Michigan copy). For the 2nd edition (1814) the Internet Archive has only vol. 2, so the text of chapter 15 was not seen; only the analytical table of contents at the end of vol. 2 and the entry in the "Épitome" were read. The posthumous edition of 1841 was not used. Editions were identified from the images of the title pages. Translations are made directly from the French.</p>
+<p><strong>Locators.</strong> The first edition of 1803 is cited as "vol. 1, Book I, ch. 22" and "vol. 2, Book IV, ch. 5"; the 3rd to 5th editions as "vol. 1, Book I, ch. 15." Pages are the printed pages of each edition.</p>
+<p><strong>Conventions.</strong> Quotations from the original were fixed on page images. "OCR" means the text layer read from a scan by machine. The copy of the 3rd edition is badly blurred and its OCR breaks up often, so verdicts that something "is not there" are not based on OCR search alone; only what was seen on page images is used.</p>
+<h2 id="ed1803-ch22">The 1803 first edition, Book I, chapter 22, "Des Débouchés" (vol. 1, pp. 152–155)<a class="hx" href="#ed1803-ch22" aria-label="Link to the section ‘The 1803 first edition, Book I, chapter 22, &quot;Des Débouchés&quot; (vol. 1, pp. 152–155)’">#</a></h2>
+<p>The chapter begins on p. 152 and ends on the fifth line of p. 155 (with one footnote).</p>
+<p>The starting point is the division of labor. "Chaque producteur produit d'une certaine marchandise une quantité fort supérieure à sa consommation." (p. 152): every producer produces a quantity of some commodity far greater than his own consumption. After the examples of the farmer, the hatter and the grocer, Say defines the exchange of one's product for the products of others as what provides the product with what is called an outlet (p. 152). Money, like the posters and handbills of a great city, only brings together the people who are to trade, and at the end of the year the cash left in a producer's hands is about what it was at the start (pp. 152–153).</p>
+<blockquote>
+<p>Ceci montre, j'espère, que ce n'est point tant l'abondance de l'argent qui rend les débouchés faciles, que l'abondance des autres produits en général. C'est une des vérités les plus importantes de l'Économie politique.</p>
+</blockquote>
+<p><strong>Translation.</strong> This shows, I hope, that what makes outlets easy is not so much the abundance of money as the abundance of other products in general. It is one of the most important truths of political economy (p. 153).</p>
+<p>A diligent man alone among a savage tribe buys only coarse food and has nowhere to dispose of the rest, but when the nation's production grows and diversifies, every product finds its place (pp. 153–154).</p>
+<blockquote>
+<p>L'argent ne remplit qu'un office passager dans ce double échange. Les échanges terminés, il se trouve qu'on a payé des produits avec des produits.</p>
+<p>En conséquence quand une nation a trop de produits dans un genre, le moyen de les écouler est d'en créer d'un autre genre.</p>
+</blockquote>
+<p><strong>Translation.</strong> Money performs only a passing office in this double exchange. When the exchanges are over, it turns out that products have been paid for with products. Consequently, when a nation has too many products of one kind, the way to dispose of them is to create products of another kind (p. 154).</p>
+<p><strong>Commentary.</strong> The state of "too many products" (trop de produits) is already in this chapter. But it is "of one kind." The rest of the chapter deals with exports. Say grants that exporting is advantageous when no more objects of exchange can be produced, and when it is a means of buying products the home country cannot supply (the fruits of another climate), but holds that exports should be regarded only as "a supplement to domestic consumption, less advantageous than it" (pp. 154–155, with a footnote criticizing Steuart and Forbonnais).</p>
+<h2 id="ed1803-ch5">The 1803 first edition, Book IV, chapter 5: the other half of the theory of outlets (vol. 2, pp. 173–180)<a class="hx" href="#ed1803-ch5" aria-label="Link to the section ‘The 1803 first edition, Book IV, chapter 5: the other half of the theory of outlets (vol. 2, pp. 173–180)’">#</a></h2>
+<p>Chapter 5 of Book IV, "Des revenus," of vol. 2, "Suivant quelles proportions la valeur des produits se distribue entre les trois sources de production" (p. 173; in what proportions the value of products is distributed among the three sources of production), passes from the question of the demand for the means of production (labor, capital, land) to the problem of outlets. The entry "Écoulement (défaut d')" in the index of vol. 2 also points here (p. 177).</p>
+<h3>Consumption is an effect (pp. 175–176)</h3>
+<blockquote>
+<p>La consommation n'est point une cause : elle est un effet. Pour consommer il faut acheter ; or on n'achète qu'avec ce qu'on a produit.</p>
+</blockquote>
+<p><strong>Translation.</strong> Consumption is not a cause: it is an effect. To consume one must buy, and one buys only with what one has produced (p. 175).</p>
+<blockquote>
+<p>La demande des produits en général est donc toujours égale à la somme des produits</p>
+<p>Un produit consommé par son auteur est un produit qui a été offert et demandé par la même personne. Il fait partie du total des produits offerts, et du total des produits demandés.</p>
+</blockquote>
+<p><strong>Translation.</strong> The demand for products in general is therefore always equal to the sum of products (pp. 175–176). (The footnote to this sentence:) A product consumed by its maker is a product that has been offered and demanded by the same person. It forms part of the total of products offered and of the total of products demanded (p. 176).</p>
+<p><strong>Commentary.</strong> This is the sentence in this edition closest to an identity of supply and demand (a relation that always holds). "offert" (offered) and "demandé" (demanded) form a pair, and what is stated is "demand = the sum of products." As the footnote says, products consumed by their own makers count in both the total offered and the total demanded. The identity is thus about the aggregate of all products, not a claim that supply equals demand in the price and quantity of each commodity. Just before, Say even states the direction: "La quantité de produits demandés, est-elle donc déterminée par la quantité de produits créés ? Sans aucun doute." (p. 175: Is the quantity of products demanded, then, determined by the quantity of products created? Without any doubt.) It is not a sentence of the form "supply creates demand," but the meaning that production determines demand is in the original. On p. 177 there is also "c'est en ouvrir de nouveaux que de favoriser la production." Together with the sentence before it, the point is that reducing consumption does not close outlets, and that to favor production is to open new ones. A footnote on the same p. 177, attached to the first sentence of the next paragraph ("Si la production n'est pas bornée par l'étendue de la consommation"), says that only unproductive consumption is in question here.</p>
+<p>The same page adds two things. "On voit que le meilleur moyen d'ouvrir des débouchés aux produits est de les multiplier et non de les détruire." (p. 176: It is evident that the best way to open outlets for products is to multiply them, not to destroy them.) And "Il ne serait pas vrai de dire que la somme des productions ne peut pas excéder celle des consommations." (p. 176: It would not be true to say that the sum of productions cannot exceed that of consumptions.) Part of the product can be accumulated (accumuler), and accumulating is also an outlet.</p>
+<h3>If some commodities do not sell (p. 178)</h3>
+<p>Say takes up an objection: if some commodities do not sell, have not the means of production been used beyond the capacity to consume?</p>
+<blockquote>
+<p>Nullement; l'engorgement n'a lieu que lorsqu'il y a trop de moyens de production appliqués à un genre de production et pas assez à un autre.</p>
+<p>Le défaut d'écoulement vient donc non de la surabondance, mais d'un emploi défectueux des moyens de production.</p>
+</blockquote>
+<p><strong>Translation.</strong> Not at all; a glut occurs only when too many means of production are applied to one kind of production and not enough to another. The want of sale therefore comes not from superabundance but from a faulty employment of the means of production (p. 178).</p>
+<p><strong>Commentary.</strong> The example is wheat in an inland district. If factories are set up there and part of the funds and hands go to them, both the wheat and the manufactures sell easily (p. 178).</p>
+<h3>It cannot be too much "in general" (pp. 178–180)</h3>
+<p>This is the answer to Garnier (Smith's French translator), who had said that in an old country the annual product, unless absorbed by a proportionate consumption, would obstruct circulation (pp. 178–179).</p>
+<blockquote>
+<p>Je conçois que la circulation peut être obstruée par de certains produits trop abondans; c'est un mal qui ne peut jamais être que passager, car on cesse bientôt de se livrer à une production, dont les produits excèdent les besoins et tombent dans l'avilissement, pour s'occuper de la production des denrées recherchées; mais je ne conçois pas que les produits de l'industrie d'une nation en général, puissent jamais être trop abondans, car l'un donne les moyens d'acheter l'autre.</p>
+</blockquote>
+<p><strong>Translation.</strong> I can conceive that circulation may be obstructed by certain products that are too abundant; that is an evil which can never be more than passing, for people soon give up a production whose products exceed the wants and sink in value, and turn to producing the goods that are sought after; but I cannot conceive that the products of the industry of a nation in general could ever be too abundant, for the one gives the means of buying the other (p. 179).</p>
+<p><strong>Commentary.</strong> The conclusion of this passage is that the demand for the means of production depends on the size of production, which Say restates as "qu'une nation a toujours les moyens d'acheter tout ce qu'elle produit" (p. 180: that a nation always has the means of buying all that it produces). Present-day France, which buys at least "two or three times" as much as under the reign of Charles VI, is offered as evidence (p. 180).</p>
+<h2 id="ch15">Chapter 15 of the 2nd to 5th editions: what came in<a class="hx" href="#ch15" aria-label="Link to the section ‘Chapter 15 of the 2nd to 5th editions: what came in’">#</a></h2>
+<p>From the 2nd edition on, "Book I, chapter 15, Des débouchés" takes up outlets. The comparison with the reign of Charles VI, which was in Book IV, chapter 5 of vol. 2 of 1803, also moved into chapter 15 ("at least two or three times" changed to six or eight times; in the 3rd edition in a footnote on p. 143, in the 4th in the text, pp. 150–151). The length of the chapter in OCR words is about 790 for chapter 22 of 1803, about 4,400 in the 3rd edition, about 4,900 in the 4th and about 5,200 in the 5th (including running heads and footnotes, and parts of the neighboring chapters on boundary pages: an approximation for comparing size).</p>
+<h3>The 2nd edition (1814)</h3>
+<p>The text of chapter 15 was not seen (vol. 1 is missing). The "Table analytique" at the end of vol. 2 (p. 382) summarizes chapter 15 of vol. 1 as follows: "Chap. 15. Des Débouchés … 143," "On n'achète des produits qu'avec des produits.," "Le défaut d'écoulement de plusieurs produits vient de la rareté de plusieurs autres.," then four "1re·2e·3e·4e Conséquence" (the more active production is, the easier outlets are / everyone has an interest in everyone's prosperity / buying foreign products does no harm to domestic industry / encouraging consumption and destruction is no help to commerce), and "Tableau des progrès et du déclin d'une nation." Since the next chapter begins on p. 160, chapter 15 would have run pp. 143–159, spanning 17 pages (counted from the page numbers of the contents; the text was not compared). The entry "DÉBOUCHÉS" in the "Épitome" of the same volume (pp. 444–445) gives the same content.</p>
+<h3>The 3rd edition (1817, pp. 141–156)</h3>
+<p>The sentences quoted today are found here.</p>
+<blockquote>
+<p>que c'est la production qui ouvre des débouchés aux produits</p>
+</blockquote>
+<p><strong>Translation.</strong> that it is production which opens outlets for products (p. 142, with the proviso that at first sight this seems a paradox).</p>
+<blockquote>
+<p>Il est bon de remarquer qu'un produit créé offre, dès cet instant, un débouché à d'autres produits pour tout le montant de sa valeur.</p>
+</blockquote>
+<p><strong>Translation.</strong> It is worth noting that a product, once created, offers from that very moment an outlet to other products for the full amount of its value (p. 145).</p>
+<p><strong>Commentary.</strong> The answer to surplus points the same way as in 1803: "un défaut d'écoulement d'un produit, ou même d'un grand nombre de produits, n'est que le résultat d'un engorgement dans un ou plusieurs des canaux de l'industrie" (p. 146: a want of sale of one product, or even of a great number of products, is only the result of a glut in one or more channels of industry), and the surplus products fail to sell because the production of the products that are lacking has been hit (p. 146). The observation that times when goods sell poorly are times when the prices of other goods soar, and the example of France in 1811, 1812 and 1813 (in a footnote), are already in the 3rd edition (p. 147). In the paragraph on "a declining nation" at the end of the chapter there is the sentence "il y a toujours plus de marchandise offerte que de marchandise vendue" (p. 156: there is always more merchandise offered than merchandise sold). It describes a nation whose production does not replace the value consumed.</p>
+<h3>The 4th edition (1819, pp. 148–165)</h3>
+<p>The passage on surplus is shortened to "Certains produits surabondent, parce que d'autres sont venus à manquer." (p. 154: certain products are in surplus because others have come to be lacking). A footnote was added (pp. 155–156) rebutting Sismondi, whose <em>Nouveaux principes</em> cited the surplus of English goods abroad as proof that one "can produce too much" (the same footnote in the 3rd edition ends on pp. 147–148 without Sismondi), and at its end comes a sentence in which the chapter narrows its own range.</p>
+<blockquote>
+<p>Le sens de ce chapitre-ci n'est pas qu'on ne puisse pas produire d'une certaine marchandise trop en proportion des autres; mais seulement que ce qui favorise le plus le débit d'une marchandise, c'est la production d'une autre …</p>
+</blockquote>
+<p><strong>Translation.</strong> The meaning of this chapter is not that one cannot produce too much of a certain commodity in proportion to others, but only that what most favors the sale of one commodity is the production of another (p. 156; "trop" is in italics in the original).</p>
+<p><strong>Commentary.</strong> The sentence that a product consumed is a closed outlet, "La même raison, qui fait qu'un nouveau produit créé est un débouché ouvert, veut qu'un produit consommé ou détruit soit un débouché fermé." (p. 163), is also in the 3rd edition (OCR, p. 154). At the end of the chapter come the consequences of declining production and the remedy ("Économie, activité intelligente et liberté," p. 165).</p>
+<h3>The 5th edition (1826, pp. 175–196)</h3>
+<p>"un produit créé" has become "un produit terminé" (p. 183). The range sentence of the Sismondi footnote changes to "trop en proportion des besoins" (too much in proportion to the wants), and "le plus" is dropped (p. 187). Below it is a translated note by the English translator C. R. Prinsep, saying that Malthus adopted Sismondi's view and Ricardo Say's, that a controversy arose between Say and Malthus, and that if the arguments of this chapter needed confirmation, it would be found in the <em>Lettres à M. Malthus</em> (1820) (p. 187). The fourth consequence is revised to "la consommation pure et simple, celle qui n'a d'autre objet que de provoquer de nouveaux produits, ne contribue point à la richesse du pays" (p. 191, OCR), with the examples of Napoleon's embroidered court dress and the licenses for smuggling trade with Britain added (pp. 191–193). The paragraph on "declining production" at the end of the 4th edition is not seen in chapter 15 of this edition ("barbarie prennent" 0 times in the OCR of the whole volume; images of pp. 194–196). In its place a paragraph was added answering whether production can grow without limit (pp. 194–196).</p>
+<blockquote>
+<p>L'expérience ne nous a jamais offert encore l'exemple d'une nation complétement pourvue de tous les produits qu'elle est en état de créer et de consommer …</p>
+<p>Au-delà d'un certain point, les difficultés qui accompagnent la production, et qui sont en général surmontées par les services productifs, s'accroissent dans une proportion plus rapide, et ne tardent pas à surpasser la satisfaction qui peut résulter de l'usage qu'on fait du produit.</p>
+<p>c'est-à-dire qu'il serait de plus en plus difficile de trouver dans le prix des produits une juste indemnité de leurs frais de production.</p>
+</blockquote>
+<p><strong>Translation.</strong> Experience has never yet offered us the example of a nation completely provided with all the products it is able to create and consume (p. 195). … Beyond a certain point, the difficulties that accompany production, and that are in general overcome by productive services, grow in a faster proportion and soon exceed the satisfaction that can result from the use made of the product (p. 195). … that is to say, it would become more and more difficult to find in the price of products a fair compensation for their costs of production (p. 196).</p>
+<p><strong>Commentary.</strong> Even so, the conclusion is that products sell the better, the more wants nations have and the more they have to offer in exchange (p. 196).</p>
+<h2 id="keynes">How the <em>General Theory</em> summarized Say (London edition 1936, by page)<a class="hx" href="#keynes" aria-label="Link to the section ‘How the General Theory summarized Say (London edition 1936, by page)’">#</a></h2>
+<p>This section does not reproduce sentences of Keynes's <em>The General Theory of Employment, Interest and Money</em> (1936); it gives pages and the gist only (for the copyright criteria, see <a href="method.html">How the editions were chosen</a>).</p>
+<ul>
+<li><strong>p. 18 (chapter 2, section VI).</strong> Keynes attributes to the classical economists since Say and Ricardo the teaching that supply generates its own demand, which he glosses as the claim that all the costs of production end up, in the aggregate and directly or indirectly, being spent on buying the output; he remarks that the sense is important but not clearly defined. The text he goes on to quote is not Say but Mill, <em>Principles of Political Economy</em>, Book III, chapter 14, section 2.</li>
+<li><strong>pp. 21–22 (chapter 2, section VII).</strong> As the third of the assumptions on which the classical theory rests, he lists this proposition, read as saying that the aggregate demand price equals the aggregate supply price at every level of output and employment.</li>
+<li><strong>pp. 25–26 (chapter 3).</strong> Page 25 says the classical doctrine used to be put categorically in the statement "Supply creates its own Demand," without naming whose sentence the capitalized quotation is. Page 26 defines "Say's law" in terms of the aggregate demand price and aggregate supply price of total output being equal at all volumes of output, and says this comes to the same as there being no obstacle to full employment. "Say's law" is defined by Keynes's own formulation.</li>
+<li>In the text layers of both scans, "Say" occurs in the text in three places (pp. 18, 26, 363). The index has "Say, J. B., 3 n., 18, 363" and "Say's Law, 26," but the footnote on p. 3 (chapter 1, note 1, defining "classical economists") does not have Say's name (image checked).</li>
+</ul>
+<h2 id="myths">Common claims against the original<a class="hx" href="#myths" aria-label="Link to the section ‘Common claims against the original’">#</a></h2>
+<p>Verdict symbols: ✅ matches the original · ⚠️ only partly right, or a qualification in the original is dropped · ❌ contrary to the original, or without basis in it · ❓ not judged on the material of this page. The "Edition" column states the edition and copy used for the verdict and how it was checked (page image or OCR search).</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>No.</th>
+<th>Common claim</th>
+<th>Original (location)</th>
+<th>Edition</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>"Supply creates its own demand" is Say's sentence</td>
+<td>Chapter 22 of 1803 has no noun offre (images of pp. 152–155). The closest sentences are "La demande des produits en général est donc toujours égale à la somme des produits" (1803, vol. 2, pp. 175–176) and its footnote's "offert et demandé par la même personne" (p. 176). From the 3rd edition on: "c'est la production qui ouvre des débouchés aux produits" (1817, p. 142) and "Les produits créés font naître des demandes diverses" (1817, p. 155; 1819, p. 164; 1826, p. 194). The other places found by OCR search and on images that pair offre and demande (1803, vol. 2, top of p. 175, "l'offre totale et de la demande totale de chacun de ces moyens de production"; p. 191, "l'offre des capitaux … relativement à la demande"; p. 194 end and p. 195, the supply and demand of productive services and of products; 1814, vol. 2, p. 45; 1819, p. 204; 1826, p. 242 — the last three seen only in OCR, not on page images) speak of supply and demand as moving prices, or of the supply and demand of capital or of productive services. The English phrase is on pp. 18, 21 (a sentence running on to p. 22) and 25 (twice) of the <em>General Theory</em>, and p. 25 does not name whose sentence the quotation is</td>
+<td>The full OCR of the two volumes of the 1803 first edition (vol. 1 <code>LWhDAAAAcAAJ</code>, vol. 2 <code>N7JDAAAAcAAJ</code>) + images of pp. 152–155 and 173–180; the full OCR of vol. 1 of the 3rd (1817), 4th (1819) and 5th (1826) editions and images of chapter 15. Search units: word stems offr-, demand-, débouch-; the nouns "l'offre/la offre/d'offre/une offre" co-occurring with demand- within 100 characters. Words broken by OCR (e.g., "l'offre totale" on 1803, vol. 2, p. 175 → "Tofifre") were made up only within the range of chapters whose images were seen. The text of chapter 15 of the 2nd edition (1814) was not compared</td>
+<td>❌ In the passages on outlets of the editions checked there is no sentence of the form "supply (offre) creates demand." The closest form is the 3rd edition's "created products give rise to various demands." This verdict concerns the claim that the sentence is Say's wording. The meaning is close. 1803, vol. 2, p. 175 says "La quantité de produits demandés, est-elle donc déterminée par la quantité de produits créés ? Sans aucun doute.," that the quantity of products created determines the quantity demanded, and goes on to "demand = the sum of products" (pp. 175–176) and "c'est en ouvrir de nouveaux que de favoriser la production" (p. 177: to favor production is to open new ones)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Say said a general overproduction (a crisis) cannot happen</td>
+<td>"je ne conçois pas que les produits de l'industrie d'une nation en général, puissent jamais être trop abondans" (1803, vol. 2, p. 179). Earlier in the same sentence he grants the surplus of particular products as a "passager" evil, and attributes it to a faulty allocation of the means of production (pp. 178–179). Money: what makes outlets easy is not so much the abundance of money as the abundance of other products (1803, vol. 1, p. 153). The claim that the sum of productions cannot exceed that of consumptions is false (accumulation, p. 176). 4th edition: "Le sens de ce chapitre-ci n'est pas qu'on ne puisse pas produire d'une certaine marchandise trop en proportion des autres" (p. 156). 5th edition: beyond a certain point, prices hardly repay the costs of production (pp. 195–196). The "plus de marchandise offerte que de marchandise vendue" of the 3rd edition, p. 156, describes a declining nation</td>
+<td>1803 first edition, images of vol. 1, pp. 152–155 and vol. 2, pp. 173–180; 1817, images of pp. 145–146 and 156; 1819, images of pp. 153 and 156; 1826, images of pp. 183–184, 187 and 195–196. The word "crise" occurs 0 times in the OCR of the two 1803 volumes (in the context of the 1803 edition, the words corresponding to a "crisis" are "engorgement" and "défaut d'écoulement")</td>
+<td>⚠️ The 1803 sentence is close to the claim: he wrote that he could not conceive that a nation's products should ever be "in general" too abundant. But the original grants from the start the surplus of particular commodities and the want of sale, and explains them as faulty allocation between branches. The 4th edition narrows the range of the chapter itself, and the 5th grants a limit to the growth of production. There is an account that in a declining nation the poorer classes do not always find work (3rd edition, p. 156; 4th edition, p. 165), but its cause is explained as the decline of production</td>
+</tr>
+<tr>
+<td>3</td>
+<td>The theory of outlets was already complete in the first edition of 1803</td>
+<td>1803: divided between chapter 22 of vol. 1 (pp. 152–155, about 790 OCR words) and Book IV, chapter 5 of vol. 2 (pp. 175–180) — products are bought with products (p. 154), demand = the sum of products (pp. 175–176), surplus is faulty allocation (p. 178), a nation has the means to buy all it produces (p. 180). Chapter 15 of the 3rd edition (pp. 141–156, about 4,400): "c'est la production qui ouvre des débouchés" (p. 142), "un produit créé offre, dès cet instant, un débouché" (p. 145), the four consequences. 4th edition (about 4,900): the rebuttal of Sismondi and the range sentence (pp. 155–156). 5th edition (about 5,200): "produit terminé" (p. 183), Prinsep's note (p. 187), the limit to the growth of production (pp. 194–196)</td>
+<td>The two volumes of the 1803 first edition; the analytical table of contents of vol. 2 of the 2nd edition (1814), p. 382 (chapter 15 on pp. 143–159, with the four consequences already visible — counted from the contents; the text was not compared); chapter 15 of vol. 1 of the 3rd, 4th and 5th editions. Word counts are OCR approximations (including running heads, footnotes and boundary pages)</td>
+<td>⚠️ The propositions are in 1803, but scattered over two volumes, and chapter 22 itself is three and a half pages. Of the editions whose text was checked, the 3rd (1817) is the first with the two sentences "it is production which opens outlets" and "a product, once created, opens an outlet from that very moment" (the text of vol. 1 of the 2nd edition was not compared). The four consequences are already in the analytical contents of vol. 2 of the 2nd edition (1814) (p. 382), the first of them being "Plus la production est active, et plus les débouchés sont faciles." Even after that, the range sentence and the paragraph on limits were added in the 4th and 5th editions</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="editions">Edition differences<a class="hx" href="#editions" aria-label="Link to the section ‘Edition differences’">#</a></h2>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>1803 first edition</th>
+<th>2nd edition 1814</th>
+<th>3rd edition 1817</th>
+<th>4th edition 1819</th>
+<th>5th edition 1826</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Place</td>
+<td>Vol. 1, Book I, ch. 22 + vol. 2, Book IV, ch. 5</td>
+<td>Vol. 1, Book I, ch. 15 (pp. 143–159, from the contents)</td>
+<td>Book I, ch. 15, pp. 141–156</td>
+<td>pp. 148–165</td>
+<td>pp. 175–196</td>
+</tr>
+<tr>
+<td>"Products are bought with products"</td>
+<td>p. 154</td>
+<td>Contents: "On n'achète des produits qu'avec des produits"</td>
+<td>p. 145</td>
+<td>p. 153</td>
+<td>p. 183</td>
+</tr>
+<tr>
+<td>"Demand = the sum of products"</td>
+<td>Vol. 2, pp. 175–176</td>
+<td>Not compared</td>
+<td>This wording not found in chapter 15 (OCR)</td>
+<td>Not found</td>
+<td>Not found</td>
+</tr>
+<tr>
+<td>"Production opens outlets"</td>
+<td>Not in these words (vol. 2, p. 176, "le meilleur moyen d'ouvrir des débouchés aux produits est de les multiplier"; p. 177, "c'est en ouvrir de nouveaux que de favoriser la production")</td>
+<td>Not compared</td>
+<td>p. 142</td>
+<td>p. 149</td>
+<td>p. 176</td>
+</tr>
+<tr>
+<td>"A product, once created, opens an outlet at that moment"</td>
+<td>None</td>
+<td>Not compared ("ouvre dès ce moment un débouché" in the Épitome, p. 445, with the proviso that the value is not immediately destroyed by consumption)</td>
+<td>p. 145, "produit créé"</td>
+<td>p. 153, "produit créé"</td>
+<td>p. 183, "produit terminé"</td>
+</tr>
+<tr>
+<td>Explanation of surplus</td>
+<td>Faulty allocation between branches (vol. 2, p. 178)</td>
+<td>Contents: "Le défaut d'écoulement … vient de la rareté de plusieurs autres"</td>
+<td>"engorgement dans un ou plusieurs des canaux" (p. 146)</td>
+<td>"Certains produits surabondent, parce que d'autres sont venus à manquer" (p. 154)</td>
+<td>The same sentence (p. 184)</td>
+</tr>
+<tr>
+<td>Sentence narrowing the range</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>"trop en proportion des autres" (p. 156)</td>
+<td>"trop en proportion des besoins," "le plus" dropped (p. 187)</td>
+</tr>
+<tr>
+<td>Limit to the growth of production</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>New paragraph, pp. 194–196</td>
+</tr>
+</tbody>
+</table></div>
+<p>Unit of comparison: "the same sentence" is in units of the words quoted, without regard to punctuation. The OCR of the 3rd edition is badly broken, so the 3rd-edition column gives only sentences seen on page images. The text of chapter 15 of the 2nd edition, the posthumous edition of 1841, and the American edition and English translations were not compared.</p>
+<h2 id="later">Later interpretation<a class="hx" href="#later" aria-label="Link to the section ‘Later interpretation’">#</a></h2>
+<p>Keynes, after formulating this proposition as "aggregate demand price = aggregate supply price," criticized it with the theory of effective demand, and the discussions of Lange's "Say's identity," Becker and Baumol's "Say's equality," and "Say's laws" in the plural followed. This page did not compare those discussions. The verdicts in the table above deal only with whether the sentence is in the original. The overproduction controversy around 1820 (Malthus and Sismondi against Say and Ricardo) was confirmed only as far as the footnote of the 5th edition records its existence. Modern measurements bearing directly on the original are not taken up on this page.</p>
+<h2 id="related">Related pages on this site<a class="hx" href="#related" aria-label="Link to the section ‘Related pages on this site’">#</a></h2>
+<ul>
+<li><a href="malthus.html">Malthus, <em>An Essay on the Principle of Population</em>, 1798, chapters 1–2: two ratios</a></li>
+<li><a href="ricardo.html">Ricardo, <em>Principles</em>, chapter 7: foreign trade</a></li>
+<li><a href="mill.html">Mill, <em>Principles of Political Economy</em>, Book II, chapter 1: property</a></li>
+<li><a href="method.html">How the editions were chosen</a></li>
+</ul>
+<h2 id="sources">Sources<a class="hx" href="#sources" aria-label="Link to the section ‘Sources’">#</a></h2>
+<p><strong>Texts</strong>
+- Jean-Batiste Say, <em>Traité d'économie politique, ou simple exposition de la manière dont se forment, se distribuent, et se consomment les richesses</em>, Tome I, Paris: Deterville, An XI — 1803 (1st edition). Scan of the Ghent University copy, Internet Archive — <a href="https://archive.org/details/bub_gb_LWhDAAAAcAAJ">https://archive.org/details/bub_gb_LWhDAAAAcAAJ</a> . The title page and pp. 152–155 were seen on page images, the whole of vol. 1 in OCR.
+- The same work, Tome II (1st edition). Scan of the University of Lausanne copy, Internet Archive — <a href="https://archive.org/details/bub_gb_N7JDAAAAcAAJ">https://archive.org/details/bub_gb_N7JDAAAAcAAJ</a> . The title page and pp. 173, 175, 176, 178, 179 and 180 were seen on page images.
+- The same work, 2nd edition (Seconde édition entièrement refondue et augmentée d'un épitome …), Tome second, Paris: Antoine-Augustin Renouard, 1814. Scan of the Complutense copy, Internet Archive — <a href="https://archive.org/details/traitdconomiepo04saygoog">https://archive.org/details/traitdconomiepo04saygoog</a> . Analytical contents, p. 382; Épitome, pp. 444–445.
+- The same work, 3rd edition (Troisième édition), Tome premier, Paris: Deterville, 1817. Scan of the Biblioteca Nazionale di Napoli copy, Internet Archive — <a href="https://archive.org/details/bub_gb_0gnSzOYRlSYC">https://archive.org/details/bub_gb_0gnSzOYRlSYC</a> . Book I, ch. 15, pp. 141–156.
+- The same work, 4th edition (Quatrième édition corrigée et augmentée), Tome premier, Paris: Deterville, 1819. Internet Archive — <a href="https://archive.org/details/india.history.resource.18529">https://archive.org/details/india.history.resource.18529</a> . Book I, ch. 15, pp. 148–165.
+- The same work, 5th edition (Cinquième édition, augmentée d'un volume), Tome premier, Paris: Rapilly, 1826. Scan of the University of Michigan copy, Internet Archive — <a href="https://archive.org/details/traitdconomiepo03saygoog">https://archive.org/details/traitdconomiepo03saygoog</a> . Book I, ch. 15, pp. 175–196.</p>
+<p><strong>Given by page number and gist only</strong>
+- J. M. Keynes, <em>The General Theory of Employment, Interest and Money</em>, London: Macmillan, 1936. Pages 3, 18, 21–22 and 25–26. No sentences are reproduced; only the phrases "Supply creates its own Demand" (p. 25) and "Say's law" (p. 26), "classical economists" from the footnote on p. 3, and the two index headings are given.</p>
+<p><strong>Not checked</strong>
+- The text of chapter 15 of vol. 1 of the 2nd edition (1814). Whether chapter 15 already had its present form in the 2nd edition is inferred only from the summary in the contents.
+- A second copy of chapter 22 of vol. 1 of 1803.
+- The wording of the pages of chapter 15 of the 3rd edition not seen on page images (the OCR quality is poor).
+- The posthumous edition of 1841, the <em>Lettres à M. Malthus</em> (1820), and the corresponding passages of Sismondi's <em>Nouveaux principes</em> (1819).</p><a class="totoc" href="#toc" aria-label="Back to the section list of this page">↑ Contents</a></div><nav class="pn"><a rel="prev" href="malthus.html"><small>Previous</small>Two ratios — Thomas Robert Malthus</a><a rel="next" href="ricardo.html"><small>Next</small>Foreign trade — David Ricardo</a></nav></main>
+<footer>Economic Classics in the Original · Version 1.0 · built 2026-12-04 · <a href="https://github.com/BowonKwon/Economic-Classics-Original">GitHub</a> · All public materials <a href="https://bowonkwon.github.io/en/">bowonkwon.github.io</a></footer>
+<script>(function(){var k="eco-theme",r=document.documentElement,b=document.getElementById("theme");function ap(v){if(v)r.setAttribute("data-theme",v);else r.removeAttribute("data-theme");if(b)b.textContent=v==="dark"?"\u263E":v==="light"?"\u2600":"\u25D1"}var cur="";try{cur=localStorage.getItem(k)||""}catch(e){}ap(cur);if(b)b.addEventListener("click",function(){cur=cur===""?"light":cur==="light"?"dark":"";try{if(cur)localStorage.setItem(k,cur);else localStorage.removeItem(k)}catch(e){}ap(cur)})})();
+(function(){var f=document.querySelector(".vf");if(!f)return;f.hidden=false;var rows=document.querySelectorAll("#mt tbody tr");f.addEventListener("click",function(e){var t=e.target.closest("button");if(!t)return;var v=t.getAttribute("data-v");f.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===t?"true":"false")});rows.forEach(function(r){r.hidden=!!v&&r.getAttribute("data-v")!==v})})})();(function(){var d=document,r=d.documentElement,h=d.querySelector("header"),SF=900,m=SF&&window.matchMedia?matchMedia("(min-width:"+SF+"px)"):null;r.classList.add("navjs");function gap(){var on=h&&m&&m.matches&&window.CSS&&CSS.supports&&CSS.supports("overflow-x","clip");r.style.setProperty("--hh",on?(h.offsetHeight+12)+"px":".9rem")}gap();addEventListener("resize",gap);addEventListener("load",gap);var c=d.querySelector("nav.toc"),p=d.querySelector(".totoc");function pill(){p.classList.toggle("show",c.getBoundingClientRect().bottom<0)}if(c&&p){addEventListener("scroll",pill,{passive:true});addEventListener("resize",pill);pill()}var hl=d.querySelector("header a.lang,header .lang a");if(h&&hl){var fl=d.createElement("a");fl.className="tolang";fl.href=hl.getAttribute("href");fl.textContent=hl.textContent;d.body.appendChild(fl);function lp(){var off=h.getBoundingClientRect().bottom<0;fl.classList.toggle("show",off);r.style.setProperty("--tocw",p&&p.classList.contains("show")?(p.offsetWidth+8)+"px":"0px")}addEventListener("scroll",lp,{passive:true});addEventListener("resize",lp);lp()}var ls=d.querySelectorAll("header a.lang,header .lang a,a.tolang");for(var i=0;i<ls.length;i++)(function(l){l.addEventListener("click",function(){if(location.hash&&(l.getAttribute("href")||"").indexOf("http")!==0)l.href=l.href.split("#")[0]+location.hash})})(ls[i])})();</script></body></html>

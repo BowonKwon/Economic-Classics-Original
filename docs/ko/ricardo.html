@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>외국 무역 — 네 숫자 (데이비드 리카도) — 원전으로 읽는 경제사상사</title><meta name="description" content="리카도 『정치경제학과 과세의 원리』의 「외국 무역에 관하여」 장을 3판(1821)에서 단락 단위로 읽고 초판(1817)과 대조해, 흔히 도는 통념 다섯 줄을 원문과 맞대 본다.">
+<script>(function(){var k="eco-theme";try{var q=new URLSearchParams(location.search).get("theme");if(q==="light"||q==="dark"){localStorage.setItem(k,q)}else if(q==="auto"){localStorage.removeItem(k)}var v=localStorage.getItem(k);if(v)document.documentElement.setAttribute("data-theme",v)}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8f7f3;--bg2:#efede6;--card:#ffffff;--line:#ddd9cf;--line2:#ebe7df;--fg:#1d1f24;--fg2:#565a63;--fg3:#7d818b;--accent:#285f86;--accent2:#9a5a2c;--mark:#1d1f24;--life:#c9d6e0;--grid:#e7e3da;--shadow:0 1px 2px rgba(30,32,40,.05),0 6px 18px rgba(30,32,40,.05);
+--display:"Noto Serif KR","Source Serif 4",Georgia,serif;--body:"Noto Sans KR",-apple-system,"Segoe UI","Apple SD Gothic Neo",Roboto,sans-serif;
+--math:"STIX Two Math","Cambria Math","Latin Modern Math","Noto Serif KR",Georgia,serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}
+*{box-sizing:border-box}html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font:16px/1.75 var(--body);background:var(--bg);color:var(--fg);overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:.55rem 1rem;display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap}
+header .brand{font-family:var(--display);font-weight:600;font-size:1.05rem;color:var(--fg)}
+header nav{display:flex;gap:.9rem;flex-wrap:wrap}header nav a{color:var(--fg2);font-size:.92rem;border-bottom:2px solid transparent}header nav a:hover{text-decoration:none;color:var(--fg)}header nav a.on{color:var(--fg);border-bottom-color:var(--accent2)}
+header .right{margin-left:auto;display:flex;gap:.6rem;align-items:center}
+header .hub{display:inline-flex;align-items:center;height:30px;padding:0 .8rem;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);font-size:.84rem;font-weight:600;white-space:nowrap}header .hub:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+header .lang{font-size:.88rem;color:var(--fg2);border:1px solid var(--line);border-radius:999px;padding:.15rem .7rem}header .lang:hover{text-decoration:none;color:var(--fg)}
+.theme{border:1px solid var(--line);background:transparent;color:var(--fg2);border-radius:999px;width:30px;height:30px;cursor:pointer;font-size:.9rem;line-height:1;padding:0}
+main{max-width:980px;margin:0 auto;padding:1.5rem 1rem 4rem;min-width:0}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.3;margin:.3rem 0 .6rem;text-wrap:balance}
+h2{font-family:var(--display);font-weight:600;font-size:1.25rem;line-height:1.35;margin:2.3rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--line);text-wrap:balance}
+h3{font-size:1.02rem;line-height:1.45;margin:1.6rem 0 .4rem}
+.eyebrow{color:var(--fg3);font-size:.86rem;margin:0}
+.hero{padding:.4rem 0 .4rem}.hero h1{font-size:clamp(1.8rem,4vw,2.5rem)}.lead{color:var(--fg2);font-size:1.06rem;max-width:68ch;margin:.2rem 0 .4rem}
+.meta{display:grid;grid-template-columns:max-content 1fr;gap:.15rem .9rem;font-size:.9rem;color:var(--fg2);margin:.3rem 0 .8rem;max-width:72ch}.meta dt{color:var(--fg3)}.meta dd{margin:0}
+.sum{border:1px solid var(--line);border-left:4px solid var(--accent2);border-radius:0 10px 10px 0;background:var(--card);padding:.7rem 1.1rem .75rem;margin:.6rem 0 1.2rem;max-width:76ch;box-shadow:var(--shadow)}
+.sum dl{margin:0}.sum dt{font-weight:700;font-size:.9rem;color:var(--fg);margin-top:.45rem}.sum dt:first-child{margin-top:0}.sum dd{margin:.05rem 0 0;line-height:1.65}
+:lang(ko) p,:lang(ko) li,:lang(ko) .lead,:lang(ko) blockquote,:lang(ko) figcaption,:lang(ko) .sum dd,:lang(ko) .meta dd{word-break:keep-all;overflow-wrap:anywhere}
+.prose p,.prose ul,.prose ol,.prose blockquote{max-width:72ch}.prose p{margin:.8rem 0}.prose ul,.prose ol{padding-left:1.3rem}.prose li{margin:.3rem 0}
+blockquote{border-left:4px solid var(--accent);background:var(--bg2);border-radius:0 10px 10px 0;padding:.75rem 1.1rem;margin:.8rem 0 1rem;font-family:var(--display);font-weight:400}blockquote p{margin:0}
+code{font-size:.88em;background:var(--bg2);border-radius:4px;padding:.05rem .3rem}
+.eq{font-family:var(--math)}p.eqblock{display:flex;align-items:baseline;gap:1rem;justify-content:space-between;max-width:52ch;margin:1rem 0 1rem 1.2rem;padding:.55rem 1rem;background:var(--bg2);border-radius:8px;font-size:1.08rem}p.eqblock .eqno{color:var(--fg3);font-size:.9rem;font-family:var(--body)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.6rem 0}th,td{border-bottom:1px solid var(--line2);padding:.42rem .6rem;text-align:left;vertical-align:top}
+thead th{color:var(--fg2);font-weight:600;font-size:.84rem;border-bottom:1px solid var(--line)}tbody tr:nth-child(even){background:color-mix(in srgb,var(--bg2) 55%,transparent)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td.v{white-space:nowrap}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 .3rem;margin:.6rem 0 1rem}.wrap table{margin:0}.wrap th,.wrap td{overflow-wrap:normal;word-break:normal;min-width:4.5em}:lang(ko) .wrap td{word-break:keep-all}
+.wrap td:first-child,.wrap th:first-child{min-width:0}
+figure{margin:1.2rem 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1rem .8rem;box-shadow:var(--shadow)}
+.chart{overflow-x:auto;-webkit-overflow-scrolling:touch}.chart svg{min-width:860px}
+svg{max-width:100%;height:auto;display:block}svg text{font-family:var(--body);fill:var(--fg2);font-size:13px}svg text.ttl{fill:var(--fg);font-size:15px;font-weight:700}svg text.axt{fill:var(--fg);font-size:13px;font-weight:600}svg text.lg{font-size:12.5px}
+svg .grid{stroke:var(--grid)}svg .ax{stroke:var(--line)}svg .life{fill:var(--life)}svg .mk-first{fill:var(--mark)}svg .mk-cmp{fill:var(--card);stroke:var(--mark);stroke-width:1.6}svg .mk-base{fill:var(--accent2)}
+svg g.m:hover .mk-first,svg g.m:hover .mk-base{stroke:var(--accent);stroke-width:2}svg g.m:hover .mk-cmp{stroke:var(--accent)}
+details{margin-top:.6rem}summary{cursor:pointer;color:var(--fg2);font-size:.88rem}
+.vf{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0 .2rem;font-size:.86rem;align-items:center}.vf span{color:var(--fg3);margin-right:.2rem}
+.vf button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:.15rem .7rem;cursor:pointer}.vf button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.pn{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:2.4rem;padding-top:1rem;font-size:.92rem}.pn a[rel=next]{margin-left:auto;text-align:right}.pn small{display:block;color:var(--fg3)}
+footer{border-top:1px solid var(--line);color:var(--fg3);font-size:.82rem;padding:1.2rem;text-align:center}
+@media(max-width:640px){header{gap:.6rem}header .right{gap:.5rem;margin-left:0}main{padding:1.2rem 1rem 4rem}p.eqblock{margin-left:0}.meta{grid-template-columns:1fr}.meta dt{margin-top:.25rem}}
+
+h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,.9rem)}
+@media(min-width:900px){body{overflow-x:clip}h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,3.9rem)}.sibs{top:var(--hh,3.9rem);max-height:calc(100vh - var(--hh,3.9rem) - .8rem)}}
+.hx{margin-left:.45rem;font-family:var(--body);font-size:.8em;font-weight:400;color:var(--fg3);opacity:0;transition:opacity .15s}.hx:hover{text-decoration:none;color:var(--accent)}
+h2:hover .hx,h3:hover .hx,.hx:focus-visible{opacity:1}@media(hover:none){.hx{opacity:.6}}
+nav.toc{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:.7rem 1rem .8rem;margin:1.3rem 0 .2rem;font-size:.92rem;max-width:72ch}
+nav.toc b{display:block;font-size:.84rem;font-weight:600;color:var(--fg2);margin-bottom:.3rem}
+nav.toc ul{list-style:none;margin:0;padding:0;columns:2;column-gap:1.8rem;max-width:none}nav.toc li{margin:0;padding:.14rem 0;break-inside:avoid;line-height:1.5}
+@media(max-width:640px){nav.toc ul{columns:1}}
+.chlist{margin:.1rem 0 1rem;font-size:.92rem}.chlist summary{font-size:.92rem}.chlist summary small{color:var(--fg3);margin-left:.4rem}
+.chlist ol,.chlist .box{list-style:none;margin:.5rem 0 .4rem;padding:.6rem 1rem .7rem;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:72ch}
+.chlist li{margin:0;padding:.16rem 0;line-height:1.5}.chlist li small{color:var(--fg3);margin-left:.35rem;white-space:nowrap}
+.chlist a[aria-current]{color:var(--fg);font-weight:600}.chlist p{margin:.3rem 0 0;font-size:.88rem}
+.chlist .tree,.chlist .tree ul{list-style:none;margin:0;padding:0}.chlist .tree>li{padding:.3rem 0}.chlist .tree>li>a{font-weight:600}
+.chlist .tree ul{padding-left:1rem;font-size:.95em}.chlist .box b{display:block;margin:.7rem 0 .1rem;font-size:.84rem;font-weight:600;color:var(--fg2);border-top:1px solid var(--line2);padding-top:.6rem}
+.totoc{position:fixed;right:.9rem;bottom:.9rem;z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow)}
+.tolang{position:fixed;bottom:.9rem;right:calc(.9rem + var(--tocw,0px));z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.tolang.show{opacity:1;visibility:visible}.tolang:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.totoc:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.navjs .totoc{opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.navjs .totoc.show{opacity:1;visibility:visible}
+@media print{.totoc,.tolang,.hx{display:none}}
+</style></head><body>
+<header><a class="brand" href="index.html">원전으로 읽는 경제사상사</a><nav><a href="index.html">처음</a><a href="index.html#pages" class="on">면</a><a href="method.html">방법</a></nav>
+<div class="right"><a class="hub" href="https://bowonkwon.github.io/">공개 자료 허브</a><button id="theme" class="theme" type="button" aria-label="테마">◑</button><a class="lang" href="../en/ricardo.html">English</a></div></header>
+<main><p class="eyebrow">17면 가운데 7번째 · 데이비드 리카도</p><h1>데이비드 리카도 『정치경제학과 과세의 원리』 7장 — 외국 무역</h1><dl class="meta"><dt>저작</dt><dd>『정치경제학과 과세의 원리』 7장(3판) · 6장(초판)</dd><dt>기준 본문</dt><dd>3판 1821</dd><dt>대조</dt><dd>초판 1817</dd></dl><aside class="sum" aria-label="요약"><dl><dt>무엇을 보는 면인가</dt><dd>리카도 『정치경제학과 과세의 원리』의 「외국 무역에 관하여」 장을 3판(1821)에서 단락 단위로 읽고 초판(1817)과 대조해, 흔히 도는 통념 다섯 줄을 원문과 맞대 본다.</dd><dt>무엇이 보이는가</dt><dd>비교우위의 네 숫자(영국 직물 100·포도주 120, 포르투갈 포도주 80·직물 90)는 표가 아니라 두 문단의 문장이고, 「그 직물」「그 포도주」를 만드는 데 1년 동안 몇 사람이 드는지를 말할 뿐 「한 단위당」이라는 말이 없다(VII.15–16). 「comparative advantage」는 책 전체에 한 번, 다른 장(3판 19장 307면)에 나온다.</dd><dt>조심할 것</dt><dd>초판에서 이 장은 6장이고 포르투갈 쪽 숫자는 「eighty」「ninety」로 적혀 있다(초판 158–159면). 2판(1819)은 대조하지 않았고, 장의 뒤쪽 절반(귀금속과 환율)은 요약만 했다.</dd></dl></aside><details class="chlist"><summary>면 목록 <small>17면 가운데 7번째</small></summary><ol><li><a href="quesnay.html">1. 경제표 — 프랑수아 케네</a></li><li><a href="smith-division-of-labour.html">2. 분업 — 애덤 스미스</a></li><li><a href="smith-price.html">3. 가격 — 애덤 스미스</a></li><li><a href="smith-invisible-hand.html">4. 보이지 않는 손 — 애덤 스미스</a></li><li><a href="malthus.html">5. 두 비율 — 토머스 로버트 맬서스</a></li><li><a href="say.html">6. 판로 — 장바티스트 세이</a></li><li><a href="ricardo.html" aria-current="page">7. 외국 무역 — 데이비드 리카도</a> <small>지금 읽는 면</small></li><li><a href="mill.html">8. 소유 — 존 스튜어트 밀</a></li><li><a href="marx.html">9. 상품 — 카를 마르크스</a></li><li><a href="jevons.html">10. 효용과 교환 — 윌리엄 스탠리 제번스</a></li><li><a href="menger.html">11. 가치론 — 카를 멩거</a></li><li><a href="walras.html">12. 라레테 — 레옹 왈라스</a></li><li><a href="marshall.html">13. 가위의 두 날 — 앨프리드 마셜</a></li><li><a href="pareto.html">14. 소득 곡선 — 빌프레도 파레토</a></li><li><a href="veblen.html">15. 과시적 소비 — 소스타인 베블런</a></li><li><a href="pigou.html">16. 사회적 순생산물 — 아서 세실 피구</a></li><li><a href="schumpeter.html">17. 창조적 파괴 — 조지프 슘페터</a></li></ol><p><a href="index.html#pages">면 목록</a></p></details><div class="prose"><nav class="toc" id="toc" aria-label="이 면의 절"><b>이 면의 절</b><ul><li><a href="#about">이 면에서 읽는 것</a></li><li><a href="#structure">장의 짜임</a></li><li><a href="#profits">외국 무역과 이윤 (VII.1–9, 3판 131–138면 · 초판 146–156면)</a></li><li><a href="#within-between">한 나라 안과 나라 사이 (VII.10–13, 3판 138–140면 · 초판 156–158면)</a></li><li><a href="#four-numbers">네 숫자 (VII.14–17, 3판 140–142면 · 초판 158–160면)</a></li><li><a href="#capital">왜 국경이 다른가 — 자본의 이동 (VII.18–19, 3판 142–143면 · 초판 160–162면)</a></li><li><a href="#money">귀금속과 환율 (VII.20–56, 3판 143–161면) — 요약</a></li><li><a href="#myths">통념 대 원문</a></li><li><a href="#editions">판 차이 — 1817 초판과 1821 3판</a></li><li><a href="#later">뒤의 연구 — 상대 생산성은 생산 패턴을 예측하는가</a></li><li><a href="#related">같은 사이트의 면</a></li><li><a href="#sources">출처</a></li></ul></nav><h2 id="about">이 면에서 읽는 것<a class="hx" href="#about" aria-label="‘이 면에서 읽는 것’ 절로 바로 가는 링크">#</a></h2>
+<p>리카도 『정치경제학과 과세의 원리』(On the Principles of Political Economy, and Taxation)의 「외국 무역에 관하여(On Foreign Trade)」 장을 단락 단위로 읽는다. 3판(1821)에서는 7장(131–161면), 초판(1817)에서는 6장(146–185면)이다. 장은 크게 셋으로 나뉜다. 외국 무역과 이윤율(VII.1–9), 국내 교환 규칙과 국제 교환의 차이와 네 숫자(VII.10–19), 귀금속의 국제 배분과 환율(VII.20–56). 스미스가 「국내 산업 선호」를 다룬 4권 2장(<a href="smith-invisible-hand.html">보이지 않는 손</a>)과 이어 읽으면, 스미스가 절대적 우위로 설명한 무역을 리카도가 어떤 전제 위에서 다시 짰는지 보인다.</p>
+<p><strong>원문.</strong> 기준 판은 3판이다(London: John Murray, 1821, 표제면 「THIRD EDITION」, Oxford 소장본 스캔). 초판(London: John Murray, 1817, 뉴욕 공립도서관 소장본 스캔)의 면을 병기한다. 오늘날 흔히 쓰는 Sraffa 편 『리카도 저작·서간집』 1권(1951)은 편자가 1983년에 죽어 한국에서 아직 보호 중이므로 쓰지 않는다. Sraffa 판으로 오식을 고친 Econlib 3판 전자판도 문언의 기준으로 삼지 않았다. 3판 인용 문언은 모두 1821 원판 스캔에서 옮겼다.</p>
+<p><strong>위치 표기.</strong> <code>VII.15</code> 는 3판 7장 15단락이다. 단락 번호는 Econlib 3판 장 면의 단락 순번을 위치 표시로만 빌린 것이다(문언은 쓰지 않았다). 「3판 140면」은 1821 원판의 면 머리, 「초판 158면」은 1817 원판의 면 머리다.</p>
+<p><strong>표기.</strong> 각 대목은 원문(1821) · 옮김 · 풀이 순서다. 철자는 원판대로 둔다(「shew」「connexion」「intrust」).</p>
+<p><strong>핵심 용어.</strong></p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>원어</th>
+<th>옮김</th>
+<th>위치</th>
+<th>메모</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>relative value</td>
+<td>상대가치</td>
+<td>VII.10</td>
+<td>1장 가치론의 말. 한 나라 안에서는 투하 노동량이 정한다</td>
+</tr>
+<tr>
+<td>perfectly free commerce</td>
+<td>완전 자유무역</td>
+<td>VII.11</td>
+<td></td>
+</tr>
+<tr>
+<td>universal good of the whole</td>
+<td>전체의 보편적 선</td>
+<td>VII.11</td>
+<td>스미스의 「보이지 않는 손」 문장과 같은 뼈대</td>
+</tr>
+<tr>
+<td>the labour of 100 men for one year</td>
+<td>100명의 1년 노동</td>
+<td>VII.15</td>
+<td>「단위당」이라는 말이 없다</td>
+</tr>
+<tr>
+<td>emigration of capital</td>
+<td>자본의 이주</td>
+<td>VII.19</td>
+<td>네 숫자가 성립하는 전제</td>
+</tr>
+<tr>
+<td>comparative advantage</td>
+<td>비교우위</td>
+<td>19장(3판 307면)</td>
+<td>외국 무역 장에는 없다</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="structure">장의 짜임<a class="hx" href="#structure" aria-label="‘장의 짜임’ 절로 바로 가는 링크">#</a></h2>
+<p>리카도는 아래 순서를 「therefore」「It is not so between different countries」「Experience, however, shews」로 잇는다.</p>
+<ol>
+<li>외국 무역은 한 나라 안의 가치의 양을 곧바로 늘리지 않는다(VII.1). 이윤율은 임금재가 싸질 때만 오른다(VII.7–8).</li>
+<li>국내의 상대가치 규칙은 국제 교환의 규칙과 다르다(VII.10). 국내에서는 이윤율이 같아지지만 나라 사이에서는 그렇지 않다(VII.12).</li>
+<li>네 숫자: 영국 100·120, 포르투갈 80·90(VII.14–17).</li>
+<li>자본이 움직인다면 둘 다 포르투갈에서 만들 것이다(VII.18).</li>
+<li>그러나 자본은 불안과 애착 때문에 나라 사이로는 잘 옮겨 가지 않는다(VII.19).</li>
+<li>금·은은 물물교환의 흐름에 맞게 나라 사이에 배분된다(VII.20 이하).</li>
+</ol>
+<p>네 숫자(3번)는 2번에서 5번까지 이어지는 논증의 한가운데에 있다.</p>
+<h2 id="profits">외국 무역과 이윤 (VII.1–9, 3판 131–138면 · 초판 146–156면)<a class="hx" href="#profits" aria-label="‘외국 무역과 이윤 (VII.1–9, 3판 131–138면 · 초판 146–156면)’ 절로 바로 가는 링크">#</a></h2>
+<h3>첫 문장 (VII.1, 3판 131면 · 초판 146면)</h3>
+<blockquote>
+<p>No extension of foreign trade will immediately increase the amount of value in a country, although it will very powerfully contribute to increase the mass of commodities, and therefore the sum of enjoyments.</p>
+</blockquote>
+<p><strong>옮김.</strong> 외국 무역을 아무리 넓혀도 한 나라 안의 가치의 양이 곧바로 늘지는 않는다. 다만 상품의 양을, 그러므로 향유의 총량을 늘리는 데는 매우 크게 이바지한다.</p>
+<p><strong>풀이.</strong> 「가치(value)」와 「상품의 양(mass of commodities)」·「향유의 총량(sum of enjoyments)」을 가르는 리카도의 구분이 장 첫머리부터 나온다. 이어지는 예는 상인이 1,000파운드어치 영국 상품으로 1,200파운드에 팔 외국 상품을 들여오면 이윤은 20%이고, 포도주를 25통 들여오든 50통 들여오든 1,200파운드에 팔리는 한 그의 이윤도 수입 가치도 같다는 것이다(VII.1, 3판 131–132면).</p>
+<h3>무역은 이윤율을 올리는가 (VII.2–8, 3판 132–138면)</h3>
+<blockquote>
+<p>Foreign trade, then, though highly beneficial to a country, as it increases the amount and variety of the objects on which revenue may be expended, and affords, by the abundance and cheapness of commodities, incentives to saving, and to the accumulation of capital, has no tendency to raise the profits of stock, unless the commodities imported be of that description on which the wages of labour are expended.</p>
+</blockquote>
+<p><strong>옮김.</strong> 그러므로 외국 무역은 소득을 쓸 대상의 양과 종류를 늘리고 상품을 풍부하고 싸게 해 저축과 자본 축적을 부추기므로 나라에 매우 이롭지만, 들여오는 상품이 노동 임금이 쓰이는 종류가 아닌 한 자본의 이윤을 올리는 경향은 없다(VII.8, 3판 137–138면).</p>
+<p><strong>풀이.</strong> 반대편 주장(외국 무역의 큰 이윤이 자본을 빼내 국내 가격과 이윤을 일반적으로 올린다)의 출처로 리카도는 「See Adam Smith, book i. chap. 9.」라는 각주를 단다(3판 132면). 리카도의 답은 이윤율이 임금으로만 움직인다는 그의 체계에서 나온다(「the rate of profits can never be increased but by a fall in wages」, VII.7, 3판 137면). 포도주·벨벳·비단처럼 부자가 쓰는 상품은 50% 싸져도 이윤율은 그대로다. VII.9는 같은 말을 국내 상업에도 적용한다. 도로·운하·기계는 가격을 낮춰 소비자에게 이롭지만 이윤에는 영향이 없다.</p>
+<h2 id="within-between">한 나라 안과 나라 사이 (VII.10–13, 3판 138–140면 · 초판 156–158면)<a class="hx" href="#within-between" aria-label="‘한 나라 안과 나라 사이 (VII.10–13, 3판 138–140면 · 초판 156–158면)’ 절로 바로 가는 링크">#</a></h2>
+<h3>규칙이 다르다 (VII.10, 3판 138–139면 · 초판 156면)</h3>
+<blockquote>
+<p>The same rule which regulates the relative value of commodities in one country, does not regulate the relative value of the commodities exchanged between two or more countries.</p>
+</blockquote>
+<p><strong>옮김.</strong> 한 나라 안에서 상품의 상대가치를 규율하는 규칙은 둘 이상의 나라 사이에서 교환되는 상품의 상대가치를 규율하지 않는다.</p>
+<p><strong>풀이.</strong> 이 장의 중심 명제다. 「같은 규칙」은 1장의 투하 노동 가치론(상품의 상대가치는 만드는 데 들인 노동량이 정한다)이다. 네 숫자는 이 명제의 예시로 등장한다.</p>
+<h3>자유무역과 보편적 선 (VII.11, 3판 139면 · 초판 156–157면)</h3>
+<blockquote>
+<p>Under a system of perfectly free commerce, each country naturally devotes its capital and labour to such employments as are most beneficial to each. This pursuit of individual advantage is admirably connected with the universal good of the whole. … It is this principle which determines that wine shall be made in France and Portugal, that corn shall be grown in America and Poland, and that hardware and other goods shall be manufactured in England.</p>
+</blockquote>
+<p><strong>옮김.</strong> 완전한 자유무역 체제에서는 각 나라가 자연히 자기에게 가장 이로운 업종에 자본과 노동을 돌린다. 이렇게 각자의 이익을 좇는 일은 전체의 보편적 선과 훌륭하게 이어진다. … 포도주는 프랑스와 포르투갈에서 만들고, 곡물은 아메리카와 폴란드에서 기르고, 철물과 그 밖의 상품은 영국에서 만들게 정하는 것이 바로 이 원리다.</p>
+<p><strong>풀이.</strong> 스미스 4권 2장의 「보이지 않는 손」 문장과 같은 구조(사적 이익의 추구가 의도하지 않은 전체의 이익으로 이어진다)를 나라 단위로 옮겼다. 다만 리카도는 손의 비유를 쓰지 않는다.</p>
+<h3>이윤율이 같아지지 않는다 (VII.12, 3판 139–140면 · 초판 157면)</h3>
+<blockquote>
+<p>In one and the same country, profits are, generally speaking, always on the same level; or differ only as the employment of capital may be more or less secure and agreeable. It is not so between different countries.</p>
+</blockquote>
+<p><strong>옮김.</strong> 한 나라 안에서 이윤은 대체로 늘 같은 수준이거나, 자본을 쓰는 일이 얼마나 안전하고 마음에 드는지에 따라서만 다르다. 나라 사이에서는 그렇지 않다.</p>
+<p><strong>풀이.</strong> 요크셔 이윤이 런던보다 높으면 자본이 곧 런던에서 요크셔로 옮겨 이윤이 같아지지만, 영국에서 임금이 오르고 이윤이 떨어져도 자본과 인구가 네덜란드·스페인·러시아로 반드시 옮겨 간다는 결론은 나오지 않는다. VII.13은 포르투갈이 무역하지 않으면 포도주에 쓰던 자본 일부를 직물·철물 제조에 돌려야 하고, 그렇게 얻는 물건은 질도 양도 아마 못할 것이라고 적는다.</p>
+<h2 id="four-numbers">네 숫자 (VII.14–17, 3판 140–142면 · 초판 158–160면)<a class="hx" href="#four-numbers" aria-label="‘네 숫자 (VII.14–17, 3판 140–142면 · 초판 158–160면)’ 절로 바로 가는 링크">#</a></h2>
+<h3>무엇이 정해지지 않는가 (VII.14, 3판 140면 · 초판 158면)</h3>
+<blockquote>
+<p>The quantity of wine which she shall give in exchange for the cloth of England, is not determined by the respective quantities of labour devoted to the production of each, as it would be, if both commodities were manufactured in England, or both in Portugal.</p>
+</blockquote>
+<p><strong>옮김.</strong> 포르투갈이 영국 직물과 바꾸어 줄 포도주의 양은, 두 상품을 모두 영국에서 만들거나 모두 포르투갈에서 만들 때처럼 각각에 들어간 노동의 양으로 정해지지 않는다.</p>
+<p><strong>풀이.</strong> 숫자보다 먼저 이 부정문이 온다. 무엇을 보이려는 숫자인지가 여기서 정해진다.</p>
+<h3>영국 (VII.15, 3판 140면 · 초판 158면)</h3>
+<blockquote>
+<p>England may be so circumstanced, that to produce the cloth may require the labour of 100 men for one year; and if she attempted to make the wine, it might require the labour of 120 men for the same time. England would therefore find it her interest to import wine, and to purchase it by the exportation of cloth.</p>
+</blockquote>
+<p><strong>옮김.</strong> 영국은 그 직물을 만드는 데 1년 동안 100명의 노동이 들고, 포도주를 만들려 하면 같은 기간 120명의 노동이 드는 처지일 수 있다. 그러면 영국은 포도주를 수입하고 그 값을 직물 수출로 치르는 것이 이롭다고 볼 것이다.</p>
+<h3>포르투갈 (VII.16, 3판 141면 · 초판 158–159면)</h3>
+<blockquote>
+<p>To produce the wine in Portugal, might require only the labour of 80 men for one year, and to produce the cloth in the same country, might require the labour of 90 men for the same time. It would therefore be advantageous for her to export wine in exchange for cloth. This exchange might even take place, notwithstanding that the commodity imported by Portugal could be produced there with less labour than in England.</p>
+</blockquote>
+<p><strong>옮김.</strong> 포르투갈에서는 그 포도주를 만드는 데 1년 동안 80명의 노동만 들 수 있고, 같은 나라에서 그 직물을 만드는 데는 같은 기간 90명의 노동이 들 수 있다. 그러면 포르투갈은 포도주를 수출하고 직물과 바꾸는 것이 이롭다. 이 교환은 포르투갈이 들여오는 상품을 영국보다 적은 노동으로 자국에서 만들 수 있는데도 일어날 수 있다.</p>
+<p><strong>풀이.</strong> 초판은 이 문단의 80·90을 「eighty」「ninety」라는 낱말로 쓴다(초판 158–159면). 영국 쪽 100·120은 초판에서도 아라비아 숫자다. 두 문단의 숫자를 표로 옮기면 다음과 같다.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>직물</th>
+<th>포도주</th>
+<th>직물로 잰 포도주의 상대 노동 (검산)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>영국</td>
+<td>100</td>
+<td>120</td>
+<td>120/100 = 1.20</td>
+</tr>
+<tr>
+<td>포르투갈</td>
+<td>90</td>
+<td>80</td>
+<td>80/90 ≈ 0.89</td>
+</tr>
+</tbody>
+</table></div>
+<p>칸의 수는 「그 직물」「그 포도주」를 만드는 데 드는 1년 노동자 수다(VII.15–16). 원문은 그 직물·포도주의 양을 적지 않는다. 오른쪽 칸은 같은 비교를 비율로 바꾼 것이고, 리카도가 이 장에서 이런 비율을 계산하지는 않는다. 읽는 법은 이렇다. 영국에서 그 포도주를 만드는 데는 그 직물을 만드는 노동의 1.2배가, 포르투갈에서는 0.89배가 든다. 포르투갈은 두 상품 모두 영국보다 적은 노동으로 만든다. 그래도 포도주 쪽의 상대 노동이 영국보다 낮다.</p>
+<h3>100명 대 80명 (VII.17, 3판 141–142면 · 초판 159–160면)</h3>
+<blockquote>
+<p>Thus England would give the produce of the labour of 100 men, for the produce of the labour of 80. Such an exchange could not take place between the individuals of the same country. The labour of 100 Englishmen cannot be given for that of 80 Englishmen, but the produce of the labour of 100 Englishmen may be given for the produce of the labour of 80 Portuguese, 60 Russians, or 120 East Indians.</p>
+</blockquote>
+<p><strong>옮김.</strong> 그러므로 영국은 100명의 노동 생산물을 주고 80명의 노동 생산물을 받을 것이다. 같은 나라 사람들 사이에서는 이런 교환이 일어날 수 없다. 영국인 100명의 노동을 영국인 80명의 노동과 바꿀 수는 없지만, 영국인 100명의 노동 생산물은 포르투갈인 80명, 러시아인 60명, 동인도인 120명의 노동 생산물과 바뀔 수 있다.</p>
+<p><strong>풀이.</strong> 문단이 강조하는 것은 「양쪽이 이득을 본다」가 아니라 <strong>같은 양의 노동끼리 바뀌지 않는다</strong>는 사실이다. 이것이 VII.10의 명제(국내 가치 규칙이 국제 교환에 통하지 않는다)를 숫자로 보인 자리다. 「러시아인 60명, 동인도인 120명」은 교환 비율이 상대국마다 다를 수 있음을 덧붙인 것이다. 3판은 이 문단을 새 단락으로 시작한다(141면 그림으로 확인). 이 문단 끝에 붙은 각주가 오늘날 교과서의 「비교우위」 설명에 더 가깝다.</p>
+<blockquote>
+<p>Two men can both make shoes and hats, and one is superior to the other in both employments; but in making hats, he can only exceed his competitor by one-fifth or 20 per cent., and in making shoes he can excel him by one-third or 33 per cent.;—will it not be for the interest of both, that the superior man should employ himself exclusively in making shoes, and the inferior man in making hats?</p>
+</blockquote>
+<p><strong>옮김(각주).</strong> 두 사람이 모두 구두와 모자를 만들 수 있고 한 사람이 두 일 모두에서 낫다. 그러나 모자에서는 5분의 1, 곧 20%만 앞서고 구두에서는 3분의 1, 곧 33% 앞선다. 그렇다면 나은 사람은 구두만, 못한 사람은 모자만 만드는 것이 두 사람 모두에게 이롭지 않겠는가?(3판 142면 각주 · 초판 160면 각주)</p>
+<p><strong>풀이(각주).</strong> 같은 각주의 앞 문장은 기계와 기술에서 크게 앞선 나라는 땅이 더 비옥하고 곡물을 더 적은 노동으로 기를 수 있어도 곡물 일부를 수입할 수 있다고 적는다. 곡물법 논쟁의 맥락이다.</p>
+<h2 id="capital">왜 국경이 다른가 — 자본의 이동 (VII.18–19, 3판 142–143면 · 초판 160–162면)<a class="hx" href="#capital" aria-label="‘왜 국경이 다른가 — 자본의 이동 (VII.18–19, 3판 142–143면 · 초판 160–162면)’ 절로 바로 가는 링크">#</a></h2>
+<blockquote>
+<p>It would undoubtedly be advantageous to the capitalists of England, and to the consumers in both countries, that under such circumstances, the wine and the cloth should both be made in Portugal, and therefore that the capital and labour of England employed in making cloth, should be removed to Portugal for that purpose.</p>
+<p>Experience, however, shews, that the fancied or real insecurity of capital, when not under the immediate control of its owner, together with the natural disinclination which every man has to quit the country of his birth and connexions, and intrust himself with all his habits fixed, to a strange government and new laws, check the emigration of capital. These feelings, which I should be sorry to see weakened, induce most men of property to be satisfied with a low rate of profits in their own country, rather than seek a more advantageous employment for their wealth in foreign nations.</p>
+</blockquote>
+<p><strong>옮김.</strong> 이런 사정이라면 포도주와 직물을 둘 다 포르투갈에서 만들고, 그러려고 직물 제조에 쓰이던 영국의 자본과 노동을 포르투갈로 옮기는 것이 영국 자본가와 두 나라 소비자에게 틀림없이 이로울 것이다(VII.18). … 그러나 경험이 보여 주듯, 소유자가 직접 통제하지 못하는 자본의 불안(상상이든 실제든)과, 누구나 태어난 나라와 인연을 떠나 굳은 습관을 지닌 채 낯선 정부와 새 법에 자신을 맡기기 싫어하는 자연스러운 마음이 자본의 이주를 막는다. 나로서는 약해지는 것을 보고 싶지 않은 이 감정 때문에 재산 가진 사람 대부분은 외국에서 재산을 더 유리하게 쓰기보다 자기 나라의 낮은 이윤율에 만족한다(VII.19).</p>
+<p><strong>풀이.</strong> 네 숫자의 결론은 이 전제가 있어야 성립한다. 둘 다 포르투갈에서 만들게 되면 두 상품의 상대가치는 하나는 요크셔, 다른 하나는 런던의 생산물인 것처럼 같은 원리로 정해지고, 자본이 가장 이로운 나라로 자유롭게 흐르면 이윤율의 차이는 없으며 상품의 실질가격, 곧 노동가격의 차이도 여러 시장으로 실어 나르는 데 드는 추가 노동 말고는 없을 것이라고 리카도는 같은 단락에서 적는다(VII.18). 자본 이주를 막는 요인으로 「낯선 정부와 새 법」을 든 것은 법적 불확실성이 자본 이동의 마찰이라는 관찰이고, 1817년 초판부터 있다. (편자의 비유) 오늘날 투자협정과 국제 분쟁 해결 제도가 줄이려는 마찰이 이것이다.</p>
+<h2 id="money">귀금속과 환율 (VII.20–56, 3판 143–161면) — 요약<a class="hx" href="#money" aria-label="‘귀금속과 환율 (VII.20–56, 3판 143–161면) — 요약’ 절로 바로 가는 링크">#</a></h2>
+<blockquote>
+<p>Gold and silver having been chosen for the general medium of circulation, they are, by the competition of commerce, distributed in such proportions amongst the different countries of the world, as to accommodate themselves to the natural traffic which would take place if no such metals existed, and the trade between countries were purely a trade of barter.</p>
+</blockquote>
+<p><strong>옮김.</strong> 금과 은이 일반적 유통 매개물로 선택되었으므로, 상업의 경쟁에 의해 금속이 없고 나라 사이의 무역이 순수한 물물교환일 때 일어날 자연적 교역에 맞추어 세계 여러 나라에 배분된다(VII.20, 3판 143면).</p>
+<p><strong>풀이.</strong> 장의 나머지 절반은 화폐 쪽이다. 영국이 포도주를 만드는 방법을 발견해 포르투갈산 포도주 수입이 멎고 금이 움직여 두 나라의 물가가 조정되는 예(VII.21–32, 포도주 50파운드·직물 45파운드 같은 가격 예, 3판 143–150면), 제조업이 발달한 나라에서 화폐 가치가 낮고 곡물·노동 가격이 높아지는 이유(VII.34–44), 환율은 상품으로 잰 화폐의 가치가 아니라 한 나라 통화를 다른 나라 통화(또는 두 나라 공통의 표준)로 잰 값이라는 논의(VII.50–51)와 함부르크 환율·지폐 감가 논쟁(VII.45–56, 3판 155–161면)이 이어진다. 이 면에서는 문장 단위로 읽지 않았다.</p>
+<h2 id="myths">통념 대 원문<a class="hx" href="#myths" aria-label="‘통념 대 원문’ 절로 바로 가는 링크">#</a></h2>
+<p>판정 기호: ✅ 원문과 맞다 · ⚠️ 일부만 맞거나 원문의 한정이 빠졌다 · ❌ 원문과 반대이거나 원문에 근거가 없다 · ❓ 이 면의 자료로는 판정하지 않는다. 「판」 칸은 인용한 문장이 초판(1817)과 3판(1821)에서 같은지를 적는다.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>번호</th>
+<th>통념</th>
+<th>원문 (위치)</th>
+<th>판</th>
+<th>판정</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>네 숫자는 각국이 직물·포도주 <strong>한 단위</strong>를 만드는 데 드는 노동(단위노동계수)이다</td>
+<td>「to produce the cloth may require the labour of 100 men for one year」 — 「the cloth」「the wine」, 곧 교환되는 그 직물·포도주를 만드는 1년 노동자 수다. 양도 단위도 적지 않는다(VII.15–16, 3판 140–141면)</td>
+<td>초판 158–159면도 같은 구조</td>
+<td>⚠️ 원문은 단위를 정하지 않는다. 단위노동계수 독해는 밀을 따른 관행이고, 「무역에 체화된 노동」으로 읽는 해석(Ruffin 2002)도 있다는 것이 Bernhofen(2007)의 정리다(Ruffin 본문은 대조하지 않았다)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>「리카도(1817) 7장」: 포르투갈 「80 men … 90 men」</td>
+<td>1817 초판에서는 「CHAPTER VI. ON FOREIGN TRADE」(초판 146면)이고 「eighty men」「ninety men」이다(초판 158–159면). 「7장」과 「80·90」은 3판(1821)에서 확인된다(3판 131·141면. 2판 1819 는 대조하지 않았다). 실례: Bernhofen(2007)은 출처를 1817년 판 7장·82면으로 달고 「90 men」 꼴로 인용하며, 참고문헌에서는 1911년 J. M. Dent 의 Everyman's Library 재인쇄본을 밝힌다</td>
+<td>1817 ↔ 1821</td>
+<td>❌ 1817 초판의 문언으로는 틀린 진술이다. 초판 연도로 출처를 달고 재인쇄본(7장·80·90)을 인용하는 관행에서 생긴다. 재인쇄본의 저본 판은 이 면에서 확인하지 않았다</td>
+</tr>
+<tr>
+<td>3</td>
+<td>리카도는 「비교(comparative)」라는 말을 쓰지 않았다(Seligman 1911, 453면: 「he did not, like Torrens, use the term "comparative."」)</td>
+<td>「A new tax too may destroy the comparative advantage which a country before possessed in the manufacture of a particular commodity」(3판 19장 「On Sudden Changes in the Channels of Trade」 307면 · 초판 17장 363–364면). 「comparative value」 등 「comparative」는 두 판에 여러 번 나온다</td>
+<td>1817·1821 모두</td>
+<td>❌ 「비교우위」라는 낱말은 책에 한 번 있다. 다만 <strong>외국 무역 장 안에는</strong> 없다(두 판 글자층 검색과 그림 확인 — 이 장에서 「comparative·comparatively」는 초판 5회·3판 6회, 「compared·comparing」까지 세면 8회·9회이고, 모두 화폐 가치 비교 같은 다른 쓰임이다). 셀리그먼의 다른 문장 「never used the term "comparative cost,"」(449면)는 검색 범위에서 맞다</td>
+</tr>
+<tr>
+<td>4</td>
+<td>이 예의 요점은 「무역으로 두 나라가 모두 이득을 본다」는 비교우위 증명이다</td>
+<td>숫자 앞의 명제는 「is not determined by the respective quantities of labour」(VII.14), 숫자 뒤의 결론은 「The labour of 100 Englishmen cannot be given for that of 80 Englishmen」(VII.17)이다. 「advantageous for her」(VII.16), 「her interest」(VII.15)로 두 나라 각각의 이로움도 말한다</td>
+<td>1817·1821 낱말 같음(쉼표 등 구두점 차이는 있다)</td>
+<td>⚠️ 두 명제가 함께 있다. 문단의 짜임으로는 「국내 노동가치 규칙이 국제 교환에 통하지 않는다」가 앞선다. Morales Meoqui(2011)가 같은 읽기를 내놓았다(초록 기준)</td>
+</tr>
+<tr>
+<td>5</td>
+<td>리카도는 자유무역이 언제나 모든 당사자에게 최선이라고 했다</td>
+<td>자본이 자유롭게 움직인다면 「the wine and the cloth should both be made in Portugal」이 영국 자본가와 두 나라 소비자에게 이롭다(VII.18). 네 숫자의 교환은 자본이 나라 사이로는 잘 움직이지 않는다는 사정(「the difficulty with which capital moves from one country to another」 VII.17, 「check the emigration of capital」 VII.19) 위에서 성립한다. 또 외국 무역은 임금재가 싸지지 않는 한 이윤율을 올리지 않는다(VII.8)</td>
+<td>1817·1821 낱말 같음(쉼표 등 구두점 차이는 있다)</td>
+<td>⚠️ 자유무역의 이로움(VII.11)은 말하지만, 이 예의 분업은 자본이 나라 사이로 옮기기 어렵다는 조건 아래의 결론이다</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="editions">판 차이 — 1817 초판과 1821 3판<a class="hx" href="#editions" aria-label="‘판 차이 — 1817 초판과 1821 3판’ 절로 바로 가는 링크">#</a></h2>
+<ul>
+<li><strong>장 번호.</strong> 초판은 별표 장(V<em>·VIII</em>)을 써서 「외국 무역」이 일곱 번째 장인데 번호는 VI 이다(초판 목차: 「V. On Wages 90 / V*. On Profits 116 / VI. On Foreign Trade 146 / VII. On Taxes 186」). 3판은 7장이다(3판 목차: 「VII. On Foreign Trade 131」). 3판은 「기계에 관하여」 장을 새로 넣었다고 3판 머리말(1821. 3. 26.)이 적는다.</li>
+<li><strong>숫자 표기.</strong> 3판 VII.10–20에 해당하는 대목(3판 138–144면 · 초판 156–162면)을 두 스캔의 글자층으로 낱말 단위 기계 대조한 결과, 내용상 차이는 포르투갈 쪽 숫자 셋뿐이었다(초판 「eighty」「ninety」「ninety」 → 3판 「80」「90」「90」). 나머지는 글자층 오독(3판 스캔이 「cloth」를 「doth」로, 「corn」을 「com」으로 읽는 등)과 각주 위치 차이였다. 쉼표는 대조에서 뺐다(예: 초판 「Thus, England」 ↔ 3판 「Thus England」).</li>
+<li><strong>2판(1819)은 대조하지 않았다.</strong> 숫자 표기가 2판에서 바뀌었는지 3판에서 바뀌었는지는 모른다.</li>
+<li><strong>Econlib 3판 전자판</strong>은 Sraffa 판에 기대어 1821년판의 오식을 고쳤다고 스스로 밝힌다. 그래서 단락 번호만 빌리고 문언은 쓰지 않았다.</li>
+</ul>
+<h2 id="later">뒤의 연구 — 상대 생산성은 생산 패턴을 예측하는가<a class="hx" href="#later" aria-label="‘뒤의 연구 — 상대 생산성은 생산 패턴을 예측하는가’ 절로 바로 가는 링크">#</a></h2>
+<p>리카도의 네 숫자는 가설적 예라서 그 자체로는 잴 것이 없다. 다만 「상대 생산성이 각국의 생산 패턴을 예측하는가」라는 이론의 핵심은 검증 대상이 된다. 검증이 어려운 이유는 각국이 <strong>하지 않고 있는</strong> 일의 생산성을 알 수 없다는 데 있는데, Costinot·Donaldson(2012)은 농학 모형의 반사실적 생산성 예측(그 땅에 그 작물을 길렀다면 얼마나 났을지의 예측)으로 그 빈칸을 메웠다.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>항목</th>
+<th>값</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>자료</td>
+<td>IIASA·FAO GAEZ 작물별 토지 생산성 예측(55개국, 160만 필지, 17개 작물), FAO 생산량·생산자 가격</td>
+</tr>
+<tr>
+<td>시점</td>
+<td>1989년</td>
+</tr>
+<tr>
+<td>표본</td>
+<td>935칸(55 × 17) 가운데 실제 생산과 예측 생산이 둘 다 0보다 큰 349칸</td>
+</tr>
+<tr>
+<td>추정</td>
+<td>log(실제 생산량)을 log(리카도 모형 예측 생산량)에 OLS(보통 최소제곱) 회귀, 국가별 군집 표준오차</td>
+</tr>
+<tr>
+<td>결과</td>
+<td>기울기 0.212 (표준오차 0.057), R² 0.06. 작물 고정효과 0.244 (0.074), 국가 고정효과 0.096 (0.038), Tobit 0.213 (0.057)</td>
+</tr>
+<tr>
+<td>설계</td>
+<td>인과 식별이 아니라 모형 예측과 자료의 일치도 검정(기울기 검정)</td>
+</tr>
+</tbody>
+</table></div>
+<p>읽는 법. 기울기는 모형이 예측한 생산량이 1% 많은 국가·작물 칸(관측 하나는 필지가 아니라 한 나라의 한 작물이다)에서 실제 생산량이 평균 몇 % 많은가를 뜻하고, 모형이 완벽하면 1이다. R²(결정계수)는 실제 생산량 로그값의 흩어짐 가운데 이 회귀(예측 생산량 로그값 하나를 설명변수로 둔 것)가 설명하는 몫이고, 0과 1 사이다. 예측 생산량은 GAEZ 토지 생산성만이 아니라 생산자 가격과 GAEZ 격자 칸(회귀의 국가·작물 칸이 아니라 땅을 잘게 나눈 칸)마다의 땅 넓이까지 넣어 계산한 값이다(워킹페이퍼 식 (1)–(2)와 3절). 기울기가 양수이고 정밀하게 추정되었다는 것은 이 예측과 실제 생산 패턴이 같은 방향으로 움직인다는 뜻이다. 0.21이라는 크기는 회귀선을 따라 보면 예측이 1% 다를 때 실제는 평균 0.2%쯤만 다르다는 뜻이고(관측 하나하나가 그렇다는 뜻도, 인과 효과라는 뜻도 아니다), R² 0.06은 실제 생산량 로그값의 흩어짐 가운데 이 회귀가 설명하는 몫이 6%쯤이라는 뜻이다. 둘 다 토지 생산성 하나가 설명하는 몫을 잰 값은 아니다. 저자들은 한계로 토지 밖의 비교비용 요인(나라마다 다른 요소가격, 작물마다 다른 요소집약도), GAEZ 농학 예측의 정확도, 격자가 거칠어 국가 안의 이질성이 묻히는 점을 든다. 수치는 NBER 워킹페이퍼 17969판 Table 1(Tobit 값은 본문 각주 7)에서 옮겼고 학술지 게재판의 표와는 대조하지 않았다.</p>
+<h2 id="related">같은 사이트의 면<a class="hx" href="#related" aria-label="‘같은 사이트의 면’ 절로 바로 가는 링크">#</a></h2>
+<ul>
+<li><a href="smith-invisible-hand.html">스미스 『국부론』 4권 2장 — 보이지 않는 손</a></li>
+<li><a href="malthus.html">맬서스 『인구론』 1798 1–2장 — 두 비율</a></li>
+<li><a href="mill.html">밀 『정치경제학 원리』 2권 1장 — 소유</a></li>
+<li><a href="method.html">판을 정한 방법</a></li>
+</ul>
+<h2 id="sources">출처<a class="hx" href="#sources" aria-label="‘출처’ 절로 바로 가는 링크">#</a></h2>
+<p><strong>원문</strong>
+- David Ricardo, <em>On the Principles of Political Economy, and Taxation</em>, 3rd ed., London: John Murray, 1821. Oxford University 소장본, Google 스캔, Internet Archive — <a href="https://archive.org/details/onprinciplespol00ricagoog">https://archive.org/details/onprinciplespol00ricagoog</a> . 3판 인용 문언은 모두 이 스캔에서 옮겼다(141면은 면 그림으로 확인).
+- 같은 책 초판, London: John Murray, 1817. 뉴욕 공립도서관 소장본 스캔, Internet Archive — <a href="https://archive.org/details/on-the-principles-of-political-economy">https://archive.org/details/on-the-principles-of-political-economy</a> . 158면은 면 그림으로 확인.</p>
+<p><strong>뒤의 연구</strong> — 문장은 옮기지 않고 서지와 요지만 적었다(셀리그먼 1911 의 두 문장은 예외).
+- Costinot, A. &amp; Donaldson, D. (2012). Ricardo's Theory of Comparative Advantage: Old Idea, New Evidence. NBER Working Paper 17969 (doi:10.3386/w17969); 게재판 <em>American Economic Review</em> 102(3) (doi:10.1257/aer.102.3.453). 수치는 워킹페이퍼 Table 1·본문과 대조했다.
+- Bernhofen, D. M. (2007). On the Magic Behind David Ricardo's Four Mystical Numbers. GEP Research Paper 2007/02, University of Nottingham (doi:10.2139/ssrn.956598) — 초록·서론과 대조했다.
+- Seligman, E. R. A. &amp; Hollander, J. H. (1911). Ricardo and Torrens. <em>Economic Journal</em> 21(83): 448–468 (doi:10.2307/2222348) — 449·453면 문장과 대조했다.
+- Ruffin, R. J. (2002). David Ricardo's Discovery of Comparative Advantage. <em>History of Political Economy</em> 34(4): 727– (doi:10.1215/00182702-34-4-727) — 서지만 확인, 본문은 대조하지 않았다.
+- Maneschi, A. (2004). The true meaning of David Ricardo's four magic numbers. <em>Journal of International Economics</em> 62(2): 433–443 (doi:10.1016/s0022-1996(03)00008-4) — 서지만 확인, 본문은 대조하지 않았다.
+- Morales Meoqui, J. (2011). Comparative Advantage and the Labor Theory of Value. <em>History of Political Economy</em> 43(4): 743– (doi:10.1215/00182702-1430301) — 초록만 확인했다.</p>
+<p><strong>대조하지 않은 것</strong>
+- 1819 2판의 숫자 표기와 장 번호.
+- VII.20–56의 문장 단위 대조(요약만 했다).
+- 단락 번호(Econlib 3판 순번)와 Sraffa 판 단락 번호의 대응.</p><a class="totoc" href="#toc" aria-label="이 면의 절 목록으로">↑ 목차</a></div><nav class="pn"><a rel="prev" href="say.html"><small>앞 면</small>판로 — 장바티스트 세이</a><a rel="next" href="mill.html"><small>다음 면</small>소유 — 존 스튜어트 밀</a></nav></main>
+<footer>원전으로 읽는 경제사상사 · 판 1.0 · 생성 2026-12-04 · <a href="https://github.com/BowonKwon/Economic-Classics-Original">GitHub</a> · 공개 자료 허브 <a href="https://bowonkwon.github.io/">bowonkwon.github.io</a></footer>
+<script>(function(){var k="eco-theme",r=document.documentElement,b=document.getElementById("theme");function ap(v){if(v)r.setAttribute("data-theme",v);else r.removeAttribute("data-theme");if(b)b.textContent=v==="dark"?"\u263E":v==="light"?"\u2600":"\u25D1"}var cur="";try{cur=localStorage.getItem(k)||""}catch(e){}ap(cur);if(b)b.addEventListener("click",function(){cur=cur===""?"light":cur==="light"?"dark":"";try{if(cur)localStorage.setItem(k,cur);else localStorage.removeItem(k)}catch(e){}ap(cur)})})();
+(function(){var f=document.querySelector(".vf");if(!f)return;f.hidden=false;var rows=document.querySelectorAll("#mt tbody tr");f.addEventListener("click",function(e){var t=e.target.closest("button");if(!t)return;var v=t.getAttribute("data-v");f.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===t?"true":"false")});rows.forEach(function(r){r.hidden=!!v&&r.getAttribute("data-v")!==v})})})();(function(){var d=document,r=d.documentElement,h=d.querySelector("header"),SF=900,m=SF&&window.matchMedia?matchMedia("(min-width:"+SF+"px)"):null;r.classList.add("navjs");function gap(){var on=h&&m&&m.matches&&window.CSS&&CSS.supports&&CSS.supports("overflow-x","clip");r.style.setProperty("--hh",on?(h.offsetHeight+12)+"px":".9rem")}gap();addEventListener("resize",gap);addEventListener("load",gap);var c=d.querySelector("nav.toc"),p=d.querySelector(".totoc");function pill(){p.classList.toggle("show",c.getBoundingClientRect().bottom<0)}if(c&&p){addEventListener("scroll",pill,{passive:true});addEventListener("resize",pill);pill()}var hl=d.querySelector("header a.lang,header .lang a");if(h&&hl){var fl=d.createElement("a");fl.className="tolang";fl.href=hl.getAttribute("href");fl.textContent=hl.textContent;d.body.appendChild(fl);function lp(){var off=h.getBoundingClientRect().bottom<0;fl.classList.toggle("show",off);r.style.setProperty("--tocw",p&&p.classList.contains("show")?(p.offsetWidth+8)+"px":"0px")}addEventListener("scroll",lp,{passive:true});addEventListener("resize",lp);lp()}var ls=d.querySelectorAll("header a.lang,header .lang a,a.tolang");for(var i=0;i<ls.length;i++)(function(l){l.addEventListener("click",function(){if(location.hash&&(l.getAttribute("href")||"").indexOf("http")!==0)l.href=l.href.split("#")[0]+location.hash})})(ls[i])})();</script></body></html>

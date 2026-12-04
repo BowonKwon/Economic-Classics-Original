@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Utility and exchange: the final degree of utility (William Stanley Jevons) — Economic Classics in the Original</title><meta name="description" content="The whole of chapter 3, on the theory of utility, and the central proposition and the section &quot;On the Origin of Value&quot; of chapter 4, on the theory of exchange, in the first edition (1871) of Jevons&#x27;s Theory of Political Economy, read in the English original, with five common claims set against the text.">
+<script>(function(){var k="eco-theme";try{var q=new URLSearchParams(location.search).get("theme");if(q==="light"||q==="dark"){localStorage.setItem(k,q)}else if(q==="auto"){localStorage.removeItem(k)}var v=localStorage.getItem(k);if(v)document.documentElement.setAttribute("data-theme",v)}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8f7f3;--bg2:#efede6;--card:#ffffff;--line:#ddd9cf;--line2:#ebe7df;--fg:#1d1f24;--fg2:#565a63;--fg3:#7d818b;--accent:#285f86;--accent2:#9a5a2c;--mark:#1d1f24;--life:#c9d6e0;--grid:#e7e3da;--shadow:0 1px 2px rgba(30,32,40,.05),0 6px 18px rgba(30,32,40,.05);
+--display:"Noto Serif KR","Source Serif 4",Georgia,serif;--body:"Noto Sans KR",-apple-system,"Segoe UI","Apple SD Gothic Neo",Roboto,sans-serif;
+--math:"STIX Two Math","Cambria Math","Latin Modern Math","Noto Serif KR",Georgia,serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}
+*{box-sizing:border-box}html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font:16px/1.75 var(--body);background:var(--bg);color:var(--fg);overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:.55rem 1rem;display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap}
+header .brand{font-family:var(--display);font-weight:600;font-size:1.05rem;color:var(--fg)}
+header nav{display:flex;gap:.9rem;flex-wrap:wrap}header nav a{color:var(--fg2);font-size:.92rem;border-bottom:2px solid transparent}header nav a:hover{text-decoration:none;color:var(--fg)}header nav a.on{color:var(--fg);border-bottom-color:var(--accent2)}
+header .right{margin-left:auto;display:flex;gap:.6rem;align-items:center}
+header .hub{display:inline-flex;align-items:center;height:30px;padding:0 .8rem;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);font-size:.84rem;font-weight:600;white-space:nowrap}header .hub:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+header .lang{font-size:.88rem;color:var(--fg2);border:1px solid var(--line);border-radius:999px;padding:.15rem .7rem}header .lang:hover{text-decoration:none;color:var(--fg)}
+.theme{border:1px solid var(--line);background:transparent;color:var(--fg2);border-radius:999px;width:30px;height:30px;cursor:pointer;font-size:.9rem;line-height:1;padding:0}
+main{max-width:980px;margin:0 auto;padding:1.5rem 1rem 4rem;min-width:0}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.3;margin:.3rem 0 .6rem;text-wrap:balance}
+h2{font-family:var(--display);font-weight:600;font-size:1.25rem;line-height:1.35;margin:2.3rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--line);text-wrap:balance}
+h3{font-size:1.02rem;line-height:1.45;margin:1.6rem 0 .4rem}
+.eyebrow{color:var(--fg3);font-size:.86rem;margin:0}
+.hero{padding:.4rem 0 .4rem}.hero h1{font-size:clamp(1.8rem,4vw,2.5rem)}.lead{color:var(--fg2);font-size:1.06rem;max-width:68ch;margin:.2rem 0 .4rem}
+.meta{display:grid;grid-template-columns:max-content 1fr;gap:.15rem .9rem;font-size:.9rem;color:var(--fg2);margin:.3rem 0 .8rem;max-width:72ch}.meta dt{color:var(--fg3)}.meta dd{margin:0}
+.sum{border:1px solid var(--line);border-left:4px solid var(--accent2);border-radius:0 10px 10px 0;background:var(--card);padding:.7rem 1.1rem .75rem;margin:.6rem 0 1.2rem;max-width:76ch;box-shadow:var(--shadow)}
+.sum dl{margin:0}.sum dt{font-weight:700;font-size:.9rem;color:var(--fg);margin-top:.45rem}.sum dt:first-child{margin-top:0}.sum dd{margin:.05rem 0 0;line-height:1.65}
+:lang(ko) p,:lang(ko) li,:lang(ko) .lead,:lang(ko) blockquote,:lang(ko) figcaption,:lang(ko) .sum dd,:lang(ko) .meta dd{word-break:keep-all;overflow-wrap:anywhere}
+.prose p,.prose ul,.prose ol,.prose blockquote{max-width:72ch}.prose p{margin:.8rem 0}.prose ul,.prose ol{padding-left:1.3rem}.prose li{margin:.3rem 0}
+blockquote{border-left:4px solid var(--accent);background:var(--bg2);border-radius:0 10px 10px 0;padding:.75rem 1.1rem;margin:.8rem 0 1rem;font-family:var(--display);font-weight:400}blockquote p{margin:0}
+code{font-size:.88em;background:var(--bg2);border-radius:4px;padding:.05rem .3rem}
+.eq{font-family:var(--math)}p.eqblock{display:flex;align-items:baseline;gap:1rem;justify-content:space-between;max-width:52ch;margin:1rem 0 1rem 1.2rem;padding:.55rem 1rem;background:var(--bg2);border-radius:8px;font-size:1.08rem}p.eqblock .eqno{color:var(--fg3);font-size:.9rem;font-family:var(--body)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.6rem 0}th,td{border-bottom:1px solid var(--line2);padding:.42rem .6rem;text-align:left;vertical-align:top}
+thead th{color:var(--fg2);font-weight:600;font-size:.84rem;border-bottom:1px solid var(--line)}tbody tr:nth-child(even){background:color-mix(in srgb,var(--bg2) 55%,transparent)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td.v{white-space:nowrap}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 .3rem;margin:.6rem 0 1rem}.wrap table{margin:0}.wrap th,.wrap td{overflow-wrap:normal;word-break:normal;min-width:4.5em}:lang(ko) .wrap td{word-break:keep-all}
+.wrap td:first-child,.wrap th:first-child{min-width:0}
+figure{margin:1.2rem 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1rem .8rem;box-shadow:var(--shadow)}
+.chart{overflow-x:auto;-webkit-overflow-scrolling:touch}.chart svg{min-width:860px}
+svg{max-width:100%;height:auto;display:block}svg text{font-family:var(--body);fill:var(--fg2);font-size:13px}svg text.ttl{fill:var(--fg);font-size:15px;font-weight:700}svg text.axt{fill:var(--fg);font-size:13px;font-weight:600}svg text.lg{font-size:12.5px}
+svg .grid{stroke:var(--grid)}svg .ax{stroke:var(--line)}svg .life{fill:var(--life)}svg .mk-first{fill:var(--mark)}svg .mk-cmp{fill:var(--card);stroke:var(--mark);stroke-width:1.6}svg .mk-base{fill:var(--accent2)}
+svg g.m:hover .mk-first,svg g.m:hover .mk-base{stroke:var(--accent);stroke-width:2}svg g.m:hover .mk-cmp{stroke:var(--accent)}
+details{margin-top:.6rem}summary{cursor:pointer;color:var(--fg2);font-size:.88rem}
+.vf{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0 .2rem;font-size:.86rem;align-items:center}.vf span{color:var(--fg3);margin-right:.2rem}
+.vf button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:.15rem .7rem;cursor:pointer}.vf button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.pn{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:2.4rem;padding-top:1rem;font-size:.92rem}.pn a[rel=next]{margin-left:auto;text-align:right}.pn small{display:block;color:var(--fg3)}
+footer{border-top:1px solid var(--line);color:var(--fg3);font-size:.82rem;padding:1.2rem;text-align:center}
+@media(max-width:640px){header{gap:.6rem}header .right{gap:.5rem;margin-left:0}main{padding:1.2rem 1rem 4rem}p.eqblock{margin-left:0}.meta{grid-template-columns:1fr}.meta dt{margin-top:.25rem}}
+
+h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,.9rem)}
+@media(min-width:900px){body{overflow-x:clip}h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,3.9rem)}.sibs{top:var(--hh,3.9rem);max-height:calc(100vh - var(--hh,3.9rem) - .8rem)}}
+.hx{margin-left:.45rem;font-family:var(--body);font-size:.8em;font-weight:400;color:var(--fg3);opacity:0;transition:opacity .15s}.hx:hover{text-decoration:none;color:var(--accent)}
+h2:hover .hx,h3:hover .hx,.hx:focus-visible{opacity:1}@media(hover:none){.hx{opacity:.6}}
+nav.toc{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:.7rem 1rem .8rem;margin:1.3rem 0 .2rem;font-size:.92rem;max-width:72ch}
+nav.toc b{display:block;font-size:.84rem;font-weight:600;color:var(--fg2);margin-bottom:.3rem}
+nav.toc ul{list-style:none;margin:0;padding:0;columns:2;column-gap:1.8rem;max-width:none}nav.toc li{margin:0;padding:.14rem 0;break-inside:avoid;line-height:1.5}
+@media(max-width:640px){nav.toc ul{columns:1}}
+.chlist{margin:.1rem 0 1rem;font-size:.92rem}.chlist summary{font-size:.92rem}.chlist summary small{color:var(--fg3);margin-left:.4rem}
+.chlist ol,.chlist .box{list-style:none;margin:.5rem 0 .4rem;padding:.6rem 1rem .7rem;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:72ch}
+.chlist li{margin:0;padding:.16rem 0;line-height:1.5}.chlist li small{color:var(--fg3);margin-left:.35rem;white-space:nowrap}
+.chlist a[aria-current]{color:var(--fg);font-weight:600}.chlist p{margin:.3rem 0 0;font-size:.88rem}
+.chlist .tree,.chlist .tree ul{list-style:none;margin:0;padding:0}.chlist .tree>li{padding:.3rem 0}.chlist .tree>li>a{font-weight:600}
+.chlist .tree ul{padding-left:1rem;font-size:.95em}.chlist .box b{display:block;margin:.7rem 0 .1rem;font-size:.84rem;font-weight:600;color:var(--fg2);border-top:1px solid var(--line2);padding-top:.6rem}
+.totoc{position:fixed;right:.9rem;bottom:.9rem;z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow)}
+.tolang{position:fixed;bottom:.9rem;right:calc(.9rem + var(--tocw,0px));z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.tolang.show{opacity:1;visibility:visible}.tolang:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.totoc:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.navjs .totoc{opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.navjs .totoc.show{opacity:1;visibility:visible}
+@media print{.totoc,.tolang,.hx{display:none}}
+</style></head><body>
+<header><a class="brand" href="index.html">Economic Classics in the Original</a><nav><a href="index.html">Home</a><a href="index.html#pages" class="on">Pages</a><a href="method.html">Method</a></nav>
+<div class="right"><a class="hub" href="https://bowonkwon.github.io/en/">All public materials</a><button id="theme" class="theme" type="button" aria-label="Theme">◑</button><a class="lang" href="../ko/jevons.html">한국어</a></div></header>
+<main><p class="eyebrow">Page 10 of 17 · William Stanley Jevons</p><h1>William Stanley Jevons, *The Theory of Political Economy*, chapters 3–4: utility and exchange</h1><dl class="meta"><dt>Work</dt><dd>The Theory of Political Economy 1871, chapters 3–4</dd><dt>Base text</dt><dd>1st edition 1871</dd><dt>Compared</dt><dd>Two copies of the same edition (Harvard and Toronto copies)</dd></dl><aside class="sum" aria-label="Summary"><dl><dt>What this page looks at</dt><dd>The whole of chapter 3, on the theory of utility, and the central proposition and the section "On the Origin of Value" of chapter 4, on the theory of exchange, in the first edition (1871) of Jevons's <em>Theory of Political Economy</em>, read in the English original, with five common claims set against the text.</dd><dt>What it shows</dt><dd>The word "marginal" does not occur once in the first edition. Jevons's phrase is "final degree of utility," which he defines as the degree of utility of the last increment and as the differential coefficient of total utility (pp. 60–61). The ratio of exchange is inversely as the final degrees of utility of the quantities left after the exchange (p. 95), and labor, in his words, "is never the cause of value, it is in a large proportion of cases the determining circumstance" (pp. 159–160).</dd><dt>What to watch for</dt><dd>This page reads the first edition only. The wording of the 2nd edition (1879) and later, and the first use of "marginal utility" in English, were not checked.</dd></dl></aside><details class="chlist"><summary>Pages <small>Page 10 of 17</small></summary><ol><li><a href="quesnay.html">1. Tableau économique — François Quesnay</a></li><li><a href="smith-division-of-labour.html">2. Division of labor — Adam Smith</a></li><li><a href="smith-price.html">3. Price — Adam Smith</a></li><li><a href="smith-invisible-hand.html">4. The invisible hand — Adam Smith</a></li><li><a href="malthus.html">5. Two ratios — Thomas Robert Malthus</a></li><li><a href="say.html">6. Outlets — Jean-Baptiste Say</a></li><li><a href="ricardo.html">7. Foreign trade — David Ricardo</a></li><li><a href="mill.html">8. Property — John Stuart Mill</a></li><li><a href="marx.html">9. The commodity — Karl Marx</a></li><li><a href="jevons.html" aria-current="page">10. Utility and exchange — William Stanley Jevons</a> <small>you are here</small></li><li><a href="menger.html">11. Theory of value — Carl Menger</a></li><li><a href="walras.html">12. Rareté — Léon Walras</a></li><li><a href="marshall.html">13. Two blades — Alfred Marshall</a></li><li><a href="pareto.html">14. Income curve — Vilfredo Pareto</a></li><li><a href="veblen.html">15. Conspicuous consumption — Thorstein Veblen</a></li><li><a href="pigou.html">16. Social net product — Arthur Cecil Pigou</a></li><li><a href="schumpeter.html">17. Creative destruction — Joseph A. Schumpeter</a></li></ol><p><a href="index.html#pages">Pages</a></p></details><div class="prose"><nav class="toc" id="toc" aria-label="On this page"><b>On this page</b><ul><li><a href="#about">What this page reads</a></li><li><a href="#structure">How chapters 3–4 are built</a></li><li><a href="#intro">The starting point: the introduction (ch. 1, pp. 2–3)</a></li><li><a href="#utility">What utility is (ch. 3, "Definition of Terms" to "Utility not an Intrinsic Quality," pp. 44–53)</a></li><li><a href="#degree">Total utility and degree of utility ("Law of the Variation of Utility" and "Distinction between Total Utility and Degree of Utility," pp. 53–61)</a></li><li><a href="#law">The law of the final degree of utility ("The Final Degree of Utility and the Law of its Variation," pp. 61–68)</a></li><li><a href="#distribution">Dividing a commodity among several uses ("Distribution of Commodity in different Uses," pp. 68–71)</a></li><li><a href="#exchange">The keystone of exchange (ch. 4, "The Theory of Exchange" and "Symbolic Statement of the Theory," pp. 95–100)</a></li><li><a href="#origin">The origin of value (ch. 4, "On the Origin of Value," pp. 155–161)</a></li><li><a href="#myths">Common claims against the original</a></li><li><a href="#editions">Edition differences: this page reads the first edition only</a></li><li><a href="#later">About the numbers</a></li><li><a href="#related">Related pages on this site</a></li><li><a href="#sources">Sources</a></li></ul></nav><h2 id="about">What this page reads<a class="hx" href="#about" aria-label="Link to the section ‘What this page reads’">#</a></h2>
+<p>The page reads, in the first edition (1871) of <em>The Theory of Political Economy</em> by William Stanley Jevons (1835–1882), the whole of chapter 3, "Theory of Utility" (pp. 44–78), and from chapter 4, "Theory of Exchange" (pp. 79–161), the central proposition (pp. 95–100) and the section "On the Origin of Value" (pp. 155–161). It takes up the same questions as the <a href="menger.html">Menger</a> and <a href="walras.html">Walras</a> pages on this site: where value comes from, and what the last unit does.</p>
+<p><strong>Text used.</strong> The base edition is the first (London and New York: Macmillan and Co., 1871; no edition statement on the title page). The scan of the Harvard copy is the main witness and the scan of the Toronto copy the second. Both copies carry readers' underlining, which breaks the text layer on the underlined lines, so the wording of quotations was checked on the page images. The 2nd edition (1879) and later were not compared.</p>
+<p><strong>Locators.</strong> Chapter and section title (the original's subheading) and the page of the first edition, e.g., ch. 3, "The Final Degree of Utility and the Law of its Variation," pp. 61–62.</p>
+<p><strong>Conventions.</strong> Each passage is given in the original, followed by a commentary; since the original is English, there is no translation. The italics of the original are not reproduced.</p>
+<p><strong>Key terms.</strong></p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>Term</th>
+<th>Where</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>utility</td>
+<td>ch. 3, p. 45</td>
+<td>An abstract quality of a commodity; "no inherent quality" of things (p. 52)</td>
+</tr>
+<tr>
+<td>total utility</td>
+<td>ch. 3, pp. 54 and 58</td>
+<td>An area in the figures</td>
+</tr>
+<tr>
+<td>degree of utility</td>
+<td>ch. 3, pp. 57–60</td>
+<td>A vertical length in the figures; the differential coefficient of total utility</td>
+</tr>
+<tr>
+<td>final degree of utility</td>
+<td>ch. 3, p. 61</td>
+<td>The degree of utility of the last increment (or the next to be added). "marginal" is not in the first edition</td>
+</tr>
+<tr>
+<td>terminal utility</td>
+<td>ch. 4, p. 157</td>
+<td>What determines value in exchange; once in the first edition</td>
+</tr>
+<tr>
+<td>ratio of exchange</td>
+<td>ch. 4, p. 81 ff.</td>
+<td>Proposed in place of the ambiguous "value"</td>
+</tr>
+<tr>
+<td>trading body</td>
+<td>ch. 4, p. 84 ff.</td>
+<td>May be one person or the whole inhabitants of a continent (p. 88)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="structure">How chapters 3–4 are built<a class="hx" href="#structure" aria-label="Link to the section ‘How chapters 3–4 are built’">#</a></h2>
+<ol>
+<li>Utility is not an inherent quality of things (ch. 3, p. 52).</li>
+<li>Total utility (an area in the figures) is distinguished from the degree of utility (a height in the figures) (pp. 54–60).</li>
+<li>The final degree of utility is the degree of utility of the last increment (p. 61).</li>
+<li>The final degree of utility ultimately decreases as the quantity increases (p. 62).</li>
+<li>When a commodity is divided among several uses, its final degrees of utility become equal (pp. 68–70).</li>
+<li>The ratio of exchange of two commodities is inversely as their final degrees of utility (ch. 4, p. 95).</li>
+<li>Value depends solely on the final degree of utility. Labor moves supply, supply moves the degree of utility, and the degree of utility moves value (pp. 159–160).</li>
+</ol>
+<p>The numbers follow the order in which Jevons builds up the concepts within the chapters. Steps 5 and 6 both follow from step 4. They apply the same principle (shift until the utilities of the final increments are equal), step 5 between the uses within one person and step 6, for each trading body, between the final increment it gives and the final increment it receives at the given ratio of exchange. Step 6 also brings in the "principle of uniformity" (p. 99): in the same market a homogeneous commodity exchanges at one ratio only.</p>
+<h2 id="intro">The starting point: the introduction (ch. 1, pp. 2–3)<a class="hx" href="#intro" aria-label="Link to the section ‘The starting point: the introduction (ch. 1, pp. 2–3)’">#</a></h2>
+<blockquote>
+<p>Repeated reflection and inquiry have led me to the somewhat novel opinion, that value depends entirely upon utility.</p>
+<p>Labour is found often to determine value, but only in an indirect manner, by varying the degree of utility of the commodity through an increase in the supply.</p>
+<p>It seems perfectly clear that Economy, if it is to be a science at all, must be a mathematical science.</p>
+</blockquote>
+<p><strong>Location.</strong> Ch. 1, p. 2 (first quotation) · p. 2 (second) · "Mathematical Character of the Science," p. 3 (third).</p>
+<p><strong>Commentary.</strong> The self-assessment "somewhat novel" stands next to the qualification "only in an indirect manner." Labor is not driven out of the theory of value but moved to the place of an indirect factor that acts on the degree of utility through supply. Pages 2–3 state that the chief points of the theory were set out in a very brief paper to the British Association at its Cambridge meeting in 1862, and that the paper was not printed until June 1866.</p>
+<h2 id="utility">What utility is (ch. 3, "Definition of Terms" to "Utility not an Intrinsic Quality," pp. 44–53)<a class="hx" href="#utility" aria-label="Link to the section ‘What utility is (ch. 3, &quot;Definition of Terms&quot; to &quot;Utility not an Intrinsic Quality,&quot; pp. 44–53)’">#</a></h2>
+<blockquote>
+<p>Anything which an individual is found to desire and to labour for must be assumed to possess for him utility. In the science of Economy we treat men not as they ought to be, but as they are.</p>
+<p>In the first place, utility, though a quality of things, is no inherent quality. It might be more accurately described, perhaps, as a circumstance of things arising out of their relation to man's requirements.</p>
+</blockquote>
+<p><strong>Location.</strong> Pp. 45–46 (first quotation) · p. 52 (second).</p>
+<p><strong>Commentary.</strong> Moral judgment is taken out of utility (Jevons warns against "restricting the meaning of the word by any moral considerations," p. 45). Jevons gives his own definition and cites Say's on p. 45, then on p. 46 quotes Bentham's and says it perfectly expresses the meaning of the word in economy, provided that the will or inclination of the person concerned is taken as the sole criterion. The example of water that follows is the seed of the whole chapter. 1 quart of water a day has the high utility of saving a person from a distressing death, but once enough is secured for cooking and washing, any further quantity is "a matter of indifference" (pp. 52–53). The examples of 1, 2 and 3 pounds of bread, and of one, two, three and four suits of clothes, are in the same place (p. 53).</p>
+<h2 id="degree">Total utility and degree of utility ("Law of the Variation of Utility" and "Distinction between Total Utility and Degree of Utility," pp. 53–61)<a class="hx" href="#degree" aria-label="Link to the section ‘Total utility and degree of utility (&quot;Law of the Variation of Utility&quot; and &quot;Distinction between Total Utility and Degree of Utility,&quot; pp. 53–61)’">#</a></h2>
+<blockquote>
+<p>The degree of utility is, in mathematical language, the differential coefficient of u considered as a function of x, and will itself be another function of x. We shall seldom need to consider the degree of utility except as regards the last increment which is consumed, and I shall therefore commonly use the expression final degree of utility meaning the degree of utility of the last addition, or the next possible addition of a very small, or infinitely small, quantity to the existing stock.</p>
+</blockquote>
+<p><strong>Location.</strong> Pp. 60–61.</p>
+<p><strong>Commentary.</strong> The preceding pages prepare the definition: the example in which a day's food is divided into 10 parts, so that taking away the last 1/10 causes little suffering and taking away the second and third more and more (p. 54); the figure that puts food on the horizontal axis and draws the utility of each increment as the area of a rectangle (pp. 55–56); and the passage to a curve as the increments are made infinitely small (p. 57). Since total utility is an area and the degree of utility a height, they are "quantities of altogether different kinds" (pp. 58–59). "last addition, or the next possible addition" puts the increment last added and the increment to be added next side by side. The two readings of today's marginal concept are both inside the definition.</p>
+<h2 id="law">The law of the final degree of utility ("The Final Degree of Utility and the Law of its Variation," pp. 61–68)<a class="hx" href="#law" aria-label="Link to the section ‘The law of the final degree of utility (&quot;The Final Degree of Utility and the Law of its Variation,&quot; pp. 61–68)’">#</a></h2>
+<blockquote>
+<p>The final degree of utility is that function upon which the whole Theory of Economy will be found to turn.</p>
+<p>We cannot live a day without water, and yet in ordinary circumstances we set no value on it. Why is this? Simply because we usually have so much of it that its final degree of utility is reduced nearly to zero.</p>
+<p>We may state, as a general law, that it varies with the quantity of commodity, and ultimately decreases as that quantity increases.</p>
+</blockquote>
+<p><strong>Location.</strong> Pp. 61–62 (first quotation) · p. 62 (second and third). In the third, "it" is the function expressing the final degree of utility.</p>
+<p><strong>Commentary.</strong> The wording of the law is "ultimately decreases." It does not say the final degree of utility decreases from the start. Page 63 adds that the degree of utility will not always "sink to zero": this may be the case with many things, especially simple animal requirements such as food, water and air, but to the desire for "articles of taste, science, or curiosity," once excited, there is hardly a limit. And Jevons himself says the law is not his invention. After quoting Senior's "Law of Variety" and Banfield's "Law of the Subordination of Wants," and just before giving a long extract from Jennings's account of sensation (1855), he writes: "It will thus be seen that the law, as I state it, is no novelty" (p. 65).</p>
+<h2 id="distribution">Dividing a commodity among several uses ("Distribution of Commodity in different Uses," pp. 68–71)<a class="hx" href="#distribution" aria-label="Link to the section ‘Dividing a commodity among several uses (&quot;Distribution of Commodity in different Uses,&quot; pp. 68–71)’">#</a></h2>
+<blockquote>
+<p>When the distribution is completed, we ought to have Δu₁ = Δu₂ = Δu₃ …</p>
+<p>We must, in other words, have the final degrees of utility in the three uses equal.</p>
+</blockquote>
+<p><strong>Location.</strong> Pp. 69–70.</p>
+<p><strong>Commentary.</strong> The example is barley divided among beer, spirits, bread and fodder for cattle (p. 68). The symbols of the equation were checked on the scan image of p. 69. In the limit, du₁/dx = du₂/dy = du₃/dz. Cases where the equality fails are also treated. If the final degree of utility in one use always exceeds that in any other use, all of the commodity goes to that use (a commodity capable of only one use is such a case, p. 70). The same section has the example that in Paris a vast stock of horses was eaten, not so much because they were useless in other ways as because they were needed more strongly as food, and adds that a certain stock had to be retained for locomotion, so that the equation of the degrees of utility never wholly failed (pp. 70–71). The sections that follow extend the same principle to the duration of utility (a third dimension, p. 71) and to the distribution of consumption from day to day, with uncertainty and discounting (pp. 74–78). In between, pp. 72–73 distinguish actual, prospective and potential utility, and say that potential utility does not really enter into economics (p. 73). The problem of the number of days of a voyage on a ship short of food (pp. 76–78) concludes that the final degrees of utility multiplied by the probabilities are to be made equal.</p>
+<h2 id="exchange">The keystone of exchange (ch. 4, "The Theory of Exchange" and "Symbolic Statement of the Theory," pp. 95–100)<a class="hx" href="#exchange" aria-label="Link to the section ‘The keystone of exchange (ch. 4, &quot;The Theory of Exchange&quot; and &quot;Symbolic Statement of the Theory,&quot; pp. 95–100)’">#</a></h2>
+<blockquote>
+<p>The keystone of the whole Theory of Exchange, and of the principal problems in Political Economy, lies in this proposition—The ratio of exchange of any two commodities will be inversely as the final degrees of utility of the quantities of commodity available for consumption after the exchange is effected.</p>
+</blockquote>
+<p><strong>Location.</strong> Pp. 95–96.</p>
+<p><strong>Commentary.</strong> An example follows of one trading body possessing only corn and another possessing only beef (pp. 96–97). The ratio of exchange is supposed for a moment to be "approximately" 10 pounds of corn for 1 pound of beef. The criterion of equilibrium is that an infinitely small further amount exchanged at the same rate brings neither gain nor loss of utility, and if 10 pounds of corn were of exactly the same utility as 1 pound of beef, there would be neither harm nor good in further exchange at this ratio (p. 97). In symbols, when A, holding corn a, and B, holding beef b, exchange x for y, φ₁(a−x)/ψ₁y = y/x, and together with B's equation φ₂x/ψ₂(b−y) = y/x the two equations determine x and y (pp. 99–101). The conclusion carries the condition that more or less of the commodities can be given or received "in indefinitely small quantities" (p. 101). The exchange of indivisible things is treated separately (p. 120). These "equations of exchange" are the formula that Walras, in his 1874 preface, called "rigoureusement identique" to his own "condition de satisfaction maximum" (<a href="walras.html">Walras</a>). Jevons builds the theory with two trading bodies and two commodities, says that exactly the same principles hold however numerous and complicated the conditions (the costs of conveyance being considered as nil), and exhibits the equations for three trading bodies and three commodities (p. 113). A "trading body" may be a single individual or "the whole inhabitants of a continent" (ch. 4, "Definitions of Market and Trading Body," p. 88).</p>
+<h2 id="origin">The origin of value (ch. 4, "On the Origin of Value," pp. 155–161)<a class="hx" href="#origin" aria-label="Link to the section ‘The origin of value (ch. 4, &quot;On the Origin of Value,&quot; pp. 155–161)’">#</a></h2>
+<blockquote>
+<p>I may suggest that this distinct feeling of value is probably identical with the final degree of utility. While Adam Smith's often quoted value in use is the total utility of a commodity to us, the value in exchange is defined by the terminal utility, the remaining desire which we or others have for possessing more.</p>
+<p>The fact is, that labour once spent has no influence on the future value of any article: it is gone and lost for ever. In commerce, by-gones are for ever by-gones; and we are always starting clear at each moment, judging the values of things with a view to future utility.</p>
+<p>But though labour is never the cause of value, it is in a large proportion of cases the determining circumstance, and in the following way:—Value depends solely on the final degree of utility.</p>
+<p>Labour affects supply, and supply affects the degree of utility, which governs value, or the ratio of exchange.</p>
+</blockquote>
+<p><strong>Location.</strong> P. 157 (first quotation) · p. 159 (second) · pp. 159–160 (third) · p. 160 (fourth).</p>
+<p><strong>Commentary.</strong> "probably identical" is not an assertion. Smith's distinction between value in use and value in exchange (<a href="smith-price.html">Price</a>) is recast as total utility and terminal utility. Ricardo's sentence on "Some rare statues and pictures, scarce books and coins" (3rd edition, p. 2) is quoted as a ground against the labor theory of value (p. 158). The "by-gones" sentence is often quoted today in discussions of sunk costs (costs already incurred that cannot be recovered), but in the original it is one step in the critique of the labor theory of value. The "two steps between labour and value" on p. 160 fix the place of labor. Before this, p. 155 calls it "almost self-evident that the utility of money decreases as a person's total wealth increases," explains by the same principle the loss in gaming, the dividing of risks and the advantage of insurance, and then cites Laplace's distinction between the <em>fortune physique</em> and the <em>fortune morale</em>.</p>
+<h2 id="myths">Common claims against the original<a class="hx" href="#myths" aria-label="Link to the section ‘Common claims against the original’">#</a></h2>
+<p>Verdict symbols: ✅ matches the original · ⚠️ only partly right, or a qualification in the original is dropped · ❌ contrary to the original, or without basis in it · ❓ not judged on the material of this page. The "Edition" column states the edition and copies used for the verdict, and how it was checked.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>No.</th>
+<th>Common claim</th>
+<th>Original (location)</th>
+<th>Edition</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Jevons explained value with the term "marginal utility"</td>
+<td>"I shall therefore commonly use the expression final degree of utility" (ch. 3, p. 61). "terminal utility" once (ch. 4, p. 157). "marginal" and "margin" are never found in the text layers of the two first-edition copies (search range: the text layers of every page of both copies, preface and contents included, with words broken by a hyphen at the line end joined. "final degree(s) of utility" occurs 30 times in the Harvard copy and 31 in the Toronto copy, contents and running heads included; the two text layers miss different places, so neither is the printed count as such)</td>
+<td>1871 first edition only</td>
+<td>❌ The first edition's phrase is final degree of utility. The first use of "marginal utility" in English was not checked on this page</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Jevons, Menger and Walras discovered the same theory at the same time, each unaware of the others</td>
+<td>Jevons states that he presented the chief points of this theory to the British Association in 1862 (ch. 1, pp. 2–3). He writes it with the calculus (degree of utility = du/dx, p. 60) and with equations of exchange between two trading bodies (pp. 99–101). The law of diminishing utility itself he calls "no novelty," naming Senior, Banfield and Jennings as predecessors (pp. 63–68). The names of Menger and Walras are not in the first edition (as expected, since their books did not appear before 1871)</td>
+<td>1871 first edition only</td>
+<td>⚠️ Independence does not conflict with the wording of the first edition (the two names are absent, and he states that he presented the chief points of his theory in 1862). That they were unaware of each other cannot be settled from this one book. "The same theory" is broad. Jevons assigns diminishing utility to his predecessors and puts his own share in the final degree of utility as a mathematical function and in the equations of exchange. A critique of the historiography that treats the three as a group: Jaffé (1976) (abstract only checked)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Jevons said labor has nothing to do with value</td>
+<td>"labour is never the cause of value, it is in a large proportion of cases the determining circumstance" (ch. 4, pp. 159–160). "Labour is found often to determine value, but only in an indirect manner" (ch. 1, p. 2)</td>
+<td>1871 first edition only</td>
+<td>⚠️ He denies that labor is the cause, but states that it is the "determining circumstance" that determines value through supply</td>
+</tr>
+<tr>
+<td>4</td>
+<td>It was Jevons who solved the paradox of water and diamonds with marginal utility</td>
+<td>The example of water is there ("We cannot live a day without water … its final degree of utility is reduced nearly to zero," ch. 3, p. 62). "diamond" occurs twice in the first edition ("the diamond escaping the eye of the searcher" on p. 52, an example of utility not being an inherent quality; "the Koh-i-noor diamond" on p. 120, an example of exchange of an indivisible thing), but neither is set against water (search range: the text layers of every page of both copies)</td>
+<td>1871 first edition only</td>
+<td>⚠️ Only the water half is there. The writer who set water beside gold and diamonds and stated the reversal in the desert is Menger, in the same year (no. 4 of "Common claims against the original" on the <a href="menger.html">Menger</a> page)</td>
+</tr>
+<tr>
+<td>5</td>
+<td>The three-line formula "cost of production determines supply, supply determines final degree of utility, final degree of utility determines value" is a sentence of <em>The Theory of Political Economy</em></td>
+<td>The first edition's sentence is "Labour affects supply, and supply affects the degree of utility, which governs value, or the ratio of exchange" (ch. 4, p. 160). "Cost of production determines" and "determines supply" are not in the first edition (search range: the text layers of every page of both copies)</td>
+<td>1871 first edition only</td>
+<td>❌ That sentence is not in the first edition. The nearest, on p. 160, has labor ("Labour"), not cost of production, as its subject and says "affects." A separate sentence states the ratio of exchange in terms of cost of production (pp. 181–182), but it concerns the long-run ratio of exchange of "articles which can be produced in greater or less quantity." Whether the three-line formula is in a later edition was not checked</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="editions">Edition differences: this page reads the first edition only<a class="hx" href="#editions" aria-label="Link to the section ‘Edition differences: this page reads the first edition only’">#</a></h2>
+<p>The preface to the 4th edition (1900) of Walras states that Jevons, in the preface to his 2nd edition (pp. xxxv–xlii), gave Gossen part of the priority for the starting point of mathematical economics (Walras 1900, p. vii). Jevons's 2nd edition itself was not compared.</p>
+<p>The two copies of the same edition (Harvard and Toronto) have the same title page and the same page layout, and no difference was found in the wording quoted on this page (judged on the quoted words, misreadings of the text layer excluded). Both are readers' copies with underlining.</p>
+<h2 id="later">About the numbers<a class="hx" href="#later" aria-label="Link to the section ‘About the numbers’">#</a></h2>
+<p>Jevons's "utility" is measured by the addition made to a person's happiness, "the sum of the pleasure created and the pain prevented" (pp. 53–54). Modern studies measuring the relation between income and subjective well-being touch the sentence on p. 155, "It is almost self-evident that the utility of money decreases as a person's total wealth increases," but this page could not establish grounds for saying that what they measure (evaluations of life, the feelings of a day) is the same as Jevons's utility. So no figures are given.</p>
+<h2 id="related">Related pages on this site<a class="hx" href="#related" aria-label="Link to the section ‘Related pages on this site’">#</a></h2>
+<ul>
+<li><a href="menger.html">Menger, <em>Grundsätze der Volkswirthschaftslehre</em>, chapter 3: theory of value</a></li>
+<li><a href="walras.html">Walras, <em>Éléments d'économie politique pure</em>, lessons 14–18: rareté</a></li>
+<li><a href="smith-price.html">Smith, <em>The Wealth of Nations</em>, Book I, chapters 5–7: price</a></li>
+<li><a href="ricardo.html">Ricardo, <em>Principles</em>, chapter 7: foreign trade</a></li>
+<li><a href="method.html">How the editions were chosen</a></li>
+</ul>
+<h2 id="sources">Sources<a class="hx" href="#sources" aria-label="Link to the section ‘Sources’">#</a></h2>
+<p><strong>Texts</strong>
+- W. Stanley Jevons, <em>The Theory of Political Economy</em>, London and New York: Macmillan and Co., 1871 (1st edition). Google scan of the Harvard (Littauer) copy, Internet Archive — <a href="https://archive.org/details/bub_gb_Sw8ZAAAAYAAJ">https://archive.org/details/bub_gb_Sw8ZAAAAYAAJ</a> . Pages 2, 61, 62 and 95 were compared on the page images.
+- The same edition, scan of the Toronto copy, Internet Archive — <a href="https://archive.org/details/theoryofpolitica00jevouoft">https://archive.org/details/theoryofpolitica00jevouoft</a> . The second witness.
+- Léon Walras, <em>Éléments d'économie politique pure</em>, 4e éd., Lausanne: F. Rouge, 1900. The preface, p. vii (Jevons's 2nd-edition preface and Gossen), was compared on the page image. The copy used (a microfilm scan of Columbia University Libraries) served for comparison only.</p>
+<p><strong>Later research</strong>
+- Jaffé, W. (1976). Menger, Jevons and Walras De-Homogenized. <em>Economic Inquiry</em>, December 1976 issue. doi:10.1111/j.1465-7295.1976.tb00439.x — bibliographic record and abstract checked.</p>
+<p><strong>Not checked</strong>
+- Differences of wording in the 2nd edition (1879) and later; the edition in which the three-line formula of claim 5 appears.
+- The first use of "marginal utility" in English.
+- The text of Jaffé (1976).</p><a class="totoc" href="#toc" aria-label="Back to the section list of this page">↑ Contents</a></div><nav class="pn"><a rel="prev" href="marx.html"><small>Previous</small>The commodity — Karl Marx</a><a rel="next" href="menger.html"><small>Next</small>Theory of value — Carl Menger</a></nav></main>
+<footer>Economic Classics in the Original · Version 1.0 · built 2026-12-04 · <a href="https://github.com/BowonKwon/Economic-Classics-Original">GitHub</a> · All public materials <a href="https://bowonkwon.github.io/en/">bowonkwon.github.io</a></footer>
+<script>(function(){var k="eco-theme",r=document.documentElement,b=document.getElementById("theme");function ap(v){if(v)r.setAttribute("data-theme",v);else r.removeAttribute("data-theme");if(b)b.textContent=v==="dark"?"\u263E":v==="light"?"\u2600":"\u25D1"}var cur="";try{cur=localStorage.getItem(k)||""}catch(e){}ap(cur);if(b)b.addEventListener("click",function(){cur=cur===""?"light":cur==="light"?"dark":"";try{if(cur)localStorage.setItem(k,cur);else localStorage.removeItem(k)}catch(e){}ap(cur)})})();
+(function(){var f=document.querySelector(".vf");if(!f)return;f.hidden=false;var rows=document.querySelectorAll("#mt tbody tr");f.addEventListener("click",function(e){var t=e.target.closest("button");if(!t)return;var v=t.getAttribute("data-v");f.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===t?"true":"false")});rows.forEach(function(r){r.hidden=!!v&&r.getAttribute("data-v")!==v})})})();(function(){var d=document,r=d.documentElement,h=d.querySelector("header"),SF=900,m=SF&&window.matchMedia?matchMedia("(min-width:"+SF+"px)"):null;r.classList.add("navjs");function gap(){var on=h&&m&&m.matches&&window.CSS&&CSS.supports&&CSS.supports("overflow-x","clip");r.style.setProperty("--hh",on?(h.offsetHeight+12)+"px":".9rem")}gap();addEventListener("resize",gap);addEventListener("load",gap);var c=d.querySelector("nav.toc"),p=d.querySelector(".totoc");function pill(){p.classList.toggle("show",c.getBoundingClientRect().bottom<0)}if(c&&p){addEventListener("scroll",pill,{passive:true});addEventListener("resize",pill);pill()}var hl=d.querySelector("header a.lang,header .lang a");if(h&&hl){var fl=d.createElement("a");fl.className="tolang";fl.href=hl.getAttribute("href");fl.textContent=hl.textContent;d.body.appendChild(fl);function lp(){var off=h.getBoundingClientRect().bottom<0;fl.classList.toggle("show",off);r.style.setProperty("--tocw",p&&p.classList.contains("show")?(p.offsetWidth+8)+"px":"0px")}addEventListener("scroll",lp,{passive:true});addEventListener("resize",lp);lp()}var ls=d.querySelectorAll("header a.lang,header .lang a,a.tolang");for(var i=0;i<ls.length;i++)(function(l){l.addEventListener("click",function(){if(location.hash&&(l.getAttribute("href")||"").indexOf("http")!==0)l.href=l.href.split("#")[0]+location.hash})})(ls[i])})();</script></body></html>

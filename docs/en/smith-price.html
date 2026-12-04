@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Price: measure, component parts, natural price (Adam Smith) — Economic Classics in the Original</title><meta name="description" content="Chapters 5–7 of Book I of The Wealth of Nations (the real and nominal price, the component parts of price, natural and market price), read paragraph by paragraph in the original, with four common claims set against the text.">
+<script>(function(){var k="eco-theme";try{var q=new URLSearchParams(location.search).get("theme");if(q==="light"||q==="dark"){localStorage.setItem(k,q)}else if(q==="auto"){localStorage.removeItem(k)}var v=localStorage.getItem(k);if(v)document.documentElement.setAttribute("data-theme",v)}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8f7f3;--bg2:#efede6;--card:#ffffff;--line:#ddd9cf;--line2:#ebe7df;--fg:#1d1f24;--fg2:#565a63;--fg3:#7d818b;--accent:#285f86;--accent2:#9a5a2c;--mark:#1d1f24;--life:#c9d6e0;--grid:#e7e3da;--shadow:0 1px 2px rgba(30,32,40,.05),0 6px 18px rgba(30,32,40,.05);
+--display:"Noto Serif KR","Source Serif 4",Georgia,serif;--body:"Noto Sans KR",-apple-system,"Segoe UI","Apple SD Gothic Neo",Roboto,sans-serif;
+--math:"STIX Two Math","Cambria Math","Latin Modern Math","Noto Serif KR",Georgia,serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}
+*{box-sizing:border-box}html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font:16px/1.75 var(--body);background:var(--bg);color:var(--fg);overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:.55rem 1rem;display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap}
+header .brand{font-family:var(--display);font-weight:600;font-size:1.05rem;color:var(--fg)}
+header nav{display:flex;gap:.9rem;flex-wrap:wrap}header nav a{color:var(--fg2);font-size:.92rem;border-bottom:2px solid transparent}header nav a:hover{text-decoration:none;color:var(--fg)}header nav a.on{color:var(--fg);border-bottom-color:var(--accent2)}
+header .right{margin-left:auto;display:flex;gap:.6rem;align-items:center}
+header .hub{display:inline-flex;align-items:center;height:30px;padding:0 .8rem;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);font-size:.84rem;font-weight:600;white-space:nowrap}header .hub:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+header .lang{font-size:.88rem;color:var(--fg2);border:1px solid var(--line);border-radius:999px;padding:.15rem .7rem}header .lang:hover{text-decoration:none;color:var(--fg)}
+.theme{border:1px solid var(--line);background:transparent;color:var(--fg2);border-radius:999px;width:30px;height:30px;cursor:pointer;font-size:.9rem;line-height:1;padding:0}
+main{max-width:980px;margin:0 auto;padding:1.5rem 1rem 4rem;min-width:0}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.3;margin:.3rem 0 .6rem;text-wrap:balance}
+h2{font-family:var(--display);font-weight:600;font-size:1.25rem;line-height:1.35;margin:2.3rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--line);text-wrap:balance}
+h3{font-size:1.02rem;line-height:1.45;margin:1.6rem 0 .4rem}
+.eyebrow{color:var(--fg3);font-size:.86rem;margin:0}
+.hero{padding:.4rem 0 .4rem}.hero h1{font-size:clamp(1.8rem,4vw,2.5rem)}.lead{color:var(--fg2);font-size:1.06rem;max-width:68ch;margin:.2rem 0 .4rem}
+.meta{display:grid;grid-template-columns:max-content 1fr;gap:.15rem .9rem;font-size:.9rem;color:var(--fg2);margin:.3rem 0 .8rem;max-width:72ch}.meta dt{color:var(--fg3)}.meta dd{margin:0}
+.sum{border:1px solid var(--line);border-left:4px solid var(--accent2);border-radius:0 10px 10px 0;background:var(--card);padding:.7rem 1.1rem .75rem;margin:.6rem 0 1.2rem;max-width:76ch;box-shadow:var(--shadow)}
+.sum dl{margin:0}.sum dt{font-weight:700;font-size:.9rem;color:var(--fg);margin-top:.45rem}.sum dt:first-child{margin-top:0}.sum dd{margin:.05rem 0 0;line-height:1.65}
+:lang(ko) p,:lang(ko) li,:lang(ko) .lead,:lang(ko) blockquote,:lang(ko) figcaption,:lang(ko) .sum dd,:lang(ko) .meta dd{word-break:keep-all;overflow-wrap:anywhere}
+.prose p,.prose ul,.prose ol,.prose blockquote{max-width:72ch}.prose p{margin:.8rem 0}.prose ul,.prose ol{padding-left:1.3rem}.prose li{margin:.3rem 0}
+blockquote{border-left:4px solid var(--accent);background:var(--bg2);border-radius:0 10px 10px 0;padding:.75rem 1.1rem;margin:.8rem 0 1rem;font-family:var(--display);font-weight:400}blockquote p{margin:0}
+code{font-size:.88em;background:var(--bg2);border-radius:4px;padding:.05rem .3rem}
+.eq{font-family:var(--math)}p.eqblock{display:flex;align-items:baseline;gap:1rem;justify-content:space-between;max-width:52ch;margin:1rem 0 1rem 1.2rem;padding:.55rem 1rem;background:var(--bg2);border-radius:8px;font-size:1.08rem}p.eqblock .eqno{color:var(--fg3);font-size:.9rem;font-family:var(--body)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.6rem 0}th,td{border-bottom:1px solid var(--line2);padding:.42rem .6rem;text-align:left;vertical-align:top}
+thead th{color:var(--fg2);font-weight:600;font-size:.84rem;border-bottom:1px solid var(--line)}tbody tr:nth-child(even){background:color-mix(in srgb,var(--bg2) 55%,transparent)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td.v{white-space:nowrap}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 .3rem;margin:.6rem 0 1rem}.wrap table{margin:0}.wrap th,.wrap td{overflow-wrap:normal;word-break:normal;min-width:4.5em}:lang(ko) .wrap td{word-break:keep-all}
+.wrap td:first-child,.wrap th:first-child{min-width:0}
+figure{margin:1.2rem 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1rem .8rem;box-shadow:var(--shadow)}
+.chart{overflow-x:auto;-webkit-overflow-scrolling:touch}.chart svg{min-width:860px}
+svg{max-width:100%;height:auto;display:block}svg text{font-family:var(--body);fill:var(--fg2);font-size:13px}svg text.ttl{fill:var(--fg);font-size:15px;font-weight:700}svg text.axt{fill:var(--fg);font-size:13px;font-weight:600}svg text.lg{font-size:12.5px}
+svg .grid{stroke:var(--grid)}svg .ax{stroke:var(--line)}svg .life{fill:var(--life)}svg .mk-first{fill:var(--mark)}svg .mk-cmp{fill:var(--card);stroke:var(--mark);stroke-width:1.6}svg .mk-base{fill:var(--accent2)}
+svg g.m:hover .mk-first,svg g.m:hover .mk-base{stroke:var(--accent);stroke-width:2}svg g.m:hover .mk-cmp{stroke:var(--accent)}
+details{margin-top:.6rem}summary{cursor:pointer;color:var(--fg2);font-size:.88rem}
+.vf{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0 .2rem;font-size:.86rem;align-items:center}.vf span{color:var(--fg3);margin-right:.2rem}
+.vf button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:.15rem .7rem;cursor:pointer}.vf button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.pn{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:2.4rem;padding-top:1rem;font-size:.92rem}.pn a[rel=next]{margin-left:auto;text-align:right}.pn small{display:block;color:var(--fg3)}
+footer{border-top:1px solid var(--line);color:var(--fg3);font-size:.82rem;padding:1.2rem;text-align:center}
+@media(max-width:640px){header{gap:.6rem}header .right{gap:.5rem;margin-left:0}main{padding:1.2rem 1rem 4rem}p.eqblock{margin-left:0}.meta{grid-template-columns:1fr}.meta dt{margin-top:.25rem}}
+
+h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,.9rem)}
+@media(min-width:900px){body{overflow-x:clip}h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,3.9rem)}.sibs{top:var(--hh,3.9rem);max-height:calc(100vh - var(--hh,3.9rem) - .8rem)}}
+.hx{margin-left:.45rem;font-family:var(--body);font-size:.8em;font-weight:400;color:var(--fg3);opacity:0;transition:opacity .15s}.hx:hover{text-decoration:none;color:var(--accent)}
+h2:hover .hx,h3:hover .hx,.hx:focus-visible{opacity:1}@media(hover:none){.hx{opacity:.6}}
+nav.toc{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:.7rem 1rem .8rem;margin:1.3rem 0 .2rem;font-size:.92rem;max-width:72ch}
+nav.toc b{display:block;font-size:.84rem;font-weight:600;color:var(--fg2);margin-bottom:.3rem}
+nav.toc ul{list-style:none;margin:0;padding:0;columns:2;column-gap:1.8rem;max-width:none}nav.toc li{margin:0;padding:.14rem 0;break-inside:avoid;line-height:1.5}
+@media(max-width:640px){nav.toc ul{columns:1}}
+.chlist{margin:.1rem 0 1rem;font-size:.92rem}.chlist summary{font-size:.92rem}.chlist summary small{color:var(--fg3);margin-left:.4rem}
+.chlist ol,.chlist .box{list-style:none;margin:.5rem 0 .4rem;padding:.6rem 1rem .7rem;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:72ch}
+.chlist li{margin:0;padding:.16rem 0;line-height:1.5}.chlist li small{color:var(--fg3);margin-left:.35rem;white-space:nowrap}
+.chlist a[aria-current]{color:var(--fg);font-weight:600}.chlist p{margin:.3rem 0 0;font-size:.88rem}
+.chlist .tree,.chlist .tree ul{list-style:none;margin:0;padding:0}.chlist .tree>li{padding:.3rem 0}.chlist .tree>li>a{font-weight:600}
+.chlist .tree ul{padding-left:1rem;font-size:.95em}.chlist .box b{display:block;margin:.7rem 0 .1rem;font-size:.84rem;font-weight:600;color:var(--fg2);border-top:1px solid var(--line2);padding-top:.6rem}
+.totoc{position:fixed;right:.9rem;bottom:.9rem;z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow)}
+.tolang{position:fixed;bottom:.9rem;right:calc(.9rem + var(--tocw,0px));z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.tolang.show{opacity:1;visibility:visible}.tolang:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.totoc:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.navjs .totoc{opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.navjs .totoc.show{opacity:1;visibility:visible}
+@media print{.totoc,.tolang,.hx{display:none}}
+</style></head><body>
+<header><a class="brand" href="index.html">Economic Classics in the Original</a><nav><a href="index.html">Home</a><a href="index.html#pages" class="on">Pages</a><a href="method.html">Method</a></nav>
+<div class="right"><a class="hub" href="https://bowonkwon.github.io/en/">All public materials</a><button id="theme" class="theme" type="button" aria-label="Theme">◑</button><a class="lang" href="../ko/smith-price.html">한국어</a></div></header>
+<main><p class="eyebrow">Page 3 of 17 · Adam Smith</p><h1>Adam Smith, *The Wealth of Nations*, Book I, chapters 5–7: price</h1><dl class="meta"><dt>Work</dt><dd>The Wealth of Nations, Book I, chapters 5–7</dd><dt>Base text</dt><dd>Cannan&#x27;s edition 1904 (based on the 5th edition, 1789)</dd><dt>Compared</dt><dd>1st edition 1776</dd></dl><aside class="sum" aria-label="Summary"><dl><dt>What this page looks at</dt><dd>Chapters 5–7 of Book I of <em>The Wealth of Nations</em> (the real and nominal price, the component parts of price, natural and market price), read paragraph by paragraph in the original, with four common claims set against the text.</dd><dt>What it shows</dt><dd>The labor of chapter 5 is a measure of value (the labor a thing enables its owner to "purchase or command"), and only in the "early and rude state of society" that precedes the accumulation of stock and the appropriation of land does the proportion of labor needed seem to be "the only circumstance which can afford any rule" for exchange (I.6.1). "Equal quantities of labour must … be of equal value" (1st ed. p. 38) retreats in later editions to "may be said to be." "invisible" does not occur once in these three chapters.</dd><dt>What to watch for</dt><dd>The edition differences are those found in the editor Cannan's notes and in the first-edition text layer; the wording of the 2nd to 4th editions was not checked except where Cannan's notes record it. Most of Smith's figures are illustrations, not observations with a sample.</dd></dl></aside><details class="chlist"><summary>Pages <small>Page 3 of 17</small></summary><ol><li><a href="quesnay.html">1. Tableau économique — François Quesnay</a></li><li><a href="smith-division-of-labour.html">2. Division of labor — Adam Smith</a></li><li><a href="smith-price.html" aria-current="page">3. Price — Adam Smith</a> <small>you are here</small></li><li><a href="smith-invisible-hand.html">4. The invisible hand — Adam Smith</a></li><li><a href="malthus.html">5. Two ratios — Thomas Robert Malthus</a></li><li><a href="say.html">6. Outlets — Jean-Baptiste Say</a></li><li><a href="ricardo.html">7. Foreign trade — David Ricardo</a></li><li><a href="mill.html">8. Property — John Stuart Mill</a></li><li><a href="marx.html">9. The commodity — Karl Marx</a></li><li><a href="jevons.html">10. Utility and exchange — William Stanley Jevons</a></li><li><a href="menger.html">11. Theory of value — Carl Menger</a></li><li><a href="walras.html">12. Rareté — Léon Walras</a></li><li><a href="marshall.html">13. Two blades — Alfred Marshall</a></li><li><a href="pareto.html">14. Income curve — Vilfredo Pareto</a></li><li><a href="veblen.html">15. Conspicuous consumption — Thorstein Veblen</a></li><li><a href="pigou.html">16. Social net product — Arthur Cecil Pigou</a></li><li><a href="schumpeter.html">17. Creative destruction — Joseph A. Schumpeter</a></li></ol><p><a href="index.html#pages">Pages</a></p></details><div class="prose"><nav class="toc" id="toc" aria-label="On this page"><b>On this page</b><ul><li><a href="#about">What this page reads</a></li><li><a href="#structure">How the three chapters fit together</a></li><li><a href="#ch5">Chapter 5, real and nominal price (1st ed. pp. 35–56)</a></li><li><a href="#ch6">Chapter 6, the component parts of price (1st ed. pp. 56–66)</a></li><li><a href="#ch7">Chapter 7, natural and market price (1st ed. pp. 66–78)</a></li><li><a href="#myths">Common claims against the original</a></li><li><a href="#editions">Edition differences: the first and the fifth editions</a></li><li><a href="#later">Smith's figures: their nature and what was checked</a></li><li><a href="#related">Related pages on this site</a></li><li><a href="#sources">Sources</a></li></ul></nav><h2 id="about">What this page reads<a class="hx" href="#about" aria-label="Link to the section ‘What this page reads’">#</a></h2>
+<p>The page reads Book I, chapter 5 (the real and nominal price), chapter 6 (the component parts of price) and chapter 7 (natural and market price) of <em>The Wealth of Nations</em>: vol. 1, pp. 35–78 of the first edition of 1776. Where chapters 1–3 (<a href="smith-division-of-labour.html">Division of labor</a>) set up the division of labor and exchange, these three chapters, after chapter 4 on money, ask <strong>at what rate</strong> exchange takes place. Chapter 5 asks what it is measured by, chapter 6 what it is made of, chapter 7 how it moves in the market. As the end of chapter 7 announces, chapters 8–11 (wages, profit, differences between employments, rent) take up the component parts one by one.</p>
+<p><strong>Text used.</strong> The base edition and the method of fixing first-edition pages are the same as on the <a href="smith-division-of-labour.html">Division of labor</a> page. The text of Edwin Cannan's edition of 1904 (based on the 5th edition, 1789) is quoted from the Econlib electronic edition, and first-edition pages were fixed by finding passages in the text layer of vol. 1 of the 1776 London first edition (scan of the Boston Public Library copy).</p>
+<p><strong>Locators.</strong> <code>I.5.7</code> means Book I, chapter 5, paragraph 7 (the order of paragraphs in Cannan's text). "1st ed. p. 38" is a page of vol. 1 of the first edition of 1776. A marker such as "Cannan note a8" is the footnote marker of the Econlib electronic edition, which differs from the footnote numbering of the printed book.</p>
+<p><strong>Conventions.</strong> Each passage is given in Cannan's text, followed by a commentary; since the original is English, there is no translation.</p>
+<p><strong>Key terms.</strong></p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>Term</th>
+<th>Where</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>real price / nominal price</td>
+<td>I.5.7</td>
+<td>Value measured in labor / value measured in money</td>
+</tr>
+<tr>
+<td>purchase or command</td>
+<td>I.5.1</td>
+<td>The later term "labour commanded" comes from here</td>
+</tr>
+<tr>
+<td>toil and trouble</td>
+<td>I.5.2</td>
+<td>What the real price consists of</td>
+</tr>
+<tr>
+<td>higgling and bargaining of the market</td>
+<td>I.5.4</td>
+<td>How differences in the quality of labor are adjusted</td>
+</tr>
+<tr>
+<td>component parts of price</td>
+<td>Title of chapter 6</td>
+<td>Wages, profit, rent. The first edition also uses the phrase "source of value"</td>
+</tr>
+<tr>
+<td>natural price / market price</td>
+<td>I.7.4, I.7.7</td>
+<td></td>
+</tr>
+<tr>
+<td>effectual demand</td>
+<td>I.7.8</td>
+<td>The demand of those willing to pay the natural price. Not the same thing as Keynes's "effective demand"</td>
+</tr>
+<tr>
+<td>perfect liberty</td>
+<td>I.7.6, I.7.30</td>
+<td>Twice in chapter 7. A state in which one may change one's trade at will</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="structure">How the three chapters fit together<a class="hx" href="#structure" aria-label="Link to the section ‘How the three chapters fit together’">#</a></h2>
+<ol>
+<li><strong>Chapter 5: the measure.</strong> Labor is the real price, money the nominal price (I.5.7). Put into practice: a perpetual rent is better fixed in corn than in money (I.5.13–17).</li>
+<li><strong>Chapter 6: the components.</strong> In the primitive state the proportion of labor seems to be the only rule of exchange (I.6.1). Once stock accumulates profit arises (I.6.5), and once land is appropriated, rent (I.6.8), so that the price of every commodity finally resolves into one or other, or all, of wages, profit and rent; in an improved society all three enter into the price of most commodities (I.6.10).</li>
+<li><strong>Chapter 7: the natural price.</strong> The natural price is the price just sufficient to pay rent, wages and profit each at its natural rate (I.7.4). The market price moves with the comparison of effectual demand and the quantity supplied (I.7.8–11) and is pulled toward the natural price (I.7.15). Secrets, natural conditions, monopoly and corporation rules can hold the market price above it for a long time (I.7.20–29).</li>
+</ol>
+<p>Smith also puts in a sentence joining chapters 5 and 6. Paragraph 9 of chapter 6 says that the real value of wages, profit and rent is each measured by the quantity of labor it can purchase or command, tying the measure of chapter 5 to the components of chapter 6 (I.6.9).</p>
+<h2 id="ch5">Chapter 5, real and nominal price (1st ed. pp. 35–56)<a class="hx" href="#ch5" aria-label="Link to the section ‘Chapter 5, real and nominal price (1st ed. pp. 35–56)’">#</a></h2>
+<h3>Labor is the measure (I.5.1–2, 1st ed. pp. 35–36)</h3>
+<blockquote>
+<p>The value of any commodity, therefore, to the person who possesses it, and who means not to use or consume it himself, but to exchange it for other commodities, is equal to the quantity of labour which it enables him to purchase or command. Labour, therefore, is the real measure of the exchangeable value of all commodities.</p>
+<p>Labour was the first price, the original purchase-money that was paid for all things.</p>
+</blockquote>
+<p><strong>Location.</strong> I.5.1, 1st ed. p. 35 (first quotation) · I.5.2, 1st ed. p. 36 (second).</p>
+<p><strong>Commentary.</strong> The subject of the sentence is "the value of any commodity," and that value, "to the person who possesses it," equals the quantity of labor the commodity enables him to "purchase or command." It is not the labor <strong>spent</strong> in making the thing but the labor that can be <strong>obtained</strong> in exchange for it. Later histories of economics call this "labour commanded" and distinguish it from the criterion in the first paragraph of chapter 6, "labour embodied." With "toil and trouble" in paragraph 2, the two senses overlap within one paragraph. To the person who wants to acquire a thing, its real price is the toil and trouble of acquiring it; to the person who has it, it is the toil and trouble it can save him and impose on others. Against "purchased by labour" in paragraph 2, Cannan sets Hume's "Of Commerce" (1752): "Everything in the world is purchased by labour" (Cannan note a2).</p>
+<h3>The Hobbes paragraph: not in the first edition (I.5.3)</h3>
+<blockquote>
+<p>Wealth, as Mr. Hobbes says, is power. But the person who either acquires, or succeeds to a great fortune, does not necessarily acquire or succeed to any political power, either civil or military.</p>
+</blockquote>
+<p><strong>Commentary.</strong> The paragraph says that the power wealth gives is only "the power of purchasing," a certain command over the labor, or the produce of labor, then in the market. Cannan notes that it first appears in the "Additions and Corrections" and the 3rd edition (Cannan note a4). Checking the first-edition text layer, paragraph 2 ends ("…to purchase or command.") and is followed directly by paragraph 4, "But though labour be the real measure…" (1st ed. p. 36). The Hobbes quotation is not in the first edition. Cannan gives the text of <em>Leviathan</em>, part I, chapter 10 ("Also riches joined with liberality is Power"), where the original carries the condition "joined with liberality."</p>
+<h3>Why it is not used as the measure: bargaining (I.5.4–6, 1st ed. pp. 36–38)</h3>
+<blockquote>
+<p>It is adjusted, however, not by any accurate measure, but by the higgling and bargaining of the market, according to that sort of rough equality which, though not exact, is sufficient for carrying on the business of common life.</p>
+</blockquote>
+<p><strong>Location.</strong> I.5.4, 1st ed. p. 37.</p>
+<p><strong>Commentary.</strong> In the paragraph right after calling labor the "real measure," Smith admits that it is <strong>not the measure actually used.</strong> The proportion between two quantities of labor is hard to ascertain. An hour's hard work may contain more labor than two hours' easy business, and an hour's work at a trade that takes ten years to learn more than a month's ordinary work. There is no accurate measure of the difference, so the bargaining of the market adjusts it. And once barter ceases and money comes in, people come to value commodities in money. The butcher does not say his meat is worth three or four pounds of bread; he says it is threepence or fourpence a pound (I.5.6). Cannan notes that the absence of any reference here to the lengthy discussion in chapter 10 (on wages in different employments) "is curious" (Cannan note a5).</p>
+<h3>Labor alone never varies: the strength differs by edition (I.5.7, 1st ed. pp. 38–39)</h3>
+<p><strong>Cannan's edition (5th edition).</strong></p>
+<blockquote>
+<p>Equal quantities of labour, at all times and places, may be said to be of equal value to the labourer. In his ordinary state of health, strength and spirits; in the ordinary degree of his skill and dexterity, he must always lay down the same portion of his ease, his liberty, and his happiness. … Labour alone, therefore, never varying in its own value, is alone the ultimate and real standard by which the value of all commodities can at all times and places be estimated and compared. It is their real price; money is their nominal price only.</p>
+</blockquote>
+<p><strong>First edition (1776, p. 38).</strong></p>
+<blockquote>
+<p>Equal quantities of labour must at all times and places be of equal value to the labourer. He must always lay down the same portion of his ease, his liberty, and his happiness.</p>
+</blockquote>
+<p><strong>Commentary.</strong> <strong>Two things in this one paragraph changed between editions.</strong> "must … be" retreated to "may be said to be" (Cannan note a8), and the condition "in his ordinary state of health, strength and spirits; in the ordinary degree of his skill and dexterity" came in with the 2nd edition (Cannan note a9). Both were confirmed in the text layer of 1st ed. p. 38. The "invariable value" of labor, asserted almost as a definition, became a qualified statement. The ground just before it is also given as a number: the discovery of the abundant mines of America in the 16th century reduced the value of gold and silver in Europe "to about a third of what it had been before" (1st ed. p. 38). For the basis of this figure Cannan only points to the relevant paragraph of chapter 11 (Cannan note a6), which this page did not compare.</p>
+<h3>College rents: a third reserved in corn (I.5.10–14, 1st ed. pp. 39–41)</h3>
+<blockquote>
+<p>By the 18th of Elizabeth it was enacted, That a third of the rent of all college leases should be reserved in corn, to be paid, either in kind, or according to the current prices at the nearest public market. The money arising from this corn rent, though originally but a third of the whole, is in the present times, according to Doctor Blackstone, commonly near double of what arises from the other two-thirds.</p>
+</blockquote>
+<p><strong>Location.</strong> I.5.13, 1st ed. pp. 40–41.</p>
+<p><strong>Commentary.</strong> The conclusion Smith draws from this figure is that the old money rents of colleges "must … have sunk almost to a fourth part of their ancient value." Checking the arithmetic: if the three shares were at first of equal value, and one share in corn is now worth twice the two shares in money, then one share in money is a quarter of one share in corn (recomputed). And since the denomination of the English coin has changed little since the time of Philip and Mary, Smith attributes the fall "entirely" to the fall in the value of silver. Cannan gives Blackstone's <em>Commentaries</em>, vol. ii (1765), p. 322, as the source (Cannan note a14). On Sir Thomas Smith, who promoted the provision, the note also quotes Fuller's account of the astonishment of his fellow members of Parliament, who could not see what difference it would make (Cannan note a13).</p>
+<p>The passage is <strong>a case of the unit of account in a contract fixing the real value of a long-term obligation.</strong> Smith goes on to a prescription. To keep a perpetual rent at the same value, do not fix it in a set sum of money (I.5.10). The quantity of metal in the coin has almost always been diminished (I.5.11), and the value of silver is commonly said to be falling (I.5.12, with the proviso "though I apprehend without any certain proof"). Corn is the better measure from century to century, silver from year to year (I.5.17). Cannan shows in a long quotation in a note that the prototype of this judgment is a passage of Locke's from 1696 (Cannan note a21). This page did not compare Blackstone's p. 322 directly.</p>
+<h3>At the same time and place, money is the exact measure (I.5.18–22, 1st ed. pp. 43–45)</h3>
+<blockquote>
+<p>At the same time and place, therefore, money is the exact measure of the real exchangeable value of all commodities. It is so, however, at the same time and place only.</p>
+</blockquote>
+<p><strong>Location.</strong> I.5.19, 1st ed. p. 44.</p>
+<p><strong>Commentary.</strong> Here the weight of the first half of chapter 5 tilts toward practice. The distinction between real and nominal is of use in perpetual rents and very long leases, but of none in the ordinary buying and selling of common life (I.5.18). Even if half an ounce of silver at Canton can command more labor than an ounce at London, a merchant who buys at Canton for half an ounce and sells at London for an ounce "gains a hundred per cent" (I.5.20, 1st ed. pp. 44–45). Then he concedes the limit himself. The current prices of labor at distant times and places "can scarce ever be known with any degree of exactness," so one must be content with the prices of corn (I.5.22, 1st ed. p. 45). This is where the proposition "labor is the real measure" turns, in empirical work, into a proxy variable, the price of corn. The digression on the value of silver in chapter 11 uses that proxy.</p>
+<h3>Coinage: mint prices and the ratio of gold to silver (I.5.23–42, 1st ed. pp. 45–56)</h3>
+<blockquote>
+<p>In the English mint a pound weight of gold is coined into forty-four guineas and a half, which, at one-and-twenty shillings the guinea, is equal to forty-six pounds fourteen shillings and six-pence. An ounce of such gold coin, therefore, is worth 3 l. 17 s. 10 ½ d. in silver.</p>
+</blockquote>
+<p><strong>Location.</strong> I.5.31, 1st ed. p. 49.</p>
+<p><strong>Commentary.</strong> The second half of chapter 5 deals with monetary practice just after the reform of the gold coinage of 1774 (recoinage). Smith's figures interlock and can be recomputed. A pound is 20 shillings, a shilling 12 pence.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>Item (paragraph)</th>
+<th>Smith's figures</th>
+<th>Recomputation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mint price of gold (I.5.31)</td>
+<td>1 pound weight → 44½ guineas × 21 shillings = £46 14s 6d; £3 17s 10½d an ounce</td>
+<td>44.5 × 21 = 934.5 shillings. A troy pound is 12 ounces, so 934.5 ÷ 12 = 77.875 shillings = £3 17s 10½d. Correct</td>
+</tr>
+<tr>
+<td>Mint price of silver (I.5.33)</td>
+<td>1 pound weight → 62 shillings; 5s 2d an ounce</td>
+<td>62 ÷ 12 = 5.167 shillings = 5s 2d. Correct</td>
+</tr>
+<tr>
+<td>Ratio of gold to silver in English coin (I.5.34)</td>
+<td>1 ounce of gold ≈ "about fifteen ounces" of silver; in French and Dutch coin "about fourteen ounces"</td>
+<td>At standard fineness as it stands, 77.875 ÷ 5.167 ≈ 15.07. Corrected to fine gold (11/12) and fine silver (0.925), ≈ 15.2. This agrees with Magens's (1753) English ratio of 1 : 15.21 quoted by Cannan (Cannan note a36)</td>
+</tr>
+</tbody>
+</table></div>
+<p>The fineness was computed from the "eleven ounces of fine gold and one ounce of alloy" Smith gives at I.5.41 and from the English silver standard of 0.925 (sterling). The fineness of silver coin is not given as a number in the original, so it is an assumption of this computation.</p>
+<p>The proposal Smith offers here resembles today's discussions of legal tender. If silver were rated in the coin as much above its proper proportion to gold as it is now rated below it, provided that silver were at the same time not a legal tender for more than the change of a guinea, the inconvenience "perhaps would be less" (I.5.37), just as copper is legal tender only for the change of a shilling. The only losers would be the bankers who, in a run, put off payment by paying in sixpences. On the French seignorage of about 8 percent, Cannan's note calls it an "erroneous statement" (Cannan note a41).</p>
+<h2 id="ch6">Chapter 6, the component parts of price (1st ed. pp. 56–66)<a class="hx" href="#ch6" aria-label="Link to the section ‘Chapter 6, the component parts of price (1st ed. pp. 56–66)’">#</a></h2>
+<h3>Beaver and deer: the early and rude state (I.6.1–4, 1st ed. pp. 56–57)</h3>
+<blockquote>
+<p>In that early and rude state of society which precedes both the accumulation of stock and the appropriation of land, the proportion between the quantities of labour necessary for acquiring different objects seems to be the only circumstance which can afford any rule for exchanging them for one another. If among a nation of hunters, for example, it usually costs twice the labour to kill a beaver which it does to kill a deer, one beaver should naturally exchange for or be worth two deer.</p>
+</blockquote>
+<p><strong>Location.</strong> I.6.1, 1st ed. p. 56.</p>
+<p><strong>Commentary.</strong> <strong>This sentence is where the criterion of labor embodied appears, and its opening phrase fixes its range:</strong> "precedes" the accumulation of stock and the appropriation of land. Even within that state it is not pure labor time. More severe labor gets an allowance "for this superior hardship," and uncommon dexterity and ingenuity a compensation for the time spent acquiring it (I.6.2–3). How to count the quality of labor goes back to the bargaining of chapter 5, paragraph 4.</p>
+<p>Paragraph 4 has an edition difference. Cannan's edition reads "In this state of things, the whole produce of labour belongs to the labourer; and the quantity of labour commonly employed …," and the first clause ("the whole produce of labour belongs to the labourer; and") is not in the first edition (Cannan note a44). In the first-edition text layer the phrase is not in chapter 6 (p. 57) and appears first at the opening of chapter 8 (p. 78). Cannan too notes that the words "occur in all eds. at I.8.2." Whichever edition it is in, the phrase sits in a sentence about the primitive state, and paragraph 7 turns it round: "In this state of things, the whole produce of labour does not always belong to the labourer."</p>
+<h3>Profit is not the wage of supervision (I.6.5–7, 1st ed. pp. 57–59)</h3>
+<blockquote>
+<p>The profits of stock, it may perhaps be thought, are only a different name for the wages of a particular sort of labour, the labour of inspection and direction. They are, however, altogether different, are regulated by quite different principles, and bear no proportion to the quantity, the hardship, or the ingenuity of this supposed labour of inspection and direction.</p>
+</blockquote>
+<p><strong>Location.</strong> I.6.6, 1st ed. p. 58.</p>
+<p><strong>Commentary.</strong> The argument is a single numerical example.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>Assumption (I.6.6)</th>
+<th>Factory working coarse materials</th>
+<th>Factory working fine materials</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Workmen</td>
+<td>20 × £15 a year = £300</td>
+<td>20 × £15 a year = £300</td>
+</tr>
+<tr>
+<td>Materials</td>
+<td>£700</td>
+<td>£7,000</td>
+</tr>
+<tr>
+<td>"Capital annually employed"</td>
+<td>£1,000</td>
+<td>£7,300</td>
+</tr>
+<tr>
+<td>Profit (10% a year)</td>
+<td>About £100</td>
+<td>About £730</td>
+</tr>
+</tbody>
+</table></div>
+<p>The labor of supervision is the same or nearly so in the two factories, but profit differs 7.3 times (730 ÷ 100, recomputed). In great works the supervision is left to a principal clerk, whose wages bear no proportion to the capital he oversees. Cannan notes that "capital annually employed" is not what is today called capital but twelve months' working expenses (Cannan note a45).</p>
+<p>The first edition calls profit not a "component part" of price but "a source of value" (Cannan note a48; "profits of stock are a source of value" confirmed on 1st ed. p. 59). Of rent too the first edition says "a third source of value" (1st ed. p. 60). The change from "source" to "component part" reads as a revision toward saying what price <strong>is made of</strong>. In which edition the change was made, Cannan's note records only as "Ed. 1 reads," and the wording of the 2nd to 4th editions was not checked.</p>
+<h3>Landlords love to reap where they never sowed (I.6.8, 1st ed. pp. 59–60)</h3>
+<blockquote>
+<p>As soon as the land of any country has all become private property, the landlords, like all other men, love to reap where they never sowed, and demand a rent even for its natural produce.</p>
+</blockquote>
+<p><strong>Commentary.</strong> The origin of rent is explained as "the price of the licence." The wood of the forest and the grass of the field, which cost only the trouble of gathering while the land was common, now carry a price for the license to gather them. In the first edition the place of the paragraph's last two sentences is much longer. It includes the words "which constitutes the first rent of land" (1st ed. p. 60), and a separate paragraph that follows explains that neither the quantity of labor nor profit is the only circumstance regulating exchange, and that rent must be considered as a "third circumstance" (Cannan note a52, 1st ed. p. 60). The 5th edition cuts this passage to two sentences. Cannan quotes the note in Buchanan's edition of 1814: "They do so. But the question is why this apparently unreasonable demand is so generally complied with. Other men love also to reap where they never sowed, but the landlords alone, it would appear, succeed in so desirable an object." (Cannan note a50)</p>
+<h3>Every price resolves into three parts (I.6.9–24, 1st ed. pp. 60–66)</h3>
+<blockquote>
+<p>In every society the price of every commodity finally resolves itself into some one or other, or all of those three parts; and in every improved society, all the three enter more or less, as component parts, into the price of the far greater part of commodities.</p>
+<p>Wages, profit, and rent, are the three original sources of all revenue as well as of all exchangeable value.</p>
+</blockquote>
+<p><strong>Location.</strong> I.6.10, 1st ed. p. 60 (first quotation) · I.6.17, 1st ed. p. 63 (second).</p>
+<p><strong>Commentary.</strong> The example of the price of corn (I.6.11) is the logical core of the chapter. A fourth part, to replace the farmer's stock or to compensate the wear and tear of his labouring cattle and other instruments of husbandry, seems to be needed, but the price of the horse is itself made up of rent, labor and profit, so that everything resolves into three in the end. In later histories of economics this is criticized under the name "Smith's dogma": the share of capital used up in production disappears as it is traced back without end (this page did not compare the original sources of that criticism). Cannan's notes point the same way. The statement is true only if "commodity" is understood to include solely goods that constitute income (Cannan note a59), and the "whole annual produce" must be read as income, excluding what perishes or is used up in producing other goods (Cannan note a60). He also remarks that counting the maintenance of labouring cattle as a sort of wages would require counting the cattle themselves as part of the nation (Cannan note a54).</p>
+<p>Paragraphs 18–23 deal with cases where the names of the three revenues are mixed in ordinary language. A gentleman who farms his own estate calls both rent and profit "profit," and a gardener who works his own garden with his own hands regards rent, profit and wages together as "the earnings of his labour" (I.6.23). This structure, in which name and substance diverge, is the same problem as in today's damages cases, where what is called "lost profits" may include the owner-manager's own pay for labor (wages) or a charge for the use of land (rent).</p>
+<h2 id="ch7">Chapter 7, natural and market price (1st ed. pp. 66–78)<a class="hx" href="#ch7" aria-label="Link to the section ‘Chapter 7, natural and market price (1st ed. pp. 66–78)’">#</a></h2>
+<h3>The natural price (I.7.1–6, 1st ed. pp. 66–67)</h3>
+<blockquote>
+<p>When the price of any commodity is neither more nor less than what is sufficient to pay the rent of the land, the wages of the labour, and the profits of the stock employed in raising, preparing, and bringing it to market, according to their natural rates, the commodity is then sold for what may be called its natural price.</p>
+</blockquote>
+<p><strong>Location.</strong> I.7.4, 1st ed. pp. 66–67.</p>
+<p><strong>Commentary.</strong> The natural rate is the "ordinary or average" rate of that time and place (I.7.1–3). "Natural" means average, not normative. Paragraph 5 gives opportunity cost (what the resources would have earned elsewhere) as the reason for counting profit among costs. A man who sells at a price that does not allow him the ordinary profit is a loser, "since by employing his stock in some other way he might have made that profit." Paragraph 6 is the first "perfect liberty." The natural price, though not always the lowest at which a dealer may sometimes sell, is the lowest at which he is likely to sell for any considerable time, "at least where there is perfect liberty, or where he may change his trade as often as he pleases" (1st ed. p. 67). Cannan notes that the same phrase occurs at I.7.30 and I.10.1 (Cannan note a68).</p>
+<h3>Effectual demand (I.7.7–11, 1st ed. pp. 67–69)</h3>
+<blockquote>
+<p>Such people may be called the effectual demanders, and their demand the effectual demand; since it may be sufficient to effectuate the bringing of the commodity to market. It is different from the absolute demand. A very poor man may be said in some sense to have a demand for a coach and six; he might like to have it; but his demand is not an effectual demand, as the commodity can never be brought to market in order to satisfy it.</p>
+</blockquote>
+<p><strong>Location.</strong> I.7.8, 1st ed. p. 68.</p>
+<p><strong>Commentary.</strong> Effectual demand is <strong>the demand of those willing to pay the natural price.</strong> If the quantity brought to market falls short of it, competition arises among the buyers and the market price rises, by an amount that depends on the size of the deficiency and on the wealth and luxury of the competitors. Among competitors of equal wealth and luxury it depends on how important the commodity is to them. The first edition does not mention wealth and luxury and gives only the size of the deficiency and that importance (Cannan note a70, 1st ed. p. 68). That is why the price of necessaries soars in a besieged town or a famine (I.7.9). If the supply exceeds it, competition arises among the sellers, and much more sharply for perishable goods than for durable ones: "in the importation of oranges, for example, than in that of old iron" (I.7.10, 1st ed. p. 69). This is not a demand curve of today's textbooks (the line joining the quantities people would buy at each price) but a comparison of quantity demanded and quantity supplied at one point, the natural price. It shares only its name with Keynes's "effective demand."</p>
+<h3>The central price (I.7.12–19, 1st ed. pp. 69–73)</h3>
+<blockquote>
+<p>The natural price, therefore, is, as it were, the central price, to which the prices of all commodities are continually gravitating. Different accidents may sometimes keep them suspended a good deal above it, and sometimes force them down even somewhat below it. But whatever may be the obstacles which hinder them from settling in this center of repose and continuance, they are constantly tending towards it.</p>
+</blockquote>
+<p><strong>Location.</strong> I.7.15, 1st ed. p. 70.</p>
+<p><strong>Commentary.</strong> "gravitating" is a metaphor from gravity. Smith uses the word again in paragraph 20 with the proviso "if one may say so." What does the adjusting is not the price but <strong>people's interest.</strong> If supply is excessive and one of the component parts falls below its natural rate, then, if it is rent, landlords withdraw part of their land, and if it is wages or profit, laborers or employers withdraw part of their labor or stock, as their interest directs (I.7.13). The phrase "invisible hand" is nowhere in these three chapters ("invisible" occurs 0 times in the original of chapters 5–7). In <em>The Wealth of Nations</em> it occurs once, in Book IV, chapter 2 (<a href="smith-invisible-hand.html">The invisible hand</a>).</p>
+<p>Paragraph 17 observes that fluctuations differ in size from trade to trade. The same number of farmers raise very different quantities of corn, wine, oil and hops from year to year, but the same number of spinners and weavers produce nearly the same quantity of cloth every year. So the price of corn moves with variations in both demand and supply, the price of cloth only with variations in demand. There are no figures, only the ground that "every man's experience will inform him." The example of a public mourning in paragraph 19 is a careful account that separates the market for goods from the market for labor. The price of black cloth and the profits of its merchants rise, but the wages of weavers stay the same (what is short is finished goods, not work to be done), the wages of journeyman tailors rise, and the price of colored silks and the wages of the workmen who make them fall for six months, perhaps for a twelvemonth.</p>
+<h3>When it stays above for long: secrets, natural conditions, monopoly (I.7.20–29, 1st ed. pp. 73–75)</h3>
+<blockquote>
+<p>A monopoly granted either to an individual or to a trading company has the same effect as a secret in trade or manufactures.</p>
+<p>The price of monopoly is upon every occasion the highest which can be got. The natural price, or the price of free competition, on the contrary, is the lowest which can be taken, not upon every occasion indeed, but for any considerable time altogether.</p>
+</blockquote>
+<p><strong>Location.</strong> I.7.26 (first quotation) · I.7.27, 1st ed. p. 75 (second).</p>
+<p><strong>Commentary.</strong> The causes that keep the market price above the natural price for a long time divide into three.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>Cause</th>
+<th>Example (paragraph)</th>
+<th>How long</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Particular accidents</td>
+<td>A merchant concealing an increase in demand; a dyer's secret of producing a color with materials costing half the usual price (I.7.21–22)</td>
+<td>As long as the secret is kept. A secret in manufactures may last a lifetime and be passed on to descendants</td>
+</tr>
+<tr>
+<td>Natural causes</td>
+<td>Peculiar soil and situation, as with some vineyards in France (I.7.24)</td>
+<td>"for whole centuries together": that part is paid above its natural rate in rent</td>
+</tr>
+<tr>
+<td>Regulation (police)</td>
+<td>Monopoly, exclusive privileges of corporations, statutes of apprenticeship (I.7.26–28)</td>
+<td>As long as the regulation lasts. Corporation rules are "a sort of enlarged monopolies"</td>
+</tr>
+</tbody>
+</table></div>
+<p>Of the dyer's gains from his secret, Smith writes that they are really high wages for his private labor but are considered profits because they are reckoned in proportion to his whole stock (I.7.22). Cannan notes that they "can scarcely be said to have been 'considered' at all" (Cannan note a76). It is a problem of classification that still recurs today over the economic rent of a trade secret (the amount earned above what it would take to keep the resource in its present use).</p>
+<p>Paragraph 30 states an asymmetry. The market price can stay above the natural price for a long time but can hardly stay below it for long, because those who lose withdraw their land, labor or stock at once. The proviso is "This at least would be the case where there was perfect liberty" (1st ed. p. 76, the chapter's second "perfect liberty"). Paragraph 31 gives as the exception a police as "violent" as that of Indostan or ancient Egypt, where religion bound every man to follow his father's occupation.</p>
+<h2 id="myths">Common claims against the original<a class="hx" href="#myths" aria-label="Link to the section ‘Common claims against the original’">#</a></h2>
+<p>Verdict symbols: ✅ matches the original · ⚠️ only partly right, or a qualification in the original is dropped · ❌ contrary to the original, or without basis in it · ❓ not judged on the material of this page. The "Edition" column states whether the quoted sentences are the same in the first edition (1776) and in Cannan's edition (based on the 5th edition, 1789).</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>No.</th>
+<th>Common claim</th>
+<th>Original (location)</th>
+<th>Edition</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Smith set up a labor theory of value in which the value of a commodity is fixed by the quantity of labor spent on it</td>
+<td>The labor of chapter 5 is the quantity of labor a commodity enables one to "purchase or command," that is, a <strong>measure</strong> (I.5.1). The proportion of labor needed "seems to be the only circumstance which can afford any rule" for exchange in the early state that "precedes" the accumulation of stock and the appropriation of land, and even there more severe labor and uncommon skill earn something more (I.6.1–3). In an improved society price resolves into one, two, or all of the three parts (wages, profit, rent) (I.6.10). Even in the most improved societies there are a few commodities whose price resolves into wages alone (I.6.15, 1st ed. p. 62). The natural price is the price "sufficient" to pay rent, wages and profit each at its natural rate (I.7.4)</td>
+<td>The first edition (pp. 35, 56, 60, 66–67) and Cannan's edition agree on this. Chapter 6 of the first edition calls profit and rent a "source of value," stating sources other than labor even more plainly</td>
+<td>⚠️ The criterion of labor embodied is limited to the primitive state, and the theory of price for civilized society adds up component parts. "Labor is the measure" must be distinguished from "labor fixes value"</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Smith asserted that the value of labor never varies</td>
+<td>"Equal quantities of labour must at all times and places be of equal value to the labourer" (1st ed. vol. 1 p. 38) → "may be said to be," with the condition of ordinary health and skill added (I.5.7, Cannan notes a8 and a9). In the same chapter the current prices of labor at distant times "can scarce ever be known," and the price of corn is used instead (I.5.22)</td>
+<td>The first edition asserts it ("must," Cannan note a8). The condition of health and skill came in with the 2nd edition (a9). "may be said to be" is the wording of Cannan's edition (based on the 5th), and Cannan's note does not say in which edition it first changed. For both changes, "must at all times" and the absence of the conditional clause were confirmed in the text layer of 1st ed. p. 38</td>
+<td>⚠️ True of the first edition. Later editions themselves soften the assertion, and in empirical work Smith falls back on a proxy, corn</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Smith said "the whole produce of labour belongs to the labourer"</td>
+<td>It is in Cannan's edition at I.6.4. But the phrase is not in chapter 6 of the first edition, where it first appears at the opening of chapter 8 (p. 78). In either place it is a sentence about the state "before" the accumulation of stock and the appropriation of land, and three paragraphs later I.6.7 says it "does not always belong to the labourer"</td>
+<td>The first edition (absent on p. 57, present on p. 78) and Cannan note a44</td>
+<td>⚠️ The words are there, but they describe only the primitive state</td>
+</tr>
+<tr>
+<td>4</td>
+<td>What adjusts market prices is the "invisible hand"</td>
+<td>"invisible" occurs 0 times in chapters 5–7. Adjustment is explained by "gravitating," "central price" (I.7.15) and the "interest" of landlords, laborers and employers (I.7.13–14). "invisible hand" in <em>The Wealth of Nations</em> is the single occurrence in Book IV, chapter 2, paragraph 9 (1 hit in a search of the text of the 38 parts of Cannan's electronic edition, that is, 32 chapters, three introductions, the appendix and two pieces by the editor, the one mention in the editor's preface aside; 1 in the text layer of the two first-edition volumes, including the long-s form "invifible"; image of vol. 2 p. 35 checked)</td>
+<td>Same in Cannan's edition and the first edition</td>
+<td>❌ These chapters do not use the phrase. The account of price adjustment and the metaphor in Book IV, chapter 2 are different arguments in different places</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="editions">Edition differences: the first and the fifth editions<a class="hx" href="#editions" aria-label="Link to the section ‘Edition differences: the first and the fifth editions’">#</a></h2>
+<p>This page counts five differences that touch the argument. Some other wording also changed, such as the addition of "the wealth and wanton luxury of the competitors" to what governs how far the market price rises (I.7.9, Cannan note a70).</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>Location</th>
+<th>1st edition (1776)</th>
+<th>5th edition (1789, Cannan's)</th>
+<th>Checked</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>I.5.3</td>
+<td>No paragraph</td>
+<td>The Hobbes paragraph, "Wealth … is power"</td>
+<td>Cannan note a4 ("Additions and Corrections," 3rd edition); on 1st ed. p. 36 paragraph 2 is followed by paragraph 4</td>
+</tr>
+<tr>
+<td>I.5.7</td>
+<td>"must at all times and places be of equal value"</td>
+<td>"may be said to be" + the condition of health and skill (2nd edition)</td>
+<td>Cannan notes a8 and a9, 1st ed. p. 38</td>
+</tr>
+<tr>
+<td>I.6.4</td>
+<td>No "the whole produce of labour belongs to the labourer"</td>
+<td>Present</td>
+<td>Cannan note a44; absent on 1st ed. p. 57, present on p. 78</td>
+</tr>
+<tr>
+<td>I.6.6</td>
+<td>"profits of stock are a source of value"</td>
+<td>"constitute a component part"</td>
+<td>Cannan note a48, 1st ed. p. 59</td>
+</tr>
+<tr>
+<td>I.6.8</td>
+<td>In place of the paragraph's last two sentences, a long passage including "the first rent of land" and running into the next paragraph; rent "a third source of value"</td>
+<td>That passage cut to two sentences; "a third component part"</td>
+<td>Cannan note a52, 1st ed. p. 60</td>
+</tr>
+</tbody>
+</table></div>
+<p>The other variants in Cannan's notes are mostly at the level of words and word order. The wording of the 2nd to 4th editions was not checked except where Cannan's notes record it (the 2nd edition at I.5.7).</p>
+<h2 id="later">Smith's figures: their nature and what was checked<a class="hx" href="#later" aria-label="Link to the section ‘Smith&#x27;s figures: their nature and what was checked’">#</a></h2>
+<p>Most of the figures in these three chapters are illustrations Smith gives, not observations with a sample. By kind:</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>Figure (location)</th>
+<th>Kind</th>
+<th>What this page checked</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>American mines reduce the value of gold and silver to about 1/3 (I.5.7)</td>
+<td>Historical estimate</td>
+<td>Cannan points to chapter 11, where Smith gives the grounds. Not compared</td>
+</tr>
+<tr>
+<td>A third of college rent in corn ≈ twice the rest (I.5.13)</td>
+<td>Hearsay taken from Blackstone</td>
+<td>The arithmetic of the conclusion (1/4) is right. Blackstone's text was not compared</td>
+</tr>
+<tr>
+<td>Mint prices, ratio of gold to silver (I.5.31–34)</td>
+<td>Values fixed by institution</td>
+<td>They interlock and recompute correctly. They also agree with Magens's ratio</td>
+</tr>
+<tr>
+<td>Profits of the two factories, £100 and £730 (I.6.6)</td>
+<td>Hypothetical example</td>
+<td>The arithmetic is right</td>
+</tr>
+<tr>
+<td>Corn prices fluctuate more than cloth prices (I.7.17)</td>
+<td>"every man's experience"</td>
+<td>No figures</td>
+</tr>
+</tbody>
+</table></div>
+<p>Studies in price history that actually compare the volatility of English corn and cloth prices in the 18th century are not taken up on this page. The claim of chapter 7 about the size of fluctuations by trade is one that such a comparison could test.</p>
+<h2 id="related">Related pages on this site<a class="hx" href="#related" aria-label="Link to the section ‘Related pages on this site’">#</a></h2>
+<ul>
+<li><a href="smith-division-of-labour.html">Smith, <em>The Wealth of Nations</em>, Book I, chapters 1–3: division of labor</a></li>
+<li><a href="smith-invisible-hand.html">Smith, <em>The Wealth of Nations</em>, Book IV, chapter 2: the invisible hand</a></li>
+<li><a href="marx.html">Marx, <em>Das Kapital</em>, vol. 1, chapter 1, section 1: the commodity</a></li>
+<li><a href="method.html">How the editions were chosen</a></li>
+</ul>
+<h2 id="sources">Sources<a class="hx" href="#sources" aria-label="Link to the section ‘Sources’">#</a></h2>
+<p><strong>Texts</strong>
+- Adam Smith, <em>An Inquiry into the Nature and Causes of the Wealth of Nations</em>, ed. Edwin Cannan, London: Methuen, 1904 (based on the 5th edition, 1789). Library of Economics and Liberty (Econlib, Liberty Fund) electronic edition, Book I, chapters 5–7 — <a href="https://www.econlib.org/library/Smith/smWN.html?chapter_num=8">https://www.econlib.org/library/Smith/smWN.html?chapter_num=8</a> · <code>chapter_num=9</code> · <code>chapter_num=10</code>. The Econlib bibliographic page: "The text of this edition is in the public domain." This page takes only the text and Cannan's notes.
+- Adam Smith, <em>An Inquiry into the Nature and Causes of the Wealth of Nations</em>, vol. 1, London: W. Strahan and T. Cadell, 1776 (1st edition). Scan of the Boston Public Library copy, Internet Archive — <a href="https://archive.org/details/inquiryintonatur01smit_0">https://archive.org/details/inquiryintonatur01smit_0</a> . Pages of the first edition were fixed by finding passages in the scan's text layer and reading the running page number. Vol. 1, pp. 35–78.
+- The same work, vol. 2, 1776 (1st edition). Scan of the Boston Public Library copy, Internet Archive — <a href="https://archive.org/details/inquiryintonatur02smit_0">https://archive.org/details/inquiryintonatur02smit_0</a> . Vol. 2, p. 35, for no. 4 of the common claims.</p>
+<p><strong>Not checked</strong>
+- Blackstone, <em>Commentaries</em>, vol. ii (1765), p. 322; Locke, <em>Some Considerations of the Consequences of the Lowering of Interest</em> (1696), pp. 74–75; Hobbes, <em>Leviathan</em>, part I, chapter 10; Hume, "Of Commerce" (1752); Buchanan's edition (1814), note; Magens, <em>Universal Merchant</em> (1753). All are given only as quoted in Cannan's notes.
+- The original sources of the criticism called "Smith's dogma."
+- In which of the 2nd to 4th editions the changes at I.6.6 and I.6.8 were made.
+- Whether the paragraph numbers agree with the Glasgow numbering.</p><a class="totoc" href="#toc" aria-label="Back to the section list of this page">↑ Contents</a></div><nav class="pn"><a rel="prev" href="smith-division-of-labour.html"><small>Previous</small>Division of labor — Adam Smith</a><a rel="next" href="smith-invisible-hand.html"><small>Next</small>The invisible hand — Adam Smith</a></nav></main>
+<footer>Economic Classics in the Original · Version 1.0 · built 2026-12-04 · <a href="https://github.com/BowonKwon/Economic-Classics-Original">GitHub</a> · All public materials <a href="https://bowonkwon.github.io/en/">bowonkwon.github.io</a></footer>
+<script>(function(){var k="eco-theme",r=document.documentElement,b=document.getElementById("theme");function ap(v){if(v)r.setAttribute("data-theme",v);else r.removeAttribute("data-theme");if(b)b.textContent=v==="dark"?"\u263E":v==="light"?"\u2600":"\u25D1"}var cur="";try{cur=localStorage.getItem(k)||""}catch(e){}ap(cur);if(b)b.addEventListener("click",function(){cur=cur===""?"light":cur==="light"?"dark":"";try{if(cur)localStorage.setItem(k,cur);else localStorage.removeItem(k)}catch(e){}ap(cur)})})();
+(function(){var f=document.querySelector(".vf");if(!f)return;f.hidden=false;var rows=document.querySelectorAll("#mt tbody tr");f.addEventListener("click",function(e){var t=e.target.closest("button");if(!t)return;var v=t.getAttribute("data-v");f.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===t?"true":"false")});rows.forEach(function(r){r.hidden=!!v&&r.getAttribute("data-v")!==v})})})();(function(){var d=document,r=d.documentElement,h=d.querySelector("header"),SF=900,m=SF&&window.matchMedia?matchMedia("(min-width:"+SF+"px)"):null;r.classList.add("navjs");function gap(){var on=h&&m&&m.matches&&window.CSS&&CSS.supports&&CSS.supports("overflow-x","clip");r.style.setProperty("--hh",on?(h.offsetHeight+12)+"px":".9rem")}gap();addEventListener("resize",gap);addEventListener("load",gap);var c=d.querySelector("nav.toc"),p=d.querySelector(".totoc");function pill(){p.classList.toggle("show",c.getBoundingClientRect().bottom<0)}if(c&&p){addEventListener("scroll",pill,{passive:true});addEventListener("resize",pill);pill()}var hl=d.querySelector("header a.lang,header .lang a");if(h&&hl){var fl=d.createElement("a");fl.className="tolang";fl.href=hl.getAttribute("href");fl.textContent=hl.textContent;d.body.appendChild(fl);function lp(){var off=h.getBoundingClientRect().bottom<0;fl.classList.toggle("show",off);r.style.setProperty("--tocw",p&&p.classList.contains("show")?(p.offsetWidth+8)+"px":"0px")}addEventListener("scroll",lp,{passive:true});addEventListener("resize",lp);lp()}var ls=d.querySelectorAll("header a.lang,header .lang a,a.tolang");for(var i=0;i<ls.length;i++)(function(l){l.addEventListener("click",function(){if(location.hash&&(l.getAttribute("href")||"").indexOf("http")!==0)l.href=l.href.split("#")[0]+location.hash})})(ls[i])})();</script></body></html>

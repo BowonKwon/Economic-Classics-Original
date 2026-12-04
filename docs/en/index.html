@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Economic Classics in the Original</title><meta name="description" content="The first page of a site that reads seventeen passages by fifteen authors of the economic classics in their original editions and sets 70 common claims about them against the text. It holds a timeline, all 70 claims, and the list of pages.">
+<script>(function(){var k="eco-theme";try{var q=new URLSearchParams(location.search).get("theme");if(q==="light"||q==="dark"){localStorage.setItem(k,q)}else if(q==="auto"){localStorage.removeItem(k)}var v=localStorage.getItem(k);if(v)document.documentElement.setAttribute("data-theme",v)}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8f7f3;--bg2:#efede6;--card:#ffffff;--line:#ddd9cf;--line2:#ebe7df;--fg:#1d1f24;--fg2:#565a63;--fg3:#7d818b;--accent:#285f86;--accent2:#9a5a2c;--mark:#1d1f24;--life:#c9d6e0;--grid:#e7e3da;--shadow:0 1px 2px rgba(30,32,40,.05),0 6px 18px rgba(30,32,40,.05);
+--display:"Noto Serif KR","Source Serif 4",Georgia,serif;--body:"Noto Sans KR",-apple-system,"Segoe UI","Apple SD Gothic Neo",Roboto,sans-serif;
+--math:"STIX Two Math","Cambria Math","Latin Modern Math","Noto Serif KR",Georgia,serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}
+*{box-sizing:border-box}html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font:16px/1.75 var(--body);background:var(--bg);color:var(--fg);overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:.55rem 1rem;display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap}
+header .brand{font-family:var(--display);font-weight:600;font-size:1.05rem;color:var(--fg)}
+header nav{display:flex;gap:.9rem;flex-wrap:wrap}header nav a{color:var(--fg2);font-size:.92rem;border-bottom:2px solid transparent}header nav a:hover{text-decoration:none;color:var(--fg)}header nav a.on{color:var(--fg);border-bottom-color:var(--accent2)}
+header .right{margin-left:auto;display:flex;gap:.6rem;align-items:center}
+header .hub{display:inline-flex;align-items:center;height:30px;padding:0 .8rem;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);font-size:.84rem;font-weight:600;white-space:nowrap}header .hub:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+header .lang{font-size:.88rem;color:var(--fg2);border:1px solid var(--line);border-radius:999px;padding:.15rem .7rem}header .lang:hover{text-decoration:none;color:var(--fg)}
+.theme{border:1px solid var(--line);background:transparent;color:var(--fg2);border-radius:999px;width:30px;height:30px;cursor:pointer;font-size:.9rem;line-height:1;padding:0}
+main{max-width:980px;margin:0 auto;padding:1.5rem 1rem 4rem;min-width:0}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.3;margin:.3rem 0 .6rem;text-wrap:balance}
+h2{font-family:var(--display);font-weight:600;font-size:1.25rem;line-height:1.35;margin:2.3rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--line);text-wrap:balance}
+h3{font-size:1.02rem;line-height:1.45;margin:1.6rem 0 .4rem}
+.eyebrow{color:var(--fg3);font-size:.86rem;margin:0}
+.hero{padding:.4rem 0 .4rem}.hero h1{font-size:clamp(1.8rem,4vw,2.5rem)}.lead{color:var(--fg2);font-size:1.06rem;max-width:68ch;margin:.2rem 0 .4rem}
+.meta{display:grid;grid-template-columns:max-content 1fr;gap:.15rem .9rem;font-size:.9rem;color:var(--fg2);margin:.3rem 0 .8rem;max-width:72ch}.meta dt{color:var(--fg3)}.meta dd{margin:0}
+.sum{border:1px solid var(--line);border-left:4px solid var(--accent2);border-radius:0 10px 10px 0;background:var(--card);padding:.7rem 1.1rem .75rem;margin:.6rem 0 1.2rem;max-width:76ch;box-shadow:var(--shadow)}
+.sum dl{margin:0}.sum dt{font-weight:700;font-size:.9rem;color:var(--fg);margin-top:.45rem}.sum dt:first-child{margin-top:0}.sum dd{margin:.05rem 0 0;line-height:1.65}
+:lang(ko) p,:lang(ko) li,:lang(ko) .lead,:lang(ko) blockquote,:lang(ko) figcaption,:lang(ko) .sum dd,:lang(ko) .meta dd{word-break:keep-all;overflow-wrap:anywhere}
+.prose p,.prose ul,.prose ol,.prose blockquote{max-width:72ch}.prose p{margin:.8rem 0}.prose ul,.prose ol{padding-left:1.3rem}.prose li{margin:.3rem 0}
+blockquote{border-left:4px solid var(--accent);background:var(--bg2);border-radius:0 10px 10px 0;padding:.75rem 1.1rem;margin:.8rem 0 1rem;font-family:var(--display);font-weight:400}blockquote p{margin:0}
+code{font-size:.88em;background:var(--bg2);border-radius:4px;padding:.05rem .3rem}
+.eq{font-family:var(--math)}p.eqblock{display:flex;align-items:baseline;gap:1rem;justify-content:space-between;max-width:52ch;margin:1rem 0 1rem 1.2rem;padding:.55rem 1rem;background:var(--bg2);border-radius:8px;font-size:1.08rem}p.eqblock .eqno{color:var(--fg3);font-size:.9rem;font-family:var(--body)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.6rem 0}th,td{border-bottom:1px solid var(--line2);padding:.42rem .6rem;text-align:left;vertical-align:top}
+thead th{color:var(--fg2);font-weight:600;font-size:.84rem;border-bottom:1px solid var(--line)}tbody tr:nth-child(even){background:color-mix(in srgb,var(--bg2) 55%,transparent)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td.v{white-space:nowrap}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 .3rem;margin:.6rem 0 1rem}.wrap table{margin:0}.wrap th,.wrap td{overflow-wrap:normal;word-break:normal;min-width:4.5em}:lang(ko) .wrap td{word-break:keep-all}
+.wrap td:first-child,.wrap th:first-child{min-width:0}
+figure{margin:1.2rem 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1rem .8rem;box-shadow:var(--shadow)}
+.chart{overflow-x:auto;-webkit-overflow-scrolling:touch}.chart svg{min-width:860px}
+svg{max-width:100%;height:auto;display:block}svg text{font-family:var(--body);fill:var(--fg2);font-size:13px}svg text.ttl{fill:var(--fg);font-size:15px;font-weight:700}svg text.axt{fill:var(--fg);font-size:13px;font-weight:600}svg text.lg{font-size:12.5px}
+svg .grid{stroke:var(--grid)}svg .ax{stroke:var(--line)}svg .life{fill:var(--life)}svg .mk-first{fill:var(--mark)}svg .mk-cmp{fill:var(--card);stroke:var(--mark);stroke-width:1.6}svg .mk-base{fill:var(--accent2)}
+svg g.m:hover .mk-first,svg g.m:hover .mk-base{stroke:var(--accent);stroke-width:2}svg g.m:hover .mk-cmp{stroke:var(--accent)}
+details{margin-top:.6rem}summary{cursor:pointer;color:var(--fg2);font-size:.88rem}
+.vf{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0 .2rem;font-size:.86rem;align-items:center}.vf span{color:var(--fg3);margin-right:.2rem}
+.vf button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:.15rem .7rem;cursor:pointer}.vf button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.pn{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:2.4rem;padding-top:1rem;font-size:.92rem}.pn a[rel=next]{margin-left:auto;text-align:right}.pn small{display:block;color:var(--fg3)}
+footer{border-top:1px solid var(--line);color:var(--fg3);font-size:.82rem;padding:1.2rem;text-align:center}
+@media(max-width:640px){header{gap:.6rem}header .right{gap:.5rem;margin-left:0}main{padding:1.2rem 1rem 4rem}p.eqblock{margin-left:0}.meta{grid-template-columns:1fr}.meta dt{margin-top:.25rem}}
+
+h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,.9rem)}
+@media(min-width:900px){body{overflow-x:clip}h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,3.9rem)}.sibs{top:var(--hh,3.9rem);max-height:calc(100vh - var(--hh,3.9rem) - .8rem)}}
+.hx{margin-left:.45rem;font-family:var(--body);font-size:.8em;font-weight:400;color:var(--fg3);opacity:0;transition:opacity .15s}.hx:hover{text-decoration:none;color:var(--accent)}
+h2:hover .hx,h3:hover .hx,.hx:focus-visible{opacity:1}@media(hover:none){.hx{opacity:.6}}
+nav.toc{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:.7rem 1rem .8rem;margin:1.3rem 0 .2rem;font-size:.92rem;max-width:72ch}
+nav.toc b{display:block;font-size:.84rem;font-weight:600;color:var(--fg2);margin-bottom:.3rem}
+nav.toc ul{list-style:none;margin:0;padding:0;columns:2;column-gap:1.8rem;max-width:none}nav.toc li{margin:0;padding:.14rem 0;break-inside:avoid;line-height:1.5}
+@media(max-width:640px){nav.toc ul{columns:1}}
+.chlist{margin:.1rem 0 1rem;font-size:.92rem}.chlist summary{font-size:.92rem}.chlist summary small{color:var(--fg3);margin-left:.4rem}
+.chlist ol,.chlist .box{list-style:none;margin:.5rem 0 .4rem;padding:.6rem 1rem .7rem;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:72ch}
+.chlist li{margin:0;padding:.16rem 0;line-height:1.5}.chlist li small{color:var(--fg3);margin-left:.35rem;white-space:nowrap}
+.chlist a[aria-current]{color:var(--fg);font-weight:600}.chlist p{margin:.3rem 0 0;font-size:.88rem}
+.chlist .tree,.chlist .tree ul{list-style:none;margin:0;padding:0}.chlist .tree>li{padding:.3rem 0}.chlist .tree>li>a{font-weight:600}
+.chlist .tree ul{padding-left:1rem;font-size:.95em}.chlist .box b{display:block;margin:.7rem 0 .1rem;font-size:.84rem;font-weight:600;color:var(--fg2);border-top:1px solid var(--line2);padding-top:.6rem}
+.totoc{position:fixed;right:.9rem;bottom:.9rem;z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow)}
+.tolang{position:fixed;bottom:.9rem;right:calc(.9rem + var(--tocw,0px));z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.tolang.show{opacity:1;visibility:visible}.tolang:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.totoc:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.navjs .totoc{opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.navjs .totoc.show{opacity:1;visibility:visible}
+@media print{.totoc,.tolang,.hx{display:none}}
+</style></head><body>
+<header><a class="brand" href="index.html">Economic Classics in the Original</a><nav><a href="index.html" class="on">Home</a><a href="index.html#pages">Pages</a><a href="method.html">Method</a></nav>
+<div class="right"><a class="hub" href="https://bowonkwon.github.io/en/">All public materials</a><button id="theme" class="theme" type="button" aria-label="Theme">◑</button><a class="lang" href="../ko/index.html">한국어</a></div></header>
+<main><section class="hero"><h1>Economic Classics in the Original</h1><p class="lead">Seventeen passages of the economic classics, read in their original editions and set against what is commonly said of them</p></section><aside class="sum" aria-label="Summary"><dl><dt>What this page looks at</dt><dd>The first page of a site that reads seventeen passages by fifteen authors of the economic classics in their original editions and sets 70 common claims about them against the text. It holds a timeline, all 70 claims, and the list of pages.</dd><dt>What it shows</dt><dd>The first editions of the works read run from 1759 (Quesnay's <em>Tableau économique</em>) to 1942 (Schumpeter). Of the 70 claims, 2 match the original (✅); 41 (⚠️) are only partly right or drop a qualification the original makes; and 23 (❌) run against the original or have no basis in it.</dd><dt>What to watch for</dt><dd>A verdict concerns the wording in the edition and the range that page reads. Keynes's <em>General Theory</em> (1936) may still be protected in the United States, so it is not in this version (<a href="method.html">how the editions were chosen</a>).</dd></dl></aside><div class="prose"><nav class="toc" id="toc" aria-label="On this page"><b>On this page</b><ul><li><a href="#about">What this site reads</a></li><li><a href="#timeline">Timeline: the fifteen authors' lives and the editions read on this site</a></li><li><a href="#myths">Common claims against the original: all 70</a></li><li><a href="#pages">Pages</a></li></ul></nav><h2 id="about">What this site reads<a class="hx" href="#about" aria-label="Link to the section ‘What this site reads’">#</a></h2>
+<p>From Quesnay's <em>Tableau économique</em> (1759) to Schumpeter's <em>Capitalism, Socialism and Democracy</em> (1942), the site reads well-known passages in scans of the original editions (some pages use an edition other than the first as the base text: Oncken's 1888 edition for Quesnay, Cannan's 1904 edition for Smith, the 3rd edition of 1821 for Ricardo, Ashley's 1909 edition for Mill, and the 8th edition of 1920 for Marshall). Each page gives the original with a commentary, then sets what is commonly said about the passage against the original in a table of common claims. Where another edition of the same work could be compared, the page also records what changed and when.</p>
+<p>Each page states, in its "Text used" paragraph and its sources, which copy a quotation was taken from and how it was checked. Translations are made directly from the original. How the editions were chosen, the locators, the verdict symbols and the copyright criteria are set out in <a href="method.html">How the editions were chosen</a>.</p>
+<h2 id="timeline">Timeline: the fifteen authors' lives and the editions read on this site<a class="hx" href="#timeline" aria-label="Link to the section ‘Timeline: the fifteen authors&#x27; lives and the editions read on this site’">#</a></h2>
+<figure id="fig-timeline"><div class="chart"><svg viewBox="0 0 1000 620" role="img" aria-label="Timeline from 1690 to 1960 of the fifteen authors&#x27; lifetimes and of the first, compared and base editions read on this site">
+<text class="ttl" x="0" y="20">The fifteen authors&#x27; lives and the editions read on this site</text>
+<rect class="life" x="0.0" y="41" width="22" height="10" rx="2"/>
+<text class="lg" x="28.0" y="50">Pale bar: the author&#x27;s lifetime</text>
+<circle class="mk-first" cx="270.5" cy="46" r="4.6"/>
+<text class="lg" x="280.5" y="50">Filled dot: first edition of the work read</text>
+<circle class="mk-cmp" cx="597.7" cy="46" r="4.3"/>
+<text class="lg" x="607.7" y="50">Open circle: another edition compared</text>
+<rect class="mk-base" x="1.5" y="63.5" width="9" height="9"/>
+<text class="lg" x="16.0" y="72">Square: a later edition used as the base text</text>
+<text class="axt" x="164" y="106" text-anchor="end">Author (page order)</text>
+<line class="ax" x1="203.8" x2="203.8" y1="114" y2="568"/><text x="203.8" y="586" text-anchor="middle">1700</text>
+<line class="ax" x1="263.3" x2="263.3" y1="114" y2="568"/><text x="263.3" y="586" text-anchor="middle">1720</text>
+<line class="ax" x1="322.9" x2="322.9" y1="114" y2="568"/><text x="322.9" y="586" text-anchor="middle">1740</text>
+<line class="ax" x1="382.4" x2="382.4" y1="114" y2="568"/><text x="382.4" y="586" text-anchor="middle">1760</text>
+<line class="ax" x1="442.0" x2="442.0" y1="114" y2="568"/><text x="442.0" y="586" text-anchor="middle">1780</text>
+<line class="ax" x1="501.6" x2="501.6" y1="114" y2="568"/><text x="501.6" y="586" text-anchor="middle">1800</text>
+<line class="ax" x1="561.1" x2="561.1" y1="114" y2="568"/><text x="561.1" y="586" text-anchor="middle">1820</text>
+<line class="ax" x1="620.7" x2="620.7" y1="114" y2="568"/><text x="620.7" y="586" text-anchor="middle">1840</text>
+<line class="ax" x1="680.2" x2="680.2" y1="114" y2="568"/><text x="680.2" y="586" text-anchor="middle">1860</text>
+<line class="ax" x1="739.8" x2="739.8" y1="114" y2="568"/><text x="739.8" y="586" text-anchor="middle">1880</text>
+<line class="ax" x1="799.3" x2="799.3" y1="114" y2="568"/><text x="799.3" y="586" text-anchor="middle">1900</text>
+<line class="ax" x1="858.9" x2="858.9" y1="114" y2="568"/><text x="858.9" y="586" text-anchor="middle">1920</text>
+<line class="ax" x1="918.4" x2="918.4" y1="114" y2="568"/><text x="918.4" y="586" text-anchor="middle">1940</text>
+<line class="ax" x1="978.0" x2="978.0" y1="114" y2="568"/><text x="978.0" y="586" text-anchor="middle">1960</text>
+<text class="axt" x="576.0" y="614" text-anchor="middle">Year</text>
+<line class="grid" x1="174" x2="978" y1="148.0" y2="148.0"/>
+<a href="quesnay.html"><text x="164" y="137.5" text-anchor="end">François Quesnay</text></a>
+<g class="m"><title>François Quesnay 1694–1774</title><rect class="life" x="185.9" y="127.5" width="238.2" height="11" rx="2"/></g>
+<g class="m"><title>1759 · Tableau œconomique, printed (first edition)</title><circle class="mk-first" cx="379.5" cy="133.0" r="4.6"/></g>
+<g class="m"><title>1766 · Analyse, first published (Journal de l&#x27;agriculture, June 1766) (compared)</title><circle class="mk-cmp" cx="400.3" cy="133.0" r="4.3"/></g>
+<g class="m"><title>1888 · Oncken&#x27;s edition of the works (base text)</title><rect class="mk-base" x="759.1" y="128.5" width="9" height="9"/></g>
+<line class="grid" x1="174" x2="978" y1="178.0" y2="178.0"/>
+<a href="smith-division-of-labour.html"><text x="164" y="167.5" text-anchor="end">Adam Smith</text></a>
+<g class="m"><title>Adam Smith 1723–1790</title><rect class="life" x="272.3" y="157.5" width="199.5" height="11" rx="2"/></g>
+<g class="m"><title>1776 · Wealth of Nations, 1st ed. (first edition)</title><circle class="mk-first" cx="430.1" cy="163.0" r="4.6"/></g>
+<g class="m"><title>1904 · Cannan&#x27;s edition (from the 5th ed., 1789) (base text)</title><rect class="mk-base" x="806.7" y="158.5" width="9" height="9"/></g>
+<line class="grid" x1="174" x2="978" y1="208.0" y2="208.0"/>
+<a href="malthus.html"><text x="164" y="197.5" text-anchor="end">Thomas Robert Malthus</text></a>
+<g class="m"><title>Thomas Robert Malthus 1766–1834</title><rect class="life" x="400.3" y="187.5" width="202.5" height="11" rx="2"/></g>
+<g class="m"><title>1798 · Essay on Population, 1st ed. (anonymous) (first edition)</title><circle class="mk-first" cx="495.6" cy="193.0" r="4.6"/></g>
+<g class="m"><title>1803 · Essay on Population, 2nd ed. (compared)</title><circle class="mk-cmp" cx="510.5" cy="193.0" r="4.3"/></g>
+<line class="grid" x1="174" x2="978" y1="238.0" y2="238.0"/>
+<a href="say.html"><text x="164" y="227.5" text-anchor="end">Jean-Baptiste Say</text></a>
+<g class="m"><title>Jean-Baptiste Say 1767–1832</title><rect class="life" x="403.3" y="217.5" width="193.6" height="11" rx="2"/></g>
+<g class="m"><title>1803 · Traité d&#x27;économie politique, 1st ed. (first edition)</title><circle class="mk-first" cx="510.5" cy="223.0" r="4.6"/></g>
+<g class="m"><title>1814 · 2nd ed. (compared)</title><circle class="mk-cmp" cx="543.2" cy="223.0" r="4.3"/></g>
+<g class="m"><title>1817 · 3rd ed. (compared)</title><circle class="mk-cmp" cx="552.2" cy="215.0" r="4.3"/></g>
+<g class="m"><title>1819 · 4th ed. (compared)</title><circle class="mk-cmp" cx="558.1" cy="223.0" r="4.3"/></g>
+<g class="m"><title>1826 · 5th ed. (compared)</title><circle class="mk-cmp" cx="579.0" cy="223.0" r="4.3"/></g>
+<line class="grid" x1="174" x2="978" y1="268.0" y2="268.0"/>
+<a href="ricardo.html"><text x="164" y="257.5" text-anchor="end">David Ricardo</text></a>
+<g class="m"><title>David Ricardo 1772–1823</title><rect class="life" x="418.2" y="247.5" width="151.9" height="11" rx="2"/></g>
+<g class="m"><title>1817 · Principles of Political Economy, and Taxation, 1st ed. (first edition)</title><circle class="mk-first" cx="552.2" cy="253.0" r="4.6"/></g>
+<g class="m"><title>1821 · 3rd ed. (base text)</title><rect class="mk-base" x="559.6" y="248.5" width="9" height="9"/></g>
+<line class="grid" x1="174" x2="978" y1="298.0" y2="298.0"/>
+<a href="mill.html"><text x="164" y="287.5" text-anchor="end">John Stuart Mill</text></a>
+<g class="m"><title>John Stuart Mill 1806–1873</title><rect class="life" x="519.4" y="277.5" width="199.5" height="11" rx="2"/></g>
+<g class="m"><title>1848 · Principles of Political Economy, 1st ed. (first edition)</title><circle class="mk-first" cx="644.5" cy="283.0" r="4.6"/></g>
+<g class="m"><title>1909 · Ashley&#x27;s edition (base text)</title><rect class="mk-base" x="821.6" y="278.5" width="9" height="9"/></g>
+<line class="grid" x1="174" x2="978" y1="328.0" y2="328.0"/>
+<a href="marx.html"><text x="164" y="317.5" text-anchor="end">Karl Marx</text></a>
+<g class="m"><title>Karl Marx 1818–1883</title><rect class="life" x="555.2" y="307.5" width="193.6" height="11" rx="2"/></g>
+<g class="m"><title>1867 · Das Kapital vol. 1, 1st ed. (first edition)</title><circle class="mk-first" cx="701.1" cy="313.0" r="4.6"/></g>
+<g class="m"><title>1872 · 2nd ed. (compared)</title><circle class="mk-cmp" cx="716.0" cy="313.0" r="4.3"/></g>
+<line class="grid" x1="174" x2="978" y1="358.0" y2="358.0"/>
+<a href="jevons.html"><text x="164" y="347.5" text-anchor="end">William Stanley Jevons</text></a>
+<g class="m"><title>William Stanley Jevons 1835–1882</title><rect class="life" x="605.8" y="337.5" width="140.0" height="11" rx="2"/></g>
+<g class="m"><title>1871 · Theory of Political Economy, 1st ed. (first edition)</title><circle class="mk-first" cx="713.0" cy="343.0" r="4.6"/></g>
+<line class="grid" x1="174" x2="978" y1="388.0" y2="388.0"/>
+<a href="menger.html"><text x="164" y="377.5" text-anchor="end">Carl Menger</text></a>
+<g class="m"><title>Carl Menger 1840–1921</title><rect class="life" x="620.7" y="367.5" width="241.2" height="11" rx="2"/></g>
+<g class="m"><title>1871 · Grundsätze der Volkswirthschaftslehre, 1st ed. (first edition)</title><circle class="mk-first" cx="713.0" cy="373.0" r="4.6"/></g>
+<line class="grid" x1="174" x2="978" y1="418.0" y2="418.0"/>
+<a href="walras.html"><text x="164" y="407.5" text-anchor="end">Léon Walras</text></a>
+<g class="m"><title>Léon Walras 1834–1910</title><rect class="life" x="602.8" y="397.5" width="226.3" height="11" rx="2"/></g>
+<g class="m"><title>1874 · Éléments d&#x27;économie politique pure, 1st ed. (first edition)</title><circle class="mk-first" cx="721.9" cy="403.0" r="4.6"/></g>
+<g class="m"><title>1900 · 4th ed. (compared)</title><circle class="mk-cmp" cx="799.3" cy="403.0" r="4.3"/></g>
+<line class="grid" x1="174" x2="978" y1="448.0" y2="448.0"/>
+<a href="marshall.html"><text x="164" y="437.5" text-anchor="end">Alfred Marshall</text></a>
+<g class="m"><title>Alfred Marshall 1842–1924</title><rect class="life" x="626.6" y="427.5" width="244.2" height="11" rx="2"/></g>
+<g class="m"><title>1890 · Principles of Economics, 1st ed. (first edition)</title><circle class="mk-first" cx="769.6" cy="433.0" r="4.6"/></g>
+<g class="m"><title>1891 · 2nd ed. (compared)</title><circle class="mk-cmp" cx="772.5" cy="425.0" r="4.3"/></g>
+<g class="m"><title>1895 · 3rd ed. (compared)</title><circle class="mk-cmp" cx="784.4" cy="433.0" r="4.3"/></g>
+<g class="m"><title>1907 · 5th ed. (compared)</title><circle class="mk-cmp" cx="820.2" cy="433.0" r="4.3"/></g>
+<g class="m"><title>1920 · 8th ed. (base text)</title><rect class="mk-base" x="854.4" y="428.5" width="9" height="9"/></g>
+<line class="grid" x1="174" x2="978" y1="478.0" y2="478.0"/>
+<a href="pareto.html"><text x="164" y="467.5" text-anchor="end">Vilfredo Pareto</text></a>
+<g class="m"><title>Vilfredo Pareto 1848–1923</title><rect class="life" x="644.5" y="457.5" width="223.3" height="11" rx="2"/></g>
+<g class="m"><title>1896 · Cours d&#x27;économie politique, vol. 1 (first edition)</title><circle class="mk-first" cx="787.4" cy="463.0" r="4.6"/></g>
+<g class="m"><title>1897 · Cours d&#x27;économie politique, vol. 2 (first edition)</title><circle class="mk-first" cx="790.4" cy="455.0" r="4.6"/></g>
+<g class="m"><title>1919 · Manuale di economia politica (no date on title page; printed 1919) (compared)</title><circle class="mk-cmp" cx="855.9" cy="463.0" r="4.3"/></g>
+<line class="grid" x1="174" x2="978" y1="508.0" y2="508.0"/>
+<a href="veblen.html"><text x="164" y="497.5" text-anchor="end">Thorstein Veblen</text></a>
+<g class="m"><title>Thorstein Veblen 1857–1929</title><rect class="life" x="671.3" y="487.5" width="214.4" height="11" rx="2"/></g>
+<g class="m"><title>1899 · Theory of the Leisure Class, 1st ed. (first edition)</title><circle class="mk-first" cx="796.4" cy="493.0" r="4.6"/></g>
+<g class="m"><title>1908 · reprint from the 1899 plates (compared)</title><circle class="mk-cmp" cx="823.2" cy="493.0" r="4.3"/></g>
+<g class="m"><title>1919 · Huebsch reprint (1912 new edition) (compared)</title><circle class="mk-cmp" cx="855.9" cy="493.0" r="4.3"/></g>
+<line class="grid" x1="174" x2="978" y1="538.0" y2="538.0"/>
+<a href="pigou.html"><text x="164" y="527.5" text-anchor="end">Arthur Cecil Pigou</text></a>
+<g class="m"><title>Arthur Cecil Pigou 1877–1959</title><rect class="life" x="730.8" y="517.5" width="244.2" height="11" rx="2"/></g>
+<g class="m"><title>1912 · Wealth and Welfare (compared)</title><circle class="mk-cmp" cx="835.1" cy="523.0" r="4.3"/></g>
+<g class="m"><title>1920 · Economics of Welfare, 1st ed. (first edition)</title><circle class="mk-first" cx="858.9" cy="523.0" r="4.6"/></g>
+<g class="m"><title>1932 · 4th ed. (page numbers and summary only) (compared)</title><circle class="mk-cmp" cx="894.6" cy="523.0" r="4.3"/></g>
+<line class="grid" x1="174" x2="978" y1="568.0" y2="568.0"/>
+<a href="schumpeter.html"><text x="164" y="557.5" text-anchor="end">Joseph A. Schumpeter</text></a>
+<g class="m"><title>Joseph A. Schumpeter 1883–1950</title><rect class="life" x="748.7" y="547.5" width="199.5" height="11" rx="2"/></g>
+<g class="m"><title>1942 · Capitalism, Socialism and Democracy (first edition)</title><circle class="mk-first" cx="924.4" cy="553.0" r="4.6"/></g>
+</svg></div><figcaption>Sources: years of birth and death from the authority files of the German National Library (GND) and the Library of Congress (LCNAF); edition years from the title page or copyright page of each copy (see the sources section of each page).</figcaption><details><summary>Show as table</summary><div class="wrap"><table><thead><tr><th>Author</th><th>Kind</th><th>Year</th><th>Edition</th></tr></thead><tbody><tr><td>François Quesnay</td><td>life</td><td>1694–1774</td><td></td></tr><tr><td>François Quesnay</td><td>first edition</td><td>1759</td><td>Tableau œconomique, printed</td></tr><tr><td>François Quesnay</td><td>compared</td><td>1766</td><td>Analyse, first published (Journal de l&#x27;agriculture, June 1766)</td></tr><tr><td>François Quesnay</td><td>base text</td><td>1888</td><td>Oncken&#x27;s edition of the works</td></tr><tr><td>Adam Smith</td><td>life</td><td>1723–1790</td><td></td></tr><tr><td>Adam Smith</td><td>first edition</td><td>1776</td><td>Wealth of Nations, 1st ed.</td></tr><tr><td>Adam Smith</td><td>base text</td><td>1904</td><td>Cannan&#x27;s edition (from the 5th ed., 1789)</td></tr><tr><td>Thomas Robert Malthus</td><td>life</td><td>1766–1834</td><td></td></tr><tr><td>Thomas Robert Malthus</td><td>first edition</td><td>1798</td><td>Essay on Population, 1st ed. (anonymous)</td></tr><tr><td>Thomas Robert Malthus</td><td>compared</td><td>1803</td><td>Essay on Population, 2nd ed.</td></tr><tr><td>Jean-Baptiste Say</td><td>life</td><td>1767–1832</td><td></td></tr><tr><td>Jean-Baptiste Say</td><td>first edition</td><td>1803</td><td>Traité d&#x27;économie politique, 1st ed.</td></tr><tr><td>Jean-Baptiste Say</td><td>compared</td><td>1814</td><td>2nd ed.</td></tr><tr><td>Jean-Baptiste Say</td><td>compared</td><td>1817</td><td>3rd ed.</td></tr><tr><td>Jean-Baptiste Say</td><td>compared</td><td>1819</td><td>4th ed.</td></tr><tr><td>Jean-Baptiste Say</td><td>compared</td><td>1826</td><td>5th ed.</td></tr><tr><td>David Ricardo</td><td>life</td><td>1772–1823</td><td></td></tr><tr><td>David Ricardo</td><td>first edition</td><td>1817</td><td>Principles of Political Economy, and Taxation, 1st ed.</td></tr><tr><td>David Ricardo</td><td>base text</td><td>1821</td><td>3rd ed.</td></tr><tr><td>John Stuart Mill</td><td>life</td><td>1806–1873</td><td></td></tr><tr><td>John Stuart Mill</td><td>first edition</td><td>1848</td><td>Principles of Political Economy, 1st ed.</td></tr><tr><td>John Stuart Mill</td><td>base text</td><td>1909</td><td>Ashley&#x27;s edition</td></tr><tr><td>Karl Marx</td><td>life</td><td>1818–1883</td><td></td></tr><tr><td>Karl Marx</td><td>first edition</td><td>1867</td><td>Das Kapital vol. 1, 1st ed.</td></tr><tr><td>Karl Marx</td><td>compared</td><td>1872</td><td>2nd ed.</td></tr><tr><td>William Stanley Jevons</td><td>life</td><td>1835–1882</td><td></td></tr><tr><td>William Stanley Jevons</td><td>first edition</td><td>1871</td><td>Theory of Political Economy, 1st ed.</td></tr><tr><td>Carl Menger</td><td>life</td><td>1840–1921</td><td></td></tr><tr><td>Carl Menger</td><td>first edition</td><td>1871</td><td>Grundsätze der Volkswirthschaftslehre, 1st ed.</td></tr><tr><td>Léon Walras</td><td>life</td><td>1834–1910</td><td></td></tr><tr><td>Léon Walras</td><td>first edition</td><td>1874</td><td>Éléments d&#x27;économie politique pure, 1st ed.</td></tr><tr><td>Léon Walras</td><td>compared</td><td>1900</td><td>4th ed.</td></tr><tr><td>Alfred Marshall</td><td>life</td><td>1842–1924</td><td></td></tr><tr><td>Alfred Marshall</td><td>first edition</td><td>1890</td><td>Principles of Economics, 1st ed.</td></tr><tr><td>Alfred Marshall</td><td>compared</td><td>1891</td><td>2nd ed.</td></tr><tr><td>Alfred Marshall</td><td>compared</td><td>1895</td><td>3rd ed.</td></tr><tr><td>Alfred Marshall</td><td>compared</td><td>1907</td><td>5th ed.</td></tr><tr><td>Alfred Marshall</td><td>base text</td><td>1920</td><td>8th ed.</td></tr><tr><td>Vilfredo Pareto</td><td>life</td><td>1848–1923</td><td></td></tr><tr><td>Vilfredo Pareto</td><td>first edition</td><td>1896</td><td>Cours d&#x27;économie politique, vol. 1</td></tr><tr><td>Vilfredo Pareto</td><td>first edition</td><td>1897</td><td>Cours d&#x27;économie politique, vol. 2</td></tr><tr><td>Vilfredo Pareto</td><td>compared</td><td>1919</td><td>Manuale di economia politica (no date on title page; printed 1919)</td></tr><tr><td>Thorstein Veblen</td><td>life</td><td>1857–1929</td><td></td></tr><tr><td>Thorstein Veblen</td><td>first edition</td><td>1899</td><td>Theory of the Leisure Class, 1st ed.</td></tr><tr><td>Thorstein Veblen</td><td>compared</td><td>1908</td><td>reprint from the 1899 plates</td></tr><tr><td>Thorstein Veblen</td><td>compared</td><td>1919</td><td>Huebsch reprint (1912 new edition)</td></tr><tr><td>Arthur Cecil Pigou</td><td>life</td><td>1877–1959</td><td></td></tr><tr><td>Arthur Cecil Pigou</td><td>compared</td><td>1912</td><td>Wealth and Welfare</td></tr><tr><td>Arthur Cecil Pigou</td><td>first edition</td><td>1920</td><td>Economics of Welfare, 1st ed.</td></tr><tr><td>Arthur Cecil Pigou</td><td>compared</td><td>1932</td><td>4th ed. (page numbers and summary only)</td></tr><tr><td>Joseph A. Schumpeter</td><td>life</td><td>1883–1950</td><td></td></tr><tr><td>Joseph A. Schumpeter</td><td>first edition</td><td>1942</td><td>Capitalism, Socialism and Democracy</td></tr></tbody></table></div></details></figure>
+<p><strong>How to read the chart.</strong> The horizontal axis is the year (1690–1960; the tick labels run from 1700 in steps of 20 years). Each author has one row, and from top to bottom the rows follow the order of the pages on this site (the order in which the works read first appeared). The pale bar is the author's lifetime, from the year of birth to the year of death. A filled dot is the first edition of the work read on this site, an open circle another edition compared, and a square a case where an edition other than the first serves as the base text (Oncken's 1888 edition of Quesnay's works, Cannan's 1904 Smith, Ricardo's 3rd edition of 1821, Ashley's 1909 Mill, and Marshall's 8th edition of 1920). The squares of Ricardo and Marshall are editions of the author's lifetime and lie on their bars; the other three (Quesnay, Smith, Mill) are editions made by others after the author's death and lie outside the bar.</p>
+<p><strong>Reading one row.</strong> Marshall's bar runs from 1842 to 1924. On it are the dot for the first edition of 1890, open circles for the 2nd edition of 1891, the 3rd of 1895 and the 5th of 1907, and the square for the 8th edition of 1920. The editions Marshall revised in his lifetime were compared one after another, and that is how the "scissors" sentence was found to have entered Book V, chapter 3 in the 3rd edition (<a href="marshall.html">Marshall</a>).</p>
+<p><strong>What the chart shows.</strong> The first editions span 183 years, from 1759 to 1942, and all 16 editions and books compared (open circles) came out in their authors' lifetimes.</p>
+<p><strong>Easy to misread.</strong> The dots and circles mark the editions and books this site read or compared, not the editions the book actually went through, and not every one was compared over the whole passage. An edition used only for word searches (the OCR of Marshall's 7th edition, 1916) is not drawn, and Say's circle at 1814 stands for volume 2 alone (its contents and summary) of the 2nd edition. On Quesnay's row the dot (1759) is the printed table and the circle (1766) the first publication of the "Analyse." Pigou's open circle at 1912 is not an edition of <em>The Economics of Welfare</em> but the earlier book <em>Wealth and Welfare</em>.</p>
+<h2 id="myths">Common claims against the original: all 70<a class="hx" href="#myths" aria-label="Link to the section ‘Common claims against the original: all 70’">#</a></h2>
+<div class="vf" role="group" aria-label="Filter by verdict" hidden><span>Filter by verdict</span><button type="button" data-v="" aria-pressed="true">All 70</button><button type="button" data-v="✅" aria-pressed="false">✅ 2</button><button type="button" data-v="⚠️" aria-pressed="false">⚠️ 41</button><button type="button" data-v="❌" aria-pressed="false">❌ 23</button><button type="button" data-v="❓" aria-pressed="false">❓ 4</button></div><div class="wrap"><table id="mt"><thead><tr><th>Page</th><th>No.</th><th>Common claim</th><th>Verdict</th><th>Where</th></tr></thead><tbody><tr data-v="⚠️"><td><a href="quesnay.html#myths">Tableau économique</a></td><td class="num">1</td><td>The <em>Tableau économique</em> is the first macroeconomic circular-flow model and an input-output table</td><td class="v">⚠️</td><td>Oncken p. 311 / Oncken p. 308 / Oncken p. 310 / p. 316 / Oncken p. 309</td></tr><tr data-v="❌"><td><a href="quesnay.html#myths">Tableau économique</a></td><td class="num">2</td><td>The sterile class (classe stérile) = the useless class</td><td class="v">❌</td><td>Oncken p. 309 / pp. 310–311 / Oncken pp. 521–522</td></tr><tr data-v="⚠️"><td><a href="quesnay.html#myths">Tableau économique</a></td><td class="num">3</td><td>The <em>Tableau économique</em> is a table of three classes (productive, proprietors, sterile)</td><td class="v">⚠️</td><td>1759 table / Oncken p. 305 / Oncken p. 308</td></tr><tr data-v="❌"><td><a href="quesnay.html#myths">Tableau économique</a></td><td class="num">4</td><td>Quesnay (physiocracy) regarded commerce as harmful</td><td class="v">❌</td><td>1759 table / Oncken pp. 318–319 / Oncken p. 521</td></tr><tr data-v="⚠️"><td><a href="smith-division-of-labour.html#myths">Division of labor</a></td><td class="num">1</td><td>Smith counted the pin factory's 4,800 himself / or copied the number from the <em>Encyclopédie</em></td><td class="v">⚠️</td><td>I.1.3, 1st ed. vol. 1 pp. 6–7 / Cannan note 21</td></tr><tr data-v="❌"><td><a href="smith-division-of-labour.html#myths">Division of labor</a></td><td class="num">2</td><td>The division of labor arises because people are born with different talents</td><td class="v">❌</td><td>I.2.4, 1st ed. vol. 1 p. 19</td></tr><tr data-v="❌"><td><a href="smith-division-of-labour.html#myths">Division of labor</a></td><td class="num">3</td><td>The butcher sentence is a eulogy of selfishness</td><td class="v">❌</td><td>I.2.2, 1st ed. vol. 1 p. 17</td></tr><tr data-v="❓"><td><a href="smith-division-of-labour.html#myths">Division of labor</a></td><td class="num">4</td><td>Smith coined the phrase "division of labour"</td><td class="v">❓</td><td>Cannan note 16</td></tr><tr data-v="❓"><td><a href="smith-division-of-labour.html#myths">Division of labor</a></td><td class="num">5</td><td>A great improvement in the steam engine came from a boy who, wanting to play, tied the valve with a string</td><td class="v">❓</td><td>I.1.8, 1st ed. vol. 1 p. 12 / Cannan note 37</td></tr><tr data-v="⚠️"><td><a href="smith-price.html#myths">Price</a></td><td class="num">1</td><td>Smith set up a labor theory of value in which the value of a commodity is fixed by the quantity of labor spent on it</td><td class="v">⚠️</td><td>I.5.1 / I.6.1 / I.6.10 / I.6.15, 1st ed. vol. 1 p. 62 / I.7.4</td></tr><tr data-v="⚠️"><td><a href="smith-price.html#myths">Price</a></td><td class="num">2</td><td>Smith asserted that the value of labor never varies</td><td class="v">⚠️</td><td>1st ed. vol. 1 p. 38 / I.5.7 (Cannan notes a8, a9) / I.5.22</td></tr><tr data-v="⚠️"><td><a href="smith-price.html#myths">Price</a></td><td class="num">3</td><td>Smith said "the whole produce of labour belongs to the labourer"</td><td class="v">⚠️</td><td>I.6.4 / I.6.7 / 1st ed. vol. 1 ch. 8 p. 78</td></tr><tr data-v="❌"><td><a href="smith-price.html#myths">Price</a></td><td class="num">4</td><td>What adjusts market prices is the "invisible hand"</td><td class="v">❌</td><td>I.7.13–15 / IV.2.9, 1st ed. vol. 2 p. 35</td></tr><tr data-v="⚠️"><td><a href="smith-invisible-hand.html#myths">The invisible hand</a></td><td class="num">1</td><td>The "invisible hand" is a general principle of market freedom</td><td class="v">⚠️</td><td>IV.2.9, 1st ed. vol. 2 p. 35</td></tr><tr data-v="❌"><td><a href="smith-invisible-hand.html#myths">The invisible hand</a></td><td class="num">2</td><td>Smith said the pursuit of self-interest always produces the public good</td><td class="v">❌</td><td>IV.2.9 / IV.2.16 / IV.2.21 / IV.2.43</td></tr><tr data-v="❌"><td><a href="smith-invisible-hand.html#myths">The invisible hand</a></td><td class="num">3</td><td>Smith was an unconditional free trader</td><td class="v">❌</td><td>IV.2.30, 1st ed. vol. 2 p. 46 / IV.2.31 / IV.2.39–40 / IV.2.43</td></tr><tr data-v="⚠️"><td><a href="smith-invisible-hand.html#myths">The invisible hand</a></td><td class="num">4</td><td>Smith took the side of merchants and businessmen</td><td class="v">⚠️</td><td>IV.2.16 / IV.2.21 / IV.2.43</td></tr><tr data-v="⚠️"><td><a href="smith-invisible-hand.html#myths">The invisible hand</a></td><td class="num">5</td><td>Smith distrusted the state and legislation and said to leave things to the market</td><td class="v">⚠️</td><td>IV.2.10 / IV.2.39 / IV.2.44</td></tr><tr data-v="❌"><td><a href="malthus.html#myths">Two ratios</a></td><td class="num">1</td><td>Malthus observed that food increases in an arithmetical progression</td><td class="v">❌</td><td>1798, ch. 2 p. 22</td></tr><tr data-v="⚠️"><td><a href="malthus.html#myths">Two ratios</a></td><td class="num">2</td><td>Population doubles every 25 years</td><td class="v">⚠️</td><td>1798, ch. 2 pp. 20–21</td></tr><tr data-v="⚠️"><td><a href="malthus.html#myths">Two ratios</a></td><td class="num">3</td><td>Malthus prophesied a catastrophe from a population explosion</td><td class="v">⚠️</td><td>1798, ch. 1 p. 14 / ch. 2 pp. 29–31 / ch. 1 pp. 16–17</td></tr><tr data-v="⚠️"><td><a href="malthus.html#myths">Two ratios</a></td><td class="num">4</td><td>The first edition saw only two checks, misery and vice, and "moral restraint" first appeared in the 2nd edition</td><td class="v">⚠️</td><td>1798, ch. 2 pp. 28–29 / 1798, ch. 4 pp. 62–63 / 1803, p. vii / 1803, vol. 1 ch. 2 p. 11</td></tr><tr data-v="⚠️"><td><a href="malthus.html#myths">Two ratios</a></td><td class="num">5</td><td>Malthus's series: after two centuries, population to food is 256 to 9</td><td class="v">⚠️</td><td>1798, ch. 2 pp. 25–26 / 1803, vol. 1 ch. 1 pp. 7–8</td></tr><tr data-v="❌"><td><a href="say.html#myths">Outlets</a></td><td class="num">1</td><td>"Supply creates its own demand" is Say's sentence</td><td class="v">❌</td><td>1803 vol. 1 ch. 22 pp. 152–155 / 1803 vol. 2 pp. 175–176, 191, 194–195 / 1814 vol. 2 p. 45 / 1817 vol. 1 pp. 142, 155 / 1819 vol. 1 pp. 164, 204 / 1826 vol. 1 pp. 194, 242 / General Theory pp. 18, 21–22, 25</td></tr><tr data-v="⚠️"><td><a href="say.html#myths">Outlets</a></td><td class="num">2</td><td>Say said a general overproduction (a crisis) cannot happen</td><td class="v">⚠️</td><td>1803 vol. 2 pp. 176, 178–179 / 1803 vol. 1 p. 153 / 1817 vol. 1 p. 156 / 1819 vol. 1 p. 156 / 1826 vol. 1 pp. 195–196</td></tr><tr data-v="⚠️"><td><a href="say.html#myths">Outlets</a></td><td class="num">3</td><td>The theory of outlets was already complete in the first edition of 1803</td><td class="v">⚠️</td><td>1803 vol. 1 pp. 152–155 / 1803 vol. 2 pp. 175–180 / 1817 vol. 1 pp. 141–156 / 1819 vol. 1 pp. 155–156 / 1826 vol. 1 pp. 183, 187, 194–196</td></tr><tr data-v="⚠️"><td><a href="ricardo.html#myths">Foreign trade</a></td><td class="num">1</td><td>The four numbers are the labor each country needs to make <strong>one unit</strong> of cloth or of wine (unit labor requirements)</td><td class="v">⚠️</td><td>VII.15–16, 3rd ed. pp. 140–141</td></tr><tr data-v="❌"><td><a href="ricardo.html#myths">Foreign trade</a></td><td class="num">2</td><td>"Ricardo (1817), chapter 7": Portugal "80 men … 90 men"</td><td class="v">❌</td><td>1st ed. pp. 158–159 / 3rd ed. pp. 131, 141</td></tr><tr data-v="❌"><td><a href="ricardo.html#myths">Foreign trade</a></td><td class="num">3</td><td>Ricardo did not use the word "comparative" (Seligman 1911, p. 453: 'he did not, like Torrens, use the term "comparative."')</td><td class="v">❌</td><td>3rd ed. ch. 19 p. 307 / 1st ed. ch. 17 pp. 363–364</td></tr><tr data-v="⚠️"><td><a href="ricardo.html#myths">Foreign trade</a></td><td class="num">4</td><td>The point of the example is a proof of comparative advantage, that trade makes both countries gain</td><td class="v">⚠️</td><td>VII.14 / VII.17 / VII.16 / VII.15</td></tr><tr data-v="⚠️"><td><a href="ricardo.html#myths">Foreign trade</a></td><td class="num">5</td><td>Ricardo said that free trade is always best for every party</td><td class="v">⚠️</td><td>VII.18 / VII.17 / VII.19 / VII.8</td></tr><tr data-v="⚠️"><td><a href="mill.html#myths">Property</a></td><td class="num">1</td><td>Mill saw distribution as an arbitrary domain that society can settle as it pleases</td><td class="v">⚠️</td><td>II.1.3, Ashley pp. 200–201</td></tr><tr data-v="⚠️"><td><a href="mill.html#myths">Property</a></td><td class="num">2</td><td>Mill saw the laws of production as fixed laws independent of technique</td><td class="v">⚠️</td><td>II.1.1, Ashley p. 199</td></tr><tr data-v="⚠️"><td><a href="mill.html#myths">Property</a></td><td class="num">3</td><td>Mill said that the rules of distribution are made by "the opinions and feelings of the community"</td><td class="v">⚠️</td><td>II.1.2, Ashley p. 200</td></tr><tr data-v="⚠️"><td><a href="mill.html#myths">Property</a></td><td class="num">4</td><td>Mill was (in later life) a socialist / Mill opposed Communism</td><td class="v">⚠️</td><td>1st ed. p. 250 / II.1.16, Ashley p. 208 / II.1.25, Ashley pp. 216–217</td></tr><tr data-v="❌"><td><a href="mill.html#myths">Property</a></td><td class="num">5</td><td>Private property arose because of its utility</td><td class="v">❌</td><td>II.1.5, Ashley p. 201</td></tr><tr data-v="❌"><td><a href="marx.html#myths">The commodity</a></td><td class="num">1</td><td>According to Marx any labor spent creates value: the longer a thing took to make, the more valuable it is</td><td class="v">❌</td><td>p. 5 / p. 7</td></tr><tr data-v="⚠️"><td><a href="marx.html#myths">The commodity</a></td><td class="num">2</td><td>Commodity fetishism is treated in <em>Das Kapital</em>, vol. 1, chapter 1, section 4, "The fetish character of the commodity and its secret"</td><td class="v">⚠️</td><td>1867 pp. 35–44, 774 / 1872 pp. 47, 49</td></tr><tr data-v="❌"><td><a href="marx.html#myths">The commodity</a></td><td class="num">3</td><td>The theory of the value-form was set out from the start in one place, chapter 1, section 3</td><td class="v">❌</td><td>1867 pp. 15–34, 764–784 / 1867 preface p. VIII / 1872 afterword p. 813</td></tr><tr data-v="❌"><td><a href="jevons.html#myths">Utility and exchange</a></td><td class="num">1</td><td>Jevons explained value with the term "marginal utility"</td><td class="v">❌</td><td>ch. 3 p. 61 / ch. 4 p. 157</td></tr><tr data-v="⚠️"><td><a href="jevons.html#myths">Utility and exchange</a></td><td class="num">2</td><td>Jevons, Menger and Walras discovered the same theory at the same time, each unaware of the others</td><td class="v">⚠️</td><td>ch. 1 pp. 2–3 / p. 60 / pp. 99–101 / pp. 63–68</td></tr><tr data-v="⚠️"><td><a href="jevons.html#myths">Utility and exchange</a></td><td class="num">3</td><td>Jevons said labor has nothing to do with value</td><td class="v">⚠️</td><td>ch. 4 pp. 159–160 / ch. 1 p. 2</td></tr><tr data-v="⚠️"><td><a href="jevons.html#myths">Utility and exchange</a></td><td class="num">4</td><td>It was Jevons who solved the paradox of water and diamonds with marginal utility</td><td class="v">⚠️</td><td>ch. 3 p. 62 / p. 52 / p. 120</td></tr><tr data-v="❌"><td><a href="jevons.html#myths">Utility and exchange</a></td><td class="num">5</td><td>The three-line formula "cost of production determines supply, supply determines final degree of utility, final degree of utility determines value" is a sentence of <em>The Theory of Political Economy</em></td><td class="v">❌</td><td>ch. 4 p. 160</td></tr><tr data-v="❌"><td><a href="menger.html#myths">Theory of value</a></td><td class="num">1</td><td>Menger coined / used the word "Grenznutzen" (marginal utility)</td><td class="v">❌</td><td>§2 b) p. 99</td></tr><tr data-v="⚠️"><td><a href="menger.html#myths">Theory of value</a></td><td class="num">2</td><td>Menger's table of numbers gives measured values of the marginal utility of goods (diminishing utility figures)</td><td class="v">⚠️</td><td>§2 a) p. 94 / pp. 92–93</td></tr><tr data-v="⚠️"><td><a href="menger.html#myths">Theory of value</a></td><td class="num">3</td><td>Jevons, Menger and Walras discovered the same theory at the same time without knowing of one another</td><td class="v">⚠️</td><td>p. 158 / p. 54 / ch. 4 p. 153 / ch. 5 p. 172</td></tr><tr data-v="✅"><td><a href="menger.html#myths">Theory of value</a></td><td class="num">4</td><td>He solved the water–diamond paradox with the marginal concept</td><td class="v">✅</td><td>§2 b) pp. 113–114</td></tr><tr data-v="⚠️"><td><a href="menger.html#myths">Theory of value</a></td><td class="num">5</td><td>Menger said labor has nothing to do with value</td><td class="v">⚠️</td><td>§2 d) p. 120</td></tr><tr data-v="❌"><td><a href="walras.html#myths">Rareté</a></td><td class="num">1</td><td>Walras explained value by "marginal utility" (utilité marginale)</td><td class="v">❌</td><td>lesson 14 §75, p. 80</td></tr><tr data-v="⚠️"><td><a href="walras.html#myths">Rareté</a></td><td class="num">2</td><td>Jevons, Menger and Walras discovered the same theory at the same time, without knowing of one another</td><td class="v">⚠️</td><td>1874 pp. vii–viii / 1900 pp. vii, xvi / 1900 p. 172</td></tr><tr data-v="⚠️"><td><a href="walras.html#myths">Rareté</a></td><td class="num">3</td><td>"Tâtonnement" was there from the exchange theory of the 1874 first edition</td><td class="v">⚠️</td><td>1874 p. 127 / 1874 p. 126 / 1877 pp. 252–379</td></tr><tr data-v="⚠️"><td><a href="walras.html#myths">Rareté</a></td><td class="num">4</td><td>Walras assumed a single auctioneer who cries out prices</td><td class="v">⚠️</td><td>lesson 9, p. 48 / lesson 12, p. 69</td></tr><tr data-v="❌"><td><a href="walras.html#myths">Rareté</a></td><td class="num">5</td><td>Rareté (scarcity) is the objective fact that a good is rare in the world</td><td class="v">❌</td><td>lesson 14 §75, p. 80 / lesson 18 §98, p. 102</td></tr><tr data-v="⚠️"><td><a href="marshall.html#myths">Two blades</a></td><td class="num">1</td><td>In Book V, chapter 3 of the <em>Principles of Economics</em> (1890), Marshall compared demand and supply to the two blades of a pair of scissors</td><td class="v">⚠️</td><td>8th ed. V.iii.7, p. 348 / 1890 Book VI, ch. 6 p. 535 / 1895 3rd ed. p. 427 / 1907 5th ed. p. 348</td></tr><tr data-v="⚠️"><td><a href="marshall.html#myths">Two blades</a></td><td class="num">2</td><td>According to Marshall, demand and supply always determine price on equal terms (half and half)</td><td class="v">⚠️</td><td>8th ed. V.iii.7, p. 349</td></tr><tr data-v="✅"><td><a href="marshall.html#myths">Two blades</a></td><td class="num">3</td><td>The title-page motto "Natura non facit saltum" is in every edition of Marshall's book</td><td class="v">✅</td><td>title pages of 1890, 1891, 1895, 1907 and 1920 / 8th ed. preface p. xiii</td></tr><tr data-v="❌"><td><a href="pareto.html#myths">Income curve</a></td><td class="num">1</td><td>Pareto stated the "80/20 rule" (Pareto's law)</td><td class="v">❌</td><td>vol. 2 p. 305 / p. 304 / p. 312 / pp. 317, 324</td></tr><tr data-v="⚠️"><td><a href="pareto.html#myths">Income curve</a></td><td class="num">2</td><td>Pareto said the distribution of income is the same in every country and age (invariant)</td><td class="v">⚠️</td><td>Cours vol. 2 §960, pp. 307–308, 311–312 / Manuale §16, p. 367 / Manuale §23, p. 370</td></tr><tr data-v="⚠️"><td><a href="pareto.html#myths">Income curve</a></td><td class="num">3</td><td>"Pareto optimality" is Pareto's concept</td><td class="v">⚠️</td><td>Cours vol. 1 pp. 27–28 / Cours vol. 2 pp. 92–93, 104–105 / Manuale p. 337</td></tr><tr data-v="❌"><td><a href="veblen.html#myths">Conspicuous consumption</a></td><td class="num">1</td><td>"Veblen goods: demand rises as the price rises" is Veblen's proposition</td><td class="v">❌</td><td>p. 130 / p. 156 / p. 157 / p. 90 / p. 128 / p. 132 / p. 155 / p. 158</td></tr><tr data-v="❓"><td><a href="veblen.html#myths">Conspicuous consumption</a></td><td class="num">2</td><td>"Conspicuous consumption" is a term Veblen coined</td><td class="v">❓</td><td>ch. 3 p. 62 / p. vii / p. 65 / p. 68 / p. 35 / p. 42 / ch. 4 p. 91 / p. 85 / p. 97</td></tr><tr data-v="⚠️"><td><a href="veblen.html#myths">Conspicuous consumption</a></td><td class="num">3</td><td>"The leisure class = the idle rich"</td><td class="v">⚠️</td><td>p. 1 / p. 2 / p. 22 / p. 43 / p. 42 / p. 84 / p. 85</td></tr><tr data-v="❌"><td><a href="pigou.html#myths">Social net product</a></td><td class="num">1</td><td>Pigou used the word "externality"</td><td class="v">❌</td><td>1920 p. 192 / 1920 appendix p. 940 / 1920 pp. 159–161</td></tr><tr data-v="⚠️"><td><a href="pigou.html#myths">Social net product</a></td><td class="num">2</td><td>Pigou proposed taxing pollution (the "Pigovian tax")</td><td class="v">⚠️</td><td>p. 168 / p. 169 / pp. 160–161</td></tr><tr data-v="⚠️"><td><a href="pigou.html#myths">Social net product</a></td><td class="num">3</td><td>The original terms are "private net product" against "social net product"</td><td class="v">⚠️</td><td>1920 p. 149 / 1912 p. 149 / 4th ed. p. 172</td></tr><tr data-v="⚠️"><td><a href="pigou.html#myths">Social net product</a></td><td class="num">4</td><td>The lighthouse, the rabbits, the railway sparks and factory smoke are the list of examples in the externalities chapter of The Economics of Welfare</td><td class="v">⚠️</td><td>1920 pp. 115, 159–161 / 1912 p. 159</td></tr><tr data-v="❓"><td><a href="schumpeter.html#myths">Creative destruction</a></td><td class="num">1</td><td>Schumpeter coined the phrase "creative destruction"</td><td class="v">❓</td><td>p. 81 / p. v / p. 83 / p. 82 / p. 32 / p. 17 / p. 123 / p. 380 / pp. 377–378</td></tr><tr data-v="⚠️"><td><a href="schumpeter.html#myths">Creative destruction</a></td><td class="num">2</td><td>Schumpeter said that monopoly and big business favor innovation (the "Schumpeter hypothesis")</td><td class="v">⚠️</td><td>p. 101 / p. 106 / p. 102 / p. 91 / p. 107 / p. x</td></tr><tr data-v="❌"><td><a href="schumpeter.html#myths">Creative destruction</a></td><td class="num">3</td><td>Creative destruction = market competition in general</td><td class="v">❌</td><td>p. 83 / p. 84 / p. 85, note 5</td></tr></tbody></table></div>
+<p>This table gathers the tables of common claims from every page. Each row is one claim. The "Page" cell links to the page with that row's quotation from the original and its comparison of editions. The "Where" cell gives the main places in the original used for the verdict, written as in that page's "Locators" paragraph. Where one cell mixes editions or volumes, the edition (year) and volume come first. Other places are in that page's table.</p>
+<p>Verdict symbols: ✅ matches the original · ⚠️ only partly right, or a qualification in the original is dropped · ❌ contrary to the original, or without basis in it · ❓ not judged on the material of this page.</p>
+<p><strong>Distribution of verdicts.</strong> Of the 70 claims, 41 are ⚠️, 23 ❌, 2 ✅ and 4 ❓. The most frequent, ⚠️, covers claims that are only partly right or that drop a qualification the original attaches (an edition, a range, a proviso). The two ✅ are Menger's account of water and diamonds and the motto on Marshall's title page; the four ❓ are three questions of who first used a phrase ("division of labour," "creative destruction," "conspicuous consumption") and the story of the steam-engine boy.</p>
+<h2 id="pages">Pages<a class="hx" href="#pages" aria-label="Link to the section ‘Pages’">#</a></h2>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>No.</th>
+<th>Page</th>
+<th>Author</th>
+<th>Work</th>
+<th>In one line</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><a href="quesnay.html">Tableau économique</a></td>
+<td>François Quesnay</td>
+<td><em>Tableau économique</em> 1759 · "Analyse de la formule arithmétique du Tableau économique" 1766</td>
+<td>The flow of expenditure in the 1759 table, and whom the "sterile class" means</td>
+</tr>
+<tr>
+<td>2</td>
+<td><a href="smith-division-of-labour.html">Division of labor</a></td>
+<td>Adam Smith</td>
+<td><em>The Wealth of Nations</em>, Book I, chapters 1–3</td>
+<td>The pin factory's "4,800 a day" is a calculation Smith makes inside the sentence</td>
+</tr>
+<tr>
+<td>3</td>
+<td><a href="smith-price.html">Price</a></td>
+<td>Adam Smith</td>
+<td><em>The Wealth of Nations</em>, Book I, chapters 5–7</td>
+<td>Labor spent sets the rate of exchange only in the "early and rude state of society"</td>
+</tr>
+<tr>
+<td>4</td>
+<td><a href="smith-invisible-hand.html">The invisible hand</a></td>
+<td>Adam Smith</td>
+<td><em>The Wealth of Nations</em>, Book IV, chapter 2</td>
+<td>"invisible hand" appears once, in this chapter on restraints upon imports</td>
+</tr>
+<tr>
+<td>5</td>
+<td><a href="malthus.html">Two ratios</a></td>
+<td>Thomas Robert Malthus</td>
+<td><em>An Essay on the Principle of Population</em>, 1st edition 1798, chapters 1–2</td>
+<td>Food increasing in an arithmetical ratio is not an observation but an assumption Malthus himself calls too generous</td>
+</tr>
+<tr>
+<td>6</td>
+<td><a href="say.html">Outlets</a></td>
+<td>Jean-Baptiste Say</td>
+<td><em>Traité d'économie politique</em> 1803, "Des Débouchés"</td>
+<td>No sentence of the form "supply creates demand" is in the passages on outlets in the four editions checked</td>
+</tr>
+<tr>
+<td>7</td>
+<td><a href="ricardo.html">Foreign trade</a></td>
+<td>David Ricardo</td>
+<td><em>On the Principles of Political Economy, and Taxation</em>, chapter 7 (3rd edition) · chapter 6 (1st edition)</td>
+<td>The four numbers of comparative advantage are not a table but sentences in two paragraphs</td>
+</tr>
+<tr>
+<td>8</td>
+<td><a href="mill.html">Property</a></td>
+<td>John Stuart Mill</td>
+<td><em>Principles of Political Economy</em>, Book II, chapter 1</td>
+<td>Right after the distinction that distribution is "a matter of human institution" comes the proviso that it is not arbitrary</td>
+</tr>
+<tr>
+<td>9</td>
+<td><a href="marx.html">The commodity</a></td>
+<td>Karl Marx</td>
+<td><em>Das Kapital</em>, vol. 1, 1867, chapter 1, section 1</td>
+<td>In the first edition the sentence defining fetishism is not in the main text but in the appendix</td>
+</tr>
+<tr>
+<td>10</td>
+<td><a href="jevons.html">Utility and exchange</a></td>
+<td>William Stanley Jevons</td>
+<td><em>The Theory of Political Economy</em> 1871, chapters 3–4</td>
+<td>The first edition says "final degree of utility," not "marginal utility"</td>
+</tr>
+<tr>
+<td>11</td>
+<td><a href="menger.html">Theory of value</a></td>
+<td>Carl Menger</td>
+<td><em>Grundsätze der Volkswirthschaftslehre</em> 1871, chapter 3, §§1–2</td>
+<td>The value of a partial quantity is the importance of the least important satisfaction, and the table of numbers is an illustration</td>
+</tr>
+<tr>
+<td>12</td>
+<td><a href="walras.html">Rareté</a></td>
+<td>Léon Walras</td>
+<td><em>Éléments d'économie politique pure</em> 1874, lessons 14, 15 and 18</td>
+<td>Rareté (scarcity) is not how rare a thing is in the world but the intensity of the last want satisfied by the quantity one person holds</td>
+</tr>
+<tr>
+<td>13</td>
+<td><a href="marshall.html">Two blades</a></td>
+<td>Alfred Marshall</td>
+<td><em>Principles of Economics</em>, Book V, chapter 3, §7</td>
+<td>The "scissors" sentence entered Book V, chapter 3 in the 3rd edition of 1895</td>
+</tr>
+<tr>
+<td>14</td>
+<td><a href="pareto.html">Income curve</a></td>
+<td>Vilfredo Pareto</td>
+<td><em>Cours d'économie politique</em> 1896–97 · <em>Manuale</em></td>
+<td>What Pareto counted was people, and "80/20" is not in the range searched (the whole OCR of both books and the text of the income chapter)</td>
+</tr>
+<tr>
+<td>15</td>
+<td><a href="veblen.html">Conspicuous consumption</a></td>
+<td>Thorstein Veblen</td>
+<td><em>The Theory of the Leisure Class</em> 1899, chapters 1, 3, 4 and 6</td>
+<td>The proposition that demand rises as the price rises is not in the first edition</td>
+</tr>
+<tr>
+<td>16</td>
+<td><a href="pigou.html">Social net product</a></td>
+<td>Arthur Cecil Pigou</td>
+<td><em>The Economics of Welfare</em> 1920, Part II, chapter 6</td>
+<td>"externality" is not in the original, and factory smoke appears as an example on the side of preventing smoke</td>
+</tr>
+<tr>
+<td>17</td>
+<td><a href="schumpeter.html">Creative destruction</a></td>
+<td>Joseph A. Schumpeter</td>
+<td><em>Capitalism, Socialism and Democracy</em> 1942, chapters 7–8</td>
+<td>Large units of control come first, yet size is said to be neither necessary nor sufficient, and the argument about restrictive practices is said not to amount to a case against state regulation</td>
+</tr>
+</tbody>
+</table></div>
+<p>The numbers follow the order in which the work each page reads first appeared. Smith has three pages.</p>
+<ul>
+<li><a href="method.html">How the editions were chosen</a></li>
+</ul><a class="totoc" href="#toc" aria-label="Back to the section list of this page">↑ Contents</a></div></main>
+<footer>Economic Classics in the Original · Version 1.0 · built 2026-12-04 · <a href="https://github.com/BowonKwon/Economic-Classics-Original">GitHub</a> · All public materials <a href="https://bowonkwon.github.io/en/">bowonkwon.github.io</a></footer>
+<script>(function(){var k="eco-theme",r=document.documentElement,b=document.getElementById("theme");function ap(v){if(v)r.setAttribute("data-theme",v);else r.removeAttribute("data-theme");if(b)b.textContent=v==="dark"?"\u263E":v==="light"?"\u2600":"\u25D1"}var cur="";try{cur=localStorage.getItem(k)||""}catch(e){}ap(cur);if(b)b.addEventListener("click",function(){cur=cur===""?"light":cur==="light"?"dark":"";try{if(cur)localStorage.setItem(k,cur);else localStorage.removeItem(k)}catch(e){}ap(cur)})})();
+(function(){var f=document.querySelector(".vf");if(!f)return;f.hidden=false;var rows=document.querySelectorAll("#mt tbody tr");f.addEventListener("click",function(e){var t=e.target.closest("button");if(!t)return;var v=t.getAttribute("data-v");f.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===t?"true":"false")});rows.forEach(function(r){r.hidden=!!v&&r.getAttribute("data-v")!==v})})})();(function(){var d=document,r=d.documentElement,h=d.querySelector("header"),SF=900,m=SF&&window.matchMedia?matchMedia("(min-width:"+SF+"px)"):null;r.classList.add("navjs");function gap(){var on=h&&m&&m.matches&&window.CSS&&CSS.supports&&CSS.supports("overflow-x","clip");r.style.setProperty("--hh",on?(h.offsetHeight+12)+"px":".9rem")}gap();addEventListener("resize",gap);addEventListener("load",gap);var c=d.querySelector("nav.toc"),p=d.querySelector(".totoc");function pill(){p.classList.toggle("show",c.getBoundingClientRect().bottom<0)}if(c&&p){addEventListener("scroll",pill,{passive:true});addEventListener("resize",pill);pill()}var hl=d.querySelector("header a.lang,header .lang a");if(h&&hl){var fl=d.createElement("a");fl.className="tolang";fl.href=hl.getAttribute("href");fl.textContent=hl.textContent;d.body.appendChild(fl);function lp(){var off=h.getBoundingClientRect().bottom<0;fl.classList.toggle("show",off);r.style.setProperty("--tocw",p&&p.classList.contains("show")?(p.offsetWidth+8)+"px":"0px")}addEventListener("scroll",lp,{passive:true});addEventListener("resize",lp);lp()}var ls=d.querySelectorAll("header a.lang,header .lang a,a.tolang");for(var i=0;i<ls.length;i++)(function(l){l.addEventListener("click",function(){if(location.hash&&(l.getAttribute("href")||"").indexOf("http")!==0)l.href=l.href.split("#")[0]+location.hash})})(ls[i])})();</script></body></html>

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>판을 정한 방법 — 원전으로 읽는 경제사상사</title><meta name="description" content="기준 판을 고른 방법, 면·단락 표기, 판정 기호, 판권 기준(한국·미국), 원문 전사와 스캔의 출처 표시, 검증 절차, 그리고 이 판에 넣지 않은 것.">
+<script>(function(){var k="eco-theme";try{var q=new URLSearchParams(location.search).get("theme");if(q==="light"||q==="dark"){localStorage.setItem(k,q)}else if(q==="auto"){localStorage.removeItem(k)}var v=localStorage.getItem(k);if(v)document.documentElement.setAttribute("data-theme",v)}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8f7f3;--bg2:#efede6;--card:#ffffff;--line:#ddd9cf;--line2:#ebe7df;--fg:#1d1f24;--fg2:#565a63;--fg3:#7d818b;--accent:#285f86;--accent2:#9a5a2c;--mark:#1d1f24;--life:#c9d6e0;--grid:#e7e3da;--shadow:0 1px 2px rgba(30,32,40,.05),0 6px 18px rgba(30,32,40,.05);
+--display:"Noto Serif KR","Source Serif 4",Georgia,serif;--body:"Noto Sans KR",-apple-system,"Segoe UI","Apple SD Gothic Neo",Roboto,sans-serif;
+--math:"STIX Two Math","Cambria Math","Latin Modern Math","Noto Serif KR",Georgia,serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}
+*{box-sizing:border-box}html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font:16px/1.75 var(--body);background:var(--bg);color:var(--fg);overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:.55rem 1rem;display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap}
+header .brand{font-family:var(--display);font-weight:600;font-size:1.05rem;color:var(--fg)}
+header nav{display:flex;gap:.9rem;flex-wrap:wrap}header nav a{color:var(--fg2);font-size:.92rem;border-bottom:2px solid transparent}header nav a:hover{text-decoration:none;color:var(--fg)}header nav a.on{color:var(--fg);border-bottom-color:var(--accent2)}
+header .right{margin-left:auto;display:flex;gap:.6rem;align-items:center}
+header .hub{display:inline-flex;align-items:center;height:30px;padding:0 .8rem;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);font-size:.84rem;font-weight:600;white-space:nowrap}header .hub:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+header .lang{font-size:.88rem;color:var(--fg2);border:1px solid var(--line);border-radius:999px;padding:.15rem .7rem}header .lang:hover{text-decoration:none;color:var(--fg)}
+.theme{border:1px solid var(--line);background:transparent;color:var(--fg2);border-radius:999px;width:30px;height:30px;cursor:pointer;font-size:.9rem;line-height:1;padding:0}
+main{max-width:980px;margin:0 auto;padding:1.5rem 1rem 4rem;min-width:0}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.3;margin:.3rem 0 .6rem;text-wrap:balance}
+h2{font-family:var(--display);font-weight:600;font-size:1.25rem;line-height:1.35;margin:2.3rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--line);text-wrap:balance}
+h3{font-size:1.02rem;line-height:1.45;margin:1.6rem 0 .4rem}
+.eyebrow{color:var(--fg3);font-size:.86rem;margin:0}
+.hero{padding:.4rem 0 .4rem}.hero h1{font-size:clamp(1.8rem,4vw,2.5rem)}.lead{color:var(--fg2);font-size:1.06rem;max-width:68ch;margin:.2rem 0 .4rem}
+.meta{display:grid;grid-template-columns:max-content 1fr;gap:.15rem .9rem;font-size:.9rem;color:var(--fg2);margin:.3rem 0 .8rem;max-width:72ch}.meta dt{color:var(--fg3)}.meta dd{margin:0}
+.sum{border:1px solid var(--line);border-left:4px solid var(--accent2);border-radius:0 10px 10px 0;background:var(--card);padding:.7rem 1.1rem .75rem;margin:.6rem 0 1.2rem;max-width:76ch;box-shadow:var(--shadow)}
+.sum dl{margin:0}.sum dt{font-weight:700;font-size:.9rem;color:var(--fg);margin-top:.45rem}.sum dt:first-child{margin-top:0}.sum dd{margin:.05rem 0 0;line-height:1.65}
+:lang(ko) p,:lang(ko) li,:lang(ko) .lead,:lang(ko) blockquote,:lang(ko) figcaption,:lang(ko) .sum dd,:lang(ko) .meta dd{word-break:keep-all;overflow-wrap:anywhere}
+.prose p,.prose ul,.prose ol,.prose blockquote{max-width:72ch}.prose p{margin:.8rem 0}.prose ul,.prose ol{padding-left:1.3rem}.prose li{margin:.3rem 0}
+blockquote{border-left:4px solid var(--accent);background:var(--bg2);border-radius:0 10px 10px 0;padding:.75rem 1.1rem;margin:.8rem 0 1rem;font-family:var(--display);font-weight:400}blockquote p{margin:0}
+code{font-size:.88em;background:var(--bg2);border-radius:4px;padding:.05rem .3rem}
+.eq{font-family:var(--math)}p.eqblock{display:flex;align-items:baseline;gap:1rem;justify-content:space-between;max-width:52ch;margin:1rem 0 1rem 1.2rem;padding:.55rem 1rem;background:var(--bg2);border-radius:8px;font-size:1.08rem}p.eqblock .eqno{color:var(--fg3);font-size:.9rem;font-family:var(--body)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.6rem 0}th,td{border-bottom:1px solid var(--line2);padding:.42rem .6rem;text-align:left;vertical-align:top}
+thead th{color:var(--fg2);font-weight:600;font-size:.84rem;border-bottom:1px solid var(--line)}tbody tr:nth-child(even){background:color-mix(in srgb,var(--bg2) 55%,transparent)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td.v{white-space:nowrap}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 .3rem;margin:.6rem 0 1rem}.wrap table{margin:0}.wrap th,.wrap td{overflow-wrap:normal;word-break:normal;min-width:4.5em}:lang(ko) .wrap td{word-break:keep-all}
+.wrap td:first-child,.wrap th:first-child{min-width:0}
+figure{margin:1.2rem 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1rem .8rem;box-shadow:var(--shadow)}
+.chart{overflow-x:auto;-webkit-overflow-scrolling:touch}.chart svg{min-width:860px}
+svg{max-width:100%;height:auto;display:block}svg text{font-family:var(--body);fill:var(--fg2);font-size:13px}svg text.ttl{fill:var(--fg);font-size:15px;font-weight:700}svg text.axt{fill:var(--fg);font-size:13px;font-weight:600}svg text.lg{font-size:12.5px}
+svg .grid{stroke:var(--grid)}svg .ax{stroke:var(--line)}svg .life{fill:var(--life)}svg .mk-first{fill:var(--mark)}svg .mk-cmp{fill:var(--card);stroke:var(--mark);stroke-width:1.6}svg .mk-base{fill:var(--accent2)}
+svg g.m:hover .mk-first,svg g.m:hover .mk-base{stroke:var(--accent);stroke-width:2}svg g.m:hover .mk-cmp{stroke:var(--accent)}
+details{margin-top:.6rem}summary{cursor:pointer;color:var(--fg2);font-size:.88rem}
+.vf{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0 .2rem;font-size:.86rem;align-items:center}.vf span{color:var(--fg3);margin-right:.2rem}
+.vf button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:.15rem .7rem;cursor:pointer}.vf button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.pn{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:2.4rem;padding-top:1rem;font-size:.92rem}.pn a[rel=next]{margin-left:auto;text-align:right}.pn small{display:block;color:var(--fg3)}
+footer{border-top:1px solid var(--line);color:var(--fg3);font-size:.82rem;padding:1.2rem;text-align:center}
+@media(max-width:640px){header{gap:.6rem}header .right{gap:.5rem;margin-left:0}main{padding:1.2rem 1rem 4rem}p.eqblock{margin-left:0}.meta{grid-template-columns:1fr}.meta dt{margin-top:.25rem}}
+
+h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,.9rem)}
+@media(min-width:900px){body{overflow-x:clip}h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,3.9rem)}.sibs{top:var(--hh,3.9rem);max-height:calc(100vh - var(--hh,3.9rem) - .8rem)}}
+.hx{margin-left:.45rem;font-family:var(--body);font-size:.8em;font-weight:400;color:var(--fg3);opacity:0;transition:opacity .15s}.hx:hover{text-decoration:none;color:var(--accent)}
+h2:hover .hx,h3:hover .hx,.hx:focus-visible{opacity:1}@media(hover:none){.hx{opacity:.6}}
+nav.toc{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:.7rem 1rem .8rem;margin:1.3rem 0 .2rem;font-size:.92rem;max-width:72ch}
+nav.toc b{display:block;font-size:.84rem;font-weight:600;color:var(--fg2);margin-bottom:.3rem}
+nav.toc ul{list-style:none;margin:0;padding:0;columns:2;column-gap:1.8rem;max-width:none}nav.toc li{margin:0;padding:.14rem 0;break-inside:avoid;line-height:1.5}
+@media(max-width:640px){nav.toc ul{columns:1}}
+.chlist{margin:.1rem 0 1rem;font-size:.92rem}.chlist summary{font-size:.92rem}.chlist summary small{color:var(--fg3);margin-left:.4rem}
+.chlist ol,.chlist .box{list-style:none;margin:.5rem 0 .4rem;padding:.6rem 1rem .7rem;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:72ch}
+.chlist li{margin:0;padding:.16rem 0;line-height:1.5}.chlist li small{color:var(--fg3);margin-left:.35rem;white-space:nowrap}
+.chlist a[aria-current]{color:var(--fg);font-weight:600}.chlist p{margin:.3rem 0 0;font-size:.88rem}
+.chlist .tree,.chlist .tree ul{list-style:none;margin:0;padding:0}.chlist .tree>li{padding:.3rem 0}.chlist .tree>li>a{font-weight:600}
+.chlist .tree ul{padding-left:1rem;font-size:.95em}.chlist .box b{display:block;margin:.7rem 0 .1rem;font-size:.84rem;font-weight:600;color:var(--fg2);border-top:1px solid var(--line2);padding-top:.6rem}
+.totoc{position:fixed;right:.9rem;bottom:.9rem;z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow)}
+.tolang{position:fixed;bottom:.9rem;right:calc(.9rem + var(--tocw,0px));z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.tolang.show{opacity:1;visibility:visible}.tolang:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.totoc:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.navjs .totoc{opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.navjs .totoc.show{opacity:1;visibility:visible}
+@media print{.totoc,.tolang,.hx{display:none}}
+</style></head><body>
+<header><a class="brand" href="index.html">원전으로 읽는 경제사상사</a><nav><a href="index.html">처음</a><a href="index.html#pages">면</a><a href="method.html" class="on">방법</a></nav>
+<div class="right"><a class="hub" href="https://bowonkwon.github.io/">공개 자료 허브</a><button id="theme" class="theme" type="button" aria-label="테마">◑</button><a class="lang" href="../en/method.html">English</a></div></header>
+<main><h1>판을 정한 방법</h1><aside class="sum" aria-label="요약"><dl><dt>여기에 무엇이 있나</dt><dd>기준 판을 고른 방법, 면·단락 표기, 판정 기호, 판권 기준(한국·미국), 원문 전사와 스캔의 출처 표시, 검증 절차, 그리고 이 판에 넣지 않은 것.</dd></dl></aside><div class="prose"><nav class="toc" id="toc" aria-label="이 면의 절"><b>이 면의 절</b><ul><li><a href="#editions">기준 판을 고른 방법</a></li><li><a href="#locators">면·단락 표기</a></li><li><a href="#verdicts">판정 기호</a></li><li><a href="#copyright">판권 기준</a></li><li><a href="#attribution">원문 전사와 스캔의 출처</a></li><li><a href="#verification">검증 절차</a></li><li><a href="#not-included">이 판에 넣지 않은 것</a></li><li><a href="#related">같은 사이트의 면</a></li></ul></nav><h2 id="editions">기준 판을 고른 방법<a class="hx" href="#editions" aria-label="‘기준 판을 고른 방법’ 절로 바로 가는 링크">#</a></h2>
+<p><strong>초판을 기준으로 둔다.</strong> 각 면은 그 저작이 처음 나온 판을 기준 본문으로 삼고, 뒤 판은 대조본으로 쓴다. 예외는 다섯이다.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>면</th>
+<th>기준 본문</th>
+<th>까닭</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>케네</td>
+<td>Oncken 편 저작집 1888 에 다시 실린 『Physiocratie』판(1768) 「분석」, 1759년 인쇄본 표와 1766년 첫 발표의 첫 면(11면)을 함께 대조</td>
+<td>『Physiocratie』 1권의 원판 사본을 찾지 못했다</td>
+</tr>
+<tr>
+<td>스미스 세 면</td>
+<td>캐넌(Edwin Cannan) 편 1904년판(5판 1789 바탕), 초판 1776 면을 함께 적음</td>
+<td>스미스 생전 마지막 판을 옮기고 초판과 다른 곳을 각주로 단 판이다</td>
+</tr>
+<tr>
+<td>리카도</td>
+<td>3판 1821, 초판 1817 면을 함께 적음</td>
+<td>오늘날 흔히 인용하는 Sraffa 편(1951)과 Econlib 전자판이 3판 본문이라, 그 본문을 원판 스캔으로 읽는다</td>
+</tr>
+<tr>
+<td>밀</td>
+<td>Ashley 편 1909년판, 초판 1848 면을 함께 적음</td>
+<td>밀 생전 마지막 개정판인 7판 본문에 1–6판 사이의 의미 있는 변경을 각주로 단 판이다</td>
+</tr>
+<tr>
+<td>마셜</td>
+<td>8판 1920, 초판 1890 면을 함께 적음</td>
+<td>「가위」 문장이 초판의 그 자리에 없다</td>
+</tr>
+</tbody>
+</table></div>
+<p>슘페터는 판권 연도가 1942 하나뿐인 사본으로 1942년 본문을 읽는다.</p>
+<p><strong>판은 표제면·판권면 그림으로 정한다.</strong> 도서관이나 Internet Archive 의 서지 정보는 판단 근거로 쓰지 않았다. 실제로 어긋난 예가 있다. 베블런의 Huebsch 재쇄는 서지 정보가 1912년으로 적지만 표제면은 1919년이다. 피구의 「Third Edition」 표제 사본은 판권면 연도가 4판 사본의 판권면과 어긋나서, 「3판」이라 부르지 않고 판 연도의 근거로도 쓰지 않는다. 마셜 8판 후보였던 한 사본은 본문에 1961년 Guillebaud 변이판의 위첨자 표지가 붙어 있어 쓰지 않았고, 베블런 증인 후보였던 한 사본은 표제면이 1934년 Modern Library 판이라 쓰지 않았다. 사본에 붙은 「저작권 만료」 같은 서지 표시도 판단 근거로 쓰지 않았다.</p>
+<p><strong>편자·번역자가 붙은 판은 따로 따진다.</strong> 본문의 저자가 오래전에 죽었어도 편집·주석·번역은 편자·번역자의 사망 연도를 따로 본다. 이 사이트는 편자의 사망 연도를 전거(독일 국립도서관 GND, 미국 의회도서관 LCNAF)로 확인해 만료된 판만 쓴다. 캐넌(1935 사망), Ashley(1927), Oncken(1911)의 판이 그렇다. 20세기 비판정본(글래스고판 스미스 전집, 토론토판 밀 전집, Sraffa 편 리카도 전집, Guillebaud 편 마셜 변이판 등)은 쓰지 않는다. 영역도 같다. 멩거 1950년 영역(Hoselitz 1995 사망)과 왈라스 1954년 영역(Jaffé 1980 사망)은 번역자가 1962년 뒤에 죽어 쓰지 않았고, 『자본』 1887년 영역은 공역자 Samuel Moore 의 사망 연도를 확인하지 못해 쓰지 않았다.</p>
+<p><strong>번역은 원문에서 직접 했다.</strong> 기존 번역(우리말·영어)과 현대 해설서의 문장은 옮겨 쓰지 않는다.</p>
+<h2 id="locators">면·단락 표기<a class="hx" href="#locators" aria-label="‘면·단락 표기’ 절로 바로 가는 링크">#</a></h2>
+<ul>
+<li><strong>면.</strong> 「면」은 각 판의 인쇄 면이다. 스캔 파일의 쪽 번호가 아니다. 인쇄 면 번호가 없는 자리에서만 「스캔 602쪽」처럼 스캔 쪽을 적는다.</li>
+<li><strong>단락.</strong> 스미스 면의 「I.1.3」은 1권·1장·3단락이다. 단락 번호는 캐넌판 본문 단락을 앞에서부터 센 값이고, 글래스고판 번호와는 대조하지 않았다. 밀 면의 「II.1.3」은 Econlib 전자판이 단 번호다. 마셜 면의 「V.iii.7」은 5권 3장 §7, 왈라스·파레토·피구 면의 「§」는 원문의 절 번호다.</li>
+<li><strong>각주.</strong> 「캐넌 주 21」처럼 적은 번호는 Econlib 전자판의 각주 번호이고 인쇄본 각주 번호와 다르다.</li>
+<li><strong>인용과 옮김.</strong> 각 대목은 원문 인용 · 옮김 · 풀이 순서다. 원문 철자는 그 판대로 두고 고치지 않는다. 「…」는 원문을 줄인 자리다. 원문의 기울임·자간 강조를 옮기지 않은 경우는 각 면의 「표기」에 적었다.</li>
+<li><strong>OCR·글자층·면 그림.</strong> 「OCR」 또는 「글자층」은 스캔에서 기계로 읽어 낸 글자다. 낱말을 찾고 세는 데에만 쓰고, 인용 문언은 면 그림(스캔에 찍힌 그대로의 면)으로 확인했다. 마르크스·멩거 면은 전사본에서 옮겨 스캔과 대조했다. 「…은 없다」는 판정에는 검색 범위(어느 사본의 몇 면부터 몇 면까지)와 검색 단위(어떤 낱말·구를 찾았나)를 함께 적었다. OCR 이 낱말을 깨뜨릴 수 있으므로 셈은 그 범위에서의 셈이다.</li>
+<li><strong>검산.</strong> 원문의 숫자를 다시 계산한 곳에는 「검산」이라고 적었다.</li>
+</ul>
+<h2 id="verdicts">판정 기호<a class="hx" href="#verdicts" aria-label="‘판정 기호’ 절로 바로 가는 링크">#</a></h2>
+<p>「통념 대 원문」 표의 판정 칸은 네 기호를 쓴다.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>기호</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>✅</td>
+<td>원문과 맞다</td>
+</tr>
+<tr>
+<td>⚠️</td>
+<td>일부만 맞거나 원문의 한정이 빠졌다</td>
+</tr>
+<tr>
+<td>❌</td>
+<td>원문과 반대이거나 원문에 근거가 없다</td>
+</tr>
+<tr>
+<td>❓</td>
+<td>이 면의 자료로는 판정하지 않는다</td>
+</tr>
+</tbody>
+</table></div>
+<p>❓ 는 「틀렸다」가 아니다. 어떤 말을 누가 처음 썼느냐처럼 그 책 바깥의 용례를 찾아야 답할 수 있는 통념에 쓴다. 「판」 칸은 판정에 쓴 판과 사본, 그리고 확인 방법을 적는다. 그 칸에서 두 판이 「같다」고 한 것은 거기 적은 대조 단위(인용한 낱말인지, 구두점까지인지)에 대해서만이다. 판정은 각 면이 읽은 판과 범위 안의 문언에 대한 것이고, 저자의 생각 전체에 대한 평가가 아니다.</p>
+<h2 id="copyright">판권 기준<a class="hx" href="#copyright" aria-label="‘판권 기준’ 절로 바로 가는 링크">#</a></h2>
+<p>이 사이트는 한국과 미국 두 나라에서 보호기간이 끝났거나 공유인 문장만 원문으로 옮긴다.</p>
+<h3>한국 — 저자의 사망을 기준으로</h3>
+<ul>
+<li>
+<ol>
+<li>
+<ol>
+<li>
+<ol>
+<li>이전에 사망한 저작자의 저작물은 한국에서 자유롭게 이용할 수 있다(저작권법 부칙 〈법률 제10807호〉 제2조, 〈법률 제5015호〉 제3조).</li>
+</ol>
+</li>
+</ol>
+</li>
+</ol>
+</li>
+<li>이 사이트의 저자 열다섯은 1774년(케네)부터 1959년(피구) 사이에 죽었다.</li>
+<li>편자·번역자가 붙은 판은 위 「편자·번역자가 붙은 판」대로 그 사람의 사망 연도를 따로 본다.</li>
+</ul>
+<h3>미국 — 출판 연도와 방식(등록·갱신)으로</h3>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>저작</th>
+<th>이 판에서</th>
+<th>근거</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1931년 전에 나온 판(스미스부터 베블런까지, 피구 1912·1920)</td>
+<td>원문 인용</td>
+<td>미국 저작권청 Circular 38b·15A</td>
+</tr>
+<tr>
+<td>슘페터 『자본주의·사회주의·민주주의』 1942</td>
+<td>1942 본문만 인용</td>
+<td>1942. 11. 24. 등록(A 169219). 28번째 해(1969–70)의 갱신 기록을 찾지 못했다</td>
+</tr>
+<tr>
+<td>케인스 『일반이론』 1936</td>
+<td>넣지 않음(아래)</td>
+<td>미국에서 아직 보호될 수 있다</td>
+</tr>
+<tr>
+<td>피구 『후생경제학』 4판 1932</td>
+<td>문장을 옮기지 않고 면 번호·낱말 수·요지만</td>
+<td>미국에서 아직 보호될 수 있다</td>
+</tr>
+<tr>
+<td>피구 「Third Edition」 표제 사본</td>
+<td>문언 인용에 기대지 않음</td>
+<td>판 연도를 정하지 못했다</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>짧은 구.</strong> 세이 면은 『일반이론』의 문장을 옮기지 않고 면과 요지만 적었다. 다만 통념이 세이의 말로 전하는 구절 「Supply creates its own Demand」(25면)와 이름 「Say's law」(26면)는 적었다. 미국 저작권청 규칙은 「Words and short phrases such as names, titles, and slogans」를 저작권 대상이 아닌 예로 든다(37 CFR 202.1(a)).</p>
+<h2 id="attribution">원문 전사와 스캔의 출처<a class="hx" href="#attribution" aria-label="‘원문 전사와 스캔의 출처’ 절로 바로 가는 링크">#</a></h2>
+<ul>
+<li><strong>Internet Archive.</strong> 원판 스캔은 케네의 1759년 표와 1766년 『Journal de l'agriculture』(BnF 소장본, 위키미디어 공용)를 빼고 모두 Internet Archive 에서 보았다. 각 면 출처 절에 그 사본의 주소(<code>https://archive.org/details/</code> + 식별자)를 적었다. 아래 「복제 제한 표지가 있는 사본」 둘은 예외다.</li>
+<li><strong>독일 텍스트 아카이브(Deutsches Textarchiv, DTA).</strong> 마르크스 『자본』 1867 과 멩거 『국민경제학 원리』 1871 의 독일어 인용은 DTA 전사본에서 옮겼고 초판 스캔과 대조했다. 전사는 CC BY-SA 4.0(<a href="https://creativecommons.org/licenses/by-sa/4.0/">https://creativecommons.org/licenses/by-sa/4.0/</a>)이다. 두 면의 출처 절에 전사 이름·주소·라이선스와 바꾼 것(원문의 자간 강조 표시를 뺀 것)을 적었고, 그 밖의 전사 문자열은 고치지 않았다.</li>
+<li><strong>프랑스어 위키문헌.</strong> 케네 면은 프랑스어 위키문헌의 전사(CC BY-SA 4.0, 기여자는 그 면의 역사)를 면 위치를 찾는 길잡이로 삼고, 인용 문언은 스캔 그림에서 확인했다. 전사 문자열은 고치지 않았다. 위키미디어 공용(Commons)의 면 그림은 공유이고 링크만 건다. 프랑스 국립도서관(BnF) 스캔에는 「Source gallica.bnf.fr / BnF」를 붙였다.</li>
+<li><strong>Econlib.</strong> 스미스 세 면의 캐넌판 본문은 Econlib(Library of Economics and Liberty) 전자판에서 옮겼다. Econlib 서지 면은 「The text of this edition is in the public domain.」이라고 적는다. 본문과 캐넌 주만 옮기고, Econlib 이 덧붙인 글과 면 설계는 옮기지 않았다.</li>
+<li><strong>복제 제한 표지가 있는 사본.</strong> 이 사이트가 쓴 왈라스 4판(1900)과 마셜 7판(1916) 사본은 마이크로필름 스캔이다. 왈라스 4판 사본의 필름 머리에는 복제 제한 표지가 있고, 같은 곳의 마셜 7판 사본도 그럴 수 있다. 두 사본은 대조용으로만 쓰고 주소를 싣지 않았다.</li>
+<li><strong>면 그림은 싣지 않는다.</strong> 원판의 면 그림은 이 사이트에 올리지 않고, 위의 주소로 링크만 건다.</li>
+</ul>
+<p>인용한 원문과 전사 문자열은 각 출처의 조건을 따른다.</p>
+<h2 id="verification">검증 절차<a class="hx" href="#verification" aria-label="‘검증 절차’ 절로 바로 가는 링크">#</a></h2>
+<p><strong>원문 대조.</strong> 인용 문언은 면 그림이나 그와 대조한 전사본에서 한 대목씩 확인했다. 몇 곳은 글자층·OCR 로만 확인했고, 그 면에 그렇게 적었다(마셜 1891 544면, 피구 1920 115면 등). 숫자는 다시 계산했고, 낱말이 「없다」거나 「몇 번 나온다」는 서술에는 검색 범위와 단위를 붙였다.</p>
+<p><strong>독립 검토자의 블라인드 대조.</strong> 이 사이트의 원고는 한국어판과 영어판 모두 독립 검토자가 원자료와 다시 대조했다. 원문 인용, 위치, 수, 한국어 옮김과 영어 번역, 면 머리 요약, 연대표 설명, 「통념 대 원문」 70줄을 모두 보았다. 검토자는 원자료와 검토할 원고만 받고, 작성 과정의 메모나 판단 기록은 받지 않았다. 지적은 원문을 다시 열어 확인한 뒤 고쳤고, 원문으로 반박할 수 있을 때만 받아들이지 않았다. 검토자가 대조하지 못한 것 가운데 큰 것은 왈라스 4판(1900)에 기대는 부분이다(왈라스 면 1–3번과 2판에서 더한 대목의 귀속, 멩거 면 1·3번). 그 사본은 검토 자료에 넣지 않았고, 해당 면에 그렇게 적었다.</p>
+<p><strong>대조하지 않은 것.</strong> 각 면 끝의 「대조하지 않은 것」에 그 면이 보지 못한 판, 확인하지 못한 출처, 범위 밖으로 둔 물음을 적었다.</p>
+<h2 id="not-included">이 판에 넣지 않은 것<a class="hx" href="#not-included" aria-label="‘이 판에 넣지 않은 것’ 절로 바로 가는 링크">#</a></h2>
+<ul>
+<li><strong>케인스 『일반이론』(1936) 12장 「장기 기대의 상태」.</strong> 같은 방식으로 읽은 면이 있지만, 미국에서 아직 보호될 수 있어 넣지 않았다. 보호기간이 끝난 뒤의 판에서 넣는다.</li>
+<li><strong>보호될 수 있는 판의 문장.</strong> 세이 면의 『일반이론』 인용 넷과 피구 면의 4판 인용 셋은 면 번호와 요지로만 적었다. 피구 4판의 문장도 보호기간이 끝난 뒤의 판에서 되살린다.</li>
+<li><strong>원판 면 그림.</strong> 링크만 건다.</li>
+</ul>
+<h2 id="related">같은 사이트의 면<a class="hx" href="#related" aria-label="‘같은 사이트의 면’ 절로 바로 가는 링크">#</a></h2>
+<ul>
+<li><a href="index.html">첫 면 — 연대표와 통념 70줄</a></li>
+</ul><a class="totoc" href="#toc" aria-label="이 면의 절 목록으로">↑ 목차</a></div></main>
+<footer>원전으로 읽는 경제사상사 · 판 1.0 · 생성 2026-12-04 · <a href="https://github.com/BowonKwon/Economic-Classics-Original">GitHub</a> · 공개 자료 허브 <a href="https://bowonkwon.github.io/">bowonkwon.github.io</a></footer>
+<script>(function(){var k="eco-theme",r=document.documentElement,b=document.getElementById("theme");function ap(v){if(v)r.setAttribute("data-theme",v);else r.removeAttribute("data-theme");if(b)b.textContent=v==="dark"?"\u263E":v==="light"?"\u2600":"\u25D1"}var cur="";try{cur=localStorage.getItem(k)||""}catch(e){}ap(cur);if(b)b.addEventListener("click",function(){cur=cur===""?"light":cur==="light"?"dark":"";try{if(cur)localStorage.setItem(k,cur);else localStorage.removeItem(k)}catch(e){}ap(cur)})})();
+(function(){var f=document.querySelector(".vf");if(!f)return;f.hidden=false;var rows=document.querySelectorAll("#mt tbody tr");f.addEventListener("click",function(e){var t=e.target.closest("button");if(!t)return;var v=t.getAttribute("data-v");f.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===t?"true":"false")});rows.forEach(function(r){r.hidden=!!v&&r.getAttribute("data-v")!==v})})})();(function(){var d=document,r=d.documentElement,h=d.querySelector("header"),SF=900,m=SF&&window.matchMedia?matchMedia("(min-width:"+SF+"px)"):null;r.classList.add("navjs");function gap(){var on=h&&m&&m.matches&&window.CSS&&CSS.supports&&CSS.supports("overflow-x","clip");r.style.setProperty("--hh",on?(h.offsetHeight+12)+"px":".9rem")}gap();addEventListener("resize",gap);addEventListener("load",gap);var c=d.querySelector("nav.toc"),p=d.querySelector(".totoc");function pill(){p.classList.toggle("show",c.getBoundingClientRect().bottom<0)}if(c&&p){addEventListener("scroll",pill,{passive:true});addEventListener("resize",pill);pill()}var hl=d.querySelector("header a.lang,header .lang a");if(h&&hl){var fl=d.createElement("a");fl.className="tolang";fl.href=hl.getAttribute("href");fl.textContent=hl.textContent;d.body.appendChild(fl);function lp(){var off=h.getBoundingClientRect().bottom<0;fl.classList.toggle("show",off);r.style.setProperty("--tocw",p&&p.classList.contains("show")?(p.offsetWidth+8)+"px":"0px")}addEventListener("scroll",lp,{passive:true});addEventListener("resize",lp);lp()}var ls=d.querySelectorAll("header a.lang,header .lang a,a.tolang");for(var i=0;i<ls.length;i++)(function(l){l.addEventListener("click",function(){if(location.hash&&(l.getAttribute("href")||"").indexOf("http")!==0)l.href=l.href.split("#")[0]+location.hash})})(ls[i])})();</script></body></html>

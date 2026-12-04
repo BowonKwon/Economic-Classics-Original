@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Division of labor: its effects, cause and limit (Adam Smith) — Economic Classics in the Original</title><meta name="description" content="The first three chapters of The Wealth of Nations (the effects, the cause and the limit of the division of labor), read paragraph by paragraph in the original, with five common claims set against the text.">
+<script>(function(){var k="eco-theme";try{var q=new URLSearchParams(location.search).get("theme");if(q==="light"||q==="dark"){localStorage.setItem(k,q)}else if(q==="auto"){localStorage.removeItem(k)}var v=localStorage.getItem(k);if(v)document.documentElement.setAttribute("data-theme",v)}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8f7f3;--bg2:#efede6;--card:#ffffff;--line:#ddd9cf;--line2:#ebe7df;--fg:#1d1f24;--fg2:#565a63;--fg3:#7d818b;--accent:#285f86;--accent2:#9a5a2c;--mark:#1d1f24;--life:#c9d6e0;--grid:#e7e3da;--shadow:0 1px 2px rgba(30,32,40,.05),0 6px 18px rgba(30,32,40,.05);
+--display:"Noto Serif KR","Source Serif 4",Georgia,serif;--body:"Noto Sans KR",-apple-system,"Segoe UI","Apple SD Gothic Neo",Roboto,sans-serif;
+--math:"STIX Two Math","Cambria Math","Latin Modern Math","Noto Serif KR",Georgia,serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}
+*{box-sizing:border-box}html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font:16px/1.75 var(--body);background:var(--bg);color:var(--fg);overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:.55rem 1rem;display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap}
+header .brand{font-family:var(--display);font-weight:600;font-size:1.05rem;color:var(--fg)}
+header nav{display:flex;gap:.9rem;flex-wrap:wrap}header nav a{color:var(--fg2);font-size:.92rem;border-bottom:2px solid transparent}header nav a:hover{text-decoration:none;color:var(--fg)}header nav a.on{color:var(--fg);border-bottom-color:var(--accent2)}
+header .right{margin-left:auto;display:flex;gap:.6rem;align-items:center}
+header .hub{display:inline-flex;align-items:center;height:30px;padding:0 .8rem;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);font-size:.84rem;font-weight:600;white-space:nowrap}header .hub:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+header .lang{font-size:.88rem;color:var(--fg2);border:1px solid var(--line);border-radius:999px;padding:.15rem .7rem}header .lang:hover{text-decoration:none;color:var(--fg)}
+.theme{border:1px solid var(--line);background:transparent;color:var(--fg2);border-radius:999px;width:30px;height:30px;cursor:pointer;font-size:.9rem;line-height:1;padding:0}
+main{max-width:980px;margin:0 auto;padding:1.5rem 1rem 4rem;min-width:0}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.3;margin:.3rem 0 .6rem;text-wrap:balance}
+h2{font-family:var(--display);font-weight:600;font-size:1.25rem;line-height:1.35;margin:2.3rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--line);text-wrap:balance}
+h3{font-size:1.02rem;line-height:1.45;margin:1.6rem 0 .4rem}
+.eyebrow{color:var(--fg3);font-size:.86rem;margin:0}
+.hero{padding:.4rem 0 .4rem}.hero h1{font-size:clamp(1.8rem,4vw,2.5rem)}.lead{color:var(--fg2);font-size:1.06rem;max-width:68ch;margin:.2rem 0 .4rem}
+.meta{display:grid;grid-template-columns:max-content 1fr;gap:.15rem .9rem;font-size:.9rem;color:var(--fg2);margin:.3rem 0 .8rem;max-width:72ch}.meta dt{color:var(--fg3)}.meta dd{margin:0}
+.sum{border:1px solid var(--line);border-left:4px solid var(--accent2);border-radius:0 10px 10px 0;background:var(--card);padding:.7rem 1.1rem .75rem;margin:.6rem 0 1.2rem;max-width:76ch;box-shadow:var(--shadow)}
+.sum dl{margin:0}.sum dt{font-weight:700;font-size:.9rem;color:var(--fg);margin-top:.45rem}.sum dt:first-child{margin-top:0}.sum dd{margin:.05rem 0 0;line-height:1.65}
+:lang(ko) p,:lang(ko) li,:lang(ko) .lead,:lang(ko) blockquote,:lang(ko) figcaption,:lang(ko) .sum dd,:lang(ko) .meta dd{word-break:keep-all;overflow-wrap:anywhere}
+.prose p,.prose ul,.prose ol,.prose blockquote{max-width:72ch}.prose p{margin:.8rem 0}.prose ul,.prose ol{padding-left:1.3rem}.prose li{margin:.3rem 0}
+blockquote{border-left:4px solid var(--accent);background:var(--bg2);border-radius:0 10px 10px 0;padding:.75rem 1.1rem;margin:.8rem 0 1rem;font-family:var(--display);font-weight:400}blockquote p{margin:0}
+code{font-size:.88em;background:var(--bg2);border-radius:4px;padding:.05rem .3rem}
+.eq{font-family:var(--math)}p.eqblock{display:flex;align-items:baseline;gap:1rem;justify-content:space-between;max-width:52ch;margin:1rem 0 1rem 1.2rem;padding:.55rem 1rem;background:var(--bg2);border-radius:8px;font-size:1.08rem}p.eqblock .eqno{color:var(--fg3);font-size:.9rem;font-family:var(--body)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.6rem 0}th,td{border-bottom:1px solid var(--line2);padding:.42rem .6rem;text-align:left;vertical-align:top}
+thead th{color:var(--fg2);font-weight:600;font-size:.84rem;border-bottom:1px solid var(--line)}tbody tr:nth-child(even){background:color-mix(in srgb,var(--bg2) 55%,transparent)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td.v{white-space:nowrap}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 .3rem;margin:.6rem 0 1rem}.wrap table{margin:0}.wrap th,.wrap td{overflow-wrap:normal;word-break:normal;min-width:4.5em}:lang(ko) .wrap td{word-break:keep-all}
+.wrap td:first-child,.wrap th:first-child{min-width:0}
+figure{margin:1.2rem 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1rem .8rem;box-shadow:var(--shadow)}
+.chart{overflow-x:auto;-webkit-overflow-scrolling:touch}.chart svg{min-width:860px}
+svg{max-width:100%;height:auto;display:block}svg text{font-family:var(--body);fill:var(--fg2);font-size:13px}svg text.ttl{fill:var(--fg);font-size:15px;font-weight:700}svg text.axt{fill:var(--fg);font-size:13px;font-weight:600}svg text.lg{font-size:12.5px}
+svg .grid{stroke:var(--grid)}svg .ax{stroke:var(--line)}svg .life{fill:var(--life)}svg .mk-first{fill:var(--mark)}svg .mk-cmp{fill:var(--card);stroke:var(--mark);stroke-width:1.6}svg .mk-base{fill:var(--accent2)}
+svg g.m:hover .mk-first,svg g.m:hover .mk-base{stroke:var(--accent);stroke-width:2}svg g.m:hover .mk-cmp{stroke:var(--accent)}
+details{margin-top:.6rem}summary{cursor:pointer;color:var(--fg2);font-size:.88rem}
+.vf{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0 .2rem;font-size:.86rem;align-items:center}.vf span{color:var(--fg3);margin-right:.2rem}
+.vf button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:.15rem .7rem;cursor:pointer}.vf button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.pn{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:2.4rem;padding-top:1rem;font-size:.92rem}.pn a[rel=next]{margin-left:auto;text-align:right}.pn small{display:block;color:var(--fg3)}
+footer{border-top:1px solid var(--line);color:var(--fg3);font-size:.82rem;padding:1.2rem;text-align:center}
+@media(max-width:640px){header{gap:.6rem}header .right{gap:.5rem;margin-left:0}main{padding:1.2rem 1rem 4rem}p.eqblock{margin-left:0}.meta{grid-template-columns:1fr}.meta dt{margin-top:.25rem}}
+
+h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,.9rem)}
+@media(min-width:900px){body{overflow-x:clip}h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,3.9rem)}.sibs{top:var(--hh,3.9rem);max-height:calc(100vh - var(--hh,3.9rem) - .8rem)}}
+.hx{margin-left:.45rem;font-family:var(--body);font-size:.8em;font-weight:400;color:var(--fg3);opacity:0;transition:opacity .15s}.hx:hover{text-decoration:none;color:var(--accent)}
+h2:hover .hx,h3:hover .hx,.hx:focus-visible{opacity:1}@media(hover:none){.hx{opacity:.6}}
+nav.toc{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:.7rem 1rem .8rem;margin:1.3rem 0 .2rem;font-size:.92rem;max-width:72ch}
+nav.toc b{display:block;font-size:.84rem;font-weight:600;color:var(--fg2);margin-bottom:.3rem}
+nav.toc ul{list-style:none;margin:0;padding:0;columns:2;column-gap:1.8rem;max-width:none}nav.toc li{margin:0;padding:.14rem 0;break-inside:avoid;line-height:1.5}
+@media(max-width:640px){nav.toc ul{columns:1}}
+.chlist{margin:.1rem 0 1rem;font-size:.92rem}.chlist summary{font-size:.92rem}.chlist summary small{color:var(--fg3);margin-left:.4rem}
+.chlist ol,.chlist .box{list-style:none;margin:.5rem 0 .4rem;padding:.6rem 1rem .7rem;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:72ch}
+.chlist li{margin:0;padding:.16rem 0;line-height:1.5}.chlist li small{color:var(--fg3);margin-left:.35rem;white-space:nowrap}
+.chlist a[aria-current]{color:var(--fg);font-weight:600}.chlist p{margin:.3rem 0 0;font-size:.88rem}
+.chlist .tree,.chlist .tree ul{list-style:none;margin:0;padding:0}.chlist .tree>li{padding:.3rem 0}.chlist .tree>li>a{font-weight:600}
+.chlist .tree ul{padding-left:1rem;font-size:.95em}.chlist .box b{display:block;margin:.7rem 0 .1rem;font-size:.84rem;font-weight:600;color:var(--fg2);border-top:1px solid var(--line2);padding-top:.6rem}
+.totoc{position:fixed;right:.9rem;bottom:.9rem;z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow)}
+.tolang{position:fixed;bottom:.9rem;right:calc(.9rem + var(--tocw,0px));z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.tolang.show{opacity:1;visibility:visible}.tolang:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.totoc:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.navjs .totoc{opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.navjs .totoc.show{opacity:1;visibility:visible}
+@media print{.totoc,.tolang,.hx{display:none}}
+</style></head><body>
+<header><a class="brand" href="index.html">Economic Classics in the Original</a><nav><a href="index.html">Home</a><a href="index.html#pages" class="on">Pages</a><a href="method.html">Method</a></nav>
+<div class="right"><a class="hub" href="https://bowonkwon.github.io/en/">All public materials</a><button id="theme" class="theme" type="button" aria-label="Theme">◑</button><a class="lang" href="../ko/smith-division-of-labour.html">한국어</a></div></header>
+<main><p class="eyebrow">Page 2 of 17 · Adam Smith</p><h1>Adam Smith, *The Wealth of Nations*, Book I, chapters 1–3: division of labor</h1><dl class="meta"><dt>Work</dt><dd>The Wealth of Nations, Book I, chapters 1–3</dd><dt>Base text</dt><dd>Cannan&#x27;s edition 1904 (based on the 5th edition, 1789)</dd><dt>Compared</dt><dd>1st edition 1776</dd></dl><aside class="sum" aria-label="Summary"><dl><dt>What this page looks at</dt><dd>The first three chapters of <em>The Wealth of Nations</em> (the effects, the cause and the limit of the division of labor), read paragraph by paragraph in the original, with five common claims set against the text.</dd><dt>What it shows</dt><dd>The pin factory's 4,800 pins a day is a calculation Smith makes inside the sentence (about twelve pounds × upwards of 4,000 pins to the pound ÷ ten men, so an approximate figure). Differing talents are described as "not upon many occasions so much the cause, as the effect of the division of labour" (I.2.4), and in chapter 2, which contains the butcher sentence, "selfish" does not occur once.</dd><dt>What to watch for</dt><dd>The verdicts concern the wording within these three chapters. On the first use of the phrase "division of labour" and on whether the story of the steam-engine boy is true, the page reports only the judgment of the editor, Cannan, and withholds a verdict (❓).</dd></dl></aside><details class="chlist"><summary>Pages <small>Page 2 of 17</small></summary><ol><li><a href="quesnay.html">1. Tableau économique — François Quesnay</a></li><li><a href="smith-division-of-labour.html" aria-current="page">2. Division of labor — Adam Smith</a> <small>you are here</small></li><li><a href="smith-price.html">3. Price — Adam Smith</a></li><li><a href="smith-invisible-hand.html">4. The invisible hand — Adam Smith</a></li><li><a href="malthus.html">5. Two ratios — Thomas Robert Malthus</a></li><li><a href="say.html">6. Outlets — Jean-Baptiste Say</a></li><li><a href="ricardo.html">7. Foreign trade — David Ricardo</a></li><li><a href="mill.html">8. Property — John Stuart Mill</a></li><li><a href="marx.html">9. The commodity — Karl Marx</a></li><li><a href="jevons.html">10. Utility and exchange — William Stanley Jevons</a></li><li><a href="menger.html">11. Theory of value — Carl Menger</a></li><li><a href="walras.html">12. Rareté — Léon Walras</a></li><li><a href="marshall.html">13. Two blades — Alfred Marshall</a></li><li><a href="pareto.html">14. Income curve — Vilfredo Pareto</a></li><li><a href="veblen.html">15. Conspicuous consumption — Thorstein Veblen</a></li><li><a href="pigou.html">16. Social net product — Arthur Cecil Pigou</a></li><li><a href="schumpeter.html">17. Creative destruction — Joseph A. Schumpeter</a></li></ol><p><a href="index.html#pages">Pages</a></p></details><div class="prose"><nav class="toc" id="toc" aria-label="On this page"><b>On this page</b><ul><li><a href="#about">What this page reads</a></li><li><a href="#structure">How the three chapters fit together</a></li><li><a href="#ch1">Chapter 1, the effects of the division of labor (1st ed. pp. 5–15)</a></li><li><a href="#ch2">Chapter 2, the principle of the division of labor (1st ed. pp. 16–20)</a></li><li><a href="#ch3">Chapter 3, the extent of the market (1st ed. pp. 21–26)</a></li><li><a href="#myths">Common claims against the original</a></li><li><a href="#editions">Edition differences: the first and the fifth editions</a></li><li><a href="#later">Later research</a></li><li><a href="#related">Related pages on this site</a></li><li><a href="#sources">Sources</a></li></ul></nav><h2 id="about">What this page reads<a class="hx" href="#about" aria-label="Link to the section ‘What this page reads’">#</a></h2>
+<p>The page reads the first three chapters of Book I of <em>The Wealth of Nations</em> (vol. 1, pp. 5–26 of the first edition of 1776) paragraph by paragraph. Chapter 1 is on the <strong>effects</strong> of the division of labor (the same number of people make more), chapter 2 on its <strong>cause</strong> (the propensity to exchange), and chapter 3 on its <strong>limit</strong> (the extent of the market). After the Introduction and Plan, these chapters open the book, and the theory of price that follows (chapters 5–7, <a href="smith-price.html">Price</a>) and the discussion of trade (Book IV, chapter 2, <a href="smith-invisible-hand.html">The invisible hand</a>) both take their conclusions as given.</p>
+<p><strong>Text used.</strong> The base edition is Edwin Cannan's of 1904. It reproduces the 5th edition (1789), the last of Smith's lifetime, and footnotes the places where the first edition differs. The text is quoted from the Econlib electronic edition. Pages of the first edition were fixed by finding each passage in the text layer of the 1776 London first edition (Strahan and Cadell; scan of the Boston Public Library copy) and reading the running page number.</p>
+<p><strong>Locators.</strong> <code>I.1.3</code> means Book I, chapter 1, paragraph 3. Paragraphs are counted from the start of each chapter of Cannan's text; the method is the same as the Glasgow Edition's, but the numbers have not been compared with it. "1st ed. pp. 6–7" refers to the pages of volume 1 of the first edition of 1776. A number such as "Cannan note 21" is the footnote number of the Econlib electronic edition, which differs from the footnote numbering of the printed book.</p>
+<p><strong>Conventions.</strong> Each passage is given in Cannan's text, followed by a commentary; since the original is English, there is no translation. Spelling follows Cannan's text ("chuses," "antient"). The first edition uses the long s (ſ) and in places spellings such as "publick," but spelling differences are not recorded separately.</p>
+<p><strong>Key terms.</strong></p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>Term</th>
+<th>Where</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>division of labour</td>
+<td>I.1.1</td>
+<td>Cannan thinks the phrase was not a familiar one at the time and names Mandeville as a likely source (note)</td>
+</tr>
+<tr>
+<td>productive powers of labour</td>
+<td>I.1.1</td>
+<td>Also in the title of Book I</td>
+</tr>
+<tr>
+<td>dexterity</td>
+<td>I.1.5–6</td>
+<td>The first advantage of the division of labor</td>
+</tr>
+<tr>
+<td>propensity to truck, barter, and exchange</td>
+<td>I.2.1</td>
+<td>The cause of the division of labor</td>
+</tr>
+<tr>
+<td>self-love / benevolence</td>
+<td>I.2.2</td>
+<td>Occur 2 and 3 times in the whole of chapter 2; "selfish" 0 times</td>
+</tr>
+<tr>
+<td>extent of the market</td>
+<td>I.3.1</td>
+<td>The title of chapter 3</td>
+</tr>
+<tr>
+<td>water-carriage / land-carriage</td>
+<td>I.3.3</td>
+<td>Compared as means of widening the market</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="structure">How the three chapters fit together<a class="hx" href="#structure" aria-label="Link to the section ‘How the three chapters fit together’">#</a></h2>
+<p>The chapters run effects → cause → limit, but the logic starts from the cause (the propensity to exchange). Smith joins the three with "consequence of," "occasions" and "limited by."</p>
+<ol>
+<li><strong>Cause: chapter 2.</strong> The division of labor comes not from wisdom but from the propensity to exchange (I.2.1). Differences of talent between occupations are, on many occasions, its result (I.2.4).</li>
+<li><strong>Effects: chapter 1.</strong> In a pin factory the same number of people make hundreds of times as much (I.1.3). The advantages are three: dexterity, saving of time, and the invention of machines (I.1.5–8). The result, in a well-governed society, is a universal opulence that reaches the lowest ranks (I.1.10–11).</li>
+<li><strong>Limit: chapter 3.</strong> The division of labor is limited by the extent of the market (I.3.1). Water-carriage widens the market (I.3.3–8).</li>
+</ol>
+<h2 id="ch1">Chapter 1, the effects of the division of labor (1st ed. pp. 5–15)<a class="hx" href="#ch1" aria-label="Link to the section ‘Chapter 1, the effects of the division of labor (1st ed. pp. 5–15)’">#</a></h2>
+<h3>The first sentence (I.1.1, 1st ed. p. 5)</h3>
+<blockquote>
+<p>The greatest improvement in the productive powers of labour, and the greater part of the skill, dexterity, and judgment with which it is any where directed, or applied, seem to have been the effects of the division of labour.</p>
+</blockquote>
+<p><strong>Commentary.</strong> The first sentence of Book I, chapter 1 is not a flat assertion; it says "seem." The first edition has "improvements" (plural) (Cannan's note; confirmed in the text layer of 1st ed. p. 5). Cannan attaches a note to "Division of Labour" in the chapter title: if the phrase was used at all before this time, it was not a familiar one, and its presence here is probably due to the passage in Mandeville's <em>Fable of the Bees</em>, part II (1729), about men who "divide and subdivide their labour." This is the editor's judgment; Mandeville's text was not compared on this page.</p>
+<h3>Why a trifling manufacture is the example (I.1.2, 1st ed. pp. 5–6)</h3>
+<blockquote>
+<p>It is commonly supposed to be carried furthest in some very trifling ones; not perhaps that it really is carried further in them than in others of more importance</p>
+</blockquote>
+<p><strong>Commentary.</strong> The reason is ease of observation. In a small trade all the workers can be gathered in one workhouse and placed "at once under the view of the spectator," while in a great one only a single branch can be seen at a time, so that the division there "has accordingly been much less observed." Smith states his criterion for choosing the example first. In a note Cannan gives another reason: the example makes it possible to exhibit the advantage of division of labor <strong>in statistical form</strong> (Cannan note 19).</p>
+<h3>The pin factory (I.1.3, 1st ed. pp. 6–7)</h3>
+<blockquote>
+<p>To take an example, therefore, from a very trifling manufacture; but one in which the division of labour has been very often taken notice of, the trade of the pin-maker … the important business of making a pin is, in this manner, divided into about eighteen distinct operations … I have seen a small manufactory of this kind where ten men only were employed … they could, when they exerted themselves, make among them about twelve pounds of pins in a day. There are in a pound upwards of four thousand pins of a middling size. Those ten persons, therefore, could make among them upwards of forty-eight thousand pins in a day. Each person, therefore, making a tenth part of forty-eight thousand pins, might be considered as making four thousand eight hundred pins in a day.</p>
+</blockquote>
+<p><strong>Commentary.</strong> Look at how the numbers are built and 4,800 turns out to be not an observation but <strong>the result of a three-step calculation.</strong> What is observed (or reported) is two things, "ten men" and "about twelve pounds" a day; "upwards of four thousand" to the pound enters as a conversion factor from general knowledge. Multiplying and dividing the three gives 48,000 and 4,800. The two "therefore"s in a row mark it. The comparison that follows is the same arithmetic: working alone, each could not have made twenty pins a day, "certainly, not the two hundred and fortieth, perhaps not the four thousand eight hundredth part" of what they now make (20 ÷ 4,800 = 1/240, recomputed).</p>
+<p>The question of source. The same paragraph holds both strands. Calling it a trade in which the division "has been very often taken notice of" is Smith's own acknowledgment that others have used the example, and "I have seen" is a statement of direct observation. On the number "eighteen distinct operations," Cannan notes that Smith's <em>Lectures</em> give the same eighteen and that the number is "doubtless taken from the <em>Encyclopédie</em>," vol. V (1755), s.v. "Épingle" (pin). The same note says that Chambers's <em>Cyclopædia</em> makes the number of operations twenty-five (Cannan note 21). In later research, Peaucelle (2006) argues by comparing wording that the pin-factory passage combines four French sources, not the <em>Encyclopédie</em> alone (from the abstract; the article itself was not compared). In short, <strong>the editor holds that the eighteen operations come from the literature ("doubtless" is his inference), and the "ten men" are Smith's own statement.</strong> The <em>Encyclopédie</em> article itself was not compared on this page.</p>
+<h3>Why agriculture is less divided (I.1.4, 1st ed. pp. 7–9)</h3>
+<blockquote>
+<p>The nature of agriculture, indeed, does not admit of so many subdivisions of labour, nor of so complete a separation of one business from another, as manufactures.</p>
+</blockquote>
+<p><strong>Commentary.</strong> The reason is the seasons. Ploughing, harrowing, sowing and reaping come round in turn through the year, so one man cannot do just one of them all the time. From this comes an international comparison. Rich countries are further ahead in manufactures than in agriculture, so that the corn of Poland, "in the same degree of goodness," is as cheap as that of France while the hardware and coarse woollens of England are "beyond all comparison superior" to those of France and cheaper too. The advantage of producing different commodities in the countries suited to them is recognized when trade is discussed in Book IV, chapter 2, but Cannan notes that Smith does not point out there that division of labor is necessary to obtain it (Cannan note 39 refers to IV.2.15).</p>
+<h3>Three advantages: dexterity, time, machines (I.1.5–8, 1st ed. pp. 9–12)</h3>
+<blockquote>
+<p>This great increase of the quantity of work which, in consequence of the division of labour, the same number of people are capable of performing, is owing to three different circumstances; first to the increase of dexterity in every particular workman; secondly, to the saving of the time which is commonly lost in passing from one species of work to another; and lastly, to the invention of a great number of machines which facilitate and abridge labour, and enable one man to do the work of many.</p>
+</blockquote>
+<p><strong>Commentary.</strong> Each advantage comes with a number or a scene.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>Advantage (paragraph)</th>
+<th>Smith's example</th>
+<th>Numbers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dexterity (I.1.6)</td>
+<td>Making nails</td>
+<td>A smith who has never made nails, scarcely above 200–300 a day (and those very bad ones); a smith used to making nails but not as his sole business, seldom more than 800–1,000; boys under twenty who have made nothing but nails, when they exerted themselves, "upwards of two thousand three hundred"</td>
+</tr>
+<tr>
+<td>Time (I.1.7)</td>
+<td>The country weaver</td>
+<td>Time lost going between loom and field; the habit of changing tools every half hour makes a man slothful</td>
+</tr>
+<tr>
+<td>Machines (I.1.8)</td>
+<td>Early steam engines</td>
+<td>The story of a boy who, wanting to play, tied the valve with a string</td>
+</tr>
+</tbody>
+</table></div>
+<p>In the nail figures Smith distinguishes two sources: 200–300 is "I am assured" (he was told), 2,300 is "I have seen." Cannan notes that the corresponding passage in the <em>Lectures</em> gives "three or four hundred" and "two thousand" (Cannan notes 28 and 29). The numbers changed between the lectures and the book.</p>
+<p>Of the steam-engine boy, Cannan writes that "this pretty story is largely, at any rate mythical," and that it appears to have grown out of a misreading of the Humphry Potter passage in Desaguliers, <em>Course of Experimental Philosophy</em>, vol. ii (1744). Potter added a catch that opened the valve automatically and raised the strokes from six, eight or ten a minute to fifteen or sixteen, and Henry Beighton took even that device away in 1718 (Cannan note 37). Desaguliers's text was not compared, so this judgment is reported as Cannan's only.</p>
+<h3>Who invents: workmen, machine makers, philosophers (I.1.8–9, 1st ed. pp. 11–13)</h3>
+<blockquote>
+<p>Many improvements have been made by the ingenuity of the makers of the machines, when to make them became the business of a peculiar trade; and some by that of those who are called philosophers or men of speculation, whose trade it is not to do any thing, but to observe every thing</p>
+</blockquote>
+<p><strong>Commentary.</strong> The sources of invention divide into three: the workmen who use the machines (I.1.8), the trade that makes them, and the philosophers. And philosophy itself is divided: "this subdivision of employment in philosophy, as well as in every other business, improves dexterity, and saves time." The branching of learning is seen as one more case of the division of labor. The three sources (improvements on the shop floor by users, improvements by makers, and the combination of principles by researchers) overlap with the distinctions drawn today in disputes over employee inventions and joint inventorship. Smith, however, says nothing about how rights should be allotted among the three.</p>
+<h3>Universal opulence and the day-laborer's coat (I.1.10–11, 1st ed. pp. 13–15)</h3>
+<blockquote>
+<p>It is the great multiplication of the productions of all the different arts, in consequence of the division of labour, which occasions, in a well-governed society, that universal opulence which extends itself to the lowest ranks of the people.</p>
+</blockquote>
+<p><strong>Commentary.</strong> The clause "in a well-governed society" should not be missed. The sentence does not say that the division of labor spreads opulence by itself; it carries the condition of a well-governed society. Paragraph 11 starts from the people whose work goes into a day-laborer's coarse woollen coat (shepherd, sorter, comber, dyer, spinner, weaver, and the miners, charcoal-burners and smiths who make their tools), runs on at length through his shirt, shoes, bed, kitchen, bread and glass window, says that all this needs "the assistance and co-operation of many thousands," and ends with the comparison that a European prince's accommodation may not exceed an industrious peasant's by as much as the peasant's exceeds that of many an African king, "the absolute master of the lives and liberties of ten thousand naked savages." Cannan thinks the paragraph was probably taken bodily from the manuscript of the lectures and names Mun, Locke and Mandeville as its basis (Cannan note 40). The final comparison is, by today's standards, an unfounded racial generalization, and it is not supported by any figures.</p>
+<h2 id="ch2">Chapter 2, the principle of the division of labor (1st ed. pp. 16–20)<a class="hx" href="#ch2" aria-label="Link to the section ‘Chapter 2, the principle of the division of labor (1st ed. pp. 16–20)’">#</a></h2>
+<h3>A propensity, not wisdom (I.2.1, 1st ed. p. 16)</h3>
+<blockquote>
+<p>This division of labour, from which so many advantages are derived, is not originally the effect of any human wisdom, which foresees and intends that general opulence to which it gives occasion. It is the necessary, though very slow and gradual, consequence of a certain propensity in human nature which has in view no such extensive utility; the propensity to truck, barter, and exchange one thing for another.</p>
+</blockquote>
+<p><strong>Commentary.</strong> The structure of unintended consequence is already in the second chapter of Book I. It is the same frame as the "invisible hand" sentence of Book IV, chapter 2 ("an end which was no part of his intention"). Cannan reads "human wisdom" as conscious regulation by the state or society and notes that the corresponding passage of the <em>Lectures</em> mentions the "law of Sesotris" (so spelled in the note), under which every man was to follow his father's employment (Cannan note 41). Where the propensity comes from (human nature, or a consequence of reason and speech) Smith sets aside: "it belongs not to our present subject to enquire" (I.2.2).</p>
+<h3>The dog and the butcher (I.2.2; the dog on 1st ed. p. 16, the butcher on p. 17)</h3>
+<blockquote>
+<p>Nobody ever saw a dog make a fair and deliberate exchange of one bone for another with another dog. … In civilized society he stands at all times in need of the cooperation and assistance of great multitudes, while his whole life is scarce sufficient to gain the friendship of a few persons. … It is not from the benevolence of the butcher, the brewer, or the baker, that we expect our dinner, but from their regard to their own interest. We address ourselves, not to their humanity but to their self-love, and never talk to them of our own necessities but of their advantages. Nobody but a beggar chuses to depend chiefly upon the benevolence of his fellow-citizens.</p>
+</blockquote>
+<p><strong>Commentary.</strong> The butcher sentence stands in the middle of the paragraph, and before it comes <strong>the reason why benevolence cannot be relied on.</strong> Cooperation must come from great multitudes, while friendship can be won from only a few. Cooperation with many strangers is therefore obtained by appealing to their interest, that is, by bargain: "Give me that which I want, and you shall have this which you want, is the meaning of every such offer." The sentence does not praise selfishness; it describes <strong>the form cooperation takes among strangers.</strong> In the whole chapter "self-love" occurs 2 times, "benevolence" 3 times, and "selfish" not once. The beggar who follows points the same way: even a beggar buys food with the money one man gives him and exchanges the old clothes another gives him for other clothes, lodging, food or money, to supply his occasional wants. Cannan notes that the paragraph is repeated from the <em>Lectures</em> and is founded on Mandeville's <em>Fable of the Bees</em>, part II (Cannan note 44). Cannan's note on the dog sentence is short: "It is by no means clear what object there could be in exchanging one bone for for another" (Cannan note 42). It is a rare place where the editor mocks the author's example.</p>
+<h3>Differences of talent are effect, not cause (I.2.3–4, 1st ed. pp. 18–19)</h3>
+<blockquote>
+<p>The difference of natural talents in different men is, in reality, much less than we are aware of; and the very different genius which appears to distinguish men of different professions, when grown up to maturity, is not upon many occasions so much the cause, as the effect of the division of labour. The difference between the most dissimilar characters, between a philosopher and a common street porter, for example, seems to arise not so much from nature, as from habit, custom, and education.</p>
+</blockquote>
+<p><strong>Commentary.</strong> Read alone, the story of the tribe of hunters in paragraph 3 (the man who makes bows and arrows best ends up a kind of armourer) looks like a theory of allocation by talent: the one who does it best takes the job. Paragraph 4 blocks that reading at once. The two, "for the first six or eight years of their existence, they were perhaps, very much alike"; they are put to different occupations around that age, the difference widens, and at last "the vanity of the philosopher is willing to acknowledge scarce any resemblance." Cannan sees this as directed against Harris (<em>Money and Coins</em>), who stressed differences of talent, and as in accordance with Hume's view that men are nearly equal before education (Cannan note 46). In the note at the end of chapter 1 he also remarks that the advantage of division of labor in allowing workers to be placed by qualities not acquired by education, such as age, sex and size, is "in part ignored and in part denied" in this passage (Cannan note 39). According to Cannan, "perhaps" was omitted in the 2nd and 3rd editions and restored in the errata to the 4th (Cannan note 47). It is there on p. 19 of the first edition.</p>
+<p>Paragraph 5 closes the contrast with breeds of dog. A philosopher and a porter differ less than a mastiff and a greyhound, but the dogs' different talents, for want of exchange, cannot be brought into a "common stock." Human talents become a common stock through exchange. The gain from the division of labor, in other words, comes not from the size of talents but <strong>from whether exchange can combine them.</strong></p>
+<h2 id="ch3">Chapter 3, the extent of the market (1st ed. pp. 21–26)<a class="hx" href="#ch3" aria-label="Link to the section ‘Chapter 3, the extent of the market (1st ed. pp. 21–26)’">#</a></h2>
+<h3>The proposition (I.3.1, 1st ed. p. 21)</h3>
+<blockquote>
+<p>As it is the power of exchanging that gives occasion to the division of labour, so the extent of this division must always be limited by the extent of that power, or, in other words, by the extent of the market.</p>
+</blockquote>
+<p><strong>Commentary.</strong> The conclusion of chapter 2 is turned directly into a proposition about the limit. In 1951 Stigler published an article that takes this sentence as its title ("The Division of Labor is Limited by the Extent of the Market") (bibliography checked; the content of the article was not compared).</p>
+<h3>The porter and the nailer (I.3.2, 1st ed. pp. 21–22)</h3>
+<blockquote>
+<p>Such a workman at the rate of a thousand nails a day, and three hundred working days in the year, will make three hundred thousand nails in the year. But in such a situation it would be impossible to dispose of one thousand, that is, of one day's work in the year.</p>
+</blockquote>
+<p><strong>Commentary.</strong> The scene is a remote village in the Scottish Highlands. A porter can make a living only in a great town, and a country carpenter is also joiner, cabinet-maker and wheelwright. The arithmetic (1,000 × 300 = 300,000) is right, and the point is that, since not even a thousand could be sold in a year, capacity exceeds what can be sold more than 300 times over (300,000 ÷ 1,000 = 300, recomputed). In chapter 1 the boys who made nothing but nails could make, when they exerted themselves, upwards of 2,300 a day; here Smith takes 1,000 a day, a conservative figure.</p>
+<h3>Waggon against ship (I.3.3, 1st ed. pp. 22–23)</h3>
+<blockquote>
+<p>A broad-wheeled waggon, attended by two men, and drawn by eight horses, in about six weeks time carries and brings back between London and Edinburgh near four ton weight of goods. In about the same time a ship navigated by six or eight men, and sailing between the ports of London and Leith, frequently carries and brings back two hundred ton weight of goods.</p>
+</blockquote>
+<p><strong>Commentary.</strong> These are the only figures in the chapter worth putting in a table. The table compares what it takes to carry 200 tons.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Land-carriage (waggon)</th>
+<th>Water-carriage (ship)</th>
+<th>Ratio of men (recomputed)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Goods</td>
+<td>About 4 tons a waggon → 50 waggons for 200 tons</td>
+<td>200 tons</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Men</td>
+<td>2 a waggon → 100 men</td>
+<td>6–8 men</td>
+<td>12.5–16.7 : 1</td>
+</tr>
+<tr>
+<td>Horses</td>
+<td>8 a waggon → 400 horses</td>
+<td>None</td>
+<td>—</td>
+</tr>
+<tr>
+<td>One round trip</td>
+<td>About 6 weeks</td>
+<td>About 6 weeks</td>
+<td>Taken as the same time</td>
+</tr>
+</tbody>
+</table></div>
+<p>The fifty waggons, hundred men and four hundred horses are Smith's own approximate calculation in the text, taking "near four ton" as four tons (200 ÷ 4 = 50, 50 × 2 = 100, 50 × 8 = 400), and on recomputation they are right. The last column is how many men on the waggon side correspond to each man working the ship (100 ÷ 8 = 12.5, 100 ÷ 6 ≒ 16.7). The difference in wear of the ship and in insurance (which Smith mentions separately) is left out. Cannan writes that the superiority of carriage by sea is here considerably less than in the <em>Lectures</em> "but is still probably exaggerated," and cites Playfair's edition of 1805, which says a waggon of this kind could carry eight tons (with the proviso that allowance must be made for 30 years of road improvement; Cannan note 49). At eight tons, the ratio of men falls by half (6.3–8.3 : 1) (recomputed).</p>
+<h3>The Mediterranean, Egypt, Bengal and China, and Africa (I.3.4–8, 1st ed. pp. 23–26)</h3>
+<blockquote>
+<p>It is remarkable that neither the antient Egyptians, nor the Indians, nor the Chinese, encouraged foreign commerce, but seem all to have derived their great opulence from this inland navigation.</p>
+</blockquote>
+<p><strong>Commentary.</strong> The extent of the market is not the same as a nation's borders. Where rivers and canals are dense, a wide market arises without foreign trade. Conversely, a river that does not break into many branches or canals and runs into another territory before it reaches the sea can never carry much commerce, because the nations holding that territory can obstruct the way to the sea. The navigation of the Danube is of very little use to Bavaria, Austria and Hungary compared with what it would be if any one of them held its whole course (I.3.8). In the chapter's account of the history of civilization the editor points out two errors. On the passage saying that the Mediterranean has no tides and only waves raised by the wind, Cannan notes that "this shows a curious belief in the wave-producing capacity of the tides" (Cannan note 54); on the passage saying that the rivers of Siberia are too far apart, he corrects that the real difficulty is that their mouths are all in the Arctic Sea (Cannan note 57). On the dates of the ancient civilizations, Smith himself adds the proviso that their great antiquity "is not authenticated by any histories" of assured authority (I.3.7).</p>
+<h2 id="myths">Common claims against the original<a class="hx" href="#myths" aria-label="Link to the section ‘Common claims against the original’">#</a></h2>
+<p>Verdict symbols: ✅ matches the original · ⚠️ only partly right, or a qualification in the original is dropped · ❌ contrary to the original, or without basis in it · ❓ not judged on the material of this page. The "Edition" column states whether the quoted sentences are the same in the first edition (1776) and in Cannan's edition (based on the 5th edition, 1789).</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>No.</th>
+<th>Common claim</th>
+<th>Original (location)</th>
+<th>Edition</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Smith counted the pin factory's 4,800 himself / or copied the number from the <em>Encyclopédie</em></td>
+<td>The same paragraph has both "very often taken notice of" and "I have seen a small manufactory … ten men." 4,800 is a calculated value, from "ten men only" and "about twelve pounds of pins in a day" (a statement) multiplied and divided by "upwards of four thousand pins" to the pound (a conversion). That the 18 operations come from the <em>Encyclopédie</em> article "Épingle" is the judgment of the editor, Cannan (I.1.3, 1st ed. vol. 1 pp. 6–7, Cannan note 21)</td>
+<td>The 1st edition pp. 6–7 and Cannan's edition are the same in these sentences (no first-edition variant marked in Cannan's notes; "about eighteen," "I have seen" and "four thousand eight hundred" confirmed in the first-edition text layer)</td>
+<td>⚠️ The either-or does not hold. The number is a calculation, and the sources mix literature and statement</td>
+</tr>
+<tr>
+<td>2</td>
+<td>The division of labor arises because people are born with different talents</td>
+<td>"is not upon many occasions so much the cause, as the effect of the division of labour" (I.2.4, 1st ed. vol. 1 p. 19)</td>
+<td>The quoted sentence is the same in the first edition and Cannan's. In the same paragraph "perhaps" was dropped in the 2nd and 3rd editions and restored by the errata to the 4th (Cannan note 47), and the comma after it is in Cannan's edition only</td>
+<td>❌ The original runs the other way. Differences of talent are, on many occasions, the effect of the division of labor</td>
+</tr>
+<tr>
+<td>3</td>
+<td>The butcher sentence is a eulogy of selfishness</td>
+<td>The word it is contrasted with is "benevolence," and the reason given is that cooperation is needed from great multitudes while friendship can be won from only a few. "selfish" occurs 0 times in the whole chapter (I.2.2, 1st ed. vol. 1 p. 17)</td>
+<td>The words quoted are the same in the first edition and Cannan's (1st ed. p. 17 checked). There are differences of spelling and punctuation ("co-operation"/"cooperation," "ourselves not"/"ourselves, not")</td>
+<td>❌ The sentence describes cooperation among many strangers taking the form of a bargain: the one who wants a dinner has to show the other what the other stands to gain. There is no sentence in this chapter judging selfishness to be good</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Smith coined the phrase "division of labour"</td>
+<td>Cannan: if used at all before this time, the phrase was not a familiar one, and its source is probably Mandeville's <em>Fable of the Bees</em>, part II (1729), "divide and subdivide their labour" (Cannan note 16)</td>
+<td>Editor's note in Cannan's edition</td>
+<td>❓ Mandeville's text and uses before 1776 were not compared</td>
+</tr>
+<tr>
+<td>5</td>
+<td>A great improvement in the steam engine came from a boy who, wanting to play, tied the valve with a string</td>
+<td>Smith's text says so (I.1.8, 1st ed. vol. 1 p. 12). Cannan calls the story "largely, at any rate mythical" and traces it to a misreading of the Humphry Potter passage in Desaguliers (1744) (Cannan note 37)</td>
+<td>The words of the anecdote are the same in the first edition and Cannan's; earlier in the same paragraph there are variants marked by Cannan notes 33–35 (1st ed. "machines employed" → "machines made use of," and others). The verdict rests on the editor's note in Cannan's edition</td>
+<td>❓ Desaguliers's text was not compared. Confirmed only that Smith wrote it</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="editions">Edition differences: the first and the fifth editions<a class="hx" href="#editions" aria-label="Link to the section ‘Edition differences: the first and the fifth editions’">#</a></h2>
+<p>The first-edition variants marked in Cannan's notes in these three chapters are mostly at the level of words and word order. One, the sentence on French silks, changes the reason given (see the table).</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>Location</th>
+<th>1st edition 1776</th>
+<th>Cannan's edition (based on the 5th, 1789)</th>
+<th>Basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>I.1.1, first sentence</td>
+<td>"improvements"</td>
+<td>"improvement"</td>
+<td>Cannan's note; text layer of 1st ed. p. 5</td>
+</tr>
+<tr>
+<td>I.1.8, earlier in the steam-engine paragraph</td>
+<td>"machines employed"</td>
+<td>"machines made use of"</td>
+<td>Cannan notes 33–35</td>
+</tr>
+<tr>
+<td>I.2.4, paragraph on talents</td>
+<td>"perhaps" present (1st ed. p. 19)</td>
+<td>"perhaps" present: dropped in the 2nd and 3rd editions, restored by the errata to the 4th</td>
+<td>Cannan note 47</td>
+</tr>
+<tr>
+<td>Chapter 2</td>
+<td>"intirely"</td>
+<td>"entirely": not a difference of editions but the editor's correction. All of eds. 1–5 misprint "intirely"</td>
+<td>Cannan note 43</td>
+</tr>
+<tr>
+<td>I.1.2</td>
+<td>"Though in them"</td>
+<td>"Though in such manufactures"</td>
+<td>Cannan's note</td>
+</tr>
+<tr>
+<td>I.1.4, the sentence on French silks</td>
+<td>"because the silk manufacture does not suit the climate of England"</td>
+<td>"because the silk manufacture, at least under the present high duties upon the importation of raw silk, does not so well suit the climate of England as that of France": the flat statement that the climate does not suit becomes a comparison with France under the duties on raw silk</td>
+<td>Cannan's note</td>
+</tr>
+</tbody>
+</table></div>
+<p>This page fixed the pages by finding, in the first-edition text layer, the sentences in the table of common claims and the opening words of each paragraph; it did not compare the text word by word throughout.</p>
+<h2 id="later">Later research<a class="hx" href="#later" aria-label="Link to the section ‘Later research’">#</a></h2>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>Smith (1776)</th>
+<th>Later research</th>
+<th>Range checked</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Source of the pin-factory passage (I.1.3)</td>
+<td>Peaucelle (2006) compares, phrase by phrase, four French sources on pin making (the <em>Encyclopédie</em> and three others) and argues that Smith combined them</td>
+<td>Abstract only. The article itself was not compared</td>
+</tr>
+<tr>
+<td>The division of labor is limited by the extent of the market (I.3.1)</td>
+<td>Stigler (1951) published an article with this sentence as its title</td>
+<td>Bibliography only. The content of the article was not compared</td>
+</tr>
+</tbody>
+</table></div>
+<p>Empirical studies measuring the relation between market size and specialization are not taken up on this page. Most of the claims of these three chapters can, however, be checked <strong>for the internal consistency of the figures Smith himself gives.</strong> The pins (48,000 ÷ 10 = 4,800, 20/4,800 = 1/240), the nails (1,000 × 300 = 300,000) and the carriage (50 waggons, 100 men, 400 horses) all recompute correctly. What fails is not the arithmetic but the premises (the load of a waggon, the steam-engine story), and the one who pointed them out was the editor.</p>
+<h2 id="related">Related pages on this site<a class="hx" href="#related" aria-label="Link to the section ‘Related pages on this site’">#</a></h2>
+<ul>
+<li><a href="smith-price.html">Smith, <em>The Wealth of Nations</em>, Book I, chapters 5–7: price</a></li>
+<li><a href="smith-invisible-hand.html">Smith, <em>The Wealth of Nations</em>, Book IV, chapter 2: the invisible hand</a></li>
+<li><a href="method.html">How the editions were chosen</a></li>
+</ul>
+<h2 id="sources">Sources<a class="hx" href="#sources" aria-label="Link to the section ‘Sources’">#</a></h2>
+<p><strong>Texts</strong>
+- Adam Smith, <em>An Inquiry into the Nature and Causes of the Wealth of Nations</em>, ed. Edwin Cannan, London: Methuen, 1904 (based on the 5th edition, 1789). Library of Economics and Liberty (Econlib, Liberty Fund) electronic edition, Book I, chapters 1–3 — <a href="https://www.econlib.org/library/Smith/smWN.html?chapter_num=4">https://www.econlib.org/library/Smith/smWN.html?chapter_num=4</a> · <code>chapter_num=5</code> · <code>chapter_num=6</code>. The Econlib bibliographic page: "The text of this edition is in the public domain." This page takes only the text and Cannan's notes.
+- Adam Smith, <em>An Inquiry into the Nature and Causes of the Wealth of Nations</em>, vol. 1, London: W. Strahan and T. Cadell, 1776 (1st edition). Scan of the Boston Public Library copy, Internet Archive — <a href="https://archive.org/details/inquiryintonatur01smit_0">https://archive.org/details/inquiryintonatur01smit_0</a> . Pages of the first edition were fixed by finding passages in the scan's text layer and reading the running page number. Vol. 1, pp. 5–26.</p>
+<p><strong>Later research</strong>
+- Peaucelle, J.-L. (2006). Adam Smith's use of multiple references for his pin making example. <em>European Journal of the History of Economic Thought</em> 13(4): 489–512. doi:10.1080/09672560601025829 — bibliography and abstract checked.
+- Stigler, G. J. (1951). The Division of Labor is Limited by the Extent of the Market. <em>Journal of Political Economy</em> 59(3): 185–193. doi:10.1086/257075 — bibliography checked.</p>
+<p><strong>Not checked</strong>
+- The <em>Encyclopédie</em>, vol. V (1755), article "Épingle"; Chambers's <em>Cyclopædia</em>, article "Pin"; Mandeville's <em>Fable of the Bees</em>, part II; Desaguliers's <em>Course of Experimental Philosophy</em>, vol. ii (1744). All are given only as Cannan's notes describe them.
+- The corresponding passages of the <em>Lectures</em>.
+- The text of Peaucelle (2006) and of Stigler (1951).
+- Whether the paragraph numbers agree with the Glasgow numbering.</p><a class="totoc" href="#toc" aria-label="Back to the section list of this page">↑ Contents</a></div><nav class="pn"><a rel="prev" href="quesnay.html"><small>Previous</small>Tableau économique — François Quesnay</a><a rel="next" href="smith-price.html"><small>Next</small>Price — Adam Smith</a></nav></main>
+<footer>Economic Classics in the Original · Version 1.0 · built 2026-12-04 · <a href="https://github.com/BowonKwon/Economic-Classics-Original">GitHub</a> · All public materials <a href="https://bowonkwon.github.io/en/">bowonkwon.github.io</a></footer>
+<script>(function(){var k="eco-theme",r=document.documentElement,b=document.getElementById("theme");function ap(v){if(v)r.setAttribute("data-theme",v);else r.removeAttribute("data-theme");if(b)b.textContent=v==="dark"?"\u263E":v==="light"?"\u2600":"\u25D1"}var cur="";try{cur=localStorage.getItem(k)||""}catch(e){}ap(cur);if(b)b.addEventListener("click",function(){cur=cur===""?"light":cur==="light"?"dark":"";try{if(cur)localStorage.setItem(k,cur);else localStorage.removeItem(k)}catch(e){}ap(cur)})})();
+(function(){var f=document.querySelector(".vf");if(!f)return;f.hidden=false;var rows=document.querySelectorAll("#mt tbody tr");f.addEventListener("click",function(e){var t=e.target.closest("button");if(!t)return;var v=t.getAttribute("data-v");f.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===t?"true":"false")});rows.forEach(function(r){r.hidden=!!v&&r.getAttribute("data-v")!==v})})})();(function(){var d=document,r=d.documentElement,h=d.querySelector("header"),SF=900,m=SF&&window.matchMedia?matchMedia("(min-width:"+SF+"px)"):null;r.classList.add("navjs");function gap(){var on=h&&m&&m.matches&&window.CSS&&CSS.supports&&CSS.supports("overflow-x","clip");r.style.setProperty("--hh",on?(h.offsetHeight+12)+"px":".9rem")}gap();addEventListener("resize",gap);addEventListener("load",gap);var c=d.querySelector("nav.toc"),p=d.querySelector(".totoc");function pill(){p.classList.toggle("show",c.getBoundingClientRect().bottom<0)}if(c&&p){addEventListener("scroll",pill,{passive:true});addEventListener("resize",pill);pill()}var hl=d.querySelector("header a.lang,header .lang a");if(h&&hl){var fl=d.createElement("a");fl.className="tolang";fl.href=hl.getAttribute("href");fl.textContent=hl.textContent;d.body.appendChild(fl);function lp(){var off=h.getBoundingClientRect().bottom<0;fl.classList.toggle("show",off);r.style.setProperty("--tocw",p&&p.classList.contains("show")?(p.offsetWidth+8)+"px":"0px")}addEventListener("scroll",lp,{passive:true});addEventListener("resize",lp);lp()}var ls=d.querySelectorAll("header a.lang,header .lang a,a.tolang");for(var i=0;i<ls.length;i++)(function(l){l.addEventListener("click",function(){if(location.hash&&(l.getAttribute("href")||"").indexOf("http")!==0)l.href=l.href.split("#")[0]+location.hash})})(ls[i])})();</script></body></html>

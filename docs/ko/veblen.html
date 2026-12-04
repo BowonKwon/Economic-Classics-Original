@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>과시적 여가·과시적 소비·값비쌈의 취향 (소스타인 베블런) — 원전으로 읽는 경제사상사</title><meta name="description" content="베블런 『유한계급론』 초판(1899)의 1장(정의)·3장 「과시적 여가」·4장 「과시적 소비」·6장 「취향의 금전적 기준」을 영어 원문으로 읽고, 값·수요에 관한 문장이 초판 전체에 있는지 세어 통념 세 줄을 원문과 맞대 본다.">
+<script>(function(){var k="eco-theme";try{var q=new URLSearchParams(location.search).get("theme");if(q==="light"||q==="dark"){localStorage.setItem(k,q)}else if(q==="auto"){localStorage.removeItem(k)}var v=localStorage.getItem(k);if(v)document.documentElement.setAttribute("data-theme",v)}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8f7f3;--bg2:#efede6;--card:#ffffff;--line:#ddd9cf;--line2:#ebe7df;--fg:#1d1f24;--fg2:#565a63;--fg3:#7d818b;--accent:#285f86;--accent2:#9a5a2c;--mark:#1d1f24;--life:#c9d6e0;--grid:#e7e3da;--shadow:0 1px 2px rgba(30,32,40,.05),0 6px 18px rgba(30,32,40,.05);
+--display:"Noto Serif KR","Source Serif 4",Georgia,serif;--body:"Noto Sans KR",-apple-system,"Segoe UI","Apple SD Gothic Neo",Roboto,sans-serif;
+--math:"STIX Two Math","Cambria Math","Latin Modern Math","Noto Serif KR",Georgia,serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}
+*{box-sizing:border-box}html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font:16px/1.75 var(--body);background:var(--bg);color:var(--fg);overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:.55rem 1rem;display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap}
+header .brand{font-family:var(--display);font-weight:600;font-size:1.05rem;color:var(--fg)}
+header nav{display:flex;gap:.9rem;flex-wrap:wrap}header nav a{color:var(--fg2);font-size:.92rem;border-bottom:2px solid transparent}header nav a:hover{text-decoration:none;color:var(--fg)}header nav a.on{color:var(--fg);border-bottom-color:var(--accent2)}
+header .right{margin-left:auto;display:flex;gap:.6rem;align-items:center}
+header .hub{display:inline-flex;align-items:center;height:30px;padding:0 .8rem;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);font-size:.84rem;font-weight:600;white-space:nowrap}header .hub:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+header .lang{font-size:.88rem;color:var(--fg2);border:1px solid var(--line);border-radius:999px;padding:.15rem .7rem}header .lang:hover{text-decoration:none;color:var(--fg)}
+.theme{border:1px solid var(--line);background:transparent;color:var(--fg2);border-radius:999px;width:30px;height:30px;cursor:pointer;font-size:.9rem;line-height:1;padding:0}
+main{max-width:980px;margin:0 auto;padding:1.5rem 1rem 4rem;min-width:0}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.3;margin:.3rem 0 .6rem;text-wrap:balance}
+h2{font-family:var(--display);font-weight:600;font-size:1.25rem;line-height:1.35;margin:2.3rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--line);text-wrap:balance}
+h3{font-size:1.02rem;line-height:1.45;margin:1.6rem 0 .4rem}
+.eyebrow{color:var(--fg3);font-size:.86rem;margin:0}
+.hero{padding:.4rem 0 .4rem}.hero h1{font-size:clamp(1.8rem,4vw,2.5rem)}.lead{color:var(--fg2);font-size:1.06rem;max-width:68ch;margin:.2rem 0 .4rem}
+.meta{display:grid;grid-template-columns:max-content 1fr;gap:.15rem .9rem;font-size:.9rem;color:var(--fg2);margin:.3rem 0 .8rem;max-width:72ch}.meta dt{color:var(--fg3)}.meta dd{margin:0}
+.sum{border:1px solid var(--line);border-left:4px solid var(--accent2);border-radius:0 10px 10px 0;background:var(--card);padding:.7rem 1.1rem .75rem;margin:.6rem 0 1.2rem;max-width:76ch;box-shadow:var(--shadow)}
+.sum dl{margin:0}.sum dt{font-weight:700;font-size:.9rem;color:var(--fg);margin-top:.45rem}.sum dt:first-child{margin-top:0}.sum dd{margin:.05rem 0 0;line-height:1.65}
+:lang(ko) p,:lang(ko) li,:lang(ko) .lead,:lang(ko) blockquote,:lang(ko) figcaption,:lang(ko) .sum dd,:lang(ko) .meta dd{word-break:keep-all;overflow-wrap:anywhere}
+.prose p,.prose ul,.prose ol,.prose blockquote{max-width:72ch}.prose p{margin:.8rem 0}.prose ul,.prose ol{padding-left:1.3rem}.prose li{margin:.3rem 0}
+blockquote{border-left:4px solid var(--accent);background:var(--bg2);border-radius:0 10px 10px 0;padding:.75rem 1.1rem;margin:.8rem 0 1rem;font-family:var(--display);font-weight:400}blockquote p{margin:0}
+code{font-size:.88em;background:var(--bg2);border-radius:4px;padding:.05rem .3rem}
+.eq{font-family:var(--math)}p.eqblock{display:flex;align-items:baseline;gap:1rem;justify-content:space-between;max-width:52ch;margin:1rem 0 1rem 1.2rem;padding:.55rem 1rem;background:var(--bg2);border-radius:8px;font-size:1.08rem}p.eqblock .eqno{color:var(--fg3);font-size:.9rem;font-family:var(--body)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.6rem 0}th,td{border-bottom:1px solid var(--line2);padding:.42rem .6rem;text-align:left;vertical-align:top}
+thead th{color:var(--fg2);font-weight:600;font-size:.84rem;border-bottom:1px solid var(--line)}tbody tr:nth-child(even){background:color-mix(in srgb,var(--bg2) 55%,transparent)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td.v{white-space:nowrap}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 .3rem;margin:.6rem 0 1rem}.wrap table{margin:0}.wrap th,.wrap td{overflow-wrap:normal;word-break:normal;min-width:4.5em}:lang(ko) .wrap td{word-break:keep-all}
+.wrap td:first-child,.wrap th:first-child{min-width:0}
+figure{margin:1.2rem 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1rem .8rem;box-shadow:var(--shadow)}
+.chart{overflow-x:auto;-webkit-overflow-scrolling:touch}.chart svg{min-width:860px}
+svg{max-width:100%;height:auto;display:block}svg text{font-family:var(--body);fill:var(--fg2);font-size:13px}svg text.ttl{fill:var(--fg);font-size:15px;font-weight:700}svg text.axt{fill:var(--fg);font-size:13px;font-weight:600}svg text.lg{font-size:12.5px}
+svg .grid{stroke:var(--grid)}svg .ax{stroke:var(--line)}svg .life{fill:var(--life)}svg .mk-first{fill:var(--mark)}svg .mk-cmp{fill:var(--card);stroke:var(--mark);stroke-width:1.6}svg .mk-base{fill:var(--accent2)}
+svg g.m:hover .mk-first,svg g.m:hover .mk-base{stroke:var(--accent);stroke-width:2}svg g.m:hover .mk-cmp{stroke:var(--accent)}
+details{margin-top:.6rem}summary{cursor:pointer;color:var(--fg2);font-size:.88rem}
+.vf{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0 .2rem;font-size:.86rem;align-items:center}.vf span{color:var(--fg3);margin-right:.2rem}
+.vf button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:.15rem .7rem;cursor:pointer}.vf button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.pn{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:2.4rem;padding-top:1rem;font-size:.92rem}.pn a[rel=next]{margin-left:auto;text-align:right}.pn small{display:block;color:var(--fg3)}
+footer{border-top:1px solid var(--line);color:var(--fg3);font-size:.82rem;padding:1.2rem;text-align:center}
+@media(max-width:640px){header{gap:.6rem}header .right{gap:.5rem;margin-left:0}main{padding:1.2rem 1rem 4rem}p.eqblock{margin-left:0}.meta{grid-template-columns:1fr}.meta dt{margin-top:.25rem}}
+
+h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,.9rem)}
+@media(min-width:900px){body{overflow-x:clip}h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,3.9rem)}.sibs{top:var(--hh,3.9rem);max-height:calc(100vh - var(--hh,3.9rem) - .8rem)}}
+.hx{margin-left:.45rem;font-family:var(--body);font-size:.8em;font-weight:400;color:var(--fg3);opacity:0;transition:opacity .15s}.hx:hover{text-decoration:none;color:var(--accent)}
+h2:hover .hx,h3:hover .hx,.hx:focus-visible{opacity:1}@media(hover:none){.hx{opacity:.6}}
+nav.toc{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:.7rem 1rem .8rem;margin:1.3rem 0 .2rem;font-size:.92rem;max-width:72ch}
+nav.toc b{display:block;font-size:.84rem;font-weight:600;color:var(--fg2);margin-bottom:.3rem}
+nav.toc ul{list-style:none;margin:0;padding:0;columns:2;column-gap:1.8rem;max-width:none}nav.toc li{margin:0;padding:.14rem 0;break-inside:avoid;line-height:1.5}
+@media(max-width:640px){nav.toc ul{columns:1}}
+.chlist{margin:.1rem 0 1rem;font-size:.92rem}.chlist summary{font-size:.92rem}.chlist summary small{color:var(--fg3);margin-left:.4rem}
+.chlist ol,.chlist .box{list-style:none;margin:.5rem 0 .4rem;padding:.6rem 1rem .7rem;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:72ch}
+.chlist li{margin:0;padding:.16rem 0;line-height:1.5}.chlist li small{color:var(--fg3);margin-left:.35rem;white-space:nowrap}
+.chlist a[aria-current]{color:var(--fg);font-weight:600}.chlist p{margin:.3rem 0 0;font-size:.88rem}
+.chlist .tree,.chlist .tree ul{list-style:none;margin:0;padding:0}.chlist .tree>li{padding:.3rem 0}.chlist .tree>li>a{font-weight:600}
+.chlist .tree ul{padding-left:1rem;font-size:.95em}.chlist .box b{display:block;margin:.7rem 0 .1rem;font-size:.84rem;font-weight:600;color:var(--fg2);border-top:1px solid var(--line2);padding-top:.6rem}
+.totoc{position:fixed;right:.9rem;bottom:.9rem;z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow)}
+.tolang{position:fixed;bottom:.9rem;right:calc(.9rem + var(--tocw,0px));z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.tolang.show{opacity:1;visibility:visible}.tolang:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.totoc:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.navjs .totoc{opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.navjs .totoc.show{opacity:1;visibility:visible}
+@media print{.totoc,.tolang,.hx{display:none}}
+</style></head><body>
+<header><a class="brand" href="index.html">원전으로 읽는 경제사상사</a><nav><a href="index.html">처음</a><a href="index.html#pages" class="on">면</a><a href="method.html">방법</a></nav>
+<div class="right"><a class="hub" href="https://bowonkwon.github.io/">공개 자료 허브</a><button id="theme" class="theme" type="button" aria-label="테마">◑</button><a class="lang" href="../en/veblen.html">English</a></div></header>
+<main><p class="eyebrow">17면 가운데 15번째 · 소스타인 베블런</p><h1>소스타인 베블런 『유한계급론』 — 과시적 소비</h1><dl class="meta"><dt>저작</dt><dd>『유한계급론』 1899 1·3·4·6장</dd><dt>기준 본문</dt><dd>초판 1899</dd><dt>대조</dt><dd>1908 재쇄 · 1919 Huebsch 재쇄(1912 새 판 계열)</dd></dl><aside class="sum" aria-label="요약"><dl><dt>무엇을 보는 면인가</dt><dd>베블런 『유한계급론』 초판(1899)의 1장(정의)·3장 「과시적 여가」·4장 「과시적 소비」·6장 「취향의 금전적 기준」을 영어 원문으로 읽고, 값·수요에 관한 문장이 초판 전체에 있는지 세어 통념 세 줄을 원문과 맞대 본다.</dd><dt>무엇이 보이는가</dt><dd>「값이 오를수록 수요가 는다」는 명제는 초판에 없다. 전권에서 「price」로 시작하는 낱말은 두 번(130·156면)이고, 「demand」로 시작하는 낱말 26개는 모두 「요구」나 노동 수요(90면)를 말한다. 베블런이 쓴 것은 값비쌈이 아름다움과 쓸모의 판단 속에 섞여 든다는 서술이다(「a beautiful article which is not expensive is accounted not beautiful」, 132면).</dd><dt>조심할 것</dt><dd>같은 장은 소비자가 필요한 쓸모를 「as advantageous a bargain as may be」로 구하려 한다는 한정도 둔다(158면). 「conspicuous consumption」을 베블런이 만들었는지는 이 책 바깥의 용례를 찾아야 해서 판정하지 않았다.</dd></dl></aside><details class="chlist"><summary>면 목록 <small>17면 가운데 15번째</small></summary><ol><li><a href="quesnay.html">1. 경제표 — 프랑수아 케네</a></li><li><a href="smith-division-of-labour.html">2. 분업 — 애덤 스미스</a></li><li><a href="smith-price.html">3. 가격 — 애덤 스미스</a></li><li><a href="smith-invisible-hand.html">4. 보이지 않는 손 — 애덤 스미스</a></li><li><a href="malthus.html">5. 두 비율 — 토머스 로버트 맬서스</a></li><li><a href="say.html">6. 판로 — 장바티스트 세이</a></li><li><a href="ricardo.html">7. 외국 무역 — 데이비드 리카도</a></li><li><a href="mill.html">8. 소유 — 존 스튜어트 밀</a></li><li><a href="marx.html">9. 상품 — 카를 마르크스</a></li><li><a href="jevons.html">10. 효용과 교환 — 윌리엄 스탠리 제번스</a></li><li><a href="menger.html">11. 가치론 — 카를 멩거</a></li><li><a href="walras.html">12. 라레테 — 레옹 왈라스</a></li><li><a href="marshall.html">13. 가위의 두 날 — 앨프리드 마셜</a></li><li><a href="pareto.html">14. 소득 곡선 — 빌프레도 파레토</a></li><li><a href="veblen.html" aria-current="page">15. 과시적 소비 — 소스타인 베블런</a> <small>지금 읽는 면</small></li><li><a href="pigou.html">16. 사회적 순생산물 — 아서 세실 피구</a></li><li><a href="schumpeter.html">17. 창조적 파괴 — 조지프 슘페터</a></li></ol><p><a href="index.html#pages">면 목록</a></p></details><div class="prose"><nav class="toc" id="toc" aria-label="이 면의 절"><b>이 면의 절</b><ul><li><a href="#about">이 면에서 읽는 것</a></li><li><a href="#ch1">1장 「Introductory」 — 정의는 「면제」다 (1–21면)</a></li><li><a href="#ch3">3장 「Conspicuous Leisure」 — 「여가」는 게으름이 아니다 (35–67면)</a></li><li><a href="#ch4">4장 「Conspicuous Consumption」 — 소비·여가를 묶는 「낭비」 (68–101면)</a></li><li><a href="#ch6">6장 「Pecuniary Canons of Taste」 — 값비쌈이 취향에 섞이는 방식 (115–166면)</a></li><li><a href="#myths">통념 대 원문</a></li><li><a href="#editions">판 차이 — 1899 초판, 1908 재쇄, 1912 새 판 계열</a></li><li><a href="#later">뒤의 해석</a></li><li><a href="#related">같은 사이트의 면</a></li><li><a href="#sources">출처</a></li></ul></nav><h2 id="about">이 면에서 읽는 것<a class="hx" href="#about" aria-label="‘이 면에서 읽는 것’ 절로 바로 가는 링크">#</a></h2>
+<p>소스타인 베블런(Thorstein Veblen, 1857–1929)의 『유한계급론(The Theory of the Leisure Class)』은 1899년 2월 뉴욕 Macmillan 에서 나왔다. 이 면은 1장(정의), 3장 「Conspicuous Leisure」, 4장 「Conspicuous Consumption」, 6장 「Pecuniary Canons of Taste」를 초판에서 읽고, 값·수요에 관한 문장이 초판 전체에 있는지 센다. 「Veblen effect」라는 이름의 출처와 다른 저자의 선행 용례를 찾는 일은 이 면의 범위 밖이다.</p>
+<p><strong>원문.</strong> 기준 본문은 1899 초판 일리노이 대학(UIUC) 사본이다. 표제면은 「AN ECONOMIC STUDY IN THE EVOLUTION OF INSTITUTIONS … New York: THE MACMILLAN COMPANY … 1899」, 판권면은 「Copyright, 1899, By THE MACMILLAN COMPANY.」와 Norwood Press 표시뿐이고 재쇄 기록이 없다. 증인은 둘이다. 1908 재쇄(일리노이 대학 사본, 판권면 「Set up and electrotyped February, 1899. Reprinted May, 1902; October, 1905; August, 1908.」)와 1912 「New edition」 계열의 1919 Huebsch 재쇄(Google 스캔, 판권면 「Published February, 1899 … New edition February, 1912. New edition published by B. W. Huebsch, July, 1918. Reprinted September, 1919」, 표제면 「MCMXIX」)다. Internet Archive 의 서지 정보는 이 사본을 1912로 적지만 표제면은 1919다. 증인 후보였던 다른 사본(DLI <code>in.ernet.dli.2015.90716</code>)은 표제면이 1934 Modern Library 판(「WITH A FOREWORD BY STUART CHASE」)이라 쓰지 않았다. 번역은 직접 했다.</p>
+<p><strong>위치 표기.</strong> 면은 초판 인쇄 면이다. 1908 재쇄는 면 배치가 초판과 같다. 1899 사본은 395–396면 자리에 출판사 광고 한 장이 제본되어 있고, 395–396면 장은 400면 뒤에 있다. 1919 재쇄는 면 번호가 초판과 같지만 스캔에서 84–87면이 두 번 찍히고 94–97면·112–113면이 빠졌다.</p>
+<p><strong>표기.</strong> 원문 인용 뒤에 옮김을 둔다. 「OCR」은 스캔에서 기계로 읽어 낸 글자층을 말한다.</p>
+<h2 id="ch1">1장 「Introductory」 — 정의는 「면제」다 (1–21면)<a class="hx" href="#ch1" aria-label="‘1장 「Introductory」 — 정의는 「면제」다 (1–21면)’ 절로 바로 가는 링크">#</a></h2>
+<blockquote>
+<p>The upper classes are by custom exempt or excluded from industrial occupations, and are reserved for certain employments to which a degree of honour attaches.</p>
+</blockquote>
+<p><strong>옮김.</strong> 상층 계급은 관습상 산업적 직업에서 면제되거나 배제되어 있고, 어느 정도 명예가 따르는 특정한 일을 위해 남겨져 있다(1면).</p>
+<p><strong>풀이.</strong> 그 일은 전쟁과 사제직이고, 면제는 지위의 표현이다. 「this exemption is the economic expression of their superior rank」(1면). 2면에서 유한계급의 직업을 통치·전쟁·종교 의례·스포츠로 묶고, 공통점을 「the common economic characteristic of being non-industrial」(2면 — 비산업적이라는 공통된 경제적 성격)으로 적는다.</p>
+<p>출발점은 봉건 유럽·봉건 일본 같은 「higher stages of the barbarian culture」(1면)이다. 여자의 노동과 남자의 사냥·전쟁을 가르는 북미 수렵 부족은 아직 「leisure class」라는 이름이 다 들어맞지 않는 앞 단계로 다룬다(4면).</p>
+<p>일하지 않는 것만으로는 유한계급이 아니다. 「An habitual neglect of work does not constitute a leisure class」(2장 첫 면, 22면 — 습관적으로 일을 게을리하는 것이 유한계급을 만들지는 않는다). 문제는 관습으로 굳은 계급, 곧 사회 구조다(22면).</p>
+<h2 id="ch3">3장 「Conspicuous Leisure」 — 「여가」는 게으름이 아니다 (35–67면)<a class="hx" href="#ch3" aria-label="‘3장 「Conspicuous Leisure」 — 「여가」는 게으름이 아니다 (35–67면)’ 절로 바로 가는 링크">#</a></h2>
+<blockquote>
+<p>Conspicuous abstention from labour therefore becomes the conventional mark of superior pecuniary achievement and the conventional index of reputability</p>
+</blockquote>
+<p><strong>옮김.</strong> 그래서 노동을 눈에 띄게 삼가는 것이 우월한 금전적 성취의 관례적 표시이자 평판의 관례적 지표가 된다(38면).</p>
+<blockquote>
+<p>It has already been remarked that the term “leisure,” as here used, does not connote indolence or quiescence. What it connotes is non-productive consumption of time.</p>
+</blockquote>
+<p><strong>옮김.</strong> 앞에서 말했듯 여기서 쓰는 「여가」는 게으름이나 쉼을 뜻하지 않는다. 시간을 비생산적으로 쓰는 것을 뜻한다(43면).</p>
+<p><strong>풀이.</strong> 이유는 둘이다. 생산적 일이 하찮다는 감각, 그리고 「an evidence of pecuniary ability to afford a life of idleness」(43면 — 놀고 지낼 여유가 있다는 금전적 능력의 증거).</p>
+<p>이 기준은 가난한 사람에게도 작동한다.</p>
+<blockquote>
+<p>there will therefore emerge a secondary, and in a sense spurious, leisure class — abjectly poor and living a precarious life of want and discomfort, but morally unable to stoop to gainful pursuits</p>
+</blockquote>
+<p><strong>옮김.</strong> (과시적 여가의 규범이 방해받지 않고 제 경향을 펼칠 기회가 있는 곳이면 어디서나) 그래서 이차적인, 어떤 의미에서는 가짜인 유한계급이 생겨난다. 몹시 가난하고 궁핍과 불편 속에 위태롭게 살면서도 도덕적으로 돈벌이로 몸을 낮추지는 못하는 사람들이다(42면).</p>
+<p><strong>풀이.</strong> 몰락한 신사와 「좋은 시절을 본」 부인이 예로 나온다(42면).</p>
+<p>「conspicuous consumption」이라는 구가 처음 나오는 곳도 이 장이다.</p>
+<blockquote>
+<p>The need of vicarious leisure, or conspicuous consumption of service, is a dominant incentive to the keeping of servants.</p>
+</blockquote>
+<p><strong>옮김.</strong> 대리 여가, 곧 하인의 봉사를 과시적으로 소비할 필요가 하인을 두는 주된 동기다(62면).</p>
+<p><strong>풀이.</strong> 65면에도 「dress and other conspicuous consumption」과 「Under the requirement of conspicuous consumption of goods」가 나온다. 그 뒤 68면에서 4장 제목이 된다.</p>
+<h2 id="ch4">4장 「Conspicuous Consumption」 — 소비·여가를 묶는 「낭비」 (68–101면)<a class="hx" href="#ch4" aria-label="‘4장 「Conspicuous Consumption」 — 소비·여가를 묶는 「낭비」 (68–101면)’ 절로 바로 가는 링크">#</a></h2>
+<blockquote>
+<p>Conspicuous consumption of valuable goods is a means of reputability to the gentleman of leisure.</p>
+</blockquote>
+<p><strong>옮김.</strong> 값진 재화를 과시적으로 소비하는 것은 유한 신사가 평판을 얻는 수단이다(75면).</p>
+<p><strong>풀이.</strong> 부가 쌓이면 혼자 힘으로는 다 드러낼 수 없어 선물과 잔치(포틀래치, 무도회)로 경쟁자를 증인 삼는다(75면).</p>
+<p>유한계급은 기준을 내려보낸다. 「The leisure class stands at the head of the social structure in point of reputability; and its manner of life and its standards of worth therefore afford the norm of reputability for the community.」(84면) 평판의 바탕은 금전적 힘이고, 그것을 보여 주는 수단은 「leisure and a conspicuous consumption of goods」(84면)다. 두 방법은 「as far down the scale as it remains possible」(84면 — 아래로 내려갈 수 있는 데까지) 쓰인다.</p>
+<blockquote>
+<p>No class of society, not even the most abjectly poor, foregoes all customary conspicuous consumption.</p>
+</blockquote>
+<p><strong>옮김.</strong> 어떤 계층도, 가장 비참하게 가난한 사람들조차, 관례가 된 과시적 소비를 모두 버리지는 않는다(85면).</p>
+<p>두 방법을 묶는 원리는 이렇다.</p>
+<blockquote>
+<p>the utility of both alike for the purposes of reputability lies in the element of waste that is common to both. In the one case it is a waste of time and effort, in the other it is a waste of goods.</p>
+</blockquote>
+<p><strong>옮김.</strong> 평판을 위한 둘의 효용은 둘에 공통된 낭비라는 요소에 있다. 하나는 시간과 노력의 낭비, 다른 하나는 재화의 낭비다(85면).</p>
+<p><strong>풀이.</strong> 「conspicuous waste」라는 구는 91면에 처음 나온다(「the broad, fundamental canon of conspicuous waste」). 「In order to be reputable it must be wasteful.」(96면 — 평판을 얻으려면 낭비여야 한다.) 그리고 바로 다음 면에서 이 말의 범위를 좁힌다.</p>
+<blockquote>
+<p>The use of the term “waste” is in one respect an unfortunate one. … it is not to be taken in an odious sense, as implying an illegitimate expenditure of human products or of human life.</p>
+</blockquote>
+<p><strong>옮김.</strong> 「낭비」라는 말을 쓴 것은 한 가지 점에서 불운하다. … 인간의 생산물이나 삶을 부당하게 썼다는 혐오스러운 뜻으로 받아들이지 말라(97면).</p>
+<p><strong>풀이.</strong> 경제 이론의 관점에서는 다른 지출보다 더 정당하지도 덜 정당하지도 않다는 것이다(97면).</p>
+<h2 id="ch6">6장 「Pecuniary Canons of Taste」 — 값비쌈이 취향에 섞이는 방식 (115–166면)<a class="hx" href="#ch6" aria-label="‘6장 「Pecuniary Canons of Taste」 — 값비쌈이 취향에 섞이는 방식 (115–166면)’ 절로 바로 가는 링크">#</a></h2>
+<p>값과 수요에 관한 통념과 가장 가까운 문장들이 이 장에 있다.</p>
+<p><strong>은수저(126–128면).</strong> 손으로 두드린 은수저는 상업적 가치가 10~20달러쯤이고, 기계로 찍은 알루미늄 수저는 값이 많아야 10~20센트쯤일 수 있는데, 앞의 것은 이 알루미늄 수저보다 쓸모가 더 낫지 않을 수도 있고, 실제로는 대개 본래 용도에 덜 효과적인 도구다(127면). 손으로 만든 것처럼 교묘하게 흉내 낸 것이 드러나면 그 수저의 효용은 「by some eighty or ninety per cent, or even more」(128면) 떨어진다. 결론은 값비싸고 아름답다고 여겨지는 물건에서 얻는 더 큰 만족이 「commonly, in great measure」(흔히, 상당 부분) 「a gratification of our sense of costliness masquerading under the name of beauty」(128면 — 아름다움이라는 이름으로 가장한, 값비쌈에 대한 감각의 충족)라는 것이다.</p>
+<p><strong>보석(130면).</strong> 「“Great as is the sensuous beauty of gems, their rarity and price adds an expression of distinction to them, which they would never have if they were cheap.”」(130면) 따옴표 안의 문장인데 이 면에 출처 표시는 없다(그림 확인). 일반화는 이렇다.</p>
+<blockquote>
+<p>any valuable object in order to appeal to our sense of beauty must conform to the requirements of beauty and of expensiveness both.</p>
+</blockquote>
+<p><strong>옮김.</strong> 값진 물건이 우리의 아름다움 감각에 호소하려면 아름다움과 값비쌈의 요건을 둘 다 갖춰야 한다(130면).</p>
+<p><strong>비싸지 않은 아름다운 물건(132면).</strong></p>
+<blockquote>
+<p>By further habituation to an appreciative perception of the marks of expensiveness in goods, and by habitually identifying beauty with reputability, it comes about that a beautiful article which is not expensive is accounted not beautiful.</p>
+</blockquote>
+<p><strong>옮김.</strong> 물건에 찍힌 값비쌈의 표지를 알아보고 높이 치는 데 더 길들고 아름다움을 평판과 습관적으로 같은 것으로 여기게 되면서, 아름다운 물건도 비싸지 않으면 아름답지 않다고 여겨지게 된다(132면).</p>
+<p><strong>풀이.</strong> 쉽게 기르는 꽃은 하층 중간계급이 좋아하고, 더 비싼 꽃을 살 수 있고 꽃집 상품의 금전적 아름다움에 더 높은 기준으로 길들여진 사람들은 그 꽃을 천하다고 여긴다(132면).</p>
+<p><strong>싼 것을 싸기 때문에(155–156면).</strong></p>
+<blockquote>
+<p>they end by falling into the habit of disapproving cheap things as being intrinsically dishonourable or unworthy because they are cheap.</p>
+</blockquote>
+<p><strong>옮김.</strong> (처음에는 돈을 못 쓰는 생활을 성공하지 못한 표시로 낮추어 보았을지 모르지만) 결국 싼 물건을 싸기 때문에 본디 불명예스럽거나 값어치 없는 것으로 낮추어 보는 습관에 빠진다(155면).</p>
+<p><strong>풀이.</strong> 격언 「Cheap and nasty」(155면)와, 출처를 「A political sage still living」으로만 밝힌 「A cheap coat makes a cheap man」(156면)이 이어진다.</p>
+<p><strong>공급 쪽(157면).</strong> 「the producers of articles of consumption direct their efforts to the production of goods that shall meet this demand for the honorific element」(157면 — 소비재 생산자는 이 명예적 요소에 대한 요구를 채우는 재화를 만드는 데 힘을 쏟는다). 이 「demand」는 요구라는 뜻이다.</p>
+<p><strong>한정(158면).</strong></p>
+<blockquote>
+<p>There is ordinarily a consistent effort on the part of the consumer to obtain goods of the required serviceability at as advantageous a bargain as may be</p>
+</blockquote>
+<p><strong>옮김.</strong> 소비자는 대개 필요한 쓸모를 가진 재화를 가능한 한 유리한 값에 얻으려고 꾸준히 애쓴다(158면).</p>
+<p><strong>풀이.</strong> 다만 「obvious costliness」가 쓸모의 증거이자 구성 요소가 되는 관례 때문에 과시적 낭비가 크게 들어 있지 않은 재화는 등급이 낮다고 물리친다(158면). 값을 깎으려는 소비자와 값비쌈을 원하는 취향이 함께 있다는 서술이지, 값이 오르면 더 산다는 명제가 아니다.</p>
+<h2 id="myths">통념 대 원문<a class="hx" href="#myths" aria-label="‘통념 대 원문’ 절로 바로 가는 링크">#</a></h2>
+<p>판정 기호: ✅ 원문과 맞다 · ⚠️ 일부만 맞거나 원문의 한정이 빠졌다 · ❌ 원문과 반대이거나 원문에 근거가 없다 · ❓ 이 면의 자료로는 판정하지 않는다. 「판」 칸은 판정에 쓴 사본과 확인 방법(검색 범위·검색 단위·그림 확인)을 적는다.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>번호</th>
+<th>통념</th>
+<th>원문 (위치)</th>
+<th>판</th>
+<th>판정</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>「베블런재 — 값이 오를수록 수요가 는다」는 베블런의 명제다</td>
+<td>수요·가격의 관계를 말한 문장은 찾지 못했다. price 낱말 머리 2회: 130면 보석 문장(따옴표, 출처 표시 없음)의 「rarity and price adds an expression of distinction」, 156면 「high-priced table linen」. demand 낱말 머리 26회는 「요구」(예: 157면 「this demand for the honorific element」)나 노동 수요(90면)다. 실제 서술은 값비쌈이 아름다움·쓸모 판단에 섞인다는 것: 128면 「sense of costliness masquerading under the name of beauty」, 130면 「requirements of beauty and of expensiveness both」, 132면 「a beautiful article which is not expensive is accounted not beautiful」, 155면 싼 것을 「because they are cheap」 낮추어 봄. 한정: 158면 소비자는 「as advantageous a bargain as may be」를 구한다</td>
+<td>1899 초판 UIUC 사본 OCR 본문 1–400면(머리말·목차 제외, 면 머리 줄 제외)과 1908 재쇄 OCR 의 같은 범위를 따로 셈. 검색 단위: 「price」·「demand」·「expensiv」·「cheap」으로 시작하는 낱말(대소문자 무시, 줄 끝 하이픈 이음). 1908 OCR 도 price 2·demand 26 으로 같다. 인용 면은 면 머리 그림으로 확인, 128·130면 본문은 그림 확인. 이 책에는 찾아보기가 없다</td>
+<td>❌ 초판에 「값이 오르면 수요량이 는다」는 꼴의 명제는 없다. 원문은 값비쌈이 취향과 평판의 기준에 들어간다는 서술이고, 같은 장에서 소비자가 싸게 사려 한다는 한정을 둔다</td>
+</tr>
+<tr>
+<td>2</td>
+<td>「과시적 소비(conspicuous consumption)」는 베블런이 만든 말이다</td>
+<td>본문 첫 용례는 3장 62면 「The need of vicarious leisure, or conspicuous consumption of service」(앞붙이까지 치면 목차 vii면의 4장 제목이 먼저다), 다음이 65면 「dress and other conspicuous consumption」과 「conspicuous consumption of goods」, 4장 제목(68면). 「conspicuous leisure」는 3장 제목(35면)과 42면 본문, 「conspicuous waste」는 4장 91면이 처음. 셋의 관계: 과시적 여가는 시간·노력의 낭비, 과시적 소비는 재화의 낭비이고, 둘의 효용은 공통된 낭비 요소에 있다(85면). 「낭비」는 혐오스러운 뜻이 아니라고 단서를 단다(97면)</td>
+<td>1899 초판 OCR 전권. 구 단위로 셈(「conspicuous」 바로 다음에 「consumption」·「leisure」·「wast-」가 오는 곳, 그 사이의 줄바꿈·구두점은 무시, 면 머리 줄 제외). 본문 출현(4장 제목 포함)은 약 38·25·71회. 1908 OCR 38·25·71회, 1899 OCR 은 셈 방식에 따라 37–38·25·71회이고 65면의 밑줄 친 한 줄(「conspicuous consumption of goods」)을 놓친다(그림 확인). 62·75·85·130면은 그림 확인. 다른 저자의 선행 용례는 범위 밖</td>
+<td>❓ 베블런은 이 구를 3장(62면)에서 하인의 봉사를 두고 먼저 쓰고, 4장 제목으로 삼으며(68면), 85면에서 과시적 여가와 나란히 정리한다. 이 책이 이 구를 체계적으로 쓴 것은 원문으로 확인된다. 이 말을 베블런이 처음 만들었는지는 이 책 바깥의 용례를 찾아야 답할 수 있어 이 면에서는 판정하지 않는다</td>
+</tr>
+<tr>
+<td>3</td>
+<td>「유한계급 = 놀고먹는 부자」</td>
+<td>1장 정의: 「The upper classes are by custom exempt or excluded from industrial occupations」(1면), 그들의 일은 통치·전쟁·종교 의례·스포츠이고 공통점은 「non-industrial」(2면). 「An habitual neglect of work does not constitute a leisure class」(22면). 「leisure」는 「does not connote indolence or quiescence … non-productive consumption of time」(43면). 가난한 「secondary, and in a sense spurious, leisure class」(42면). 과시적 소비는 「as far down the scale as it remains possible」(84면), 「not even the most abjectly poor」도 다 버리지 않는다(85면)</td>
+<td>1899 초판 1–4장(1–101면). 1·22·38·42·43·62·75·84·85면은 면 머리 그림 확인, 62·75·85면은 본문 그림 확인</td>
+<td>⚠️ 원문의 유한계급은 산업적 직업에서 관습상 면제된 계급이고, 그 일(통치·전쟁·종교·스포츠)이 있다. 「여가」도 게으름이 아니라 시간의 비생산적 사용으로 정의된다. 부와 겹치는 것은 맞지만(금전적 힘, 84면) 원문은 가난한 이차 유한계급과 하층의 과시적 소비까지 같은 원리로 설명한다</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="editions">판 차이 — 1899 초판, 1908 재쇄, 1912 새 판 계열<a class="hx" href="#editions" aria-label="‘판 차이 — 1899 초판, 1908 재쇄, 1912 새 판 계열’ 절로 바로 가는 링크">#</a></h2>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>항목</th>
+<th>1899 초판(UIUC)</th>
+<th>1908 재쇄(UIUC)</th>
+<th>1912 새 판 계열(1919 Huebsch 재쇄)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>부제(표제면)</td>
+<td>「An Economic Study in the Evolution of Institutions」</td>
+<td>「An Economic Study of Institutions」</td>
+<td>「An Economic Study of Institutions」</td>
+</tr>
+<tr>
+<td>판권면</td>
+<td>「Copyright, 1899」만</td>
+<td>「Set up and electrotyped February, 1899」 + 재쇄 1902·1905·1908</td>
+<td>「COPYRIGHT 1899, 1912」, 「New edition February, 1912」, Huebsch 1918, 재쇄 1919</td>
+</tr>
+<tr>
+<td>면 번호</td>
+<td>기준</td>
+<td>같음</td>
+<td>장 첫 면이 같다(목차 68·102·115면)</td>
+</tr>
+<tr>
+<td>이 면이 인용한 문장</td>
+<td>기준</td>
+<td>같은 면에 같은 문장(OCR 기계 대조, 점수가 낮은 조각은 1899 사본 쪽 OCR 품질 문제였음)</td>
+<td>96·97면 인용은 스캔에 그 면이 없어 대조 못 함. 나머지 인용은 같은 면 번호에 같은 문장(OCR 기계 대조 + 점수가 낮은 1·2·43·132면은 그림 확인)</td>
+</tr>
+</tbody>
+</table></div>
+<p>비교 단위는 인용한 낱말 열이고 구두점은 따지지 않았다. 1912 새 판의 본문 전체를 낱말 열로 맞대 보았고, 앞부분(1–56면)의 차이를 훑어보니 대부분 OCR 오독과 스캔의 빠진·겹친 면이었다. 차이 전체를 한 줄씩 그림으로 가리지는 않았으므로 본문 다른 곳에 문언 수정이 있는지는 확인하지 못했다. 확인한 것은 부제가 1908 재쇄에서 이미 바뀌어 있었다는 것, 이 면의 인용 문장이 1908 사본과 1919 사본(스캔에 없는 96·97면은 빼고)에도 있다는 것, 그리고 42면 인용 바로 앞 문장의 끝말이 1899 「starvation」에서 1908·1919 「privation」으로 바뀌어 있다는 것(세 사본 그림 확인)까지다. 1912 새 판 원쇄(Macmillan 1912)와 1918 Huebsch 첫 쇄는 대조하지 않았다.</p>
+<h2 id="later">뒤의 해석<a class="hx" href="#later" aria-label="‘뒤의 해석’ 절로 바로 가는 링크">#</a></h2>
+<p>「베블런재」·「베블런 효과」는 뒤의 수요 이론이 붙인 이름이다. 이 면은 그 이름이 언제 붙었는지 찾지 않았다. 과시 가격이 수요에 들어가는 형식화(라이벤스타인 1950, 배그웰·번하임 1996)와 가시성·준거집단을 쓴 실증 연구(찰스·허스트·루사노프 2009, 헤페츠 2011)도 이 면에서 다루지 않는다. 위 표의 판정은 1899 원문에 그 명제가 있느냐만 다룬다.</p>
+<h2 id="related">같은 사이트의 면<a class="hx" href="#related" aria-label="‘같은 사이트의 면’ 절로 바로 가는 링크">#</a></h2>
+<ul>
+<li><a href="schumpeter.html">슘페터 『자본주의·사회주의·민주주의』 7–8장 — 창조적 파괴</a></li>
+<li><a href="marshall.html">마셜 『경제학 원리』 5권 3장 §7 — 가위의 두 날</a></li>
+<li><a href="pareto.html">파레토 『정치경제학 강의』 — 소득 곡선과 오펠리미테 최대</a></li>
+<li><a href="say.html">세이 『정치경제학 개론』 — 판로</a></li>
+<li><a href="method.html">판을 정한 방법</a></li>
+</ul>
+<h2 id="sources">출처<a class="hx" href="#sources" aria-label="‘출처’ 절로 바로 가는 링크">#</a></h2>
+<p><strong>원문</strong>
+- Thorstein Veblen, <em>The Theory of the Leisure Class: An Economic Study in the Evolution of Institutions</em>, New York: The Macmillan Company; London: Macmillan &amp; Co., 1899(초판). University of Illinois Urbana-Champaign 소장본 스캔, Internet Archive — <a href="https://archive.org/details/theoryofleisurec00vebl_2">https://archive.org/details/theoryofleisurec00vebl_2</a> . 2·38·43·62·65·75·84·85·91·96·97·128·130·132·155–158면은 면 머리 그림으로, 1면은 장 첫 면 그림으로, 22·35·68면(장 첫 면, 면 머리 없음)은 면 아래에 찍힌 면 번호로 확인했다. 1·62·75·85·128·130면은 본문 그림으로 인용을 확인했다.
+- 같은 책 1908 재쇄(초판 연판), University of Illinois 소장본 스캔, Internet Archive — <a href="https://archive.org/details/theoryofleisurec00vebl_3">https://archive.org/details/theoryofleisurec00vebl_3</a> .
+- 같은 책 1919 B. W. Huebsch 재쇄(1912 새 판 계열, 표제면 「MCMXIX」), Google 스캔, Internet Archive — <a href="https://archive.org/details/theoryleisurecl00thorgoog">https://archive.org/details/theoryleisurecl00thorgoog</a> . 판은 표제면·판권면 그림으로 정했다.</p>
+<p><strong>대조하지 않은 것</strong>
+- 130면 보석 문장의 출처(따옴표 안 문장인데 면에 출처 표시가 없다)와 156면 「A political sage still living」이 누구인지.
+- 1912 Macmillan 새 판 원쇄와 1918 Huebsch 첫 쇄의 문언(1919 재쇄 사본 하나만 보았고, 그 스캔은 94–97·112–113면이 빠졌다).
+- 「conspicuous consumption」의 이 책 바깥 용례.
+- 「베블런재」라는 이름이 언제 붙었는지, 뒤의 형식화·실증 연구의 본문.</p><a class="totoc" href="#toc" aria-label="이 면의 절 목록으로">↑ 목차</a></div><nav class="pn"><a rel="prev" href="pareto.html"><small>앞 면</small>소득 곡선 — 빌프레도 파레토</a><a rel="next" href="pigou.html"><small>다음 면</small>사회적 순생산물 — 아서 세실 피구</a></nav></main>
+<footer>원전으로 읽는 경제사상사 · 판 1.0 · 생성 2026-12-04 · <a href="https://github.com/BowonKwon/Economic-Classics-Original">GitHub</a> · 공개 자료 허브 <a href="https://bowonkwon.github.io/">bowonkwon.github.io</a></footer>
+<script>(function(){var k="eco-theme",r=document.documentElement,b=document.getElementById("theme");function ap(v){if(v)r.setAttribute("data-theme",v);else r.removeAttribute("data-theme");if(b)b.textContent=v==="dark"?"\u263E":v==="light"?"\u2600":"\u25D1"}var cur="";try{cur=localStorage.getItem(k)||""}catch(e){}ap(cur);if(b)b.addEventListener("click",function(){cur=cur===""?"light":cur==="light"?"dark":"";try{if(cur)localStorage.setItem(k,cur);else localStorage.removeItem(k)}catch(e){}ap(cur)})})();
+(function(){var f=document.querySelector(".vf");if(!f)return;f.hidden=false;var rows=document.querySelectorAll("#mt tbody tr");f.addEventListener("click",function(e){var t=e.target.closest("button");if(!t)return;var v=t.getAttribute("data-v");f.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===t?"true":"false")});rows.forEach(function(r){r.hidden=!!v&&r.getAttribute("data-v")!==v})})})();(function(){var d=document,r=d.documentElement,h=d.querySelector("header"),SF=900,m=SF&&window.matchMedia?matchMedia("(min-width:"+SF+"px)"):null;r.classList.add("navjs");function gap(){var on=h&&m&&m.matches&&window.CSS&&CSS.supports&&CSS.supports("overflow-x","clip");r.style.setProperty("--hh",on?(h.offsetHeight+12)+"px":".9rem")}gap();addEventListener("resize",gap);addEventListener("load",gap);var c=d.querySelector("nav.toc"),p=d.querySelector(".totoc");function pill(){p.classList.toggle("show",c.getBoundingClientRect().bottom<0)}if(c&&p){addEventListener("scroll",pill,{passive:true});addEventListener("resize",pill);pill()}var hl=d.querySelector("header a.lang,header .lang a");if(h&&hl){var fl=d.createElement("a");fl.className="tolang";fl.href=hl.getAttribute("href");fl.textContent=hl.textContent;d.body.appendChild(fl);function lp(){var off=h.getBoundingClientRect().bottom<0;fl.classList.toggle("show",off);r.style.setProperty("--tocw",p&&p.classList.contains("show")?(p.offsetWidth+8)+"px":"0px")}addEventListener("scroll",lp,{passive:true});addEventListener("resize",lp);lp()}var ls=d.querySelectorAll("header a.lang,header .lang a,a.tolang");for(var i=0;i<ls.length;i++)(function(l){l.addEventListener("click",function(){if(location.hash&&(l.getAttribute("href")||"").indexOf("http")!==0)l.href=l.href.split("#")[0]+location.hash})})(ls[i])})();</script></body></html>

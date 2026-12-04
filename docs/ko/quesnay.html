@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>경제표 — 지출의 세 칸과 세 계급 (프랑수아 케네) — 원전으로 읽는 경제사상사</title><meta name="description" content="케네의 『경제표』를 세 판(1759년 인쇄본 표, 1766년 첫 발표 「분석」, 1768년 『Physiocratie』판)으로 나누어 원문으로 읽고, 흔히 도는 통념 네 줄을 원문과 맞대 본다.">
+<script>(function(){var k="eco-theme";try{var q=new URLSearchParams(location.search).get("theme");if(q==="light"||q==="dark"){localStorage.setItem(k,q)}else if(q==="auto"){localStorage.removeItem(k)}var v=localStorage.getItem(k);if(v)document.documentElement.setAttribute("data-theme",v)}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8f7f3;--bg2:#efede6;--card:#ffffff;--line:#ddd9cf;--line2:#ebe7df;--fg:#1d1f24;--fg2:#565a63;--fg3:#7d818b;--accent:#285f86;--accent2:#9a5a2c;--mark:#1d1f24;--life:#c9d6e0;--grid:#e7e3da;--shadow:0 1px 2px rgba(30,32,40,.05),0 6px 18px rgba(30,32,40,.05);
+--display:"Noto Serif KR","Source Serif 4",Georgia,serif;--body:"Noto Sans KR",-apple-system,"Segoe UI","Apple SD Gothic Neo",Roboto,sans-serif;
+--math:"STIX Two Math","Cambria Math","Latin Modern Math","Noto Serif KR",Georgia,serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}
+*{box-sizing:border-box}html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font:16px/1.75 var(--body);background:var(--bg);color:var(--fg);overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:.55rem 1rem;display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap}
+header .brand{font-family:var(--display);font-weight:600;font-size:1.05rem;color:var(--fg)}
+header nav{display:flex;gap:.9rem;flex-wrap:wrap}header nav a{color:var(--fg2);font-size:.92rem;border-bottom:2px solid transparent}header nav a:hover{text-decoration:none;color:var(--fg)}header nav a.on{color:var(--fg);border-bottom-color:var(--accent2)}
+header .right{margin-left:auto;display:flex;gap:.6rem;align-items:center}
+header .hub{display:inline-flex;align-items:center;height:30px;padding:0 .8rem;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);font-size:.84rem;font-weight:600;white-space:nowrap}header .hub:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+header .lang{font-size:.88rem;color:var(--fg2);border:1px solid var(--line);border-radius:999px;padding:.15rem .7rem}header .lang:hover{text-decoration:none;color:var(--fg)}
+.theme{border:1px solid var(--line);background:transparent;color:var(--fg2);border-radius:999px;width:30px;height:30px;cursor:pointer;font-size:.9rem;line-height:1;padding:0}
+main{max-width:980px;margin:0 auto;padding:1.5rem 1rem 4rem;min-width:0}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.3;margin:.3rem 0 .6rem;text-wrap:balance}
+h2{font-family:var(--display);font-weight:600;font-size:1.25rem;line-height:1.35;margin:2.3rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--line);text-wrap:balance}
+h3{font-size:1.02rem;line-height:1.45;margin:1.6rem 0 .4rem}
+.eyebrow{color:var(--fg3);font-size:.86rem;margin:0}
+.hero{padding:.4rem 0 .4rem}.hero h1{font-size:clamp(1.8rem,4vw,2.5rem)}.lead{color:var(--fg2);font-size:1.06rem;max-width:68ch;margin:.2rem 0 .4rem}
+.meta{display:grid;grid-template-columns:max-content 1fr;gap:.15rem .9rem;font-size:.9rem;color:var(--fg2);margin:.3rem 0 .8rem;max-width:72ch}.meta dt{color:var(--fg3)}.meta dd{margin:0}
+.sum{border:1px solid var(--line);border-left:4px solid var(--accent2);border-radius:0 10px 10px 0;background:var(--card);padding:.7rem 1.1rem .75rem;margin:.6rem 0 1.2rem;max-width:76ch;box-shadow:var(--shadow)}
+.sum dl{margin:0}.sum dt{font-weight:700;font-size:.9rem;color:var(--fg);margin-top:.45rem}.sum dt:first-child{margin-top:0}.sum dd{margin:.05rem 0 0;line-height:1.65}
+:lang(ko) p,:lang(ko) li,:lang(ko) .lead,:lang(ko) blockquote,:lang(ko) figcaption,:lang(ko) .sum dd,:lang(ko) .meta dd{word-break:keep-all;overflow-wrap:anywhere}
+.prose p,.prose ul,.prose ol,.prose blockquote{max-width:72ch}.prose p{margin:.8rem 0}.prose ul,.prose ol{padding-left:1.3rem}.prose li{margin:.3rem 0}
+blockquote{border-left:4px solid var(--accent);background:var(--bg2);border-radius:0 10px 10px 0;padding:.75rem 1.1rem;margin:.8rem 0 1rem;font-family:var(--display);font-weight:400}blockquote p{margin:0}
+code{font-size:.88em;background:var(--bg2);border-radius:4px;padding:.05rem .3rem}
+.eq{font-family:var(--math)}p.eqblock{display:flex;align-items:baseline;gap:1rem;justify-content:space-between;max-width:52ch;margin:1rem 0 1rem 1.2rem;padding:.55rem 1rem;background:var(--bg2);border-radius:8px;font-size:1.08rem}p.eqblock .eqno{color:var(--fg3);font-size:.9rem;font-family:var(--body)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.6rem 0}th,td{border-bottom:1px solid var(--line2);padding:.42rem .6rem;text-align:left;vertical-align:top}
+thead th{color:var(--fg2);font-weight:600;font-size:.84rem;border-bottom:1px solid var(--line)}tbody tr:nth-child(even){background:color-mix(in srgb,var(--bg2) 55%,transparent)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td.v{white-space:nowrap}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 .3rem;margin:.6rem 0 1rem}.wrap table{margin:0}.wrap th,.wrap td{overflow-wrap:normal;word-break:normal;min-width:4.5em}:lang(ko) .wrap td{word-break:keep-all}
+.wrap td:first-child,.wrap th:first-child{min-width:0}
+figure{margin:1.2rem 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1rem .8rem;box-shadow:var(--shadow)}
+.chart{overflow-x:auto;-webkit-overflow-scrolling:touch}.chart svg{min-width:860px}
+svg{max-width:100%;height:auto;display:block}svg text{font-family:var(--body);fill:var(--fg2);font-size:13px}svg text.ttl{fill:var(--fg);font-size:15px;font-weight:700}svg text.axt{fill:var(--fg);font-size:13px;font-weight:600}svg text.lg{font-size:12.5px}
+svg .grid{stroke:var(--grid)}svg .ax{stroke:var(--line)}svg .life{fill:var(--life)}svg .mk-first{fill:var(--mark)}svg .mk-cmp{fill:var(--card);stroke:var(--mark);stroke-width:1.6}svg .mk-base{fill:var(--accent2)}
+svg g.m:hover .mk-first,svg g.m:hover .mk-base{stroke:var(--accent);stroke-width:2}svg g.m:hover .mk-cmp{stroke:var(--accent)}
+details{margin-top:.6rem}summary{cursor:pointer;color:var(--fg2);font-size:.88rem}
+.vf{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0 .2rem;font-size:.86rem;align-items:center}.vf span{color:var(--fg3);margin-right:.2rem}
+.vf button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:.15rem .7rem;cursor:pointer}.vf button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.pn{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:2.4rem;padding-top:1rem;font-size:.92rem}.pn a[rel=next]{margin-left:auto;text-align:right}.pn small{display:block;color:var(--fg3)}
+footer{border-top:1px solid var(--line);color:var(--fg3);font-size:.82rem;padding:1.2rem;text-align:center}
+@media(max-width:640px){header{gap:.6rem}header .right{gap:.5rem;margin-left:0}main{padding:1.2rem 1rem 4rem}p.eqblock{margin-left:0}.meta{grid-template-columns:1fr}.meta dt{margin-top:.25rem}}
+
+h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,.9rem)}
+@media(min-width:900px){body{overflow-x:clip}h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,3.9rem)}.sibs{top:var(--hh,3.9rem);max-height:calc(100vh - var(--hh,3.9rem) - .8rem)}}
+.hx{margin-left:.45rem;font-family:var(--body);font-size:.8em;font-weight:400;color:var(--fg3);opacity:0;transition:opacity .15s}.hx:hover{text-decoration:none;color:var(--accent)}
+h2:hover .hx,h3:hover .hx,.hx:focus-visible{opacity:1}@media(hover:none){.hx{opacity:.6}}
+nav.toc{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:.7rem 1rem .8rem;margin:1.3rem 0 .2rem;font-size:.92rem;max-width:72ch}
+nav.toc b{display:block;font-size:.84rem;font-weight:600;color:var(--fg2);margin-bottom:.3rem}
+nav.toc ul{list-style:none;margin:0;padding:0;columns:2;column-gap:1.8rem;max-width:none}nav.toc li{margin:0;padding:.14rem 0;break-inside:avoid;line-height:1.5}
+@media(max-width:640px){nav.toc ul{columns:1}}
+.chlist{margin:.1rem 0 1rem;font-size:.92rem}.chlist summary{font-size:.92rem}.chlist summary small{color:var(--fg3);margin-left:.4rem}
+.chlist ol,.chlist .box{list-style:none;margin:.5rem 0 .4rem;padding:.6rem 1rem .7rem;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:72ch}
+.chlist li{margin:0;padding:.16rem 0;line-height:1.5}.chlist li small{color:var(--fg3);margin-left:.35rem;white-space:nowrap}
+.chlist a[aria-current]{color:var(--fg);font-weight:600}.chlist p{margin:.3rem 0 0;font-size:.88rem}
+.chlist .tree,.chlist .tree ul{list-style:none;margin:0;padding:0}.chlist .tree>li{padding:.3rem 0}.chlist .tree>li>a{font-weight:600}
+.chlist .tree ul{padding-left:1rem;font-size:.95em}.chlist .box b{display:block;margin:.7rem 0 .1rem;font-size:.84rem;font-weight:600;color:var(--fg2);border-top:1px solid var(--line2);padding-top:.6rem}
+.totoc{position:fixed;right:.9rem;bottom:.9rem;z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow)}
+.tolang{position:fixed;bottom:.9rem;right:calc(.9rem + var(--tocw,0px));z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.tolang.show{opacity:1;visibility:visible}.tolang:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.totoc:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.navjs .totoc{opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.navjs .totoc.show{opacity:1;visibility:visible}
+@media print{.totoc,.tolang,.hx{display:none}}
+</style></head><body>
+<header><a class="brand" href="index.html">원전으로 읽는 경제사상사</a><nav><a href="index.html">처음</a><a href="index.html#pages" class="on">면</a><a href="method.html">방법</a></nav>
+<div class="right"><a class="hub" href="https://bowonkwon.github.io/">공개 자료 허브</a><button id="theme" class="theme" type="button" aria-label="테마">◑</button><a class="lang" href="../en/quesnay.html">English</a></div></header>
+<main><p class="eyebrow">17면 가운데 1번째 · 프랑수아 케네</p><h1>프랑수아 케네 『경제표』 — 1759년 표와 「분석」</h1><dl class="meta"><dt>저작</dt><dd>『경제표』 1759 · 「경제표의 산술 공식 분석」 1766</dd><dt>기준 본문</dt><dd>Oncken 편 1888(『Physiocratie』판 1768 재수록)</dd><dt>대조</dt><dd>1759 인쇄본 표 · 1766 『Journal』 11면</dd></dl><aside class="sum" aria-label="요약"><dl><dt>무엇을 보는 면인가</dt><dd>케네의 『경제표』를 세 판(1759년 인쇄본 표, 1766년 첫 발표 「분석」, 1768년 『Physiocratie』판)으로 나누어 원문으로 읽고, 흔히 도는 통념 네 줄을 원문과 맞대 본다.</dd><dt>무엇이 보이는가</dt><dd>가정한 왕국은 해마다 50억 리브르를 재생산하고, 생산 계급의 연간 선대 20억은 「250퍼센트」를 재생산한다(Oncken 311면). 케네는 이 수치는 이 경우에만 들어맞는 가정이고 계급 사이의 흐름과 그 본질적 조건은 「자연을 그대로 베낀 것」이라고 갈라 말한다. 「불임 계급」은 농업 밖의 일을 하는 모든 시민이고, 같은 시기의 글은 성직자·법관·군인도 직무로는 이 계급에 든다고 적는다(Oncken 521면).</dd><dt>조심할 것</dt><dd>기준 본문은 1888년 Oncken 재수록본이다. 1766년 원판은 첫 면(11면)만 그림으로 대조했고, 1766년 「M. H.」 주를 케네의 글로 본 것은 편자 Oncken 의 판단이다.</dd></dl></aside><details class="chlist"><summary>면 목록 <small>17면 가운데 1번째</small></summary><ol><li><a href="quesnay.html" aria-current="page">1. 경제표 — 프랑수아 케네</a> <small>지금 읽는 면</small></li><li><a href="smith-division-of-labour.html">2. 분업 — 애덤 스미스</a></li><li><a href="smith-price.html">3. 가격 — 애덤 스미스</a></li><li><a href="smith-invisible-hand.html">4. 보이지 않는 손 — 애덤 스미스</a></li><li><a href="malthus.html">5. 두 비율 — 토머스 로버트 맬서스</a></li><li><a href="say.html">6. 판로 — 장바티스트 세이</a></li><li><a href="ricardo.html">7. 외국 무역 — 데이비드 리카도</a></li><li><a href="mill.html">8. 소유 — 존 스튜어트 밀</a></li><li><a href="marx.html">9. 상품 — 카를 마르크스</a></li><li><a href="jevons.html">10. 효용과 교환 — 윌리엄 스탠리 제번스</a></li><li><a href="menger.html">11. 가치론 — 카를 멩거</a></li><li><a href="walras.html">12. 라레테 — 레옹 왈라스</a></li><li><a href="marshall.html">13. 가위의 두 날 — 앨프리드 마셜</a></li><li><a href="pareto.html">14. 소득 곡선 — 빌프레도 파레토</a></li><li><a href="veblen.html">15. 과시적 소비 — 소스타인 베블런</a></li><li><a href="pigou.html">16. 사회적 순생산물 — 아서 세실 피구</a></li><li><a href="schumpeter.html">17. 창조적 파괴 — 조지프 슘페터</a></li></ol><p><a href="index.html#pages">면 목록</a></p></details><div class="prose"><nav class="toc" id="toc" aria-label="이 면의 절"><b>이 면의 절</b><ul><li><a href="#about">이 면에서 읽는 것</a></li><li><a href="#tableau-1759">1759년 표 — 세 칸은 「지출」이다</a></li><li><a href="#classes">세 계급 (Oncken 305–309면)</a></li><li><a href="#numbers">숫자 — 50억과 20억 (Oncken 309–311면)</a></li><li><a href="#formule">「경제표의 공식」 그림 (Oncken 316면)</a></li><li><a href="#sterile">불임 계급은 무엇을 하지 않는가 (Oncken 310–311·318–319면)</a></li><li><a href="#reply-1766">「불임」이라는 이름에 대한 같은 시기의 답 (1766년 글, Oncken 521–522면)</a></li><li><a href="#myths">통념 대 원문</a></li><li><a href="#editions">판 차이 — 1759, 1766, 1768</a></li><li><a href="#later">수치에 대하여</a></li><li><a href="#related">같은 사이트의 면</a></li><li><a href="#sources">출처</a></li></ul></nav><h2 id="about">이 면에서 읽는 것<a class="hx" href="#about" aria-label="‘이 면에서 읽는 것’ 절로 바로 가는 링크">#</a></h2>
+<p>케네(François Quesnay, 1694–1774)는 루이 15세의 궁정 의사였고 중농주의(physiocratie) 학파의 창시자로 꼽힌다. 『경제표(Tableau économique)』는 한 나라의 연간 생산물이 지출을 통해 계급 사이를 돌며 다음 해의 재생산을 낳는 과정을 숫자로 그린 것이다. 한 장의 표가 아니라 판마다 모양이 바뀐 글 묶음이어서, 이 면은 세 판을 나누어 읽는다.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>판</th>
+<th>서지</th>
+<th>이 면에서 쓰는 것</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1759 표</td>
+<td>「TABLEAU ŒCONOMIQUE」 + 「Extrait des œconomies royales de M. de Sully」, Versailles 1759 인쇄본(BnF 소장, Gallica <code>bpt6k106140h</code> → Wikimedia Commons DjVu)</td>
+<td>표 머리와 왼쪽 단의 글(그림 확인)</td>
+</tr>
+<tr>
+<td>1766 첫 발표</td>
+<td>「Analyse de la formule arithmétique du Tableau économique de la distribution des dépenses annuelles d'une Nation agricole」, 『Journal de l'agriculture, du commerce et des finances』 V권 3부, 1766년 6월, 11–41면</td>
+<td>11면 첫 문장(그림 확인). 나머지 면은 그림을 보지 못했다</td>
+</tr>
+<tr>
+<td>『Physiocratie』판</td>
+<td>같은 글을 저자가 고치고 늘려 Du Pont de Nemours 편 『Physiocratie』 1권(Oncken 의 표기로 Yverdon, 1768)에 다시 실은 것. Oncken 편 『Œuvres économiques et philosophiques de F. Quesnay』(Francfort s/M: Joseph Baer; Paris: Jules Peelman, 1888) 305–328면</td>
+<td><strong>이 면의 기준 본문</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>원문.</strong> 『Physiocratie』 1권은 Internet Archive 에서 찾지 못했다(같은 이름의 Florence 사본 <code>bub_gb_UMyixGDgsv4C</code> 는 「Discussions et développemens … seconde Partie」, 곧 2부라 이 글이 없고, Michigan 사본 둘은 3·4권이다). 그래서 기준 본문은 Oncken 1888 의 재수록본이고, 인용문은 그 스캔(University of Ottawa 소장본) 그림과 대조했다. Oncken 은 주에서 이 글을 「『Physiocratie』에 실린 판」으로 옮겼고 1766년 판과의 차이 일부를 적는다(307–309면 주). 1766년 『Journal』 원판은 BnF 스캔에서 11면 그림 한 장만 보았다. 프랑스어 위키문헌의 1766년 전사본은 11면 첫 문장이 원판 그림과 달라(뒤 판 문장이 섞여 있다) 인용 근거로 쓰지 않았다. Kuczynski–Meek 편(1972) 등 20세기 판과 영역은 쓰지 않았다. 번역은 프랑스어 원문에서 직접 했다. 철자는 원판대로 둔다.</p>
+<p><strong>위치 표기.</strong> 「1759 표」는 1759년 인쇄본, 「1766, 11면」은 1766년 『Journal』의 면, 「Oncken 309면」은 Oncken 1888 의 면(= 『Physiocratie』판)이다.</p>
+<p><strong>표기.</strong> 각 대목은 원문 · 옮김 · 풀이 순서다.</p>
+<p><strong>핵심 용어.</strong></p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>원어</th>
+<th>옮김</th>
+<th>메모</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>classe productive</td>
+<td>생산 계급</td>
+<td>토지를 경작해 연간 부를 「다시 태어나게 하는」 계급(Oncken 306면)</td>
+</tr>
+<tr>
+<td>classe des propriétaires</td>
+<td>지주 계급</td>
+<td>군주·토지 소유자·십일조 수취자(Oncken 308면)</td>
+</tr>
+<tr>
+<td>classe stérile</td>
+<td>불임 계급</td>
+<td>농업 밖의 일을 하는 시민(Oncken 309면). 「불모」로도 옮긴다</td>
+</tr>
+<tr>
+<td>avances annuelles / primitives</td>
+<td>연간 선대 / 원선대</td>
+<td>해마다 드는 경작비 / 농업 설비의 기금(원선대는 연간 선대의 「약 다섯 배」, Oncken 310면 원주)</td>
+</tr>
+<tr>
+<td>produit net / revenu</td>
+<td>순생산물 / 수입</td>
+<td>생산 계급이 선대를 회수하고 남겨 지주에게 내는 몫</td>
+</tr>
+<tr>
+<td>reproduction</td>
+<td>재생산</td>
+<td>해마다 다시 태어나는 생산물</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="tableau-1759">1759년 표 — 세 칸은 「지출」이다<a class="hx" href="#tableau-1759" aria-label="‘1759년 표 — 세 칸은 「지출」이다’ 절로 바로 가는 링크">#</a></h2>
+<p>1759년 인쇄본은 큰 한 면에 표를 싣는다. 머리 제목은 「TABLEAU ŒCONOMIQUE」이고, 가운데 세 칸의 머리는 다음과 같다(1759 표, 그림 확인).</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>왼쪽 칸</th>
+<th>가운데 칸</th>
+<th>오른쪽 칸</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>「DEPENSES PRODUCTIVES」</td>
+<td>「DEPENSES DU REVENU, l'Impôt prélevé, se partagent aux Dépenses productives &amp; aux Dépenses stériles.」</td>
+<td>「DEPENSES STERILES」</td>
+</tr>
+<tr>
+<td>생산적 지출</td>
+<td>수입의 지출 — 조세를 떼고, 생산적 지출과 불임 지출로 나뉜다</td>
+<td>불임 지출</td>
+</tr>
+</tbody>
+</table></div>
+<p>그 아래 숫자는 「Avances annuelles」 600(왼쪽)·「Revenu」 600(가운데)·「Avances annuelles」 300(오른쪽)에서 시작해, 「600 produisent」, 「300 reproduisent net … 300 … 300」, 「150 reproduisent net … 150」, 「75 …」, 「37‥10 …」으로 절반씩 줄며 점선으로 좌우를 오간다. 이 점선의 모양 때문에 「지그재그(zigzag)」 표라고 부른다.</p>
+<h3>유통이란 무엇인가 (1759 표, 왼쪽 단 아래)</h3>
+<blockquote>
+<p>Par circulation on entend ici les achats payés par le revenu, &amp; la distribution qui partage le revenu entre les hommes par le payement des achats de la premiere main, abstraction faite du commerce qui multiplie les ventes &amp; les achats, sans multiplier les choses, &amp; qui n'est qu'un surcroît de dépenses stériles.</p>
+</blockquote>
+<p><strong>옮김.</strong> 여기서 유통이란 수입으로 치르는 구매, 그리고 첫 손 구매의 대금 지급을 통해 수입을 사람들 사이에 나누는 분배를 말한다. 판매와 구매를 늘릴 뿐 물건을 늘리지 않고 불임 지출을 덧붙일 뿐인 상업은 빼고 본다.</p>
+<p><strong>풀이.</strong> 이 사본에는 손글씨 고침이 있다(왼쪽 단 아래쪽에서 인쇄 글자를 먹으로 지운 두 곳 — 한 곳은 「personnes,」 다음 줄 첫머리, 한 곳은 「personnes」 뒤 줄 끝과 다음 줄 첫머리에 걸치고 여백에 손글씨가 있다 — 와 면 머리의 「N° 62」. 지운 글자는 판독하지 않았다). 누가 언제 고쳤는지는 이 면에서 확인하지 않았다. 이 인쇄본의 판차(1758년 초판·1759년 판들의 관계)도 정하지 않았다. 프랑스어 위키문헌 색인 면의 「Versailles 1759」만 따른다.</p>
+<h2 id="classes">세 계급 (Oncken 305–309면)<a class="hx" href="#classes" aria-label="‘세 계급 (Oncken 305–309면)’ 절로 바로 가는 링크">#</a></h2>
+<blockquote>
+<p>La nation est réduite à trois classes de citoyens: la classe productive, la classe des propriétaires et la classe stérile.</p>
+</blockquote>
+<p><strong>옮김.</strong> 나라는 시민의 세 계급으로 줄여진다. 생산 계급, 지주 계급, 불임 계급이다(Oncken 305면).</p>
+<blockquote>
+<p>La classe stérile est formée de tous les citoyens occupés à d'autres services et à d'autres travaux que ceux de l'agriculture, et dont les dépenses sont payées par la classe productive et par la classe des propriétaires qui eux-mêmes tirent leurs revenus de la classe productive.</p>
+</blockquote>
+<p><strong>옮김.</strong> 불임 계급은 농업 아닌 다른 봉사와 다른 일에 종사하는 모든 시민으로 이루어지며, 그들의 지출은 생산 계급과 지주 계급이 치른다. 지주 계급은 다시 그 수입을 생산 계급에서 얻는다(Oncken 309면).</p>
+<blockquote>
+<p>Pour suivre et calculer clairement les rapports de ces différentes classes entre elles, il faut se fixer à un cas quelconque; car on ne peut établir un calcul positif sur de simples abstractions.</p>
+</blockquote>
+<p><strong>옮김.</strong> 이 여러 계급 사이의 관계를 분명하게 따라가고 계산하려면 어떤 경우 하나를 정해야 한다. 단순한 추상 위에서는 확실한 계산을 세울 수 없기 때문이다(Oncken 309면).</p>
+<p><strong>풀이.</strong> 마지막 문장은 1766년 첫 발표의 첫머리(11면)에는 없다. 1766년 판은 곧바로 「On suppose un grand Royaume …」(거대한 왕국 하나를 가정한다)로 시작한다(1766, 11면 그림). Oncken 은 『Physiocratie』판에서 그 첫 문장이 「단락 뒤로 물려졌다」고 적는다(308면 주). 1766년 판에서 세 계급의 정의가 그 뒤에 온다는 것은 이 주에 기댄 것이고, 이 문장이 12–41면 어딘가에 있는지는 원판 그림으로 확인하지 않았다.</p>
+<h2 id="numbers">숫자 — 50억과 20억 (Oncken 309–311면)<a class="hx" href="#numbers" aria-label="‘숫자 — 50억과 20억 (Oncken 309–311면)’ 절로 바로 가는 링크">#</a></h2>
+<p>가정한 왕국은 해마다 50억(cinq milliards) 리브르 가치의 재생산을 낸다. 생산 계급의 연간 선대 20억이 50억을 낳고 그 가운데 20억이 순생산물(수입)이다. 지주는 수입 20억 가운데 10억을 생산 계급에서, 10억을 불임 계급에서 산다. 불임 계급의 선대 10억은 생산 계급에서 원료를 사는 데 쓰인다(Oncken 310면 표). 이렇게 해서 생산 계급은 지주에게 식량 10억, 불임 계급에 원료 10억을 팔고, 불임 계급이 지주에게서 받은 10억으로 다시 생산 계급의 식량을 사므로, 생산 계급이 받는 돈은 모두 「3 milliards」다(310면). 그중 20억으로 그해 수입을 치르고 10억으로 불임 계급의 제조품을 산다.</p>
+<p>같은 흐름을 생산 계급이 돈을 받는 쪽에서 표로 옮기면 다음과 같다.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>누가</th>
+<th>생산 계급에게서 무엇을 사나</th>
+<th>금액</th>
+<th>그 돈은 어디서 왔나</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>지주 계급</td>
+<td>식량</td>
+<td>10억</td>
+<td>수입 20억의 절반</td>
+</tr>
+<tr>
+<td>불임 계급</td>
+<td>원료</td>
+<td>10억</td>
+<td>불임 계급의 선대</td>
+</tr>
+<tr>
+<td>불임 계급</td>
+<td>식량</td>
+<td>10억</td>
+<td>지주에게서 받은 10억</td>
+</tr>
+<tr>
+<td>합계</td>
+<td></td>
+<td>30억 = 「3 milliards」</td>
+<td>(10 + 10 + 10, 검산)</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>Selon cette hypothèse, les avances annuelles reproduisent deux cent cinquante pour cent.</p>
+</blockquote>
+<p><strong>옮김.</strong> 이 가설에 따르면 연간 선대는 250퍼센트를 재생산한다(Oncken 311면).</p>
+<blockquote>
+<p>La marche de ce commerce entre les différentes classes, et ses conditions essentielles, ne sont point hypothétiques. Quiconque voudra réfléchir verra qu'elles sont fidèlement copiées d'après la nature; mais les données dont on s'est servi, et l'on en a prévenu, ne sont applicables qu'au cas dont il s'agit ici.</p>
+</blockquote>
+<p><strong>옮김.</strong> 여러 계급 사이 이 거래의 흐름과 그 본질적 조건은 가설이 아니다. 생각해 보려는 사람은 누구나 그것이 자연을 그대로 베낀 것임을 알 것이다. 그러나 사용한 수치는, 미리 말해 두었듯이, 여기서 다루는 경우에만 들어맞는다(Oncken 311면).</p>
+<p><strong>풀이.</strong> 250퍼센트는 선대 20억이 재생산 50억을 낳는다는 가정의 비율이다(50 ÷ 20 = 2.5, 검산). 케네는 「흐름」(구조)과 「수치」(가정)를 갈라 말한다. 수치에는 조건이 붙는다. 같은 면은 이 수치에 없어서는 안 될 조건이 붙는다고 적는다. 상업의 자유가 생산물의 판매를 좋은 값(예로 「le prix du blé à 18 livres le septier」)에서 유지하고, 경작자가 수입 밖의 부담을 직접·간접으로 지지 않는다는 것이다(Oncken 311면). 『Physiocratie』판은 이어서 「공식」 그림을 싣는다.</p>
+<h2 id="formule">「경제표의 공식」 그림 (Oncken 316면)<a class="hx" href="#formule" aria-label="‘「경제표의 공식」 그림 (Oncken 316면)’ 절로 바로 가는 링크">#</a></h2>
+<p>『Physiocratie』판은 요약 뒤에 「FORMULE DU TABLEAU ÉCONOMIQUE」를 싣는다. 머리에 「REPRODUCTION TOTALE: 5 milliards」, 세 칸은 「AVANCES annuelles de la classe productive」 2 milliards · 「REVENU pour les propriétaires des terres, le souverain et les décimateurs」 2 milliards · 「AVANCES de la classe stérile」 1 milliard이고, 칸 사이를 점선이 잇는다. 아래쪽 합계는 생산 계급 쪽 「Total 5 milliards」, 불임 계급 쪽 「Total 2 milliards」이다(Oncken 316면 그림 확인).</p>
+<p>Oncken 은 이 그림이 1766년 『Journal』에는 실리지 않았고 『Physiocratie』판에서 채워졌다고 적는다(309면 주). Dupont 의 「Notice abrégée」도 이 글이 『Physiocratie』에 「그림 하나와 몇 가지 덧붙임으로 40면이 되어」 다시 실렸다고 쓴다(Oncken 308면 주가 인용). 오늘 「경제표」로 흔히 실리는 그림 가운데 하나가 이 1768년의 「공식」이다.</p>
+<h2 id="sterile">불임 계급은 무엇을 하지 않는가 (Oncken 310–311·318–319면)<a class="hx" href="#sterile" aria-label="‘불임 계급은 무엇을 하지 않는가 (Oncken 310–311·318–319면)’ 절로 바로 가는 링크">#</a></h2>
+<blockquote>
+<p>Ainsi ses avances ne produisent rien; elle les dépense, elles lui sont rendues, et restent toujours en réserve d'année en année. … et l'on voit qu'il n'y a là que consommation ou anéantissement de productions, et point de reproduction; car cette classe ne subsiste que du payement successif de la rétribution due à son travail, qui est inséparable d'une dépense employée en subsistances, c'est-à-dire en dépenses de pure consommation, sans régénération de ce qui s'anéantit par cette dépense stérile, qui est prise en entier sur la reproduction annuelle du territoire.</p>
+</blockquote>
+<p><strong>옮김.</strong> 그러므로 그 선대는 아무것도 생산하지 않는다. 그 계급은 선대를 쓰고, 선대는 그에게 되돌아와 해마다 늘 예비로 남는다. … 거기에는 생산물의 소비 곧 소멸만 있고 재생산은 없다. 이 계급은 오직 자기 노동에 대한 보수를 차례로 받아서만 사는데, 그 노동은 생계비 지출, 곧 순수한 소비 지출과 떼어 놓을 수 없고, 이 불임 지출로 사라진 것은 다시 생겨나지 않으며, 그 지출은 모두 토지의 연간 재생산에서 나온다(Oncken 310면, 「et l'on voit」 뒤는 310–311면).</p>
+<p><strong>풀이.</strong> 「불임」은 지출의 성질에 붙은 말이다. 쓴 만큼 사라지고 다시 낳지 않는다. 같은 글의 셋째 관찰은 땅이 아직 다 경작·개량되지 않았다면, 길이 모자라다면, 생산물을 실어 나르려고 배가 다니게 할 강과 새로 낼 운하가 있다면, 지주는 불임 계급에 쓰는 지출을 아껴 필요한 지출로 자기 수입과 향유를 될 수 있는 대로 늘려야 한다고 하고, 그때까지 「leurs dépenses superflues à la classe stérile seraient des dépenses de luxe, préjudiciables à leur opulence et à la prospérité de la nation」(불임 계급에 대한 그들의 남는 지출은 그들의 부와 나라의 번영을 해치는 사치 지출일 것이다)이라고 쓴다(Oncken 318–319면). 해롭다고 한 것은 일정 조건의 「남는(superflues)」 지출이다.</p>
+<h2 id="reply-1766">「불임」이라는 이름에 대한 같은 시기의 답 (1766년 글, Oncken 521–522면)<a class="hx" href="#reply-1766" aria-label="‘「불임」이라는 이름에 대한 같은 시기의 답 (1766년 글, Oncken 521–522면)’ 절로 바로 가는 링크">#</a></h2>
+<p>1766년 10월 『Journal』에는 몽토두앵(Montaudouin)이 『Mercure』 1765년 9월호에 낸 상업론(Oncken 의 말로 『Journal』을 겨눈 「un article violent」)을 옮겨 싣고 「M. H.」가 주를 단 글이 있다(Oncken 516–525면, 머리에 「Octobre 1766」). Oncken 은 이것을 케네의 글로 수록했다. 필명 글의 저자 귀속은 Oncken 의 편집 판단이다. 아래는 몽토두앵의 문장 「c'est, dit-on, une classe stérile et même nuisible」(그것은, 사람들 말로는, 불임이고 심지어 해로운 계급이라는 것이다)에 대한 주다.</p>
+<blockquote>
+<p>La première épithète n'a rien de choquant; il y a beaucoup d'états plus relevés que le commerce qui l'adoptent sans répugnance. Les ministres des autels, les magistrats, les militaires exercent des emplois stériles et sont de la classe stérile quant à leurs fonctions, quoiqu'ils soient ou puissent être de la classe des propriétaires quant à leurs professions. La seconde qualification n'a été appliquée au commerce que par les commerçants et jamais par les écrivains modernes qui, au contraire, en ont toujours fait sentir l'utilité, les avantages, la nécessité indispensable …</p>
+<p>… dans une science physique la dénomination de classe stérile n'est pas employée pour marquer les rangs que les différents ordres de citoyens doivent tenir dans la constitution politique … Les distinctions physiques ne font rien à la dignité</p>
+</blockquote>
+<p><strong>옮김.</strong> 첫째 형용사(불임)에는 언짢을 것이 없다. 상업보다 높은 신분 가운데 그 말을 거리낌 없이 받아들이는 것이 많다. 성직자, 법관, 군인은 불임의 직무를 맡고 그 직무로는 불임 계급에 든다. 그 신분으로는 지주 계급이거나 그럴 수 있지만 말이다. 둘째 형용사(해롭다)는 상인들만 상업에 붙였을 뿐, 근대의 저술가들은 결코 붙이지 않았다. 그들은 오히려 상업의 쓸모, 이점, 없어서는 안 될 필요를 늘 일깨워 왔다(Oncken 521면). … 물리적 학문에서 불임 계급이라는 이름은 시민의 여러 신분이 정치 체제에서 차지해야 할 서열을 표시하려고 쓰는 것이 아니다. … 물리적 구분은 품위와 상관이 없다(Oncken 521–522면).</p>
+<p><strong>풀이.</strong> Oncken 의 서론은 이 대목을 「dit Quesnay lui-même」(케네 자신이 말하듯)라며 「emplois utiles」(쓸모 있는 직무)로 인용하는데(Oncken 서론 ⅩⅥ면), 본문 521면 그림은 「emplois stériles」다. 이 면은 본문을 따른다.</p>
+<h2 id="myths">통념 대 원문<a class="hx" href="#myths" aria-label="‘통념 대 원문’ 절로 바로 가는 링크">#</a></h2>
+<p>판정 기호: ✅ 원문과 맞다 · ⚠️ 일부만 맞거나 원문의 한정이 빠졌다 · ❌ 원문과 반대이거나 원문에 근거가 없다 · ❓ 이 면의 자료로는 판정하지 않는다. 「판」 칸은 판정에 쓴 문장을 어느 판에서 그림으로 대조했는지를 적는다.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>번호</th>
+<th>통념</th>
+<th>원문 (위치)</th>
+<th>판</th>
+<th>판정</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>『경제표』는 최초의 거시경제 순환 모형이자 투입산출표다</td>
+<td>케네는 「흐름」과 「수치」를 나누어, 흐름과 그 본질적 조건은 「ne sont point hypothétiques … fidèlement copiées d'après la nature」, 수치는 「ne sont applicables qu'au cas dont il s'agit ici」라고 쓴다(Oncken 311면). 표의 단위는 1759년에 지출의 세 칸, 『Physiocratie』판에서 세 계급이다(1766년 판도 그렇다는 것은 Oncken 308면 주와 위키문헌 전사본에 기댄 것이고, 원판 그림은 확인하지 않았다). 『Physiocratie』판에는 계급 사이 구매가 금액으로 적혀 있다(Oncken 310면 표, 316면 「공식」. 「공식」은 1766년 『Journal』에 없다, Oncken 309면 주)</td>
+<td>1759 표(그림), 1766 『Journal』 11면(그림), 『Physiocratie』판(Oncken 1888 그림). 1766년 『Journal』의 12–41면은 그림을 확인하지 않았다</td>
+<td>⚠️ 「최초」·「투입산출표」는 후대의 평가다. 원문에 있는 것은 세 칸(세 계급) 사이 지출의 흐름과 한 경우의 가정 수치이고, 산업 간 투입 계수의 표는 없다. 「모형」에 가까운 말로는 저자 스스로 흐름과 그 본질적 조건은 자연에서 베꼈고 수치는 가설이라고 나눈다</td>
+</tr>
+<tr>
+<td>2</td>
+<td>불임 계급(classe stérile) = 쓸모없는 계급</td>
+<td>정의: 「tous les citoyens occupés à d'autres services et à d'autres travaux que ceux de l'agriculture」(Oncken 309면). 성질: 「point de reproduction」·「sans régénération」(310–311면). 1766년 「M. H.」 주: 「Les ministres des autels, les magistrats, les militaires exercent des emplois stériles et sont de la classe stérile quant à leurs fonctions」, 「la dénomination de classe stérile n'est pas employée pour marquer les rangs」, 상업은 「l'utilité, les avantages, la nécessité indispensable」를 가진다(Oncken 521–522면)</td>
+<td>『Physiocratie』판(Oncken 309–311면)과 1766년 「M. H.」 주(Oncken 521–522면, 저자 귀속은 Oncken), 모두 그림 대조. 1766년 「분석」 원판의 해당 면은 그림을 확인하지 않았다</td>
+<td>❌ 원문의 「불임」은 지출이 재생산을 낳지 않는다는 뜻이고, 쓸모·품위를 뜻하지 않는다고 명시한다. 다만 개발이 덜 된 나라에서 불임 계급에 대한 「남는」 지출은 해로운 사치라고 한다(Oncken 319면)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>『경제표』는 세 계급(생산·지주·불임)의 표다</td>
+<td>1759년 표의 칸 머리는 「DEPENSES PRODUCTIVES」·「DEPENSES DU REVENU …」·「DEPENSES STERILES」(1759 표). 「trois classes de citoyens」는 『Physiocratie』판의 틀이다(Oncken 305면). 1766년 판도 같다는 것은 Oncken 308면 주와 위키문헌 전사본에 기댄 것이다(원판 그림은 확인하지 않았다)</td>
+<td>1759 표(그림)와 『Physiocratie』판(Oncken 305면 그림). 1759 표의 글에도 「classe de dépense」라는 말은 나온다</td>
+<td>⚠️ 「분석」(확인한 것은 『Physiocratie』판)에는 맞다. 1759년 표의 세 칸은 계급이 아니라 지출의 종류다</td>
+</tr>
+<tr>
+<td>4</td>
+<td>케네(중농주의)는 상업을 해로운 것으로 보았다</td>
+<td>1759 표: 상업은 「multiplie les ventes &amp; les achats, sans multiplier les choses」, 「un surcroît de dépenses stériles」. 1766년 「M. H.」 주: 상업을 「해롭다」고 부른 것은 상인들뿐이고 근대 저술가는 그 「utilité … nécessité indispensable」를 말해 왔으며 「la plus grande liberté」를 주어야 하며, 그들이 해롭다고 해 온 것은 「le monopole est nuisible」, 곧 독점이다(Oncken 521면). 『Physiocratie』판 셋째 관찰: 불임 계급에 대한 남는 지출은 「dépenses de luxe, préjudiciables …」(Oncken 319면)</td>
+<td>1759 표(그림), 1766년 「M. H.」 주(Oncken 521면 그림, 저자 귀속은 Oncken), 『Physiocratie』판(Oncken 318–319면 그림)</td>
+<td>❌ 상업이 부를 늘리지 않는다(불임)고는 한다. 그러나 불임은 해롭다는 뜻이 아니다(2번과 같은 구별). 1766년 M. H. 주는 상업을 해롭다고 부른 것은 상인들뿐이라며 상업의 필요와 자유를 옹호하고, 해롭다고 하는 것은 독점이다(521면). 『Physiocratie』판 셋째 관찰의 사치 비판도 경지·교통 개선이 아직 필요한 경우의 남는 지출에 대한 것이다(318–319면)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="editions">판 차이 — 1759, 1766, 1768<a class="hx" href="#editions" aria-label="‘판 차이 — 1759, 1766, 1768’ 절로 바로 가는 링크">#</a></h2>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>항목</th>
+<th>1759 표</th>
+<th>1766 『Journal』</th>
+<th>『Physiocratie』판(Oncken 1888)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>기본 단위</td>
+<td>지출의 세 칸(「DEPENSES PRODUCTIVES」·「… DU REVENU」·「… STERILES」)</td>
+<td>시민의 세 계급</td>
+<td>같음</td>
+</tr>
+<tr>
+<td>수치</td>
+<td>수입 600(리브르 단위로 적고, 왼쪽 글이 「600 millions」로 나라 규모를 푼다)</td>
+<td>재생산 50억, 선대 20억</td>
+<td>같음</td>
+</tr>
+<tr>
+<td>첫머리</td>
+<td>—</td>
+<td>「On suppose un grand Royaume …」(11면)</td>
+<td>세 계급 정의 → 「il faut se fixer à un cas quelconque …」 → 「Supposons donc …」(305–309면)</td>
+</tr>
+<tr>
+<td>그리스어 표어</td>
+<td>—</td>
+<td>없음(Oncken 308면 주)</td>
+<td>크세노폰의 소크라테스 인용(305면)</td>
+</tr>
+<tr>
+<td>「공식」 그림</td>
+<td>—</td>
+<td>없음(Oncken 309면 주)</td>
+<td>있음(316면)</td>
+</tr>
+<tr>
+<td>분량</td>
+<td>한 면 + 「Extrait」 4면</td>
+<td>31면(11–41면)</td>
+<td>Oncken 의 말로 「거의 두 배」(307면 주)</td>
+</tr>
+</tbody>
+</table></div>
+<p>1766년 판의 11면 그림 문장은 「… une réproduction de la valeur de cinq milliards établie sur les prix constans qui ont cours entre les Nations commerçantes …」이고, 『Physiocratie』판은 「… cinq milliards, et où l'état permanent de cette valeur serait établi sur les prix constants …」(309면)다.</p>
+<p>1766년 『Journal』의 12–41면은 원판 그림으로 대조하지 않았다. 그래서 1766년 판과 『Physiocratie』판의 문장 차이는 Oncken 의 주가 적은 것과 11면에서 확인한 것까지다. 위 표의 1766년 칸에서 11면 그림으로 확인한 것은 첫머리 문장과 재생산 50억뿐이다. 세 계급, 선대 20억, 끝 면(41면)은 원판 그림으로 확인하지 않았고, 표어와 「공식」이 없다는 것은 Oncken 의 주에 따른다.</p>
+<h2 id="later">수치에 대하여<a class="hx" href="#later" aria-label="‘수치에 대하여’ 절로 바로 가는 링크">#</a></h2>
+<p>『경제표』의 수치는 저자 스스로 「여기서 다루는 경우에만 들어맞는」 가정이라고 한다(Oncken 311면). 원문에 측정 자료가 없어서 이 면은 수치를 실측 자료와 대조하지 않는다. 「경제표 = 투입산출표의 선구」라는 평가를 처음 한 사람과 그 문헌, 그리고 후대의 투입산출 분석과 원문을 잇는 서지도 이 면에서 다루지 않는다.</p>
+<h2 id="related">같은 사이트의 면<a class="hx" href="#related" aria-label="‘같은 사이트의 면’ 절로 바로 가는 링크">#</a></h2>
+<ul>
+<li><a href="smith-division-of-labour.html">스미스 『국부론』 1권 1–3장 — 분업</a></li>
+<li><a href="smith-invisible-hand.html">스미스 『국부론』 4권 2장 — 보이지 않는 손</a></li>
+<li><a href="marx.html">마르크스 『자본』 1권 1장 1절 — 상품</a></li>
+<li><a href="method.html">판을 정한 방법</a></li>
+</ul>
+<h2 id="sources">출처<a class="hx" href="#sources" aria-label="‘출처’ 절로 바로 가는 링크">#</a></h2>
+<p><strong>원문</strong>
+- <em>Œuvres économiques et philosophiques de F. Quesnay</em>, publiées avec une introduction et des notes par Auguste Oncken, Francfort s/M: Joseph Baer &amp; Cie; Paris: Jules Peelman &amp; Cie, 1888. University of Ottawa 소장본 스캔, Internet Archive — <a href="https://archive.org/details/oeuvresconomiq00ques">https://archive.org/details/oeuvresconomiq00ques</a> . 305·309·310·311·316·318·319·521·522면은 면 그림으로 대조했다.
+- Tableau œconomique, Versailles 1759. BnF 소장(Gallica <code>ark:/12148/bpt6k106140h</code>), Wikimedia Commons DjVu 사본(공유, PDM 1.0) — <a href="https://commons.wikimedia.org/wiki/File:Quesnay_-_Tableau_économiques,_1759.djvu">https://commons.wikimedia.org/wiki/File:Quesnay_-_Tableau_économiques,_1759.djvu</a> . Source gallica.bnf.fr / BnF. 그림은 이 면에 싣지 않는다.
+- <em>Journal de l'agriculture, du commerce et des finances</em>, t. V, 3e partie, juin 1766. BnF 소장(Gallica <code>ark:/12148/bpt6k1114600</code>), Wikimedia Commons DjVu 사본 — <a href="https://commons.wikimedia.org/wiki/File:Journal_de_l%E2%80%99agriculture,_juin_1766,_T5,_P3.djvu">https://commons.wikimedia.org/wiki/File:Journal_de_l%E2%80%99agriculture,_juin_1766,_T5,_P3.djvu</a> . Source gallica.bnf.fr / BnF. 11면만 그림으로 대조했다.
+- 1759년 표의 프랑스어 글은 프랑스어 위키문헌 전사(<a href="https://fr.wikisource.org/wiki/Tableau_économique">https://fr.wikisource.org/wiki/Tableau_économique</a>, CC BY-SA 4.0, 기여자는 그 면의 역사)를 길잡이로 삼아 위 1759 인쇄본 그림에서 확인했다. 전사 문자열은 고치지 않았다. 1766년 「분석」의 위키문헌 전사본은 원판과 다른 곳이 있어 인용에 쓰지 않았다.</p>
+<p><strong>대조하지 않은 것</strong>
+- 1766년 『Journal』 12–41면의 원판 그림.
+- 1759 인쇄본의 판차, 손글씨 고침의 주인.
+- 「M. H.」 주의 저자 귀속(Oncken 의 판단을 따랐다).
+- 1766년 10월 『Journal』 원판. 「M. H.」 주와 몽토두앵 글, 그 날짜는 Oncken 재수록본으로만 읽었다.
+- 「경제표 = 투입산출표의 선구」라는 평가를 처음 한 사람과 그 문헌.</p><a class="totoc" href="#toc" aria-label="이 면의 절 목록으로">↑ 목차</a></div><nav class="pn"><a rel="next" href="smith-division-of-labour.html"><small>다음 면</small>분업 — 애덤 스미스</a></nav></main>
+<footer>원전으로 읽는 경제사상사 · 판 1.0 · 생성 2026-12-04 · <a href="https://github.com/BowonKwon/Economic-Classics-Original">GitHub</a> · 공개 자료 허브 <a href="https://bowonkwon.github.io/">bowonkwon.github.io</a></footer>
+<script>(function(){var k="eco-theme",r=document.documentElement,b=document.getElementById("theme");function ap(v){if(v)r.setAttribute("data-theme",v);else r.removeAttribute("data-theme");if(b)b.textContent=v==="dark"?"\u263E":v==="light"?"\u2600":"\u25D1"}var cur="";try{cur=localStorage.getItem(k)||""}catch(e){}ap(cur);if(b)b.addEventListener("click",function(){cur=cur===""?"light":cur==="light"?"dark":"";try{if(cur)localStorage.setItem(k,cur);else localStorage.removeItem(k)}catch(e){}ap(cur)})})();
+(function(){var f=document.querySelector(".vf");if(!f)return;f.hidden=false;var rows=document.querySelectorAll("#mt tbody tr");f.addEventListener("click",function(e){var t=e.target.closest("button");if(!t)return;var v=t.getAttribute("data-v");f.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===t?"true":"false")});rows.forEach(function(r){r.hidden=!!v&&r.getAttribute("data-v")!==v})})})();(function(){var d=document,r=d.documentElement,h=d.querySelector("header"),SF=900,m=SF&&window.matchMedia?matchMedia("(min-width:"+SF+"px)"):null;r.classList.add("navjs");function gap(){var on=h&&m&&m.matches&&window.CSS&&CSS.supports&&CSS.supports("overflow-x","clip");r.style.setProperty("--hh",on?(h.offsetHeight+12)+"px":".9rem")}gap();addEventListener("resize",gap);addEventListener("load",gap);var c=d.querySelector("nav.toc"),p=d.querySelector(".totoc");function pill(){p.classList.toggle("show",c.getBoundingClientRect().bottom<0)}if(c&&p){addEventListener("scroll",pill,{passive:true});addEventListener("resize",pill);pill()}var hl=d.querySelector("header a.lang,header .lang a");if(h&&hl){var fl=d.createElement("a");fl.className="tolang";fl.href=hl.getAttribute("href");fl.textContent=hl.textContent;d.body.appendChild(fl);function lp(){var off=h.getBoundingClientRect().bottom<0;fl.classList.toggle("show",off);r.style.setProperty("--tocw",p&&p.classList.contains("show")?(p.offsetWidth+8)+"px":"0px")}addEventListener("scroll",lp,{passive:true});addEventListener("resize",lp);lp()}var ls=d.querySelectorAll("header a.lang,header .lang a,a.tolang");for(var i=0;i<ls.length;i++)(function(l){l.addEventListener("click",function(){if(location.hash&&(l.getAttribute("href")||"").indexOf("http")!==0)l.href=l.href.split("#")[0]+location.hash})})(ls[i])})();</script></body></html>

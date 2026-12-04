@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>보이지 않는 손 — 수입 제한을 다루는 장 (애덤 스미스) — 원전으로 읽는 경제사상사</title><meta name="description" content="「보이지 않는 손」 문장이 들어 있는 『국부론』 4권 2장(국내에서 만들 수 있는 상품의 수입 제한)을 처음부터 끝까지 원문 단락 단위로 읽고, 흔히 도는 통념 다섯 줄을 원문과 맞대 본다.">
+<script>(function(){var k="eco-theme";try{var q=new URLSearchParams(location.search).get("theme");if(q==="light"||q==="dark"){localStorage.setItem(k,q)}else if(q==="auto"){localStorage.removeItem(k)}var v=localStorage.getItem(k);if(v)document.documentElement.setAttribute("data-theme",v)}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8f7f3;--bg2:#efede6;--card:#ffffff;--line:#ddd9cf;--line2:#ebe7df;--fg:#1d1f24;--fg2:#565a63;--fg3:#7d818b;--accent:#285f86;--accent2:#9a5a2c;--mark:#1d1f24;--life:#c9d6e0;--grid:#e7e3da;--shadow:0 1px 2px rgba(30,32,40,.05),0 6px 18px rgba(30,32,40,.05);
+--display:"Noto Serif KR","Source Serif 4",Georgia,serif;--body:"Noto Sans KR",-apple-system,"Segoe UI","Apple SD Gothic Neo",Roboto,sans-serif;
+--math:"STIX Two Math","Cambria Math","Latin Modern Math","Noto Serif KR",Georgia,serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}
+*{box-sizing:border-box}html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font:16px/1.75 var(--body);background:var(--bg);color:var(--fg);overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:.55rem 1rem;display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap}
+header .brand{font-family:var(--display);font-weight:600;font-size:1.05rem;color:var(--fg)}
+header nav{display:flex;gap:.9rem;flex-wrap:wrap}header nav a{color:var(--fg2);font-size:.92rem;border-bottom:2px solid transparent}header nav a:hover{text-decoration:none;color:var(--fg)}header nav a.on{color:var(--fg);border-bottom-color:var(--accent2)}
+header .right{margin-left:auto;display:flex;gap:.6rem;align-items:center}
+header .hub{display:inline-flex;align-items:center;height:30px;padding:0 .8rem;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);font-size:.84rem;font-weight:600;white-space:nowrap}header .hub:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+header .lang{font-size:.88rem;color:var(--fg2);border:1px solid var(--line);border-radius:999px;padding:.15rem .7rem}header .lang:hover{text-decoration:none;color:var(--fg)}
+.theme{border:1px solid var(--line);background:transparent;color:var(--fg2);border-radius:999px;width:30px;height:30px;cursor:pointer;font-size:.9rem;line-height:1;padding:0}
+main{max-width:980px;margin:0 auto;padding:1.5rem 1rem 4rem;min-width:0}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.3;margin:.3rem 0 .6rem;text-wrap:balance}
+h2{font-family:var(--display);font-weight:600;font-size:1.25rem;line-height:1.35;margin:2.3rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--line);text-wrap:balance}
+h3{font-size:1.02rem;line-height:1.45;margin:1.6rem 0 .4rem}
+.eyebrow{color:var(--fg3);font-size:.86rem;margin:0}
+.hero{padding:.4rem 0 .4rem}.hero h1{font-size:clamp(1.8rem,4vw,2.5rem)}.lead{color:var(--fg2);font-size:1.06rem;max-width:68ch;margin:.2rem 0 .4rem}
+.meta{display:grid;grid-template-columns:max-content 1fr;gap:.15rem .9rem;font-size:.9rem;color:var(--fg2);margin:.3rem 0 .8rem;max-width:72ch}.meta dt{color:var(--fg3)}.meta dd{margin:0}
+.sum{border:1px solid var(--line);border-left:4px solid var(--accent2);border-radius:0 10px 10px 0;background:var(--card);padding:.7rem 1.1rem .75rem;margin:.6rem 0 1.2rem;max-width:76ch;box-shadow:var(--shadow)}
+.sum dl{margin:0}.sum dt{font-weight:700;font-size:.9rem;color:var(--fg);margin-top:.45rem}.sum dt:first-child{margin-top:0}.sum dd{margin:.05rem 0 0;line-height:1.65}
+:lang(ko) p,:lang(ko) li,:lang(ko) .lead,:lang(ko) blockquote,:lang(ko) figcaption,:lang(ko) .sum dd,:lang(ko) .meta dd{word-break:keep-all;overflow-wrap:anywhere}
+.prose p,.prose ul,.prose ol,.prose blockquote{max-width:72ch}.prose p{margin:.8rem 0}.prose ul,.prose ol{padding-left:1.3rem}.prose li{margin:.3rem 0}
+blockquote{border-left:4px solid var(--accent);background:var(--bg2);border-radius:0 10px 10px 0;padding:.75rem 1.1rem;margin:.8rem 0 1rem;font-family:var(--display);font-weight:400}blockquote p{margin:0}
+code{font-size:.88em;background:var(--bg2);border-radius:4px;padding:.05rem .3rem}
+.eq{font-family:var(--math)}p.eqblock{display:flex;align-items:baseline;gap:1rem;justify-content:space-between;max-width:52ch;margin:1rem 0 1rem 1.2rem;padding:.55rem 1rem;background:var(--bg2);border-radius:8px;font-size:1.08rem}p.eqblock .eqno{color:var(--fg3);font-size:.9rem;font-family:var(--body)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.6rem 0}th,td{border-bottom:1px solid var(--line2);padding:.42rem .6rem;text-align:left;vertical-align:top}
+thead th{color:var(--fg2);font-weight:600;font-size:.84rem;border-bottom:1px solid var(--line)}tbody tr:nth-child(even){background:color-mix(in srgb,var(--bg2) 55%,transparent)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td.v{white-space:nowrap}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 .3rem;margin:.6rem 0 1rem}.wrap table{margin:0}.wrap th,.wrap td{overflow-wrap:normal;word-break:normal;min-width:4.5em}:lang(ko) .wrap td{word-break:keep-all}
+.wrap td:first-child,.wrap th:first-child{min-width:0}
+figure{margin:1.2rem 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1rem .8rem;box-shadow:var(--shadow)}
+.chart{overflow-x:auto;-webkit-overflow-scrolling:touch}.chart svg{min-width:860px}
+svg{max-width:100%;height:auto;display:block}svg text{font-family:var(--body);fill:var(--fg2);font-size:13px}svg text.ttl{fill:var(--fg);font-size:15px;font-weight:700}svg text.axt{fill:var(--fg);font-size:13px;font-weight:600}svg text.lg{font-size:12.5px}
+svg .grid{stroke:var(--grid)}svg .ax{stroke:var(--line)}svg .life{fill:var(--life)}svg .mk-first{fill:var(--mark)}svg .mk-cmp{fill:var(--card);stroke:var(--mark);stroke-width:1.6}svg .mk-base{fill:var(--accent2)}
+svg g.m:hover .mk-first,svg g.m:hover .mk-base{stroke:var(--accent);stroke-width:2}svg g.m:hover .mk-cmp{stroke:var(--accent)}
+details{margin-top:.6rem}summary{cursor:pointer;color:var(--fg2);font-size:.88rem}
+.vf{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0 .2rem;font-size:.86rem;align-items:center}.vf span{color:var(--fg3);margin-right:.2rem}
+.vf button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:.15rem .7rem;cursor:pointer}.vf button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.pn{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:2.4rem;padding-top:1rem;font-size:.92rem}.pn a[rel=next]{margin-left:auto;text-align:right}.pn small{display:block;color:var(--fg3)}
+footer{border-top:1px solid var(--line);color:var(--fg3);font-size:.82rem;padding:1.2rem;text-align:center}
+@media(max-width:640px){header{gap:.6rem}header .right{gap:.5rem;margin-left:0}main{padding:1.2rem 1rem 4rem}p.eqblock{margin-left:0}.meta{grid-template-columns:1fr}.meta dt{margin-top:.25rem}}
+
+h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,.9rem)}
+@media(min-width:900px){body{overflow-x:clip}h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,3.9rem)}.sibs{top:var(--hh,3.9rem);max-height:calc(100vh - var(--hh,3.9rem) - .8rem)}}
+.hx{margin-left:.45rem;font-family:var(--body);font-size:.8em;font-weight:400;color:var(--fg3);opacity:0;transition:opacity .15s}.hx:hover{text-decoration:none;color:var(--accent)}
+h2:hover .hx,h3:hover .hx,.hx:focus-visible{opacity:1}@media(hover:none){.hx{opacity:.6}}
+nav.toc{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:.7rem 1rem .8rem;margin:1.3rem 0 .2rem;font-size:.92rem;max-width:72ch}
+nav.toc b{display:block;font-size:.84rem;font-weight:600;color:var(--fg2);margin-bottom:.3rem}
+nav.toc ul{list-style:none;margin:0;padding:0;columns:2;column-gap:1.8rem;max-width:none}nav.toc li{margin:0;padding:.14rem 0;break-inside:avoid;line-height:1.5}
+@media(max-width:640px){nav.toc ul{columns:1}}
+.chlist{margin:.1rem 0 1rem;font-size:.92rem}.chlist summary{font-size:.92rem}.chlist summary small{color:var(--fg3);margin-left:.4rem}
+.chlist ol,.chlist .box{list-style:none;margin:.5rem 0 .4rem;padding:.6rem 1rem .7rem;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:72ch}
+.chlist li{margin:0;padding:.16rem 0;line-height:1.5}.chlist li small{color:var(--fg3);margin-left:.35rem;white-space:nowrap}
+.chlist a[aria-current]{color:var(--fg);font-weight:600}.chlist p{margin:.3rem 0 0;font-size:.88rem}
+.chlist .tree,.chlist .tree ul{list-style:none;margin:0;padding:0}.chlist .tree>li{padding:.3rem 0}.chlist .tree>li>a{font-weight:600}
+.chlist .tree ul{padding-left:1rem;font-size:.95em}.chlist .box b{display:block;margin:.7rem 0 .1rem;font-size:.84rem;font-weight:600;color:var(--fg2);border-top:1px solid var(--line2);padding-top:.6rem}
+.totoc{position:fixed;right:.9rem;bottom:.9rem;z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow)}
+.tolang{position:fixed;bottom:.9rem;right:calc(.9rem + var(--tocw,0px));z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.tolang.show{opacity:1;visibility:visible}.tolang:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.totoc:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.navjs .totoc{opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.navjs .totoc.show{opacity:1;visibility:visible}
+@media print{.totoc,.tolang,.hx{display:none}}
+</style></head><body>
+<header><a class="brand" href="index.html">원전으로 읽는 경제사상사</a><nav><a href="index.html">처음</a><a href="index.html#pages" class="on">면</a><a href="method.html">방법</a></nav>
+<div class="right"><a class="hub" href="https://bowonkwon.github.io/">공개 자료 허브</a><button id="theme" class="theme" type="button" aria-label="테마">◑</button><a class="lang" href="../en/smith-invisible-hand.html">English</a></div></header>
+<main><p class="eyebrow">17면 가운데 4번째 · 애덤 스미스</p><h1>애덤 스미스 『국부론』 4권 2장 — 보이지 않는 손</h1><dl class="meta"><dt>저작</dt><dd>『국부론』 4권 2장</dd><dt>기준 본문</dt><dd>캐넌 편 1904(5판 1789 바탕)</dd><dt>대조</dt><dd>초판 1776</dd></dl><aside class="sum" aria-label="요약"><dl><dt>무엇을 보는 면인가</dt><dd>「보이지 않는 손」 문장이 들어 있는 『국부론』 4권 2장(국내에서 만들 수 있는 상품의 수입 제한)을 처음부터 끝까지 원문 단락 단위로 읽고, 흔히 도는 통념 다섯 줄을 원문과 맞대 본다.</dd><dt>무엇이 보이는가</dt><dd>「invisible hand」는 『국부론』 본문에 이 장 9단락에 한 번 나온다(초판 2권 35면). 개인이 의도하는 것은 국내 산업을 고르는 「자기 안전」과 산출 가치를 키우는 「자기 이득」 둘뿐이고, 손은 그를 의도에 없던 목적으로 이끈다. 스미스는 「흔히(frequently)」·「늘 더 나쁜 것은 아니다」라는 한정을 붙였다. 같은 장은 자유무역의 예외 둘(국방, 국내세와 같은 수입세)과 숙고할 경우 둘(보복, 점진적 회복)을 스스로 든다.</dd><dt>조심할 것</dt><dd>30단락 끝 문장은 Econlib 전자판과 초판의 문언이 달라 초판 문언으로 인용했다. 「지난 전쟁」을 7년전쟁으로 본 것은 추정이고, 뒤의 연구(Autor·Dorn·Hanson 2013)는 18세기 영국과 다른 시대·다른 질문을 잰 것이다.</dd></dl></aside><details class="chlist"><summary>면 목록 <small>17면 가운데 4번째</small></summary><ol><li><a href="quesnay.html">1. 경제표 — 프랑수아 케네</a></li><li><a href="smith-division-of-labour.html">2. 분업 — 애덤 스미스</a></li><li><a href="smith-price.html">3. 가격 — 애덤 스미스</a></li><li><a href="smith-invisible-hand.html" aria-current="page">4. 보이지 않는 손 — 애덤 스미스</a> <small>지금 읽는 면</small></li><li><a href="malthus.html">5. 두 비율 — 토머스 로버트 맬서스</a></li><li><a href="say.html">6. 판로 — 장바티스트 세이</a></li><li><a href="ricardo.html">7. 외국 무역 — 데이비드 리카도</a></li><li><a href="mill.html">8. 소유 — 존 스튜어트 밀</a></li><li><a href="marx.html">9. 상품 — 카를 마르크스</a></li><li><a href="jevons.html">10. 효용과 교환 — 윌리엄 스탠리 제번스</a></li><li><a href="menger.html">11. 가치론 — 카를 멩거</a></li><li><a href="walras.html">12. 라레테 — 레옹 왈라스</a></li><li><a href="marshall.html">13. 가위의 두 날 — 앨프리드 마셜</a></li><li><a href="pareto.html">14. 소득 곡선 — 빌프레도 파레토</a></li><li><a href="veblen.html">15. 과시적 소비 — 소스타인 베블런</a></li><li><a href="pigou.html">16. 사회적 순생산물 — 아서 세실 피구</a></li><li><a href="schumpeter.html">17. 창조적 파괴 — 조지프 슘페터</a></li></ol><p><a href="index.html#pages">면 목록</a></p></details><div class="prose"><nav class="toc" id="toc" aria-label="이 면의 절"><b>이 면의 절</b><ul><li><a href="#about">이 면에서 읽는 것</a></li><li><a href="#structure">장의 짜임</a></li><li><a href="#problem">문제 설정 (IV.2.1–3, 초판 31–32면)</a></li><li><a href="#choice">개인은 무엇을 고르는가 (IV.2.4–8, 초판 32–35면)</a></li><li><a href="#invisible-hand">보이지 않는 손 (IV.2.9, 초판 2권 35면)</a></li><li><a href="#prudence">정치가와 가정의 분별 (IV.2.10–15, 초판 35–39면)</a></li><li><a href="#who-gains">누가 이득을 보나 (IV.2.16–22, 초판 39–43면)</a></li><li><a href="#exceptions">자유무역의 예외 둘 (IV.2.23–36, 초판 44–49면)</a></li><li><a href="#deliberation">숙고할 경우 둘 (IV.2.37–44, 초판 49–56면)</a></li><li><a href="#myths">통념 대 원문</a></li><li><a href="#later">뒤의 연구 — 이행 비용의 낙관과 현대 측정</a></li><li><a href="#related">같은 사이트의 면</a></li><li><a href="#sources">출처</a></li></ul></nav><h2 id="about">이 면에서 읽는 것<a class="hx" href="#about" aria-label="‘이 면에서 읽는 것’ 절로 바로 가는 링크">#</a></h2>
+<p>『국부론』 4권의 제목은 「정치경제학의 체계들(Of Systems of Political Œconomy)」이다. 4권 서론 첫 문장이 정치경제학을 「정치가 또는 입법자의 학문의 한 분과(a branch of the science of a statesman or legislator)」로 정의한다(이 장 39단락의 「입법자의 학문」과 같은 말이다). 1장이 상업 체계(중상주의)의 원리를 다루고, 2장부터 7장까지 그 체계의 수단(수입 제한, 환급, 장려금, 통상조약, 식민지)을 장마다 검토하며, 8장이 상업 체계를 맺고 9장이 농업 체계를 다룬다(캐넌판 장 제목 기준). 2장은 첫 수단, 곧 <strong>국내에서 만들 수 있는 상품의 수입을 높은 관세나 금지로 막는 것</strong>이다. 1776 초판 2권 31–56면이다. 「보이지 않는 손」 문장은 이 장 앞부분, 개인의 선택을 다룬 단락들을 맺는 한 단락이다. 장 전체를 읽어야 그 문장이 무엇을 위해 쓰였는지 보인다.</p>
+<p>분업과 교환(<a href="smith-division-of-labour.html">분업</a>), 가격과 자연가격(<a href="smith-price.html">가격</a>)이 이 장의 전제다. 특히 11단락의 재단사·구두장이 비유는 1권 2장의 교환 논리를 나라 단위로 옮긴 것이다.</p>
+<p><strong>원문.</strong> 본문은 에드윈 캐넌(Edwin Cannan) 편 1904년판(5판 1789 바탕)을 Econlib 전자판에서 인용하고, 초판 면수는 1776년 런던 초판 2권(보스턴 공공도서관 소장본 스캔)의 글자층에서 구절을 찾아 면 머리 번호로 정했다.</p>
+<p><strong>위치 표기.</strong> <code>IV.2.9</code> 는 4권·2장·9단락이다(캐넌판 단락 순번, 글래스고판과는 대조하지 않았다). 「초판 35면」은 초판 2권의 면이다. 「캐넌 주 f39」처럼 적은 표지는 Econlib 전자판의 각주 표지이고 인쇄본 각주 번호와 다르다.</p>
+<p><strong>표기.</strong> 각 대목은 원문(캐넌판) · 옮김 · 풀이 순서다. 초판은 이 장에서 「domestick」「publick」「center」로 적는다.</p>
+<p><strong>핵심 용어.</strong></p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>원어</th>
+<th>옮김</th>
+<th>위치</th>
+<th>메모</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>monopoly of the home market</td>
+<td>국내 시장의 독점</td>
+<td>IV.2.1</td>
+<td>수입 제한이 국내 산업에 주는 것</td>
+</tr>
+<tr>
+<td>home-trade / foreign trade of consumption / carrying trade</td>
+<td>국내 거래 / 소비재 외국 무역 / 중계 무역</td>
+<td>IV.2.6</td>
+<td>앞에서 「이미 보였다」는 자본 용도 순위(캐넌 주는 캐넌판 390–394면을 가리킨다)</td>
+</tr>
+<tr>
+<td>invisible hand</td>
+<td>보이지 않는 손</td>
+<td>IV.2.9</td>
+<td>『국부론』 본문 1회</td>
+</tr>
+<tr>
+<td>statesman or lawgiver</td>
+<td>정치가나 입법자</td>
+<td>IV.2.10</td>
+<td>개인의 자본 용도를 대신 정하려는 사람</td>
+</tr>
+<tr>
+<td>act of navigation</td>
+<td>항해법</td>
+<td>IV.2.24–30</td>
+<td>스미스가 요약한 조문은 12 Car. II, c. 18, 원래 법은 1651년 장기의회 법(캐넌 주 f50·f55)</td>
+</tr>
+<tr>
+<td>science of a legislator</td>
+<td>입법자의 학문</td>
+<td>IV.2.39</td>
+<td>「일반 원리」로 숙고하는 입법자. 「정치가」와 대비</td>
+</tr>
+<tr>
+<td>natural liberty</td>
+<td>자연적 자유</td>
+<td>IV.2.42</td>
+<td>업종·장소를 고를 자유</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="structure">장의 짜임<a class="hx" href="#structure" aria-label="‘장의 짜임’ 절로 바로 가는 링크">#</a></h2>
+<ol>
+<li><strong>문제 설정(1–3단락).</strong> 수입 제한은 국내 시장의 독점이다. 그러나 산업의 총량은 자본이 정한다.</li>
+<li><strong>개인은 무엇을 고르는가(4–8단락).</strong> 하나는 자본을 가까운 곳에 두려는 안전(5–6단락), 다른 하나는 가장 큰 가치를 내려는 이득(7–8단락)이다.</li>
+<li><strong>보이지 않는 손(9단락).</strong> 두 동기를 묶는다.</li>
+<li><strong>정치가와 가정의 분별(10–15단락).</strong> 정치가가 대신 정하면 위험하다(10). 가정의 분별이 왕국의 분별이다(11–12). 유치산업 반론에도 총량은 늘지 않는다(13–14). 스코틀랜드 포도주는 30배가 든다(15).</li>
+<li><strong>누가 이득을 보나(16–22단락).</strong> 상인과 제조업자다.</li>
+<li><strong>예외 둘(23–36단락).</strong> 국방(항해법, 23–30), 국내세와 같은 수입세(31–36).</li>
+<li><strong>숙고할 경우 둘(37–44단락).</strong> 보복(37–39), 점진적 회복(40–44).</li>
+<li><strong>맺음(45단락).</strong> 세입 관세는 조세론에서 다룬다.</li>
+</ol>
+<p>「보이지 않는 손」 단락은 짜임에서 개인의 선택을 맺는 자리에 있지만 장의 결론은 아니다. 장의 절반(23단락 이후)은 예외와 이행 방법이다.</p>
+<h2 id="problem">문제 설정 (IV.2.1–3, 초판 31–32면)<a class="hx" href="#problem" aria-label="‘문제 설정 (IV.2.1–3, 초판 31–32면)’ 절로 바로 가는 링크">#</a></h2>
+<blockquote>
+<p>That this monopoly of the home-market frequently gives great encouragement to that particular species of industry which enjoys it, and frequently turns towards that employment a greater share of both the labour and stock of the society than would otherwise have gone to it, cannot be doubted. But whether it tends either to increase the general industry of the society, or to give it the most advantageous direction, is not, perhaps, altogether so evident.</p>
+<p>No regulation of commerce can increase the quantity of industry in any society beyond what its capital can maintain.</p>
+</blockquote>
+<p><strong>옮김.</strong> 이 국내 시장 독점이 그것을 누리는 특정 산업을 흔히 크게 북돋우고, 그렇지 않았더라면 갔을 몫보다 더 큰 몫의 사회의 노동과 자본을 그 업종으로 돌린다는 것은 의심할 수 없다. 그러나 그것이 사회의 산업 전체를 늘리거나 가장 유리한 방향을 주는 경향이 있는지는 아마 그렇게까지 분명하지는 않다(IV.2.2). 어떤 통상 규제도 한 사회의 산업량을 그 자본이 유지할 수 있는 만큼을 넘어 늘릴 수 없다(IV.2.3, 초판 32면).</p>
+<p><strong>풀이.</strong> 보호가 특정 산업을 키운다는 것은 인정하고 시작한다. 쟁점은 <strong>총량과 방향이다.</strong> 총량은 자본이 정하므로 규제는 방향만 바꿀 수 있고, 그 인위적 방향이 자연스러운 방향보다 나으리라는 보장은 없다. 초판은 「so evident」 자리에 「so certain」을 쓴다(캐넌 주 f39, 초판 32면에서 확인). 1단락 끝의 문장(수입이 금지된 상품의 종류가 관세법을 모르는 사람이 짐작하기 어려울 만큼 많다)은 「추가와 정정」과 3판에서 처음 들어왔다(캐넌 주 f38). 초판 31면은 「…a monopoly against their countrymen.」에서 단락이 끝난다.</p>
+<h2 id="choice">개인은 무엇을 고르는가 (IV.2.4–8, 초판 32–35면)<a class="hx" href="#choice" aria-label="‘개인은 무엇을 고르는가 (IV.2.4–8, 초판 32–35면)’ 절로 바로 가는 링크">#</a></h2>
+<h3>자기 이익과 사회의 이익 (IV.2.4, 초판 32면)</h3>
+<blockquote>
+<p>Every individual is continually exerting himself to find out the most advantageous employment for whatever capital he can command. It is his own advantage, indeed, and not that of the society, which he has in view. But the study of his own advantage naturally, or rather necessarily, leads him to prefer that employment which is most advantageous to the society.</p>
+</blockquote>
+<p><strong>옮김.</strong> 모든 개인은 자기가 부릴 수 있는 자본이 얼마든 그것의 가장 유리한 용도를 찾으려고 끊임없이 애쓴다. 그가 염두에 두는 것은 사실 자기의 이익이지 사회의 이익이 아니다. 그러나 자기 이익을 궁리하다 보면 자연스럽게, 아니 필연적으로 사회에 가장 유리한 용도를 고르게 된다.</p>
+<p><strong>풀이.</strong> 9단락의 결론이 여기서 이미 「necessarily」로 선언된다. 5단락과 7단락이 「첫째(First)」「둘째(Secondly)」로 그 이유를 대고, 6·8단락이 각각을 풀어 쓴다. 9단락은 이 두 이유를 묶어 다시 말하는 자리다.</p>
+<h3>첫째 — 가능한 한 가까운 곳에 (IV.2.5–6, 초판 32–34면)</h3>
+<blockquote>
+<p>In the home-trade his capital is never so long out of his sight as it frequently is in the foreign trade of consumption. He can know better the character and situation of the persons whom he trusts, and if he should happen to be deceived, he knows better the laws of the country from which he must seek redress.</p>
+<p>Home is in this manner the centre, if I may say so, round which the capitals of the inhabitants of every country are continually circulating, and towards which they are always tending</p>
+</blockquote>
+<p><strong>옮김.</strong> 국내 거래에서는 자본이 소비재 외국 무역에서처럼 오래 눈에서 벗어나 있지 않다. 믿고 맡기는 사람의 성품과 처지를 더 잘 알 수 있고, 혹시 속더라도 구제를 구해야 할 나라의 법을 더 잘 안다(IV.2.6). 이렇게 해서 자기 나라는, 이런 말을 써도 된다면, 모든 나라 주민의 자본이 끊임없이 그 둘레를 돌고 늘 그쪽으로 향하는 중심이다(IV.2.6, 초판 34면은 「center」).</p>
+<p><strong>풀이.</strong> 국내 자본 선호의 첫 이유가 거래 상대의 정보와 <strong>분쟁 해결 법제를 안다는 것</strong>이다. 외국 법원에 구제를 구해야 하는 위험은 자본이 오래 눈에서 벗어나 있다는 것, 상대의 성품과 처지를 덜 안다는 것과 함께 자본의 위치를 정하는 사정 가운데 하나다. 다만 이윤이 보통과 같거나 크게 낮지 않을 때의 선호다(IV.2.5–6). 예로 든 암스테르담 상인은 쾨니히스베르크의 곡물을 리스본으로, 리스본의 과일·포도주를 쾨니히스베르크로 나르면서도, 자본이 멀리 떨어져 있는 「불안(uneasiness)」 때문에 짐의 일부를 암스테르담으로 가져와 싣고 부리는 비용을 두 번 물고 얼마간의 관세도 낸다. 그 결과 중계 무역을 하는 나라가 「집산지(emporium)」가 된다. 스미스는 국내 거래에 쓴 자본이 같은 크기의 외국 무역 자본보다 국내 산업을 더 많이 움직인다는 것을 「이미 보였다」고 적는다(캐넌 주 f40은 캐넌판 390–394면을 가리키며, 이 면은 그 대목을 대조하지 않았다). 「center」는 1권 7장 15단락의 「center of repose and continuance」(자연가격)와 같은 말이다. 가격이 자연가격으로 끌려가듯 자본은 자기 나라로 끌려간다. 다만 특별한 원인으로 더 먼 용도로 밀려날 때도 있다고 스미스는 덧붙인다.</p>
+<h3>둘째 — 가장 큰 가치 (IV.2.7–8, 초판 34–35면)</h3>
+<blockquote>
+<p>But it is only for the sake of profit that any man employs a capital in the support of industry; and he will always, therefore, endeavour to employ it in the support of that industry of which the produce is likely to be of the greatest value, or to exchange for the greatest quantity either of money or of other goods.</p>
+</blockquote>
+<p><strong>옮김.</strong> 그러나 누구든 산업을 지원하는 데 자본을 쓰는 것은 오직 이윤 때문이다. 그러므로 그는 언제나 산출물이 가장 큰 가치를 가질 것 같은, 곧 가장 많은 화폐나 다른 상품과 바뀔 것 같은 산업을 지원하는 데 자본을 쓰려고 애쓸 것이다(IV.2.8).</p>
+<p><strong>풀이.</strong> 1권 6장의 결론(이윤은 자본에 비례한다)과 7장의 결론(자본은 자연율 이상의 이윤을 좇아 옮겨 간다)을 그대로 쓴다(<a href="smith-price.html">가격</a>).</p>
+<h2 id="invisible-hand">보이지 않는 손 (IV.2.9, 초판 2권 35면)<a class="hx" href="#invisible-hand" aria-label="‘보이지 않는 손 (IV.2.9, 초판 2권 35면)’ 절로 바로 가는 링크">#</a></h2>
+<blockquote>
+<p>But the annual revenue of every society is always precisely equal to the exchangeable value of the whole annual produce of its industry, or rather is precisely the same thing with that exchangeable value. As every individual, therefore, endeavours as much as he can both to employ his capital in the support of domestic industry, and so to direct that industry that its produce may be of the greatest value; every individual necessarily labours to render the annual revenue of the society as great as he can. He generally, indeed, neither intends to promote the public interest, nor knows how much he is promoting it. By preferring the support of domestic to that of foreign industry, he intends only his own security; and by directing that industry in such a manner as its produce may be of the greatest value, he intends only his own gain, and he is in this, as in many other cases, led by an invisible hand to promote an end which was no part of his intention. Nor is it always the worse for the society that it was no part of it. By pursuing his own interest he frequently promotes that of the society more effectually than when he really intends to promote it. I have never known much good done by those who affected to trade for the public good. It is an affectation, indeed, not very common among merchants, and very few words need be employed in dissuading them from it.</p>
+</blockquote>
+<p><strong>옮김.</strong> 그런데 모든 사회의 연간 수입은 언제나 그 산업의 연간 총산출물의 교환가치와 정확히 같다. 아니, 바로 그 교환가치와 같은 것이다. 그러므로 모든 개인이 할 수 있는 한 자기 자본을 국내 산업을 지원하는 데 쓰고, 또 그 산업의 산출물이 가장 큰 가치를 갖도록 이끌려고 애쓰는 만큼, 모든 개인은 필연적으로 사회의 연간 수입을 될 수 있는 대로 크게 하려고 일하는 셈이다. 사실 그는 대개 공공의 이익을 증진하려고 의도하지도 않고, 자기가 그것을 얼마나 증진하고 있는지 알지도 못한다. 외국 산업보다 국내 산업을 지원하는 쪽을 고를 때 그는 자기의 안전만을 의도하고, 그 산업의 산출물이 가장 큰 가치를 갖도록 이끌 때 그는 자기의 이득만을 의도한다. 그리고 이 경우에도 다른 많은 경우처럼, 그는 보이지 않는 손에 이끌려 자기 의도에 전혀 없던 목적을 증진하게 된다. 그것이 그의 의도에 없었다는 것이 사회에 늘 더 나쁜 것도 아니다. 자기 이익을 좇음으로써 그는 실제로 사회의 이익을 증진하려고 의도할 때보다 흔히 더 효과적으로 그것을 증진한다. 공공의 이익을 위해 거래한다고 내세우는 사람들이 좋은 일을 많이 하는 것을 나는 본 적이 없다. 사실 그런 내세움은 상인들 사이에 아주 흔한 것은 아니고, 그들을 설득해 그만두게 하는 데에는 말이 거의 필요 없다.</p>
+<p><strong>풀이.</strong> 문장을 네 겹으로 나눠 읽는다.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>겹</th>
+<th>원문</th>
+<th>읽을 것</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>전제</td>
+<td>「annual revenue … precisely equal to the exchangeable value of the whole annual produce」</td>
+<td>국민소득 = 총산출 가치. 개인의 가치 극대화가 곧 국민소득 극대화가 되는 다리</td>
+</tr>
+<tr>
+<td>두 동기</td>
+<td>「his own security」(국내 선호) / 「his own gain」(가치 극대화)</td>
+<td>개인이 의도하는 것은 둘이고, 손은 그 두 의도를 품은 개인을 이끈다. 첫째는 6단락의 <strong>안전</strong>이다. 시장 일반론으로 읽을 때 빠지는 쪽이 이것이다</td>
+</tr>
+<tr>
+<td>일반화</td>
+<td>「as in many other cases」</td>
+<td>스미스 스스로 이 장의 사례를 넘어선다고 말한다. 다만 「다른 많은 경우」가 무엇인지는 적지 않는다</td>
+</tr>
+<tr>
+<td>한정</td>
+<td>「Nor is it always the worse」「frequently」</td>
+<td>「언제나 낫다」가 아니라 「늘 더 나쁜 것은 아니다」「흔히」. 이중 부정과 빈도 부사다</td>
+</tr>
+</tbody>
+</table></div>
+<p>이 문장이 증명하려는 결론은 10–12단락에 있다. 개인이 이미 국내 산업을 선호하므로 <strong>국내 산업에 국내 시장 독점을 주는 규제는 「거의 모든 경우(in almost all cases)」 쓸모없거나 해롭다</strong>는 것이다(IV.2.11). 수입 제한이 없어도 상인은 이윤이 비슷하면 국내에 자본을 둔다. 그래서 「보이지 않는 손」은 이 장 안에서 자유무역 일반론이라기보다 <strong>보호무역 반대 논증의 한 단계</strong>다. 「as in many other cases」 때문에 일반론으로 넓혀 읽을 여지는 원문 자체에 있다. 다만 그 넓힘은 「흔히」의 범위 안에서다.</p>
+<p>1776 초판 35면의 문언은 「domestick」「publick」 철자와 쉼표 하나(초판 「foreign industry he intends」, 캐넌판 「foreign industry, he intends」) 말고는 캐넌판과 같다(초판 글자층과 그림 대조). 캐넌판 전 장과 초판 두 권 글자층 모두에서 「invisible hand」는 이 한 번이다. 스미스의 다른 저작(『도덕감정론』, 「천문학사」)에 나오는 같은 말은 이 면의 원문 범위 밖이어서 대조하지 않았다.</p>
+<h2 id="prudence">정치가와 가정의 분별 (IV.2.10–15, 초판 35–39면)<a class="hx" href="#prudence" aria-label="‘정치가와 가정의 분별 (IV.2.10–15, 초판 35–39면)’ 절로 바로 가는 링크">#</a></h2>
+<h3>정치가 (IV.2.10, 초판 35–36면)</h3>
+<blockquote>
+<p>The statesman who should attempt to direct private people in what manner they ought to employ their capitals would not only load himself with a most unnecessary attention, but assume an authority which could safely be trusted, not only to no single person, but to no council or senate whatever, and which would nowhere be so dangerous as in the hands of a man who had folly and presumption enough to fancy himself fit to exercise it.</p>
+</blockquote>
+<p><strong>옮김.</strong> 사인들에게 자본을 어떻게 써야 하는지 지시하려는 정치가는 전혀 쓸데없는 일에 마음을 쓰는 짐을 지는 데 그치지 않고, 어떤 한 사람에게도, 아니 어떤 위원회나 원로원에도 안심하고 맡길 수 없는 권한을 떠맡는 셈이다. 그리고 그 권한은 자기가 그것을 행사할 만하다고 여길 만큼 어리석고 주제넘은 사람의 손에 있을 때 가장 위험할 것이다.</p>
+<p><strong>풀이.</strong> 근거는 <strong>현지 지식이다.</strong> 앞 문장이 「모든 개인은 자기 처지에서(in his local situation) 어떤 정치가나 입법자보다 훨씬 잘 판단할 수 있다」고 말한다. 2세기 뒤 하이에크의 지식 문제 논의가 이 문장을 자주 인용한다고들 하나, 하이에크 원문은 이 면에서 대조하지 않았다.</p>
+<h3>재단사와 구두장이 (IV.2.11–12, 초판 36–37면)</h3>
+<blockquote>
+<p>It is the maxim of every prudent master of a family never to attempt to make at home what it will cost him more to make than to buy. The taylor does not attempt to make his own shoes, but buys them of the shoemaker.</p>
+<p>What is prudence in the conduct of every private family can scarce be folly in that of a great kingdom. If a foreign country can supply us with a commodity cheaper than we ourselves can make it, better buy it of them with some part of the produce of our own industry employed in a way in which we have some advantage.</p>
+</blockquote>
+<p><strong>옮김.</strong> 사는 것보다 만드는 데 돈이 더 드는 것은 집에서 만들려 하지 않는 것이 분별 있는 모든 가장의 원칙이다. 재단사는 제 구두를 만들려 하지 않고 구두장이에게서 산다(IV.2.11). 모든 개인 가정의 처신에서 분별인 것이 큰 왕국의 처신에서 어리석음일 리는 거의 없다. 외국이 어떤 상품을 우리가 만드는 것보다 싸게 공급할 수 있다면, 우리가 어떤 이점을 가진 방식으로 쓴 우리 산업의 산출 일부로 그것을 사는 편이 낫다(IV.2.12).</p>
+<p><strong>풀이.</strong> 1권 2장의 교환 논리(재능을 「공동의 축적」으로 모은다)를 나라에 옮긴 것이다. 기준은 「우리가 만드는 것보다 싸게」, 곧 <strong>절대 비용의 비교</strong>다. 「우리가 어떤 이점을 가진 방식」이라는 구절이 있으나, 두 나라 모두에서 한 나라가 더 효율적일 때도 교역이 이롭다는 비교우위 논증은 이 장에 없다. 그것은 리카도 『원리』(1817)의 몫이다(<a href="ricardo.html">리카도</a>). 15단락이 이것을 확인한다. 이점이 「자연적이든 획득된 것이든 상관없다」고 하면서도, 비교하는 것은 언제나 한 상품을 두 나라에서 만드는 비용이다.</p>
+<h3>유치산업 (IV.2.13–14, 초판 37–38면)</h3>
+<blockquote>
+<p>By means of such regulations, indeed, a particular manufacture may sometimes be acquired sooner than it could have been otherwise, and after a certain time may be made at home as cheap or cheaper than in the foreign country. But though the industry of the society may be thus carried with advantage into a particular channel sooner than it could have been otherwise, it will by no means follow that the sum total, either of its industry, or of its revenue, can ever be augmented by any such regulation.</p>
+</blockquote>
+<p><strong>옮김.</strong> 사실 그런 규제 덕분에 어떤 제조업은 그렇지 않았을 때보다 더 일찍 얻어질 수 있고, 얼마 뒤에는 외국에서만큼 싸게, 또는 더 싸게 국내에서 만들어질 수도 있다. 그러나 사회의 산업이 이렇게 해서 그렇지 않았을 때보다 일찍 특정 경로로 유리하게 옮겨질 수 있다 하더라도, 그런 규제로 산업이나 수입의 총합이 늘어날 수 있다는 결론은 결코 나오지 않는다(IV.2.13).</p>
+<p><strong>풀이.</strong> 유치산업론(갓 생긴 산업은 자랄 때까지 보호해야 한다는 주장)을 <strong>인정하고 나서 반박한다.</strong> 산업을 일찍 얻을 수는 있다. 그러나 자본은 수입에서 저축한 만큼만 늘고, 규제의 즉각적 효과는 수입을 줄이는 것이므로 자본을 저절로 늘 때보다 빨리 늘릴 가능성은 「확실히 그리 높지 않다」. 그런 제조업을 끝내 얻지 못해도 사회는 「어느 시기에도 그 때문에 반드시 더 가난하지는 않을」 것이다(IV.2.14). 이 반박이 동태적 외부효과(배우면서 싸지는 효과가 산업 밖으로 퍼지는 경우)를 다루지 않는다는 것이 리스트 이후의 반론이다(이 면에서는 리스트 원문을 대조하지 않았다). 14단락 끝의 「augmented」를 캐넌은 초판의 「augmenting」이 「더 정확해 보인다」고 주를 단다(캐넌 주 f42, 초판 38면 「augmenting」 확인).</p>
+<h3>스코틀랜드 포도주 (IV.2.15, 초판 38–39면)</h3>
+<blockquote>
+<p>By means of glasses, hotbeds, and hot walls, very good grapes can be raised in Scotland, and very good wine too can be made of them at about thirty times the expence for which at least equally good can be brought from foreign countries. Would it be a reasonable law to prohibit the importation of all foreign wines merely to encourage the making of claret and burgundy in Scotland?</p>
+</blockquote>
+<p><strong>옮김.</strong> 유리 온실과 온상과 온벽을 쓰면 스코틀랜드에서도 아주 좋은 포도를 기를 수 있고, 그것으로 아주 좋은 포도주도 만들 수 있다. 다만 적어도 그만큼 좋은 것을 외국에서 들여오는 비용의 약 서른 배가 든다. 스코틀랜드에서 클라레와 부르고뉴를 만드는 것을 장려하려는 것만으로 모든 외국 포도주의 수입을 금지하는 것이 합리적인 법이겠는가?</p>
+<p><strong>풀이.</strong> 극단의 예로 원리를 세운 뒤 정도의 문제로 끌어내린다. 30배가 명백히 어리석다면, 필요보다 「30분의 1이나 300분의 1을 더」 쓰는 것도 「그렇게 눈에 띄지는 않아도 정확히 같은 종류의」 어리석음이다. 극단의 사안에서 원칙을 확인하고, 그 원칙이 경계 사안에도 정도만 달리해 적용된다고 주장하는 논법이다.</p>
+<h2 id="who-gains">누가 이득을 보나 (IV.2.16–22, 초판 39–43면)<a class="hx" href="#who-gains" aria-label="‘누가 이득을 보나 (IV.2.16–22, 초판 39–43면)’ 절로 바로 가는 링크">#</a></h2>
+<blockquote>
+<p>Merchants and manufacturers are the people who derive the greatest advantage from this monopoly of the home-market.</p>
+<p>Country gentlemen and farmers are, to their great honour, of all people, the least subject to the wretched spirit of monopoly.</p>
+<p>They accordingly seem to have been the original inventors of those restraints upon the importation of foreign goods which secure to them the monopoly of the home-market.</p>
+</blockquote>
+<p><strong>옮김.</strong> 이 국내 시장 독점에서 가장 큰 이득을 보는 것은 상인과 제조업자다(IV.2.16). 지방 신사와 농부는, 그들에게 큰 명예가 되게도, 모든 사람 가운데 비열한 독점 정신에 가장 덜 물든 사람들이다(IV.2.21, 초판 42면). 그러므로 외국 상품의 수입을 제한해 자기들에게 국내 시장 독점을 보장하는 장치를 처음 만든 것은 그들(상인과 제조업자)인 것 같다(IV.2.21).</p>
+<p><strong>풀이.</strong> 수입 제한의 이익이 업종마다 다르다는 논증이 운송비로 짜여 있다. 산 가축은 바다로 옮기는 것이 땅으로 옮기는 것보다 비싼 「아마 유일한 상품」이고(땅에서는 「제 발로 시장에 간다」), 소금에 절인 고기는 신선한 고기와 경쟁하지 못하며, 곡물은 고기보다 훨씬 부피가 커서(1페니짜리 밀 1파운드가 4펜스짜리 고기 1파운드만큼 비싸다) 수입이 자유로워도 농부가 두려워할 것이 없다(IV.2.17–20). 근거로 든 수치가 있다.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>수치 (IV.2.20, 초판 41–42면)</th>
+<th>스미스가 든 출처</th>
+<th>검산</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>해마다 평균 수입량 모든 곡물 23,728쿼터</td>
+<td>「곡물 무역에 관한 소책자들」의 「아주 정통한 저자」. 캐넌은 찰스 스미스 『곡물 무역과 곡물법에 관한 세 소책자』 144–145면으로 단다(캐넌 주 f45)</td>
+<td>—</td>
+</tr>
+<tr>
+<td>그것이 연간 소비의 571분의 1을 넘지 않는다</td>
+<td>같은 저자</td>
+<td>23,728 × 571 = 13,548,688. 「넘지 않는다」이므로 암묵적 연간 소비량은 약 1,355만 쿼터 이상(하한)</td>
+</tr>
+</tbody>
+</table></div>
+<p>암묵적 소비량의 하한은 스미스의 두 수치에서 거꾸로 계산한 값이고, 찰스 스미스 원자료와는 대조하지 않았다. 스미스는 이 수치로 곡물 수입 자유화가 농부를 해치지 않는다고 논증한 뒤, 오히려 곡물 수출 장려금이 풍년에 수출을 늘려 흉년의 수입을 늘린다고 지적한다(IV.2.20).</p>
+<p>지주와 농부가 독점에 가담한 것은 상인·제조업자를 「흉내 내어」, 자기들을 억압하는 사람들과 같은 수준에 서려고 한 것이라고 스미스는 본다(IV.2.21). 그리고 「외국 곡물과 가축의 수입을 영구법으로 금지하는 것은 사실상 그 나라의 인구와 산업이 자기 땅의 원생산물이 먹여 살릴 수 있는 만큼을 결코 넘지 못하게 정하는 것」이라는 한 문장 단락으로 맺는다(IV.2.22, 초판 43면).</p>
+<h2 id="exceptions">자유무역의 예외 둘 (IV.2.23–36, 초판 44–49면)<a class="hx" href="#exceptions" aria-label="‘자유무역의 예외 둘 (IV.2.23–36, 초판 44–49면)’ 절로 바로 가는 링크">#</a></h2>
+<h3>국방 — 항해법 (IV.2.23–30, 초판 44–46면)</h3>
+<blockquote>
+<p>They are as wise, however, as if they had all been dictated by the most deliberate wisdom. National animosity at that particular time aimed at the very same object which the most deliberate wisdom would have recommended, the diminution of the naval power of Holland, the only naval power which could endanger the security of England.</p>
+</blockquote>
+<p><strong>초판(1776, 46면).</strong></p>
+<blockquote>
+<p>As defence, however, is of much more importance than opulence, the act of navigation is, perhaps, the wisest of all the commercial regulations of England.</p>
+</blockquote>
+<p><strong>옮김.</strong> 그러나 그 규정들은 가장 신중한 지혜가 모두 지시한 것만큼 현명하다. 그 시기의 국민적 적대감은 가장 신중한 지혜가 권했을 바로 그 목표, 곧 잉글랜드의 안전을 위협할 수 있는 유일한 해군 강국인 네덜란드의 해군력을 줄이는 것을 겨냥했다(IV.2.29, 초판 45면). 그러나 국방은 부유함보다 훨씬 중요하므로, 항해법은 아마 잉글랜드의 모든 통상 규제 가운데 가장 현명한 것이다(IV.2.30).</p>
+<p><strong>풀이.</strong> 같은 30단락 앞부분은 항해법이 외국 무역과 부의 성장에 <strong>불리하다고</strong> 분명히 적는다. 파는 사람을 줄이면 사는 사람도 줄어, 외국 상품을 비싸게 사고 우리 상품을 싸게 판다. 그 경제적 비용을 인정한 다음, 국방이 부보다 중요하다는 가치 판단으로 결론을 뒤집는다. 스미스가 명시적으로 <strong>효율보다 다른 가치를 앞세운</strong> 자리다. 항해법 조항 넷(선주·선장·선원 4분의 3이 영국 신민이 아닌 배의 식민지 무역·연안 무역 금지, 부피 큰 여러 수입품은 그런 영국 배나 그 물건을 생산한 나라의 배 — 선주·선장·선원 4분의 3이 그 나라 사람 — 로만 들이고 뒤의 배에도 이중 외국인 관세를 매기는 요건, 부피 큰 여러 수입품은 영국 배로도 산지 밖에서 들이지 못하게 한 금지, 영국 배에서 잡고 가공하지 않은 염장 어류·고래 산물의 이중 외국인 관세. 초판 44–45면)을 스미스는 「첫째」부터 「넷째」까지로 요약하고, 캐넌은 각 조를 12 Car. II, c. 18의 §1·6, §8·9, §4, §5로 대응시킨다(캐넌 주 f50–f54. 조문 번호 순서는 아니다). 셋째 조항의 적용 범위에는 캐넌이 단서를 단다(캐넌 주 f53). 첫째 조항의 「masters」(선장)와 둘째 조항의 「produced」(생산한)는 초판의 말이고, 캐넌판 전자판은 첫째 조항에 선장이 없고 둘째 조항이 「purchased」(산)다. 원래 법은 장기의회가 1651년에 만들었다(캐넌 주 f55).</p>
+<p>인용에 관한 주의. Econlib 전자판의 30단락 끝은 「As defence, however it is of much more importance than opulence」로 되어 있는데, 초판 46면은 「As defence, however, is of much more importance」다. 전자판의 「it」이 캐넌 인쇄본에 있는지 전자판의 옮겨 적기 잘못인지는 캐넌판 인쇄본과 대조하지 못해 확인하지 않았다. 이 면은 초판 문언으로 인용했다.</p>
+<h3>국내세와 같은 수입세 (IV.2.31–36, 초판 46–49면)</h3>
+<blockquote>
+<p>This would not give the monopoly of the home market to domestic industry, nor turn towards a particular employment a greater share of the stock and labour of the country than what would naturally go to it.</p>
+<p>Such taxes, when they have grown up to a certain height, are a curse equal to the barrenness of the earth and the inclemency of the heavens</p>
+</blockquote>
+<p><strong>옮김.</strong> 이렇게 하면 국내 산업에 국내 시장 독점을 주지도 않고, 나라의 자본과 노동 가운데 자연스럽게 갈 몫보다 더 큰 몫을 특정 업종으로 돌리지도 않을 것이다(IV.2.31). 그런 세금은 어느 높이까지 자라면 땅의 메마름과 하늘의 혹독함에 맞먹는 저주가 된다(IV.2.36, 초판 49면).</p>
+<p><strong>풀이.</strong> 국내 생산물에 세금을 매기면 같은 외국 생산물에도 같은 세금을 매기는 것이 합리적이다. 경쟁 조건을 세금 전과 같게 두기 때문이다. 오늘 말로 <strong>내국민 대우와 같은 방향의 조정 관세</strong>다. 다만 생필품세가 임금을 거쳐 모든 국내 가격을 올리니 모든 외국 상품에 관세를 매겨야 한다는 확장론은 거부한다(IV.2.32–35). 그 효과는 정확히 잴 수 없고(34), 생필품세는 척박한 땅과 나쁜 기후처럼 작용하므로 거기서 사람들에게 자본 쓰는 법을 지시하는 것은 어리석다(35). 네덜란드는 그런 세금 「덕분이 아니라 그럼에도 불구하고」 번영한다(36).</p>
+<h2 id="deliberation">숙고할 경우 둘 (IV.2.37–44, 초판 49–56면)<a class="hx" href="#deliberation" aria-label="‘숙고할 경우 둘 (IV.2.37–44, 초판 49–56면)’ 절로 바로 가는 링크">#</a></h2>
+<h3>보복 (IV.2.38–39, 초판 49–51면)</h3>
+<blockquote>
+<p>There may be good policy in retaliations of this kind, when there is a probability that they will procure the repeal of the high duties or prohibitions complained of. … To judge whether such retaliations are likely to produce such an effect does not, perhaps, belong so much to the science of a legislator, whose deliberations ought to be governed by general principles which are always the same, as to the skill of that insidious and crafty animal, vulgarly called a statesman or politician, whose councils are directed by the momentary fluctuations of affairs.</p>
+</blockquote>
+<p><strong>옮김.</strong> 이런 종류의 보복은 불만의 대상인 높은 관세나 금지를 철회하게 할 가망이 있을 때는 좋은 정책일 수 있다. … 그런 보복이 그런 효과를 낼 것 같은지 판단하는 일은, 늘 같은 일반 원리로 숙고해야 하는 입법자의 학문보다는, 속되게 정치가 또는 정객이라 불리며 그때그때 사정의 변동으로 방침을 정하는 저 음흉하고 교활한 동물의 솜씨에 더 속하는 듯하다(IV.2.39, 초판 51면).</p>
+<p><strong>풀이.</strong> 보복은 <strong>조건부로 허용된다.</strong> 큰 외국 시장을 되찾으면 한동안 몇 가지 물건을 비싸게 사는 불편을 「대개 넘치게 보상」한다. 철회 가망이 없으면 보복은 피해 계층을 돕지도 못하면서 다른 거의 모든 계층에 실질적인 세금을 지운다. 사례로 콜베르의 1667년 관세표, 네덜란드의 1671년 프랑스 포도주·브랜디·제조품 금지, 1672년 전쟁, 1678년 네이메헌 평화조약으로 일부 관세가 완화되고 네덜란드가 금지를 거둔 경위가 나오고, 1697년 잉글랜드가 플랑드르 레이스 수입을 금지하자 플랑드르가 영국 모직물 수입을 금지했고, 1700년 잉글랜드가 영국 모직물의 플랑드르 수입을 전과 같게 한다는 조건으로 레이스 금지를 거둔 예가 나온다(IV.2.38). 캐넌은 레이스 건을 법령 번호로 대응시킨다(캐넌 주 f60). 콜베르 사례에서 스미스는 철회가 실제로 일어난 경우와 적대감 때문에 굳어 버린 경우를 함께 든다.</p>
+<p>「입법자의 학문」과 「정치가의 솜씨」의 대비도 이 장의 일부다. 이 대목에서 스미스는 그때그때 사정으로 방침을 정하는 정치가를 낮춰 보지만, <strong>입법 자체를 무가치하게 본 것이 아니라</strong> 입법은 일반 원리로 해야 한다고 본 것이다. 그때그때의 형편이 아니라 늘 같게 적용될 원칙으로 숙고하라는 요청이다.</p>
+<h3>점진적 회복 — 인간애와 제대 군인 (IV.2.40–44, 초판 52–56면)</h3>
+<blockquote>
+<p>Humanity may in this case require that the freedom of trade should be restored only by slow gradations, and with a good deal of reserve and circumspection.</p>
+<p>By the reduction of the army and navy at the end of the late war, more than a hundred thousand soldiers and seamen, a number equal to what is employed in the greatest manufactures, were all at once thrown out of their ordinary employment; but, though they no doubt suffered some inconveniency, they were not thereby deprived of all employment and subsistence.</p>
+</blockquote>
+<p><strong>옮김.</strong> 이 경우 인간애는 무역의 자유를 천천히 단계를 밟아, 많은 유보와 신중함을 가지고서만 회복하라고 요구할 수 있다(IV.2.40, 초판 52면). 지난 전쟁이 끝났을 때 육군과 해군의 감축으로 가장 큰 제조업이 고용하는 수와 맞먹는 10만 명이 넘는 군인과 수병이 한꺼번에 평소의 일자리에서 밀려났다. 그러나 그들은 틀림없이 얼마간 불편을 겪었지만 그 때문에 모든 일자리와 생계를 빼앗기지는 않았다(IV.2.42, 초판 53면).</p>
+<p><strong>풀이.</strong> 보호 산업에 수천 명이 고용되어 있으면 한꺼번에 개방하지 말라는 것이 출발점이다. 그런데 스미스는 곧바로 그 혼란이 「흔히 상상하는 것보다 훨씬 작을 것」이라는 이유 둘을 든다. 장려금 없이 수출되는 제조업(모직물·무두질한 가죽·철물)은 국내 시장도 지킬 것이고(41), 많은 사람이 한꺼번에 일자리에서 밀려나더라도 그 때문에 일자리나 생계를 잃는다는 결론은 결코 따라 나오지 않는다(42). 근거가 「지난 전쟁」 뒤의 제대다. 부랑자가 눈에 띄게 늘지 않았고, 상선 선원 말고는 어느 직업에서도 임금이 내리지 않았다고 「내가 알아볼 수 있었던 한」 적는다. 「지난 전쟁」은 1763년에 끝난 7년전쟁으로 보인다(추정이다. 원문에 전쟁 이름이 없다).</p>
+<p><strong>낙관에는 조건이 붙어 있다.</strong> 제대 군인은 영국과 아일랜드 어디서든 어떤 업종이든 할 자유가 있다(캐넌은 이것을 전쟁 뒤 특별법들로 단다, 캐넌 주 f63). 스미스는 같은 자유를 모든 신민에게 돌려주라고 한다. 「동업조합의 배타적 특권을 깨뜨리고, 도제법을 폐지하라. 둘 다 자연적 자유에 대한 실질적 침해다. 그리고 여기에 거주지법의 폐지를 더해, 일자리를 잃은 가난한 노동자가 기소나 강제 송환의 두려움 없이 다른 업종이나 다른 곳에서 일자리를 찾을 수 있게 하라」(IV.2.42). 이행 비용이 작다는 주장은 <strong>노동이 업종과 장소를 옮길 수 있다는 전제</strong>, 그리고 나라의 자본이 그대로면 노동 수요도 거의 같다는 전제(IV.2.42) 위에 서 있다.</p>
+<p>43단락은 체념이다. 영국에서 무역의 자유가 완전히 회복되리라 기대하는 것은 오세아나나 유토피아(초판 「Utopea」, 54면)가 세워지리라 기대하는 것만큼 터무니없다. 대중의 편견보다 더 이겨 내기 어려운 것은 개인들의 사적 이익이다. 독점이 어떤 제조업자 무리를 「비대해진 상비군처럼」(초판 55면) 키워 정부에 위협이 되고 입법부를 겁박한다. 44단락은 점진적 회복 논의의 결론이다(장은 세입 관세를 뒤로 미루는 45단락으로 끝난다). 큰 제조업자가 원료와 임금에 쓰던 자본은 「아마 큰 어려움 없이」(might, without much difficulty, perhaps) 다른 쓰임을 찾을 수도 있겠지만, 작업장과 설비에 고정된 자본은 큰 손실 없이는 처분하기 어렵다. 그러므로 「그런 변화는 결코 갑자기가 아니라 천천히, 점진적으로, 아주 오랜 예고 뒤에 도입되어야 한다」. 그리고 입법부는, 그 숙고가 부분 이익의 성화가 아니라 일반의 이익에 대한 넓은 시야로 늘 이끌어질 수 있다면, 「아마(perhaps)」 이런 종류의 새 독점을 세우지도, 있는 독점을 넓히지도 않도록 특히 조심해야 한다. 그런 규제는 모두 「국가의 구성에 얼마간 실제 무질서를 들여오고, 그것은 나중에 다른 무질서를 일으키지 않고는 고치기 어렵다」.</p>
+<p>44단락에는 두 논리가 있다. 고정 설비에 투자한 사람의 손실이 규제 변경의 속도를 정해야 한다는 것, 그리고 한 번 준 독점은 되돌리는 데 비용이 들므로 처음부터 주지 말라는 것이다. 둘 다 오늘날 신뢰 보호와 경과 규정, 지식재산권 존속기간과 경과 조치를 다룰 때 다시 만나는 논리다.</p>
+<h2 id="myths">통념 대 원문<a class="hx" href="#myths" aria-label="‘통념 대 원문’ 절로 바로 가는 링크">#</a></h2>
+<p>판정 기호: ✅ 원문과 맞다 · ⚠️ 일부만 맞거나 원문의 한정이 빠졌다 · ❌ 원문과 반대이거나 원문에 근거가 없다 · ❓ 이 면의 자료로는 판정하지 않는다. 「판」 칸은 인용한 문장이 초판(1776)과 캐넌판(5판 1789 바탕)에서 같은지를 적는다.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>번호</th>
+<th>통념</th>
+<th>원문 (위치)</th>
+<th>판</th>
+<th>판정</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>「보이지 않는 손」은 시장 자유 일반의 원리다</td>
+<td>『국부론』 본문 1회, 수입 제한 장의 9단락. 개인이 의도하는 것은 국내 산업 선호의 「자기 안전」과 「자기 이득」 둘이고, 손은 그를 의도에 없던 목적으로 이끈다. 「as in many other cases」로 스미스 스스로 일반화의 여지를 남기되, 「frequently」「Nor is it always the worse」로 한정한다(IV.2.9, 초판 2권 35면)</td>
+<td>초판과 캐넌판이 철자(domestick·publick)와 쉼표 하나(초판 「foreign industry he intends」) 말고 같다. 출현 수는 캐넌판 전자판 38개 면(32개 장, 서론 셋, 부록, 편자 글 둘) 본문 1회(편자 서문의 언급은 따로), 초판 두 권 글자층은 긴 s 변형까지 넣어 1회(그림 확인)</td>
+<td>⚠️ 원문은 보호무역 반대 논증의 한 단계다. 일반화는 스미스 자신의 「다른 많은 경우」에 근거가 있으나 「흔히」의 범위다</td>
+</tr>
+<tr>
+<td>2</td>
+<td>스미스는 개인의 이익 추구가 언제나 공익을 낳는다고 했다</td>
+<td>「Nor is it always the worse for the society」「he frequently promotes」(IV.2.9). 같은 장에서 상인·제조업자의 독점 추구는 공익을 해친다(IV.2.16, 21, 43)</td>
+<td>인용 낱말은 초판과 캐넌판 같음(같은 장에 「was permitted」/「were permitted」 같은 이문은 있다)</td>
+<td>❌ 원문은 「언제나」가 아니라 「흔히」이고, 같은 장에 사익이 공익을 해치는 사례가 길게 있다</td>
+</tr>
+<tr>
+<td>3</td>
+<td>스미스는 무조건적 자유무역론자다</td>
+<td>예외 둘: 국방(항해법 「아마 가장 현명한」, IV.2.30, 초판 46면), 국내세와 같은 수입세(IV.2.31). 숙고할 경우 둘: 철회 가망이 있는 보복(IV.2.39), 인간애에 따른 점진적 회복(IV.2.40). 완전한 자유 회복은 유토피아처럼 터무니없는 기대(IV.2.43)</td>
+<td>초판과 캐넌판이 이 문장들의 낱말에서 같다(초판 46·51·52·54면 확인). 다만 IV.2.30 은 초판 「As defence, however, is」, 캐넌판 전자판 「As defence, however it is」이고, IV.2.43 은 초판 「Utopea」, 캐넌판 「Utopia」다</td>
+<td>❌ 「무조건적」이 원문과 반대다. 스미스는 자유무역을 원칙으로 삼되 예외 둘(국방, 국내세와 같은 수입세)을 스스로 들고, 보복과 점진적 회복은 숙고할 경우로 둔다(IV.2.23–40)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>스미스는 상인·기업가의 편에 섰다</td>
+<td>「Merchants and manufacturers are the people who derive the greatest advantage from this monopoly」(IV.2.16). 수입 제한의 「original inventors」(IV.2.21). 독점 제조업자는 「비대해진 상비군처럼」 입법부를 겁박한다(IV.2.43)</td>
+<td>인용 낱말은 초판과 캐넌판 같음(초판 39·43·55면)</td>
+<td>⚠️ 이 장에서 가장 날카로운 비판의 대상은 독점을 추구하는 상인과 제조업자다. 다만 IV.2.44 는 갑작스러운 자유화로 손해를 볼 제조업자의 이해에도 「equitable regard」를 요구한다</td>
+</tr>
+<tr>
+<td>5</td>
+<td>스미스는 국가·입법을 불신하고 시장에 맡기라고 했다</td>
+<td>정치가 개인의 자본 지시는 위험하다(IV.2.10). 그러나 「입법자의 학문」은 일반 원리로 숙고하는 것으로 「정치가」의 솜씨와 구별한다(IV.2.39). 입법부는, 그 숙고가 늘 일반의 이익으로 이끌어질 수 있다면(「were it possible」), 이런 종류의 새 독점을 세우거나 있는 독점을 넓히는 일을 「아마(perhaps)」 특히 삼가야 하고, 변화는 「아주 오랜 예고 뒤에」 천천히 도입해야 한다(IV.2.44)</td>
+<td>인용 낱말은 초판과 캐넌판 같음(초판 51·55–56면, 구두점 차이는 있다)</td>
+<td>⚠️ 불신의 대상은 사안마다 흔들리는 정치가의 재량이다. 입법자에게는 일반 원리에 따른 숙고를 요구하되, 입법부에 대한 권고에도 「were it possible」「perhaps」 단서를 단다</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="later">뒤의 연구 — 이행 비용의 낙관과 현대 측정<a class="hx" href="#later" aria-label="‘뒤의 연구 — 이행 비용의 낙관과 현대 측정’ 절로 바로 가는 링크">#</a></h2>
+<p>42단락의 낙관(10만 명이 넘는 제대에도 큰 혼란이 없었다)은 스미스 자신의 관찰이고 「내가 알아볼 수 있었던 한」이라는 단서가 붙은 일화 수준의 근거다. 같은 질문, 곧 <strong>수입 경쟁에 밀린 노동자가 다른 일자리로 얼마나 쉽게 옮겨 가는가를</strong> 식별 전략(원인과 결과를 가려내는 연구 설계)을 갖춰 잰 연구가 있다.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>연구</th>
+<th>설계·표본</th>
+<th>결과</th>
+<th>스미스 문장과의 관계</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Autor, D. H., Dorn, D. &amp; Hanson, G. H. (2013). The China Syndrome: Local Labor Market Effects of Import Competition in the United States. <em>American Economic Review</em> 103(6): 2121–2168</td>
+<td>미국 통근권 722곳 × 두 기간(1990–2000, 2000–2007) = 1,444관측. 2SLS(두 단계 최소제곱). 도구변수는 다른 고소득국의 중국산 수입 증가</td>
+<td>노동자 1인당 중국산 수입 노출이 10년간 1,000달러 늘면 생산가능인구 대비 제조업 고용 비율이 0.596%p 줄었다(표준오차 0.099, 주 단위 군집 표준오차, Table 3 6열). 공급 충격 몫만 잡은 보수적 추정으로 1990–2007년 미국 제조업 고용 감소의 21%를 설명하고, 이는 1990–2000년 54만 8천 명, 2000–2007년 98만 2천 명의 순감소에 해당한다. 실업·노동시장 이탈·임금 하락과 이전지출 증가가 함께 나타났다</td>
+<td>IV.2.42 「생계를 빼앗기지 않았다」는 낙관과 어긋나는 방향</td>
+</tr>
+</tbody>
+</table></div>
+<p>표 읽는 법. 「0.596%p, 표준오차 0.099」는 추정값이 표준오차의 여섯 배쯤이라는 뜻이다. 참값이 0이라면 표본의 우연한 흔들림만으로 이만큼 큰 추정값이 나오기는 아주 어렵다(0.596 ÷ 0.099 ≒ 6.0, 검산).</p>
+<p>비교의 한계. 스미스의 사례는 18세기 영국의 군대 해산이고 Autor·Dorn·Hanson 은 20세기 말 미국의 지역 노동시장이다. 이 연구는 무역 자유화 정책의 효과가 아니라 중국의 공급 충격을 잰 것이고, 전국 단위 후생(소비자 이득 포함)을 잰 것도 아니다. 그러므로 「스미스가 틀렸다」가 아니라 <strong>스미스가 단 조건이 측정의 대상이 되었다고</strong> 읽는 편이 정확하다. 이 연구가 본 것은 일자리를 잃은 지역의 노동자가 다른 지역·업종으로 쉽게 옮겨 가지 않았다는 것인데, 스미스는 낙관의 조건으로 바로 그 이동의 자유(거주지법·도제법 폐지)를 들었다. 18세기 제대 군인의 재취업 경로를 수치로 잰 연구는 이 면에서 다루지 않는다.</p>
+<h2 id="related">같은 사이트의 면<a class="hx" href="#related" aria-label="‘같은 사이트의 면’ 절로 바로 가는 링크">#</a></h2>
+<ul>
+<li><a href="smith-division-of-labour.html">스미스 『국부론』 1권 1–3장 — 분업</a></li>
+<li><a href="smith-price.html">스미스 『국부론』 1권 5–7장 — 가격</a></li>
+<li><a href="ricardo.html">리카도 『원리』 7장 — 외국무역</a></li>
+<li><a href="method.html">판을 정한 방법</a></li>
+</ul>
+<h2 id="sources">출처<a class="hx" href="#sources" aria-label="‘출처’ 절로 바로 가는 링크">#</a></h2>
+<p><strong>원문</strong>
+- Adam Smith, <em>An Inquiry into the Nature and Causes of the Wealth of Nations</em>, ed. Edwin Cannan, London: Methuen, 1904(5판 1789 바탕). Library of Economics and Liberty(Econlib, Liberty Fund) 전자판 4권 2장 — <a href="https://www.econlib.org/library/Smith/smWN.html?chapter_num=27">https://www.econlib.org/library/Smith/smWN.html?chapter_num=27</a> . Econlib 서지 면: 「The text of this edition is in the public domain.」 이 면은 본문과 캐넌 주만 옮겼다. IV.2.30 끝 문장만 초판 문언으로 인용했다.
+- Adam Smith, <em>An Inquiry into the Nature and Causes of the Wealth of Nations</em>, vol. 2, London: W. Strahan and T. Cadell, 1776(초판). 보스턴 공공도서관 소장본 스캔, Internet Archive — <a href="https://archive.org/details/inquiryintonatur02smit_0">https://archive.org/details/inquiryintonatur02smit_0</a> . 초판 면은 스캔 글자층에서 구절을 찾아 면 머리 번호로 정했다. 2권 31–56면. IV.2.1·2·9·14·30·43의 초판 문언은 글자층에서 확인했다.</p>
+<p><strong>뒤의 연구</strong>
+- Autor, D. H., Dorn, D., &amp; Hanson, G. H. (2013). The China Syndrome: Local Labor Market Effects of Import Competition in the United States. <em>American Economic Review</em> 103(6): 2121–2168. doi:10.1257/aer.103.6.2121 — 저자 공개본 PDF(<a href="https://www.ddorn.net/papers/Autor-Dorn-Hanson-ChinaSyndrome.pdf">https://www.ddorn.net/papers/Autor-Dorn-Hanson-ChinaSyndrome.pdf</a>, 학술지 조판본)에서 Table 3(2137면 — 계수·표준오차·관측 수·주 단위 군집)과 본문 2139–2140면의 기여율·인원을 대조했다.</p>
+<p><strong>대조하지 않은 것</strong>
+- 찰스 스미스 『세 소책자』(곡물 수입량 원자료), 항해법 조문(12 Car. II, c. 18), 레이스 금지 법령 — 캐넌 주로만 적었다.
+- 「지난 전쟁」이 7년전쟁이라는 것(추정), 제대 인원 「10만 명 넘게」의 근거.
+- IV.2.30 Econlib 전자판의 「however it is」가 캐넌 인쇄본의 문언인지.
+- 하이에크가 IV.2.10을 인용한다는 통설, 리스트의 유치산업 반론 원문.
+- 「보이지 않는 손」의 『도덕감정론』·「천문학사」 출현.
+- 단락 번호와 글래스고판 번호의 일치 여부.</p><a class="totoc" href="#toc" aria-label="이 면의 절 목록으로">↑ 목차</a></div><nav class="pn"><a rel="prev" href="smith-price.html"><small>앞 면</small>가격 — 애덤 스미스</a><a rel="next" href="malthus.html"><small>다음 면</small>두 비율 — 토머스 로버트 맬서스</a></nav></main>
+<footer>원전으로 읽는 경제사상사 · 판 1.0 · 생성 2026-12-04 · <a href="https://github.com/BowonKwon/Economic-Classics-Original">GitHub</a> · 공개 자료 허브 <a href="https://bowonkwon.github.io/">bowonkwon.github.io</a></footer>
+<script>(function(){var k="eco-theme",r=document.documentElement,b=document.getElementById("theme");function ap(v){if(v)r.setAttribute("data-theme",v);else r.removeAttribute("data-theme");if(b)b.textContent=v==="dark"?"\u263E":v==="light"?"\u2600":"\u25D1"}var cur="";try{cur=localStorage.getItem(k)||""}catch(e){}ap(cur);if(b)b.addEventListener("click",function(){cur=cur===""?"light":cur==="light"?"dark":"";try{if(cur)localStorage.setItem(k,cur);else localStorage.removeItem(k)}catch(e){}ap(cur)})})();
+(function(){var f=document.querySelector(".vf");if(!f)return;f.hidden=false;var rows=document.querySelectorAll("#mt tbody tr");f.addEventListener("click",function(e){var t=e.target.closest("button");if(!t)return;var v=t.getAttribute("data-v");f.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===t?"true":"false")});rows.forEach(function(r){r.hidden=!!v&&r.getAttribute("data-v")!==v})})})();(function(){var d=document,r=d.documentElement,h=d.querySelector("header"),SF=900,m=SF&&window.matchMedia?matchMedia("(min-width:"+SF+"px)"):null;r.classList.add("navjs");function gap(){var on=h&&m&&m.matches&&window.CSS&&CSS.supports&&CSS.supports("overflow-x","clip");r.style.setProperty("--hh",on?(h.offsetHeight+12)+"px":".9rem")}gap();addEventListener("resize",gap);addEventListener("load",gap);var c=d.querySelector("nav.toc"),p=d.querySelector(".totoc");function pill(){p.classList.toggle("show",c.getBoundingClientRect().bottom<0)}if(c&&p){addEventListener("scroll",pill,{passive:true});addEventListener("resize",pill);pill()}var hl=d.querySelector("header a.lang,header .lang a");if(h&&hl){var fl=d.createElement("a");fl.className="tolang";fl.href=hl.getAttribute("href");fl.textContent=hl.textContent;d.body.appendChild(fl);function lp(){var off=h.getBoundingClientRect().bottom<0;fl.classList.toggle("show",off);r.style.setProperty("--tocw",p&&p.classList.contains("show")?(p.offsetWidth+8)+"px":"0px")}addEventListener("scroll",lp,{passive:true});addEventListener("resize",lp);lp()}var ls=d.querySelectorAll("header a.lang,header .lang a,a.tolang");for(var i=0;i<ls.length;i++)(function(l){l.addEventListener("click",function(){if(location.hash&&(l.getAttribute("href")||"").indexOf("http")!==0)l.href=l.href.split("#")[0]+location.hash})})(ls[i])})();</script></body></html>

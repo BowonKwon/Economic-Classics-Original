@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Tableau économique: three columns of expenditure and three classes (François Quesnay) — Economic Classics in the Original</title><meta name="description" content="Quesnay&#x27;s Tableau économique, read in the original in three versions (the printed table of 1759, the &quot;Analyse&quot; as first published in 1766, and the Physiocratie version of 1768), with four common claims set against the text.">
+<script>(function(){var k="eco-theme";try{var q=new URLSearchParams(location.search).get("theme");if(q==="light"||q==="dark"){localStorage.setItem(k,q)}else if(q==="auto"){localStorage.removeItem(k)}var v=localStorage.getItem(k);if(v)document.documentElement.setAttribute("data-theme",v)}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8f7f3;--bg2:#efede6;--card:#ffffff;--line:#ddd9cf;--line2:#ebe7df;--fg:#1d1f24;--fg2:#565a63;--fg3:#7d818b;--accent:#285f86;--accent2:#9a5a2c;--mark:#1d1f24;--life:#c9d6e0;--grid:#e7e3da;--shadow:0 1px 2px rgba(30,32,40,.05),0 6px 18px rgba(30,32,40,.05);
+--display:"Noto Serif KR","Source Serif 4",Georgia,serif;--body:"Noto Sans KR",-apple-system,"Segoe UI","Apple SD Gothic Neo",Roboto,sans-serif;
+--math:"STIX Two Math","Cambria Math","Latin Modern Math","Noto Serif KR",Georgia,serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}
+*{box-sizing:border-box}html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font:16px/1.75 var(--body);background:var(--bg);color:var(--fg);overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:.55rem 1rem;display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap}
+header .brand{font-family:var(--display);font-weight:600;font-size:1.05rem;color:var(--fg)}
+header nav{display:flex;gap:.9rem;flex-wrap:wrap}header nav a{color:var(--fg2);font-size:.92rem;border-bottom:2px solid transparent}header nav a:hover{text-decoration:none;color:var(--fg)}header nav a.on{color:var(--fg);border-bottom-color:var(--accent2)}
+header .right{margin-left:auto;display:flex;gap:.6rem;align-items:center}
+header .hub{display:inline-flex;align-items:center;height:30px;padding:0 .8rem;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);font-size:.84rem;font-weight:600;white-space:nowrap}header .hub:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+header .lang{font-size:.88rem;color:var(--fg2);border:1px solid var(--line);border-radius:999px;padding:.15rem .7rem}header .lang:hover{text-decoration:none;color:var(--fg)}
+.theme{border:1px solid var(--line);background:transparent;color:var(--fg2);border-radius:999px;width:30px;height:30px;cursor:pointer;font-size:.9rem;line-height:1;padding:0}
+main{max-width:980px;margin:0 auto;padding:1.5rem 1rem 4rem;min-width:0}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.3;margin:.3rem 0 .6rem;text-wrap:balance}
+h2{font-family:var(--display);font-weight:600;font-size:1.25rem;line-height:1.35;margin:2.3rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--line);text-wrap:balance}
+h3{font-size:1.02rem;line-height:1.45;margin:1.6rem 0 .4rem}
+.eyebrow{color:var(--fg3);font-size:.86rem;margin:0}
+.hero{padding:.4rem 0 .4rem}.hero h1{font-size:clamp(1.8rem,4vw,2.5rem)}.lead{color:var(--fg2);font-size:1.06rem;max-width:68ch;margin:.2rem 0 .4rem}
+.meta{display:grid;grid-template-columns:max-content 1fr;gap:.15rem .9rem;font-size:.9rem;color:var(--fg2);margin:.3rem 0 .8rem;max-width:72ch}.meta dt{color:var(--fg3)}.meta dd{margin:0}
+.sum{border:1px solid var(--line);border-left:4px solid var(--accent2);border-radius:0 10px 10px 0;background:var(--card);padding:.7rem 1.1rem .75rem;margin:.6rem 0 1.2rem;max-width:76ch;box-shadow:var(--shadow)}
+.sum dl{margin:0}.sum dt{font-weight:700;font-size:.9rem;color:var(--fg);margin-top:.45rem}.sum dt:first-child{margin-top:0}.sum dd{margin:.05rem 0 0;line-height:1.65}
+:lang(ko) p,:lang(ko) li,:lang(ko) .lead,:lang(ko) blockquote,:lang(ko) figcaption,:lang(ko) .sum dd,:lang(ko) .meta dd{word-break:keep-all;overflow-wrap:anywhere}
+.prose p,.prose ul,.prose ol,.prose blockquote{max-width:72ch}.prose p{margin:.8rem 0}.prose ul,.prose ol{padding-left:1.3rem}.prose li{margin:.3rem 0}
+blockquote{border-left:4px solid var(--accent);background:var(--bg2);border-radius:0 10px 10px 0;padding:.75rem 1.1rem;margin:.8rem 0 1rem;font-family:var(--display);font-weight:400}blockquote p{margin:0}
+code{font-size:.88em;background:var(--bg2);border-radius:4px;padding:.05rem .3rem}
+.eq{font-family:var(--math)}p.eqblock{display:flex;align-items:baseline;gap:1rem;justify-content:space-between;max-width:52ch;margin:1rem 0 1rem 1.2rem;padding:.55rem 1rem;background:var(--bg2);border-radius:8px;font-size:1.08rem}p.eqblock .eqno{color:var(--fg3);font-size:.9rem;font-family:var(--body)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.6rem 0}th,td{border-bottom:1px solid var(--line2);padding:.42rem .6rem;text-align:left;vertical-align:top}
+thead th{color:var(--fg2);font-weight:600;font-size:.84rem;border-bottom:1px solid var(--line)}tbody tr:nth-child(even){background:color-mix(in srgb,var(--bg2) 55%,transparent)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td.v{white-space:nowrap}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 .3rem;margin:.6rem 0 1rem}.wrap table{margin:0}.wrap th,.wrap td{overflow-wrap:normal;word-break:normal;min-width:4.5em}:lang(ko) .wrap td{word-break:keep-all}
+.wrap td:first-child,.wrap th:first-child{min-width:0}
+figure{margin:1.2rem 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1rem .8rem;box-shadow:var(--shadow)}
+.chart{overflow-x:auto;-webkit-overflow-scrolling:touch}.chart svg{min-width:860px}
+svg{max-width:100%;height:auto;display:block}svg text{font-family:var(--body);fill:var(--fg2);font-size:13px}svg text.ttl{fill:var(--fg);font-size:15px;font-weight:700}svg text.axt{fill:var(--fg);font-size:13px;font-weight:600}svg text.lg{font-size:12.5px}
+svg .grid{stroke:var(--grid)}svg .ax{stroke:var(--line)}svg .life{fill:var(--life)}svg .mk-first{fill:var(--mark)}svg .mk-cmp{fill:var(--card);stroke:var(--mark);stroke-width:1.6}svg .mk-base{fill:var(--accent2)}
+svg g.m:hover .mk-first,svg g.m:hover .mk-base{stroke:var(--accent);stroke-width:2}svg g.m:hover .mk-cmp{stroke:var(--accent)}
+details{margin-top:.6rem}summary{cursor:pointer;color:var(--fg2);font-size:.88rem}
+.vf{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0 .2rem;font-size:.86rem;align-items:center}.vf span{color:var(--fg3);margin-right:.2rem}
+.vf button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:.15rem .7rem;cursor:pointer}.vf button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.pn{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:2.4rem;padding-top:1rem;font-size:.92rem}.pn a[rel=next]{margin-left:auto;text-align:right}.pn small{display:block;color:var(--fg3)}
+footer{border-top:1px solid var(--line);color:var(--fg3);font-size:.82rem;padding:1.2rem;text-align:center}
+@media(max-width:640px){header{gap:.6rem}header .right{gap:.5rem;margin-left:0}main{padding:1.2rem 1rem 4rem}p.eqblock{margin-left:0}.meta{grid-template-columns:1fr}.meta dt{margin-top:.25rem}}
+
+h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,.9rem)}
+@media(min-width:900px){body{overflow-x:clip}h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,3.9rem)}.sibs{top:var(--hh,3.9rem);max-height:calc(100vh - var(--hh,3.9rem) - .8rem)}}
+.hx{margin-left:.45rem;font-family:var(--body);font-size:.8em;font-weight:400;color:var(--fg3);opacity:0;transition:opacity .15s}.hx:hover{text-decoration:none;color:var(--accent)}
+h2:hover .hx,h3:hover .hx,.hx:focus-visible{opacity:1}@media(hover:none){.hx{opacity:.6}}
+nav.toc{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:.7rem 1rem .8rem;margin:1.3rem 0 .2rem;font-size:.92rem;max-width:72ch}
+nav.toc b{display:block;font-size:.84rem;font-weight:600;color:var(--fg2);margin-bottom:.3rem}
+nav.toc ul{list-style:none;margin:0;padding:0;columns:2;column-gap:1.8rem;max-width:none}nav.toc li{margin:0;padding:.14rem 0;break-inside:avoid;line-height:1.5}
+@media(max-width:640px){nav.toc ul{columns:1}}
+.chlist{margin:.1rem 0 1rem;font-size:.92rem}.chlist summary{font-size:.92rem}.chlist summary small{color:var(--fg3);margin-left:.4rem}
+.chlist ol,.chlist .box{list-style:none;margin:.5rem 0 .4rem;padding:.6rem 1rem .7rem;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:72ch}
+.chlist li{margin:0;padding:.16rem 0;line-height:1.5}.chlist li small{color:var(--fg3);margin-left:.35rem;white-space:nowrap}
+.chlist a[aria-current]{color:var(--fg);font-weight:600}.chlist p{margin:.3rem 0 0;font-size:.88rem}
+.chlist .tree,.chlist .tree ul{list-style:none;margin:0;padding:0}.chlist .tree>li{padding:.3rem 0}.chlist .tree>li>a{font-weight:600}
+.chlist .tree ul{padding-left:1rem;font-size:.95em}.chlist .box b{display:block;margin:.7rem 0 .1rem;font-size:.84rem;font-weight:600;color:var(--fg2);border-top:1px solid var(--line2);padding-top:.6rem}
+.totoc{position:fixed;right:.9rem;bottom:.9rem;z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow)}
+.tolang{position:fixed;bottom:.9rem;right:calc(.9rem + var(--tocw,0px));z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.tolang.show{opacity:1;visibility:visible}.tolang:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.totoc:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.navjs .totoc{opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.navjs .totoc.show{opacity:1;visibility:visible}
+@media print{.totoc,.tolang,.hx{display:none}}
+</style></head><body>
+<header><a class="brand" href="index.html">Economic Classics in the Original</a><nav><a href="index.html">Home</a><a href="index.html#pages" class="on">Pages</a><a href="method.html">Method</a></nav>
+<div class="right"><a class="hub" href="https://bowonkwon.github.io/en/">All public materials</a><button id="theme" class="theme" type="button" aria-label="Theme">◑</button><a class="lang" href="../ko/quesnay.html">한국어</a></div></header>
+<main><p class="eyebrow">Page 1 of 17 · François Quesnay</p><h1>François Quesnay, *Tableau économique*: the table of 1759 and the &quot;Analyse&quot;</h1><dl class="meta"><dt>Work</dt><dd>Tableau économique 1759 · &quot;Analyse de la formule arithmétique du Tableau économique&quot; 1766</dd><dt>Base text</dt><dd>Oncken&#x27;s edition 1888 (reprinting the Physiocratie version of 1768)</dd><dt>Compared</dt><dd>printed table of 1759 · 1766 Journal, p. 11</dd></dl><aside class="sum" aria-label="Summary"><dl><dt>What this page looks at</dt><dd>Quesnay's <em>Tableau économique</em>, read in the original in three versions (the printed table of 1759, the "Analyse" as first published in 1766, and the <em>Physiocratie</em> version of 1768), with four common claims set against the text.</dd><dt>What it shows</dt><dd>The assumed kingdom reproduces 5 billion livres a year, and the productive class's annual advances of 2 billion reproduce "250 percent" (Oncken p. 311). Quesnay separates the two: the figures are assumptions that fit this case only, while the flow between the classes and its essential conditions are "faithfully copied from nature." The "sterile class" is every citizen working outside agriculture, and a piece from the same period says that clergy, magistrates and soldiers belong to it by their functions (Oncken p. 521).</dd><dt>What to watch for</dt><dd>The base text is Oncken's reprint of 1888. Of the 1766 original only the first page (p. 11) was compared as an image, and reading the 1766 notes signed "M. H." as Quesnay's is the judgment of the editor, Oncken.</dd></dl></aside><details class="chlist"><summary>Pages <small>Page 1 of 17</small></summary><ol><li><a href="quesnay.html" aria-current="page">1. Tableau économique — François Quesnay</a> <small>you are here</small></li><li><a href="smith-division-of-labour.html">2. Division of labor — Adam Smith</a></li><li><a href="smith-price.html">3. Price — Adam Smith</a></li><li><a href="smith-invisible-hand.html">4. The invisible hand — Adam Smith</a></li><li><a href="malthus.html">5. Two ratios — Thomas Robert Malthus</a></li><li><a href="say.html">6. Outlets — Jean-Baptiste Say</a></li><li><a href="ricardo.html">7. Foreign trade — David Ricardo</a></li><li><a href="mill.html">8. Property — John Stuart Mill</a></li><li><a href="marx.html">9. The commodity — Karl Marx</a></li><li><a href="jevons.html">10. Utility and exchange — William Stanley Jevons</a></li><li><a href="menger.html">11. Theory of value — Carl Menger</a></li><li><a href="walras.html">12. Rareté — Léon Walras</a></li><li><a href="marshall.html">13. Two blades — Alfred Marshall</a></li><li><a href="pareto.html">14. Income curve — Vilfredo Pareto</a></li><li><a href="veblen.html">15. Conspicuous consumption — Thorstein Veblen</a></li><li><a href="pigou.html">16. Social net product — Arthur Cecil Pigou</a></li><li><a href="schumpeter.html">17. Creative destruction — Joseph A. Schumpeter</a></li></ol><p><a href="index.html#pages">Pages</a></p></details><div class="prose"><nav class="toc" id="toc" aria-label="On this page"><b>On this page</b><ul><li><a href="#about">What this page reads</a></li><li><a href="#tableau-1759">The table of 1759: the three columns are "expenditures"</a></li><li><a href="#classes">The three classes (Oncken pp. 305–309)</a></li><li><a href="#numbers">The numbers: 5 billion and 2 billion (Oncken pp. 309–311)</a></li><li><a href="#formule">The figure "Formule du Tableau économique" (Oncken p. 316)</a></li><li><a href="#sterile">What the sterile class does not do (Oncken pp. 310–311 and 318–319)</a></li><li><a href="#reply-1766">A reply from the same period to the name "sterile" (piece of 1766, Oncken pp. 521–522)</a></li><li><a href="#myths">Common claims against the original</a></li><li><a href="#editions">Edition differences: 1759, 1766, 1768</a></li><li><a href="#later">About the numbers</a></li><li><a href="#related">Related pages on this site</a></li><li><a href="#sources">Sources</a></li></ul></nav><h2 id="about">What this page reads<a class="hx" href="#about" aria-label="Link to the section ‘What this page reads’">#</a></h2>
+<p>François Quesnay (1694–1774) was court physician to Louis XV and is counted the founder of the physiocratic school (physiocratie). The <em>Tableau économique</em> depicts in numbers how a nation's annual product circulates among classes through expenditure and gives rise to the next year's reproduction. It is not a single table but a set of writings whose form changed from version to version, so this page reads three versions separately.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>Version</th>
+<th>Bibliography</th>
+<th>What this page uses</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1759 table</td>
+<td>"TABLEAU ŒCONOMIQUE" + "Extrait des œconomies royales de M. de Sully," printed at Versailles 1759 (held by the BnF, Gallica <code>bpt6k106140h</code> → Wikimedia Commons DjVu)</td>
+<td>The head of the table and the text in the left column (checked on the image)</td>
+</tr>
+<tr>
+<td>1766 first publication</td>
+<td>"Analyse de la formule arithmétique du Tableau économique de la distribution des dépenses annuelles d'une Nation agricole," <em>Journal de l'agriculture, du commerce et des finances</em>, vol. V, part 3, June 1766, pp. 11–41</td>
+<td>The first sentence on p. 11 (checked on the image). The other pages were not seen as images</td>
+</tr>
+<tr>
+<td><em>Physiocratie</em> version</td>
+<td>The same piece, revised and enlarged by the author and reprinted in volume 1 of <em>Physiocratie</em>, edited by Du Pont de Nemours (Yverdon, 1768, as Oncken gives it). Oncken's edition, <em>Œuvres économiques et philosophiques de F. Quesnay</em> (Francfort s/M: Joseph Baer; Paris: Jules Peelman, 1888), pp. 305–328</td>
+<td><strong>The base text of this page</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Text used.</strong> Volume 1 of <em>Physiocratie</em> was not found on the Internet Archive (the Florence copy of that name, <code>bub_gb_UMyixGDgsv4C</code>, is "Discussions et développemens … seconde Partie," that is, part 2, which does not contain this piece, and the two Michigan copies are volumes 3 and 4). The base text is therefore Oncken's reprint of 1888, and the quotations were checked against images of its scan (the University of Ottawa copy). In his notes Oncken says he reproduces the piece "in the version printed in <em>Physiocratie</em>" and records some of the differences from the 1766 version (notes to pp. 307–309). Of the 1766 <em>Journal</em> original only one image, p. 11, was seen in the BnF scan. The French Wikisource transcription of the 1766 version was not used as evidence for quotations because its first sentence on p. 11 differs from the image of the original (it mixes in the wording of the later version). 20th-century editions such as Kuczynski–Meek (1972), and English translations, were not used. Translations are made directly from the French. Spelling is kept as in the original.</p>
+<p><strong>Locators.</strong> "1759 table" is the printed sheet of 1759; "1766, p. 11" is a page of the 1766 <em>Journal</em>; "Oncken p. 309" is a page of Oncken 1888 (= the <em>Physiocratie</em> version).</p>
+<p><strong>Conventions.</strong> Each passage comes in the order original, translation, commentary.</p>
+<p><strong>Key terms.</strong></p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>French</th>
+<th>English</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>classe productive</td>
+<td>productive class</td>
+<td>The class that cultivates the land and makes the annual wealth "be born again" (Oncken p. 306)</td>
+</tr>
+<tr>
+<td>classe des propriétaires</td>
+<td>class of proprietors</td>
+<td>The sovereign, the landowners and the tithe-holders (Oncken p. 308)</td>
+</tr>
+<tr>
+<td>classe stérile</td>
+<td>sterile class</td>
+<td>Citizens working outside agriculture (Oncken p. 309). Also rendered "barren class"</td>
+</tr>
+<tr>
+<td>avances annuelles / primitives</td>
+<td>annual advances / original advances</td>
+<td>The yearly cost of cultivation / the fund of farm equipment (original advances are "about five times" the annual advances, Oncken p. 310, author's note)</td>
+</tr>
+<tr>
+<td>produit net / revenu</td>
+<td>net product / revenue</td>
+<td>What the productive class has left after recovering its advances, paid to the proprietors</td>
+</tr>
+<tr>
+<td>reproduction</td>
+<td>reproduction</td>
+<td>The product that is born again each year</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="tableau-1759">The table of 1759: the three columns are "expenditures"<a class="hx" href="#tableau-1759" aria-label="Link to the section ‘The table of 1759: the three columns are &quot;expenditures&quot;’">#</a></h2>
+<p>The printed sheet of 1759 carries the table on one large page. Its main heading is "TABLEAU ŒCONOMIQUE," and the heads of the three central columns are as follows (1759 table, checked on the image).</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>Left column</th>
+<th>Middle column</th>
+<th>Right column</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"DEPENSES PRODUCTIVES"</td>
+<td>"DEPENSES DU REVENU, l'Impôt prélevé, se partagent aux Dépenses productives &amp; aux Dépenses stériles."</td>
+<td>"DEPENSES STERILES"</td>
+</tr>
+<tr>
+<td>Productive expenditures</td>
+<td>Expenditures of the revenue: after the tax is taken, they are divided between productive and sterile expenditures</td>
+<td>Sterile expenditures</td>
+</tr>
+</tbody>
+</table></div>
+<p>The numbers below start from "Avances annuelles" 600 (left), "Revenu" 600 (middle) and "Avances annuelles" 300 (right), and then halve step by step, "600 produisent," "300 reproduisent net … 300 … 300," "150 reproduisent net … 150," "75 …," "37‥10 …," crossing from side to side along dotted lines. The shape of these dotted lines is why it is called the "zigzag" table.</p>
+<h3>What circulation means (1759 table, foot of the left column)</h3>
+<blockquote>
+<p>Par circulation on entend ici les achats payés par le revenu, &amp; la distribution qui partage le revenu entre les hommes par le payement des achats de la premiere main, abstraction faite du commerce qui multiplie les ventes &amp; les achats, sans multiplier les choses, &amp; qui n'est qu'un surcroît de dépenses stériles.</p>
+</blockquote>
+<p><strong>Translation.</strong> By circulation is meant here the purchases paid for out of revenue, and the distribution that shares the revenue out among people through payment for first-hand purchases, setting aside commerce, which multiplies sales and purchases without multiplying things and is nothing but an addition to sterile expenditure.</p>
+<p><strong>Commentary.</strong> This copy has handwritten corrections (two places low in the left column where printed words are inked out, one at the start of the line after "personnes," and one running from the end of a line after "personnes" into the start of the next, with handwriting in the margin, and "N° 62" at the head of the sheet; the inked-out words were not deciphered). Who made them, and when, was not checked on this page. Nor was the place of this printing among the versions (the first edition of 1758 and the printings of 1759) determined. The page follows only the "Versailles 1759" of the French Wikisource index page.</p>
+<h2 id="classes">The three classes (Oncken pp. 305–309)<a class="hx" href="#classes" aria-label="Link to the section ‘The three classes (Oncken pp. 305–309)’">#</a></h2>
+<blockquote>
+<p>La nation est réduite à trois classes de citoyens: la classe productive, la classe des propriétaires et la classe stérile.</p>
+</blockquote>
+<p><strong>Translation.</strong> The nation is reduced to three classes of citizens: the productive class, the class of proprietors, and the sterile class (Oncken p. 305).</p>
+<blockquote>
+<p>La classe stérile est formée de tous les citoyens occupés à d'autres services et à d'autres travaux que ceux de l'agriculture, et dont les dépenses sont payées par la classe productive et par la classe des propriétaires qui eux-mêmes tirent leurs revenus de la classe productive.</p>
+</blockquote>
+<p><strong>Translation.</strong> The sterile class is made up of all the citizens occupied in services and work other than those of agriculture, whose expenditures are paid by the productive class and by the class of proprietors, who themselves draw their revenues from the productive class (Oncken p. 309).</p>
+<blockquote>
+<p>Pour suivre et calculer clairement les rapports de ces différentes classes entre elles, il faut se fixer à un cas quelconque; car on ne peut établir un calcul positif sur de simples abstractions.</p>
+</blockquote>
+<p><strong>Translation.</strong> To follow and calculate clearly the relations of these different classes to one another, one must settle on some particular case, for no positive calculation can be built on mere abstractions (Oncken p. 309).</p>
+<p><strong>Commentary.</strong> The last sentence is not at the opening (p. 11) of the first publication of 1766. The 1766 version opens directly with "On suppose un grand Royaume …" ("Suppose a great kingdom …") (1766, p. 11, image). Oncken notes that in the <em>Physiocratie</em> version this first sentence was "moved back" to a later paragraph (note to p. 308). That the definition of the three classes comes after it in the 1766 version rests on this note, and whether this sentence appears somewhere on pp. 12–41 was not checked on images of the original.</p>
+<h2 id="numbers">The numbers: 5 billion and 2 billion (Oncken pp. 309–311)<a class="hx" href="#numbers" aria-label="Link to the section ‘The numbers: 5 billion and 2 billion (Oncken pp. 309–311)’">#</a></h2>
+<p>The assumed kingdom yields each year a reproduction worth 5 billion (cinq milliards) livres. The productive class's annual advances of 2 billion produce the 5 billion, of which 2 billion is net product (revenue). Of their revenue of 2 billion, the proprietors spend 1 billion buying from the productive class and 1 billion from the sterile class. The sterile class's advances of 1 billion go to buying raw materials from the productive class (Oncken p. 310, table). So the productive class sells 1 billion of food to the proprietors and 1 billion of raw materials to the sterile class, and since the sterile class buys food from the productive class again with the 1 billion it received from the proprietors, the money the productive class receives comes to "3 milliards" in all (p. 310). Out of it, 2 billion pays that year's revenue and 1 billion buys manufactures from the sterile class.</p>
+<p>The same flow, seen from the side where the productive class receives money:</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>Who</th>
+<th>What it buys from the productive class</th>
+<th>Amount</th>
+<th>Where the money came from</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Class of proprietors</td>
+<td>Food</td>
+<td>1 billion</td>
+<td>Half of the revenue of 2 billion</td>
+</tr>
+<tr>
+<td>Sterile class</td>
+<td>Raw materials</td>
+<td>1 billion</td>
+<td>The sterile class's advances</td>
+</tr>
+<tr>
+<td>Sterile class</td>
+<td>Food</td>
+<td>1 billion</td>
+<td>The 1 billion received from the proprietors</td>
+</tr>
+<tr>
+<td>Total</td>
+<td></td>
+<td>3 billion = "3 milliards"</td>
+<td>(1 + 1 + 1, recomputed)</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>Selon cette hypothèse, les avances annuelles reproduisent deux cent cinquante pour cent.</p>
+</blockquote>
+<p><strong>Translation.</strong> On this hypothesis the annual advances reproduce two hundred and fifty percent (Oncken p. 311).</p>
+<blockquote>
+<p>La marche de ce commerce entre les différentes classes, et ses conditions essentielles, ne sont point hypothétiques. Quiconque voudra réfléchir verra qu'elles sont fidèlement copiées d'après la nature; mais les données dont on s'est servi, et l'on en a prévenu, ne sont applicables qu'au cas dont il s'agit ici.</p>
+</blockquote>
+<p><strong>Translation.</strong> The course of this trade between the different classes, and its essential conditions, are not hypothetical at all. Anyone willing to reflect will see that they are faithfully copied from nature; but the data that have been used, as the reader was warned, apply only to the case in question here (Oncken p. 311).</p>
+<p><strong>Commentary.</strong> 250 percent is the ratio of the assumption that advances of 2 billion produce a reproduction of 5 billion (5 ÷ 2 = 2.5, recomputed). Quesnay speaks separately of the "course" (the structure) and the "data" (the assumption). The data come with conditions. The same page says they depend on conditions that cannot be done without: freedom of trade keeps up the sale of produce at a good price (for example, "le prix du blé à 18 livres le septier"), and the cultivator bears no charges beyond the revenue, directly or indirectly (Oncken p. 311). The <em>Physiocratie</em> version then prints the "formula" figure.</p>
+<h2 id="formule">The figure "Formule du Tableau économique" (Oncken p. 316)<a class="hx" href="#formule" aria-label="Link to the section ‘The figure &quot;Formule du Tableau économique&quot; (Oncken p. 316)’">#</a></h2>
+<p>After the summary, the <em>Physiocratie</em> version prints the "FORMULE DU TABLEAU ÉCONOMIQUE." At its head stands "REPRODUCTION TOTALE: 5 milliards"; the three columns are "AVANCES annuelles de la classe productive" 2 milliards · "REVENU pour les propriétaires des terres, le souverain et les décimateurs" 2 milliards · "AVANCES de la classe stérile" 1 milliard, and dotted lines join the columns. The totals at the bottom are "Total 5 milliards" on the side of the productive class and "Total 2 milliards" on the side of the sterile class (Oncken p. 316, checked on the image).</p>
+<p>Oncken notes that this figure was not printed in the 1766 <em>Journal</em> and was added in the <em>Physiocratie</em> version (note to p. 309). Dupont's "Notice abrégée" also says the piece was reprinted in <em>Physiocratie</em> "with a figure and some additions, making 40 pages" (quoted in Oncken's note to p. 308). One of the figures commonly printed today as "the Tableau économique" is this "formula" of 1768.</p>
+<h2 id="sterile">What the sterile class does not do (Oncken pp. 310–311 and 318–319)<a class="hx" href="#sterile" aria-label="Link to the section ‘What the sterile class does not do (Oncken pp. 310–311 and 318–319)’">#</a></h2>
+<blockquote>
+<p>Ainsi ses avances ne produisent rien; elle les dépense, elles lui sont rendues, et restent toujours en réserve d'année en année. … et l'on voit qu'il n'y a là que consommation ou anéantissement de productions, et point de reproduction; car cette classe ne subsiste que du payement successif de la rétribution due à son travail, qui est inséparable d'une dépense employée en subsistances, c'est-à-dire en dépenses de pure consommation, sans régénération de ce qui s'anéantit par cette dépense stérile, qui est prise en entier sur la reproduction annuelle du territoire.</p>
+</blockquote>
+<p><strong>Translation.</strong> Thus its advances produce nothing; it spends them, they are returned to it, and they remain always in reserve from year to year. … and one sees that there is here only consumption, or annihilation, of products, and no reproduction; for this class subsists only on the successive payment of the remuneration due for its work, which is inseparable from an expenditure on subsistence, that is, on expenditure of pure consumption, without regeneration of what is annihilated by this sterile expenditure, which is taken entirely out of the annual reproduction of the territory (Oncken p. 310; after "et l'on voit," pp. 310–311).</p>
+<p><strong>Commentary.</strong> "Sterile" is a word attached to the nature of an expenditure: what is spent disappears and produces nothing again. The third observation of the same piece says that if the territory is not yet fully cultivated and improved, if roads are lacking, if there are rivers to be made navigable and canals to be dug for carrying produce, the proprietors should spare their spending on the sterile class so as to increase their revenues and enjoyments as far as possible through the necessary expenditures, and that until then "leurs dépenses superflues à la classe stérile seraient des dépenses de luxe, préjudiciables à leur opulence et à la prospérité de la nation" (their superfluous expenditures on the sterile class would be expenditures on luxury, harmful to their wealth and to the prosperity of the nation) (Oncken pp. 318–319). What is called harmful is "superfluous" (superflues) spending under given conditions.</p>
+<h2 id="reply-1766">A reply from the same period to the name "sterile" (piece of 1766, Oncken pp. 521–522)<a class="hx" href="#reply-1766" aria-label="Link to the section ‘A reply from the same period to the name &quot;sterile&quot; (piece of 1766, Oncken pp. 521–522)’">#</a></h2>
+<p>The October 1766 <em>Journal</em> contains a piece reprinting a treatise on commerce that Montaudouin had published in the <em>Mercure</em> of September 1765 (in Oncken's words, "un article violent" aimed at the <em>Journal</em>), with notes by "M. H." (Oncken pp. 516–525, headed "Octobre 1766"). Oncken included it among Quesnay's writings. The attribution of a pseudonymous piece is Oncken's editorial judgment. Below is the note on Montaudouin's sentence "c'est, dit-on, une classe stérile et même nuisible" (it is, people say, a sterile and even harmful class).</p>
+<blockquote>
+<p>La première épithète n'a rien de choquant; il y a beaucoup d'états plus relevés que le commerce qui l'adoptent sans répugnance. Les ministres des autels, les magistrats, les militaires exercent des emplois stériles et sont de la classe stérile quant à leurs fonctions, quoiqu'ils soient ou puissent être de la classe des propriétaires quant à leurs professions. La seconde qualification n'a été appliquée au commerce que par les commerçants et jamais par les écrivains modernes qui, au contraire, en ont toujours fait sentir l'utilité, les avantages, la nécessité indispensable …</p>
+<p>… dans une science physique la dénomination de classe stérile n'est pas employée pour marquer les rangs que les différents ordres de citoyens doivent tenir dans la constitution politique … Les distinctions physiques ne font rien à la dignité</p>
+</blockquote>
+<p><strong>Translation.</strong> The first epithet (sterile) has nothing offensive about it; there are many estates more elevated than commerce that accept it without reluctance. The ministers of the altar, the magistrates and the soldiers hold sterile employments and are of the sterile class as to their functions, although as to their callings they are, or may be, of the class of proprietors. The second qualification (harmful) has been applied to commerce only by merchants, and never by the modern writers, who on the contrary have always made its usefulness, its advantages and its indispensable necessity felt (Oncken p. 521). … In a physical science the name sterile class is not used to mark the ranks that the different orders of citizens are to hold in the political constitution. … Physical distinctions have nothing to do with dignity (Oncken pp. 521–522).</p>
+<p><strong>Commentary.</strong> Oncken's introduction quotes this passage with "dit Quesnay lui-même" (as Quesnay himself says) as "emplois utiles" (useful employments) (Oncken, introduction, p. ⅩⅥ), but the image of p. 521 of the text reads "emplois stériles." This page follows the text.</p>
+<h2 id="myths">Common claims against the original<a class="hx" href="#myths" aria-label="Link to the section ‘Common claims against the original’">#</a></h2>
+<p>Verdict symbols: ✅ matches the original · ⚠️ only partly right, or a qualification in the original is dropped · ❌ contrary to the original, or without basis in it · ❓ not judged on the material of this page. The "Edition" column states in which version the sentences used for the verdict were checked on the image.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>No.</th>
+<th>Common claim</th>
+<th>Original (location)</th>
+<th>Edition</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>The <em>Tableau économique</em> is the first macroeconomic circular-flow model and an input-output table</td>
+<td>Quesnay separates the "course" from the "data": the course and its essential conditions "ne sont point hypothétiques … fidèlement copiées d'après la nature," the data "ne sont applicables qu'au cas dont il s'agit ici" (Oncken p. 311). The unit of the table is, in 1759, three columns of expenditure, and in the <em>Physiocratie</em> version three classes (that the 1766 version does the same rests on Oncken's note to p. 308 and the Wikisource transcription; the image of the original was not checked). In the <em>Physiocratie</em> version the purchases between classes are given as amounts (Oncken p. 310, table; p. 316, "formula." The "formula" is not in the 1766 <em>Journal</em>, Oncken's note to p. 309)</td>
+<td>1759 table (image), 1766 <em>Journal</em> p. 11 (image), <em>Physiocratie</em> version (Oncken 1888, image). Pages 12–41 of the 1766 <em>Journal</em> were not checked on the image</td>
+<td>⚠️ "First" and "input-output table" are later assessments. What the original has is a flow of expenditure among three columns (three classes) and assumed figures for one case; there is no table of input coefficients between industries. As for anything close to a "model," the author himself separates the flow and its essential conditions, copied from nature, from the figures, which are hypothetical</td>
+</tr>
+<tr>
+<td>2</td>
+<td>The sterile class (classe stérile) = the useless class</td>
+<td>Definition: "tous les citoyens occupés à d'autres services et à d'autres travaux que ceux de l'agriculture" (Oncken p. 309). Nature: "point de reproduction" · "sans régénération" (pp. 310–311). The 1766 note by "M. H.": "Les ministres des autels, les magistrats, les militaires exercent des emplois stériles et sont de la classe stérile quant à leurs fonctions," "la dénomination de classe stérile n'est pas employée pour marquer les rangs," and commerce has "l'utilité, les avantages, la nécessité indispensable" (Oncken pp. 521–522)</td>
+<td><em>Physiocratie</em> version (Oncken pp. 309–311) and the 1766 note by "M. H." (Oncken pp. 521–522, attribution by Oncken), all checked on the image. The corresponding pages of the 1766 original of the "Analyse" were not checked on the image</td>
+<td>❌ In the original, "sterile" means that an expenditure gives rise to no reproduction, and it is stated outright that the word does not mean usefulness or dignity. It does say, though, that in an underdeveloped nation "superfluous" spending on the sterile class is harmful luxury (Oncken p. 319)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>The <em>Tableau économique</em> is a table of three classes (productive, proprietors, sterile)</td>
+<td>The column heads of the 1759 table are "DEPENSES PRODUCTIVES" · "DEPENSES DU REVENU …" · "DEPENSES STERILES" (1759 table). "trois classes de citoyens" is the frame of the <em>Physiocratie</em> version (Oncken p. 305). That the 1766 version is the same rests on Oncken's note to p. 308 and the Wikisource transcription (the image of the original was not checked)</td>
+<td>1759 table (image) and the <em>Physiocratie</em> version (Oncken p. 305, image). The phrase "classe de dépense" does occur in the text of the 1759 table</td>
+<td>⚠️ True of the "Analyse" (as checked, in the <em>Physiocratie</em> version). The three columns of the 1759 table are not classes but kinds of expenditure</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Quesnay (physiocracy) regarded commerce as harmful</td>
+<td>1759 table: commerce "multiplie les ventes &amp; les achats, sans multiplier les choses," "un surcroît de dépenses stériles." The 1766 note by "M. H.": only merchants have called commerce "harmful," modern writers have spoken of its "utilité … nécessité indispensable," and it should be given "la plus grande liberté," while what they have called harmful is monopoly, "le monopole est nuisible" (Oncken p. 521). Third observation of the <em>Physiocratie</em> version: superfluous spending on the sterile class is "dépenses de luxe, préjudiciables …" (Oncken p. 319)</td>
+<td>1759 table (image), the 1766 note by "M. H." (Oncken p. 521, image, attribution by Oncken), and the <em>Physiocratie</em> version (Oncken pp. 318–319, image)</td>
+<td>❌ It does say that commerce does not increase wealth (is sterile). But sterile does not mean harmful (the same distinction as claim 2). The 1766 note by M. H. says that only merchants called commerce harmful, defends its necessity and freedom, and calls monopoly harmful (p. 521). The criticism of luxury in the third observation of the <em>Physiocratie</em> version also concerns superfluous spending where land and transport still need improvement (pp. 318–319)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="editions">Edition differences: 1759, 1766, 1768<a class="hx" href="#editions" aria-label="Link to the section ‘Edition differences: 1759, 1766, 1768’">#</a></h2>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>1759 table</th>
+<th>1766 <em>Journal</em></th>
+<th><em>Physiocratie</em> version (Oncken 1888)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Basic unit</td>
+<td>Three columns of expenditure ("DEPENSES PRODUCTIVES" · "… DU REVENU" · "… STERILES")</td>
+<td>Three classes of citizens</td>
+<td>Same</td>
+</tr>
+<tr>
+<td>Figures</td>
+<td>Revenue 600 (given in livres; the text on the left scales it to the nation as "600 millions")</td>
+<td>Reproduction 5 billion, advances 2 billion</td>
+<td>Same</td>
+</tr>
+<tr>
+<td>Opening</td>
+<td>—</td>
+<td>"On suppose un grand Royaume …" (p. 11)</td>
+<td>Definition of the three classes → "il faut se fixer à un cas quelconque …" → "Supposons donc …" (pp. 305–309)</td>
+</tr>
+<tr>
+<td>Greek epigraph</td>
+<td>—</td>
+<td>None (Oncken's note to p. 308)</td>
+<td>A quotation of Socrates from Xenophon (p. 305)</td>
+</tr>
+<tr>
+<td>"Formula" figure</td>
+<td>—</td>
+<td>None (Oncken's note to p. 309)</td>
+<td>Present (p. 316)</td>
+</tr>
+<tr>
+<td>Length</td>
+<td>One sheet + 4 pages of "Extrait"</td>
+<td>31 pages (pp. 11–41)</td>
+<td>"Almost twice as long," in Oncken's words (note to p. 307)</td>
+</tr>
+</tbody>
+</table></div>
+<p>The sentence on the image of p. 11 of the 1766 version is "… une réproduction de la valeur de cinq milliards établie sur les prix constans qui ont cours entre les Nations commerçantes …," and the <em>Physiocratie</em> version has "… cinq milliards, et où l'état permanent de cette valeur serait établi sur les prix constants …" (p. 309).</p>
+<p>Pages 12–41 of the 1766 <em>Journal</em> were not compared on images of the original. The differences in wording between the 1766 version and the <em>Physiocratie</em> version are therefore limited to what Oncken's notes record and what was checked on p. 11. In the 1766 column of the table above, only the opening sentence and the reproduction of 5 billion were checked on the image of p. 11. The three classes, the advances of 2 billion and the last page (p. 41) were not checked on images of the original, and the absence of the epigraph and of the "formula" follows Oncken's notes.</p>
+<h2 id="later">About the numbers<a class="hx" href="#later" aria-label="Link to the section ‘About the numbers’">#</a></h2>
+<p>The author himself calls the figures of the <em>Tableau économique</em> assumptions that "apply only to the case in question here" (Oncken p. 311). The original has no measured data, so this page does not compare the figures with observations. Nor does it take up who first called the <em>Tableau</em> "the forerunner of input-output tables," in what work, or the bibliography linking later input-output analysis to the original.</p>
+<h2 id="related">Related pages on this site<a class="hx" href="#related" aria-label="Link to the section ‘Related pages on this site’">#</a></h2>
+<ul>
+<li><a href="smith-division-of-labour.html">Smith, <em>The Wealth of Nations</em>, Book I, chapters 1–3: division of labor</a></li>
+<li><a href="smith-invisible-hand.html">Smith, <em>The Wealth of Nations</em>, Book IV, chapter 2: the invisible hand</a></li>
+<li><a href="marx.html">Marx, <em>Das Kapital</em>, vol. 1, chapter 1, section 1: the commodity</a></li>
+<li><a href="method.html">How the editions were chosen</a></li>
+</ul>
+<h2 id="sources">Sources<a class="hx" href="#sources" aria-label="Link to the section ‘Sources’">#</a></h2>
+<p><strong>Texts</strong>
+- <em>Œuvres économiques et philosophiques de F. Quesnay</em>, publiées avec une introduction et des notes par Auguste Oncken, Francfort s/M: Joseph Baer &amp; Cie; Paris: Jules Peelman &amp; Cie, 1888. University of Ottawa copy, scan, Internet Archive — <a href="https://archive.org/details/oeuvresconomiq00ques">https://archive.org/details/oeuvresconomiq00ques</a> . Pages 305, 309, 310, 311, 316, 318, 319, 521 and 522 were checked on the page images.
+- Tableau œconomique, Versailles 1759. Held by the BnF (Gallica <code>ark:/12148/bpt6k106140h</code>); Wikimedia Commons DjVu copy (public domain, PDM 1.0) — <a href="https://commons.wikimedia.org/wiki/File:Quesnay_-_Tableau_économiques,_1759.djvu">https://commons.wikimedia.org/wiki/File:Quesnay_-_Tableau_économiques,_1759.djvu</a> . Source gallica.bnf.fr / BnF. The image is not reproduced on this page.
+- <em>Journal de l'agriculture, du commerce et des finances</em>, t. V, 3e partie, juin 1766. Held by the BnF (Gallica <code>ark:/12148/bpt6k1114600</code>); Wikimedia Commons DjVu copy — <a href="https://commons.wikimedia.org/wiki/File:Journal_de_l%E2%80%99agriculture,_juin_1766,_T5,_P3.djvu">https://commons.wikimedia.org/wiki/File:Journal_de_l%E2%80%99agriculture,_juin_1766,_T5,_P3.djvu</a> . Source gallica.bnf.fr / BnF. Only p. 11 was checked on the image.
+- The French text of the 1759 table was checked on the image of the 1759 printing above, using the French Wikisource transcription (<a href="https://fr.wikisource.org/wiki/Tableau_économique">https://fr.wikisource.org/wiki/Tableau_économique</a>, CC BY-SA 4.0; contributors are listed in the page history) as a guide. The transcribed strings are unchanged. The Wikisource transcription of the 1766 "Analyse" differs from the original in places and was not used for quotations.</p>
+<p><strong>Not checked</strong>
+- Images of pp. 12–41 of the 1766 <em>Journal</em> original.
+- The place of the 1759 printing among the versions, and whose hand made the handwritten corrections.
+- The attribution of the notes by "M. H." (Oncken's judgment is followed).
+- The October 1766 <em>Journal</em> original. The notes by "M. H.," the piece by Montaudouin and their dates were read only in Oncken's reprint.
+- Who first called the <em>Tableau</em> "the forerunner of input-output tables," and in what work.</p><a class="totoc" href="#toc" aria-label="Back to the section list of this page">↑ Contents</a></div><nav class="pn"><a rel="next" href="smith-division-of-labour.html"><small>Next</small>Division of labor — Adam Smith</a></nav></main>
+<footer>Economic Classics in the Original · Version 1.0 · built 2026-12-04 · <a href="https://github.com/BowonKwon/Economic-Classics-Original">GitHub</a> · All public materials <a href="https://bowonkwon.github.io/en/">bowonkwon.github.io</a></footer>
+<script>(function(){var k="eco-theme",r=document.documentElement,b=document.getElementById("theme");function ap(v){if(v)r.setAttribute("data-theme",v);else r.removeAttribute("data-theme");if(b)b.textContent=v==="dark"?"\u263E":v==="light"?"\u2600":"\u25D1"}var cur="";try{cur=localStorage.getItem(k)||""}catch(e){}ap(cur);if(b)b.addEventListener("click",function(){cur=cur===""?"light":cur==="light"?"dark":"";try{if(cur)localStorage.setItem(k,cur);else localStorage.removeItem(k)}catch(e){}ap(cur)})})();
+(function(){var f=document.querySelector(".vf");if(!f)return;f.hidden=false;var rows=document.querySelectorAll("#mt tbody tr");f.addEventListener("click",function(e){var t=e.target.closest("button");if(!t)return;var v=t.getAttribute("data-v");f.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===t?"true":"false")});rows.forEach(function(r){r.hidden=!!v&&r.getAttribute("data-v")!==v})})})();(function(){var d=document,r=d.documentElement,h=d.querySelector("header"),SF=900,m=SF&&window.matchMedia?matchMedia("(min-width:"+SF+"px)"):null;r.classList.add("navjs");function gap(){var on=h&&m&&m.matches&&window.CSS&&CSS.supports&&CSS.supports("overflow-x","clip");r.style.setProperty("--hh",on?(h.offsetHeight+12)+"px":".9rem")}gap();addEventListener("resize",gap);addEventListener("load",gap);var c=d.querySelector("nav.toc"),p=d.querySelector(".totoc");function pill(){p.classList.toggle("show",c.getBoundingClientRect().bottom<0)}if(c&&p){addEventListener("scroll",pill,{passive:true});addEventListener("resize",pill);pill()}var hl=d.querySelector("header a.lang,header .lang a");if(h&&hl){var fl=d.createElement("a");fl.className="tolang";fl.href=hl.getAttribute("href");fl.textContent=hl.textContent;d.body.appendChild(fl);function lp(){var off=h.getBoundingClientRect().bottom<0;fl.classList.toggle("show",off);r.style.setProperty("--tocw",p&&p.classList.contains("show")?(p.offsetWidth+8)+"px":"0px")}addEventListener("scroll",lp,{passive:true});addEventListener("resize",lp);lp()}var ls=d.querySelectorAll("header a.lang,header .lang a,a.tolang");for(var i=0;i<ls.length;i++)(function(l){l.addEventListener("click",function(){if(location.hash&&(l.getAttribute("href")||"").indexOf("http")!==0)l.href=l.href.split("#")[0]+location.hash})})(ls[i])})();</script></body></html>

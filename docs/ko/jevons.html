@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>효용과 교환 — 최종 효용도 (윌리엄 스탠리 제번스) — 원전으로 읽는 경제사상사</title><meta name="description" content="제번스 『정치경제학 이론』 초판(1871)의 3장 효용 이론 전체와 4장 교환 이론의 중심 명제·「가치의 기원」 절을 영어 원문으로 읽고, 흔히 도는 통념 다섯 줄을 원문과 맞대 본다.">
+<script>(function(){var k="eco-theme";try{var q=new URLSearchParams(location.search).get("theme");if(q==="light"||q==="dark"){localStorage.setItem(k,q)}else if(q==="auto"){localStorage.removeItem(k)}var v=localStorage.getItem(k);if(v)document.documentElement.setAttribute("data-theme",v)}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8f7f3;--bg2:#efede6;--card:#ffffff;--line:#ddd9cf;--line2:#ebe7df;--fg:#1d1f24;--fg2:#565a63;--fg3:#7d818b;--accent:#285f86;--accent2:#9a5a2c;--mark:#1d1f24;--life:#c9d6e0;--grid:#e7e3da;--shadow:0 1px 2px rgba(30,32,40,.05),0 6px 18px rgba(30,32,40,.05);
+--display:"Noto Serif KR","Source Serif 4",Georgia,serif;--body:"Noto Sans KR",-apple-system,"Segoe UI","Apple SD Gothic Neo",Roboto,sans-serif;
+--math:"STIX Two Math","Cambria Math","Latin Modern Math","Noto Serif KR",Georgia,serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}
+*{box-sizing:border-box}html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font:16px/1.75 var(--body);background:var(--bg);color:var(--fg);overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:.55rem 1rem;display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap}
+header .brand{font-family:var(--display);font-weight:600;font-size:1.05rem;color:var(--fg)}
+header nav{display:flex;gap:.9rem;flex-wrap:wrap}header nav a{color:var(--fg2);font-size:.92rem;border-bottom:2px solid transparent}header nav a:hover{text-decoration:none;color:var(--fg)}header nav a.on{color:var(--fg);border-bottom-color:var(--accent2)}
+header .right{margin-left:auto;display:flex;gap:.6rem;align-items:center}
+header .hub{display:inline-flex;align-items:center;height:30px;padding:0 .8rem;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);font-size:.84rem;font-weight:600;white-space:nowrap}header .hub:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+header .lang{font-size:.88rem;color:var(--fg2);border:1px solid var(--line);border-radius:999px;padding:.15rem .7rem}header .lang:hover{text-decoration:none;color:var(--fg)}
+.theme{border:1px solid var(--line);background:transparent;color:var(--fg2);border-radius:999px;width:30px;height:30px;cursor:pointer;font-size:.9rem;line-height:1;padding:0}
+main{max-width:980px;margin:0 auto;padding:1.5rem 1rem 4rem;min-width:0}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.3;margin:.3rem 0 .6rem;text-wrap:balance}
+h2{font-family:var(--display);font-weight:600;font-size:1.25rem;line-height:1.35;margin:2.3rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--line);text-wrap:balance}
+h3{font-size:1.02rem;line-height:1.45;margin:1.6rem 0 .4rem}
+.eyebrow{color:var(--fg3);font-size:.86rem;margin:0}
+.hero{padding:.4rem 0 .4rem}.hero h1{font-size:clamp(1.8rem,4vw,2.5rem)}.lead{color:var(--fg2);font-size:1.06rem;max-width:68ch;margin:.2rem 0 .4rem}
+.meta{display:grid;grid-template-columns:max-content 1fr;gap:.15rem .9rem;font-size:.9rem;color:var(--fg2);margin:.3rem 0 .8rem;max-width:72ch}.meta dt{color:var(--fg3)}.meta dd{margin:0}
+.sum{border:1px solid var(--line);border-left:4px solid var(--accent2);border-radius:0 10px 10px 0;background:var(--card);padding:.7rem 1.1rem .75rem;margin:.6rem 0 1.2rem;max-width:76ch;box-shadow:var(--shadow)}
+.sum dl{margin:0}.sum dt{font-weight:700;font-size:.9rem;color:var(--fg);margin-top:.45rem}.sum dt:first-child{margin-top:0}.sum dd{margin:.05rem 0 0;line-height:1.65}
+:lang(ko) p,:lang(ko) li,:lang(ko) .lead,:lang(ko) blockquote,:lang(ko) figcaption,:lang(ko) .sum dd,:lang(ko) .meta dd{word-break:keep-all;overflow-wrap:anywhere}
+.prose p,.prose ul,.prose ol,.prose blockquote{max-width:72ch}.prose p{margin:.8rem 0}.prose ul,.prose ol{padding-left:1.3rem}.prose li{margin:.3rem 0}
+blockquote{border-left:4px solid var(--accent);background:var(--bg2);border-radius:0 10px 10px 0;padding:.75rem 1.1rem;margin:.8rem 0 1rem;font-family:var(--display);font-weight:400}blockquote p{margin:0}
+code{font-size:.88em;background:var(--bg2);border-radius:4px;padding:.05rem .3rem}
+.eq{font-family:var(--math)}p.eqblock{display:flex;align-items:baseline;gap:1rem;justify-content:space-between;max-width:52ch;margin:1rem 0 1rem 1.2rem;padding:.55rem 1rem;background:var(--bg2);border-radius:8px;font-size:1.08rem}p.eqblock .eqno{color:var(--fg3);font-size:.9rem;font-family:var(--body)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.6rem 0}th,td{border-bottom:1px solid var(--line2);padding:.42rem .6rem;text-align:left;vertical-align:top}
+thead th{color:var(--fg2);font-weight:600;font-size:.84rem;border-bottom:1px solid var(--line)}tbody tr:nth-child(even){background:color-mix(in srgb,var(--bg2) 55%,transparent)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td.v{white-space:nowrap}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 .3rem;margin:.6rem 0 1rem}.wrap table{margin:0}.wrap th,.wrap td{overflow-wrap:normal;word-break:normal;min-width:4.5em}:lang(ko) .wrap td{word-break:keep-all}
+.wrap td:first-child,.wrap th:first-child{min-width:0}
+figure{margin:1.2rem 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1rem .8rem;box-shadow:var(--shadow)}
+.chart{overflow-x:auto;-webkit-overflow-scrolling:touch}.chart svg{min-width:860px}
+svg{max-width:100%;height:auto;display:block}svg text{font-family:var(--body);fill:var(--fg2);font-size:13px}svg text.ttl{fill:var(--fg);font-size:15px;font-weight:700}svg text.axt{fill:var(--fg);font-size:13px;font-weight:600}svg text.lg{font-size:12.5px}
+svg .grid{stroke:var(--grid)}svg .ax{stroke:var(--line)}svg .life{fill:var(--life)}svg .mk-first{fill:var(--mark)}svg .mk-cmp{fill:var(--card);stroke:var(--mark);stroke-width:1.6}svg .mk-base{fill:var(--accent2)}
+svg g.m:hover .mk-first,svg g.m:hover .mk-base{stroke:var(--accent);stroke-width:2}svg g.m:hover .mk-cmp{stroke:var(--accent)}
+details{margin-top:.6rem}summary{cursor:pointer;color:var(--fg2);font-size:.88rem}
+.vf{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0 .2rem;font-size:.86rem;align-items:center}.vf span{color:var(--fg3);margin-right:.2rem}
+.vf button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:.15rem .7rem;cursor:pointer}.vf button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.pn{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:2.4rem;padding-top:1rem;font-size:.92rem}.pn a[rel=next]{margin-left:auto;text-align:right}.pn small{display:block;color:var(--fg3)}
+footer{border-top:1px solid var(--line);color:var(--fg3);font-size:.82rem;padding:1.2rem;text-align:center}
+@media(max-width:640px){header{gap:.6rem}header .right{gap:.5rem;margin-left:0}main{padding:1.2rem 1rem 4rem}p.eqblock{margin-left:0}.meta{grid-template-columns:1fr}.meta dt{margin-top:.25rem}}
+
+h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,.9rem)}
+@media(min-width:900px){body{overflow-x:clip}h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,3.9rem)}.sibs{top:var(--hh,3.9rem);max-height:calc(100vh - var(--hh,3.9rem) - .8rem)}}
+.hx{margin-left:.45rem;font-family:var(--body);font-size:.8em;font-weight:400;color:var(--fg3);opacity:0;transition:opacity .15s}.hx:hover{text-decoration:none;color:var(--accent)}
+h2:hover .hx,h3:hover .hx,.hx:focus-visible{opacity:1}@media(hover:none){.hx{opacity:.6}}
+nav.toc{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:.7rem 1rem .8rem;margin:1.3rem 0 .2rem;font-size:.92rem;max-width:72ch}
+nav.toc b{display:block;font-size:.84rem;font-weight:600;color:var(--fg2);margin-bottom:.3rem}
+nav.toc ul{list-style:none;margin:0;padding:0;columns:2;column-gap:1.8rem;max-width:none}nav.toc li{margin:0;padding:.14rem 0;break-inside:avoid;line-height:1.5}
+@media(max-width:640px){nav.toc ul{columns:1}}
+.chlist{margin:.1rem 0 1rem;font-size:.92rem}.chlist summary{font-size:.92rem}.chlist summary small{color:var(--fg3);margin-left:.4rem}
+.chlist ol,.chlist .box{list-style:none;margin:.5rem 0 .4rem;padding:.6rem 1rem .7rem;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:72ch}
+.chlist li{margin:0;padding:.16rem 0;line-height:1.5}.chlist li small{color:var(--fg3);margin-left:.35rem;white-space:nowrap}
+.chlist a[aria-current]{color:var(--fg);font-weight:600}.chlist p{margin:.3rem 0 0;font-size:.88rem}
+.chlist .tree,.chlist .tree ul{list-style:none;margin:0;padding:0}.chlist .tree>li{padding:.3rem 0}.chlist .tree>li>a{font-weight:600}
+.chlist .tree ul{padding-left:1rem;font-size:.95em}.chlist .box b{display:block;margin:.7rem 0 .1rem;font-size:.84rem;font-weight:600;color:var(--fg2);border-top:1px solid var(--line2);padding-top:.6rem}
+.totoc{position:fixed;right:.9rem;bottom:.9rem;z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow)}
+.tolang{position:fixed;bottom:.9rem;right:calc(.9rem + var(--tocw,0px));z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.tolang.show{opacity:1;visibility:visible}.tolang:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.totoc:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.navjs .totoc{opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.navjs .totoc.show{opacity:1;visibility:visible}
+@media print{.totoc,.tolang,.hx{display:none}}
+</style></head><body>
+<header><a class="brand" href="index.html">원전으로 읽는 경제사상사</a><nav><a href="index.html">처음</a><a href="index.html#pages" class="on">면</a><a href="method.html">방법</a></nav>
+<div class="right"><a class="hub" href="https://bowonkwon.github.io/">공개 자료 허브</a><button id="theme" class="theme" type="button" aria-label="테마">◑</button><a class="lang" href="../en/jevons.html">English</a></div></header>
+<main><p class="eyebrow">17면 가운데 10번째 · 윌리엄 스탠리 제번스</p><h1>윌리엄 스탠리 제번스 『정치경제학 이론』 3–4장 — 효용과 교환</h1><dl class="meta"><dt>저작</dt><dd>『정치경제학 이론』 1871 3–4장</dd><dt>기준 본문</dt><dd>초판 1871</dd><dt>대조</dt><dd>같은 판 두 사본(Harvard·Toronto 소장본)</dd></dl><aside class="sum" aria-label="요약"><dl><dt>무엇을 보는 면인가</dt><dd>제번스 『정치경제학 이론』 초판(1871)의 3장 효용 이론 전체와 4장 교환 이론의 중심 명제·「가치의 기원」 절을 영어 원문으로 읽고, 흔히 도는 통념 다섯 줄을 원문과 맞대 본다.</dd><dt>무엇이 보이는가</dt><dd>초판에 「marginal」이라는 말은 한 번도 나오지 않는다. 제번스의 말은 「final degree of utility(최종 효용도)」이고, 그는 이것을 마지막 증분의 효용도이자 총효용의 미분계수로 정의한다(60–61면). 교환 비율은 교환 뒤 남은 양의 최종 효용도에 반비례하고(95면), 노동은 「가치의 원인은 결코 아니지만 많은 경우 결정하는 사정」이다(159–160면).</dd><dt>조심할 것</dt><dd>이 면은 초판 하나만 읽었다. 2판(1879) 이후의 문언과 영어 「marginal utility」의 첫 용례는 확인하지 않았다.</dd></dl></aside><details class="chlist"><summary>면 목록 <small>17면 가운데 10번째</small></summary><ol><li><a href="quesnay.html">1. 경제표 — 프랑수아 케네</a></li><li><a href="smith-division-of-labour.html">2. 분업 — 애덤 스미스</a></li><li><a href="smith-price.html">3. 가격 — 애덤 스미스</a></li><li><a href="smith-invisible-hand.html">4. 보이지 않는 손 — 애덤 스미스</a></li><li><a href="malthus.html">5. 두 비율 — 토머스 로버트 맬서스</a></li><li><a href="say.html">6. 판로 — 장바티스트 세이</a></li><li><a href="ricardo.html">7. 외국 무역 — 데이비드 리카도</a></li><li><a href="mill.html">8. 소유 — 존 스튜어트 밀</a></li><li><a href="marx.html">9. 상품 — 카를 마르크스</a></li><li><a href="jevons.html" aria-current="page">10. 효용과 교환 — 윌리엄 스탠리 제번스</a> <small>지금 읽는 면</small></li><li><a href="menger.html">11. 가치론 — 카를 멩거</a></li><li><a href="walras.html">12. 라레테 — 레옹 왈라스</a></li><li><a href="marshall.html">13. 가위의 두 날 — 앨프리드 마셜</a></li><li><a href="pareto.html">14. 소득 곡선 — 빌프레도 파레토</a></li><li><a href="veblen.html">15. 과시적 소비 — 소스타인 베블런</a></li><li><a href="pigou.html">16. 사회적 순생산물 — 아서 세실 피구</a></li><li><a href="schumpeter.html">17. 창조적 파괴 — 조지프 슘페터</a></li></ol><p><a href="index.html#pages">면 목록</a></p></details><div class="prose"><nav class="toc" id="toc" aria-label="이 면의 절"><b>이 면의 절</b><ul><li><a href="#about">이 면에서 읽는 것</a></li><li><a href="#structure">3–4장의 짜임</a></li><li><a href="#intro">출발점 — 서론 (1장, 2–3면)</a></li><li><a href="#utility">효용이란 무엇인가 (3장 「Definition of Terms」~「Utility not an Intrinsic Quality」, 44–53면)</a></li><li><a href="#degree">총효용과 효용도 (「Law of the Variation of Utility」·「Distinction between Total Utility and Degree of Utility」, 53–61면)</a></li><li><a href="#law">최종 효용도의 법칙 (「The Final Degree of Utility and the Law of its Variation」, 61–68면)</a></li><li><a href="#distribution">한 상품을 여러 용도에 나누기 (「Distribution of Commodity in different Uses」, 68–71면)</a></li><li><a href="#exchange">교환의 요석 (4장 「The Theory of Exchange」·「Symbolic Statement of the Theory」, 95–100면)</a></li><li><a href="#origin">가치의 기원 (4장 「On the Origin of Value」, 155–161면)</a></li><li><a href="#myths">통념 대 원문</a></li><li><a href="#editions">판 차이 — 이 면은 초판만 읽었다</a></li><li><a href="#later">수치에 대하여</a></li><li><a href="#related">같은 사이트의 면</a></li><li><a href="#sources">출처</a></li></ul></nav><h2 id="about">이 면에서 읽는 것<a class="hx" href="#about" aria-label="‘이 면에서 읽는 것’ 절로 바로 가는 링크">#</a></h2>
+<p>제번스(William Stanley Jevons, 1835–1882)의 『정치경제학 이론』(The Theory of Political Economy) 초판(1871)에서 3장 「효용 이론(Theory of Utility)」(44–78면) 전체와 4장 「교환 이론(Theory of Exchange)」(79–161면) 가운데 중심 명제(95–100면)와 「가치의 기원에 관하여(On the Origin of Value)」 절(155–161면)을 읽는다. 같은 사이트의 <a href="menger.html">멩거</a>·<a href="walras.html">왈라스</a> 면과 같은 물음(가치는 어디서 오는가, 마지막 한 단위는 무엇을 하는가)을 다룬다.</p>
+<p><strong>원문.</strong> 기준 판은 초판이다(London and New York: Macmillan and Co., 1871, 표제면에 판 표시 없음). Harvard 소장본 스캔을 주로, Toronto 소장본 스캔을 둘째 증인으로 썼다. 두 사본 모두 독자의 밑줄이 있어 밑줄 친 줄의 글자층이 깨지므로 인용 문언은 면 그림으로 확인했다. 2판(1879) 이후는 대조하지 않았다. 번역은 직접 했다.</p>
+<p><strong>위치 표기.</strong> 장과 절 제목(원문의 소제목) + 초판 면. 예: 3장 「The Final Degree of Utility and the Law of its Variation」 61–62면.</p>
+<p><strong>표기.</strong> 각 대목은 원문 · 옮김 · 풀이 순서다. 원문의 이탤릭은 옮기지 않았다.</p>
+<p><strong>핵심 용어.</strong></p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>원어</th>
+<th>옮김</th>
+<th>위치</th>
+<th>메모</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>utility</td>
+<td>효용</td>
+<td>3장 45면</td>
+<td>상품의 추상적 성질. 「물건의 내재적 성질이 아니다」(52면)</td>
+</tr>
+<tr>
+<td>total utility</td>
+<td>총효용</td>
+<td>3장 54·58면</td>
+<td>그림에서는 넓이</td>
+</tr>
+<tr>
+<td>degree of utility</td>
+<td>효용도</td>
+<td>3장 57–60면</td>
+<td>그림에서는 세로 길이. 총효용의 미분계수</td>
+</tr>
+<tr>
+<td>final degree of utility</td>
+<td>최종 효용도</td>
+<td>3장 61면</td>
+<td>마지막 증분(또는 다음에 더할 증분)의 효용도. 「marginal」은 초판에 없다</td>
+</tr>
+<tr>
+<td>terminal utility</td>
+<td>끝 효용</td>
+<td>4장 157면</td>
+<td>교환가치를 정하는 것. 초판에 한 번</td>
+</tr>
+<tr>
+<td>ratio of exchange</td>
+<td>교환 비율</td>
+<td>4장 81면 이하</td>
+<td>모호한 「value」 대신 쓰자고 제안한 말</td>
+</tr>
+<tr>
+<td>trading body</td>
+<td>거래 단위</td>
+<td>4장 84면 이하</td>
+<td>한 사람일 수도, 한 대륙의 주민 전체일 수도 있다(88면)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="structure">3–4장의 짜임<a class="hx" href="#structure" aria-label="‘3–4장의 짜임’ 절로 바로 가는 링크">#</a></h2>
+<ol>
+<li>효용은 물건의 내재적 성질이 아니다(3장 52면).</li>
+<li>총효용(그림에서 넓이)과 효용도(그림에서 높이)를 가른다(54–60면).</li>
+<li>최종 효용도는 마지막 증분의 효용도다(61면).</li>
+<li>최종 효용도는 양이 늘면 결국 줄어든다(62면).</li>
+<li>한 상품을 여러 용도에 나누면 최종 효용도가 같아진다(68–70면).</li>
+<li>두 상품의 교환 비율은 최종 효용도에 반비례한다(4장 95면).</li>
+<li>가치는 오직 최종 효용도에 달려 있다. 노동은 공급을, 공급은 효용도를, 효용도는 가치를 움직인다(159–160면).</li>
+</ol>
+<p>번호는 제번스가 장 안에서 개념을 쌓은 순서다. 5와 6은 모두 4에서 나온다. 같은 원리(마지막 증분에서 얻는 효용이 같아질 때까지 옮긴다)를 5는 한 사람 안의 용도 사이에, 6은 각 거래 단위가 내주는 마지막 증분과 받는 마지막 증분 사이에(정해진 교환 비율에 따라) 적용한 것이다. 6에는 같은 시장에서 동질 상품은 한 비율로만 바뀐다는 「principle of uniformity」(99면)가 더 들어간다.</p>
+<h2 id="intro">출발점 — 서론 (1장, 2–3면)<a class="hx" href="#intro" aria-label="‘출발점 — 서론 (1장, 2–3면)’ 절로 바로 가는 링크">#</a></h2>
+<blockquote>
+<p>Repeated reflection and inquiry have led me to the somewhat novel opinion, that value depends entirely upon utility.</p>
+<p>Labour is found often to determine value, but only in an indirect manner, by varying the degree of utility of the commodity through an increase in the supply.</p>
+<p>It seems perfectly clear that Economy, if it is to be a science at all, must be a mathematical science.</p>
+</blockquote>
+<p><strong>옮김.</strong> 거듭 생각하고 탐구한 끝에 나는 가치가 전적으로 효용에 달려 있다는, 다소 새로운 의견에 이르렀다(1장 2면). 노동이 가치를 정하는 일은 흔히 확인되지만, 그것은 공급을 늘려 상품의 효용도를 바꾸는 간접적인 방식으로만 그렇다(2면). 경제학이 과학이고자 한다면 수학적 과학이어야 한다는 것은 아주 분명해 보인다(「Mathematical Character of the Science」, 3면).</p>
+<p><strong>풀이.</strong> 「somewhat novel」(다소 새로운)이라는 자기 평가와 「only in an indirect manner」라는 한정이 함께 있다. 노동을 가치론에서 몰아낸 것이 아니라 공급을 거쳐 효용도에 작용하는 간접 요인으로 자리를 옮겼다. 2–3면은 이 이론의 요점을 1862년 영국과학진흥협회 케임브리지 회의에 짧은 논문으로 냈고 그 논문은 1866년 6월에야 인쇄되었다고 적는다.</p>
+<h2 id="utility">효용이란 무엇인가 (3장 「Definition of Terms」~「Utility not an Intrinsic Quality」, 44–53면)<a class="hx" href="#utility" aria-label="‘효용이란 무엇인가 (3장 「Definition of Terms」~「Utility not an Intrinsic Quality」, 44–53면)’ 절로 바로 가는 링크">#</a></h2>
+<blockquote>
+<p>Anything which an individual is found to desire and to labour for must be assumed to possess for him utility. In the science of Economy we treat men not as they ought to be, but as they are.</p>
+<p>In the first place, utility, though a quality of things, is no inherent quality. It might be more accurately described, perhaps, as a circumstance of things arising out of their relation to man's requirements.</p>
+</blockquote>
+<p><strong>옮김.</strong> 어떤 개인이 바라고 그것을 얻으려 일하는 것으로 확인되는 것은 무엇이든 그에게 효용을 지닌다고 보아야 한다. 경제학이라는 과학에서 우리는 사람을 마땅히 그래야 할 모습이 아니라 있는 그대로 다룬다(45–46면). … 첫째로, 효용은 물건의 성질이기는 하지만 내재적 성질은 아니다. 아마도 물건이 사람의 필요와 맺는 관계에서 생기는 사정이라고 하는 편이 더 정확할 것이다(52면).</p>
+<p><strong>풀이.</strong> 효용에서 도덕적 판단을 뺀다(「restricting the meaning of the word by any moral considerations」를 경계한다, 45면). 45면에서 자기 정의를 주고 세(Say)의 정의를 든 뒤, 46면에서 벤담의 정의를 옮기고 당사자의 의지나 성향을 유일한 기준으로 삼는다는 조건 아래 경제학의 뜻을 그대로 나타낸다고 한다. 이어지는 물의 예가 장 전체의 씨앗이다. 하루 1쿼트의 물은 사람을 고통스러운 죽음에서 구하는 높은 효용을 갖지만, 요리·세탁에 충분한 양이 확보된 뒤의 추가분은 「a matter of indifference」(상관없는 일)라고 한다(52–53면). 빵 1파운드·2파운드·3파운드, 옷 한 벌·두 벌·세 벌·네 벌의 예도 같은 자리에 있다(53면).</p>
+<h2 id="degree">총효용과 효용도 (「Law of the Variation of Utility」·「Distinction between Total Utility and Degree of Utility」, 53–61면)<a class="hx" href="#degree" aria-label="‘총효용과 효용도 (「Law of the Variation of Utility」·「Distinction between Total Utility and Degree of Utility」, 53–61면)’ 절로 바로 가는 링크">#</a></h2>
+<blockquote>
+<p>The degree of utility is, in mathematical language, the differential coefficient of u considered as a function of x, and will itself be another function of x. We shall seldom need to consider the degree of utility except as regards the last increment which is consumed, and I shall therefore commonly use the expression final degree of utility meaning the degree of utility of the last addition, or the next possible addition of a very small, or infinitely small, quantity to the existing stock.</p>
+</blockquote>
+<p><strong>옮김.</strong> 효용도는 수학의 말로 하면 x 의 함수로 본 u 의 미분계수이고, 그 자체가 x 의 또 다른 함수가 된다. 우리는 소비되는 마지막 증분에 관해서가 아니면 효용도를 다룰 일이 거의 없을 것이므로, 나는 「최종 효용도」라는 표현을 흔히 쓰겠다. 기존 재고에 아주 작은, 또는 무한히 작은 양을 마지막으로 더한 것, 또는 다음에 더할 수 있는 것의 효용도라는 뜻이다(60–61면).</p>
+<p><strong>풀이.</strong> 앞의 몇 면이 정의를 준비한다. 하루 식량을 10등분해 마지막 10분의 1을 빼면 고통이 작고 둘째·셋째를 빼면 점점 심해진다는 예(54면), 식량을 가로축에 놓고 각 증분의 효용을 직사각형 넓이로 그린 그림(55–56면), 증분을 무한히 작게 해 곡선을 얻는 과정(57면)이다. 총효용은 넓이, 효용도는 높이라서 「전혀 다른 종류의 양」이라고 한다(58–59면). 「last addition, or the next possible addition」은 마지막에 더한 것과 다음에 더할 것을 나란히 둔다. 오늘날 한계 개념의 두 읽기가 정의 안에 함께 있다.</p>
+<h2 id="law">최종 효용도의 법칙 (「The Final Degree of Utility and the Law of its Variation」, 61–68면)<a class="hx" href="#law" aria-label="‘최종 효용도의 법칙 (「The Final Degree of Utility and the Law of its Variation」, 61–68면)’ 절로 바로 가는 링크">#</a></h2>
+<blockquote>
+<p>The final degree of utility is that function upon which the whole Theory of Economy will be found to turn.</p>
+<p>We cannot live a day without water, and yet in ordinary circumstances we set no value on it. Why is this? Simply because we usually have so much of it that its final degree of utility is reduced nearly to zero.</p>
+<p>We may state, as a general law, that it varies with the quantity of commodity, and ultimately decreases as that quantity increases.</p>
+</blockquote>
+<p><strong>옮김.</strong> 최종 효용도는 경제학 이론 전체가 그 위에서 돌아가게 될 함수다(61–62면). … 우리는 물 없이 하루도 살 수 없지만 보통의 사정에서는 물에 아무 가치도 매기지 않는다. 왜 그런가? 단지 대개 물을 아주 많이 가지고 있어서 그 최종 효용도가 거의 0으로 줄어 있기 때문이다(62면). … 일반 법칙으로 이렇게 말할 수 있다. 그것(최종 효용도를 나타내는 함수)은 상품의 양에 따라 변하고, 그 양이 늘면 결국 줄어든다(62면).</p>
+<p><strong>풀이.</strong> 법칙의 문언은 「ultimately decreases」(결국 줄어든다)다. 처음부터 줄어든다고 하지 않는다. 63면은 효용도가 언제나 0까지 내려가는 것은 아니라고 덧붙인다. 많은 것, 특히 음식·물·공기 같은 단순한 동물적 필요는 그럴 수 있지만, 「취향·과학·호기심의 대상」에 대한 욕구는 한번 일어나면 한계가 거의 없다고 한다. 그리고 이 법칙이 자기의 발명이 아니라고 스스로 밝힌다. 시니어의 「다양성의 법칙」과 밴필드의 「욕구의 종속 법칙」을 인용하고, 제닝스(1855)의 감각론을 길게 옮기기 직전에 이렇게 쓴다. 「It will thus be seen that the law, as I state it, is no novelty」(이로써 내가 말하는 법칙이 새로운 것이 아님을 알게 될 것이다, 65면).</p>
+<h2 id="distribution">한 상품을 여러 용도에 나누기 (「Distribution of Commodity in different Uses」, 68–71면)<a class="hx" href="#distribution" aria-label="‘한 상품을 여러 용도에 나누기 (「Distribution of Commodity in different Uses」, 68–71면)’ 절로 바로 가는 링크">#</a></h2>
+<blockquote>
+<p>When the distribution is completed, we ought to have Δu₁ = Δu₂ = Δu₃ …</p>
+<p>We must, in other words, have the final degrees of utility in the three uses equal.</p>
+</blockquote>
+<p><strong>옮김.</strong> 분배가 끝났을 때는 Δu₁ = Δu₂ = Δu₃ 이어야 한다. … 다시 말해 세 용도에서 최종 효용도가 같아야 한다(69–70면).</p>
+<p><strong>풀이.</strong> 보리를 맥주·증류주·빵·가축 사료에 나누는 예다(68면). 식의 기호는 69면 스캔 그림으로 확인했다. 극한에서는 du₁/dx = du₂/dy = du₃/dz 이다. 등식이 깨지는 경우도 다룬다. 한 용도의 최종 효용도가 언제나 다른 모든 용도보다 크면 전부 그 용도로 간다(용도가 하나뿐인 물건이 이 경우다, 70면). 파리에서 많은 말을 먹은 것은 다른 용도에 쓸모가 없어서라기보다 식량으로 더 절실했기 때문이라는 예가 같은 절에 있고, 이동 수단으로 일정한 말은 남겨야 했으므로 효용도의 등식이 완전히 무너지지는 않았다고 덧붙인다(70–71면). 이어지는 절들은 효용의 지속 기간(3차원, 71면)과 날마다의 소비 배분·불확실성·할인(74–78면)으로 같은 원리를 넓힌다. 그 사이 72–73면은 현재·장래·잠재 효용을 가르고, 잠재 효용은 경제학에 들어오지 않는다고 한다(73면). 식량이 모자라는 배의 항해 일수 문제(76–78면)는 확률을 곱한 최종 효용도를 같게 하라는 결론이다.</p>
+<h2 id="exchange">교환의 요석 (4장 「The Theory of Exchange」·「Symbolic Statement of the Theory」, 95–100면)<a class="hx" href="#exchange" aria-label="‘교환의 요석 (4장 「The Theory of Exchange」·「Symbolic Statement of the Theory」, 95–100면)’ 절로 바로 가는 링크">#</a></h2>
+<blockquote>
+<p>The keystone of the whole Theory of Exchange, and of the principal problems in Political Economy, lies in this proposition—The ratio of exchange of any two commodities will be inversely as the final degrees of utility of the quantities of commodity available for consumption after the exchange is effected.</p>
+</blockquote>
+<p><strong>옮김.</strong> 교환 이론 전체와 경제학의 주요 문제들의 요석은 다음 명제에 있다. 두 상품의 교환 비율은 교환이 끝난 뒤 소비에 쓸 수 있는 상품 양의 최종 효용도에 반비례한다(95–96면).</p>
+<p><strong>풀이.</strong> 곡물만 가진 거래 단위와 소고기만 가진 거래 단위의 예가 뒤따른다(96–97면). 교환 비율을 잠시 「대략(approximately)」 곡물 10파운드 대 소고기 1파운드로 가정한다. 균형의 기준은 같은 비율로 무한히 작은 양을 더 바꾸어도 효용의 득실이 없다는 것이고, 곡물 10파운드와 소고기 1파운드의 효용이 정확히 같다면 이 비율로 더 바꾸어도 득도 해도 없다(97면). 기호로는 A가 곡물 a, B가 소고기 b 를 가지고 x 와 y 를 바꿀 때 φ₁(a−x)/ψ₁y = y/x 이고 B 쪽 식 φ₂x/ψ₂(b−y) = y/x 와 함께 두 식으로 x, y 를 정한다(99–101면). 이 결론에는 두 상품을 「in indefinitely small quantities」(무한히 작은 양으로) 더 많이 또는 더 적게 주거나 받을 수 있다는 조건이 붙는다(101면). 나눌 수 없는 물건의 교환은 따로 다룬다(120면). 이 「교환 방정식」이 1874년 왈라스가 서문에서 자기의 「최대 만족 조건」과 「엄밀하게 같다」고 한 식이다(<a href="walras.html">왈라스</a>). 제번스는 두 거래 단위·두 상품으로 이론을 세우고, 조건이 아무리 많고 복잡해도 같은 원리가 성립한다고 하며(운송비는 0으로 본다) 세 거래 단위·세 상품의 경우로 식을 보인다(113면). 「trading body」는 한 사람일 수도 한 대륙의 주민 전체일 수도 있다고 한다(4장 「Definitions of Market and Trading Body」, 88면).</p>
+<h2 id="origin">가치의 기원 (4장 「On the Origin of Value」, 155–161면)<a class="hx" href="#origin" aria-label="‘가치의 기원 (4장 「On the Origin of Value」, 155–161면)’ 절로 바로 가는 링크">#</a></h2>
+<blockquote>
+<p>I may suggest that this distinct feeling of value is probably identical with the final degree of utility. While Adam Smith's often quoted value in use is the total utility of a commodity to us, the value in exchange is defined by the terminal utility, the remaining desire which we or others have for possessing more.</p>
+<p>The fact is, that labour once spent has no influence on the future value of any article: it is gone and lost for ever. In commerce, by-gones are for ever by-gones; and we are always starting clear at each moment, judging the values of things with a view to future utility.</p>
+<p>But though labour is never the cause of value, it is in a large proportion of cases the determining circumstance, and in the following way:—Value depends solely on the final degree of utility.</p>
+<p>Labour affects supply, and supply affects the degree of utility, which governs value, or the ratio of exchange.</p>
+</blockquote>
+<p><strong>옮김.</strong> 이 뚜렷한 가치의 느낌은 아마 최종 효용도와 같은 것이라고 말해 볼 수 있겠다. 애덤 스미스의 자주 인용되는 사용가치가 우리에게 한 상품이 갖는 총효용이라면, 교환가치는 끝 효용, 곧 우리나 남이 더 가지려는 남은 욕구로 정의된다(157면). … 실은 한번 들인 노동은 어떤 물건의 장래 가치에도 영향이 없다. 그것은 영영 가고 없어졌다. 상거래에서 지나간 것은 영원히 지나간 것이고, 우리는 매 순간 새로 출발해 장래의 효용을 보고 물건의 가치를 판단한다(159면). … 그러나 노동은 결코 가치의 원인이 아니지만, 많은 경우 결정하는 사정이다. 그 방식은 이렇다. 가치는 오직 최종 효용도에 달려 있다(159–160면). … 노동은 공급에 영향을 주고, 공급은 효용도에 영향을 주며, 효용도가 가치, 곧 교환 비율을 다스린다(160면).</p>
+<p><strong>풀이.</strong> 「probably identical」은 단정이 아니다. 스미스의 사용가치·교환가치 구분(<a href="smith-price.html">가격</a>)을 총효용·끝 효용으로 다시 짰다. 리카도의 희귀 조각상·그림·고서 문장(3판 2면)을 인용해 노동가치론을 반박하는 근거로 쓴다(158면). 「by-gones」 문장은 오늘날 매몰비용(이미 써서 되찾을 수 없는 비용) 논의에서 자주 인용되는데, 원문에서는 노동가치론 비판의 한 단계다. 160면의 「two steps between labour and value」(노동과 가치 사이의 두 단계)가 노동의 자리를 정한다. 그 앞 155면은 화폐의 효용도 총재산이 늘수록 줄어든다는 것이 「거의 자명」하다고 하고, 도박의 손실·위험 분산·보험의 이점을 같은 원리로 설명한 뒤 라플라스의 fortune physique·fortune morale 구분을 든다.</p>
+<h2 id="myths">통념 대 원문<a class="hx" href="#myths" aria-label="‘통념 대 원문’ 절로 바로 가는 링크">#</a></h2>
+<p>판정 기호: ✅ 원문과 맞다 · ⚠️ 일부만 맞거나 원문의 한정이 빠졌다 · ❌ 원문과 반대이거나 원문에 근거가 없다 · ❓ 이 면의 자료로는 판정하지 않는다. 「판」 칸은 판정에 쓴 판과 사본, 그리고 확인 방법을 적는다.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>번호</th>
+<th>통념</th>
+<th>원문 (위치)</th>
+<th>판</th>
+<th>판정</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>제번스는 「한계효용(marginal utility)」이라는 말로 가치를 설명했다</td>
+<td>「I shall therefore commonly use the expression final degree of utility」(3장 61면). 「terminal utility」 한 번(4장 157면). 「marginal」·「margin」은 초판 두 사본의 글자층에서 한 번도 잡히지 않는다(검색 범위: 두 사본의 글자층 전 면, 서문·목차 포함. 줄바꿈 하이픈을 이어 붙여 셈. 「final degree(s) of utility」는 Harvard 30회·Toronto 31회. 목차·면 머리 포함이다. 두 글자층이 놓치는 곳이 서로 달라 어느 쪽도 인쇄된 횟수 그대로는 아니다)</td>
+<td>1871 초판만</td>
+<td>❌ 초판의 말은 final degree of utility 다. 영어 「marginal utility」의 첫 용례는 이 면에서 확인하지 않았다</td>
+</tr>
+<tr>
+<td>2</td>
+<td>제번스·멩거·왈라스가 같은 이론을 서로 모른 채 동시에 발견했다</td>
+<td>제번스는 이 이론의 요점을 1862년 영국과학진흥협회에 냈다고 적는다(1장 2–3면). 미분(효용도 = du/dx, 60면)과 두 거래 단위의 교환 방정식(99–101면)으로 쓴다. 효용 체감 법칙 자체는 「no novelty」라며 시니어·밴필드·제닝스를 선행자로 든다(63–68면). 멩거·왈라스의 이름은 초판에 없다(1871년 이전에 나온 책이 아니므로 당연하다)</td>
+<td>1871 초판만</td>
+<td>⚠️ 독립성은 초판 문언과 어긋나지 않는다(두 사람의 이름이 없고, 자기 이론의 요점은 1862년에 냈다고 적는다). 서로 몰랐다는 것까지는 이 책 한 권으로 정할 수 없다. 「같은 이론」은 넓다. 제번스는 효용 체감을 선행자의 것으로 돌리고, 자기 몫을 최종 효용도라는 수학적 함수와 교환 방정식에 둔다. 세 사람을 한 묶음으로 보는 서술사 비판은 Jaffé(1976)(초록만 확인)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>제번스는 노동이 가치와 아무 관계가 없다고 했다</td>
+<td>「labour is never the cause of value, it is in a large proportion of cases the determining circumstance」(4장 159–160면). 「Labour is found often to determine value, but only in an indirect manner」(1장 2면)</td>
+<td>1871 초판만</td>
+<td>⚠️ 원인은 아니라고 하되, 공급을 거쳐 가치를 정하는 「결정하는 사정」이라고 명시한다</td>
+</tr>
+<tr>
+<td>4</td>
+<td>물과 다이아몬드의 역설을 한계효용으로 푼 것은 제번스다</td>
+<td>물의 예는 있다(「We cannot live a day without water … its final degree of utility is reduced nearly to zero」, 3장 62면). 「diamond」는 초판에 두 번 나오는데(52면 「the diamond escaping the eye of the searcher」는 효용이 내재적 성질이 아니라는 예, 120면 「the Koh-i-noor diamond」는 나눌 수 없는 물건의 교환 예) 물과 견주는 자리는 아니다(검색 범위: 두 사본 글자층 전 면)</td>
+<td>1871 초판만</td>
+<td>⚠️ 물의 쪽 절반만 있다. 물과 금·다이아몬드를 나란히 놓고 사막의 역전까지 적은 것은 같은 해 멩거다(<a href="menger.html">멩거</a> 면 「통념 대 원문」 4번)</td>
+</tr>
+<tr>
+<td>5</td>
+<td>「생산비가 공급을, 공급이 최종 효용도를, 최종 효용도가 가치를 정한다」는 세 줄 공식은 『정치경제학 이론』의 문장이다</td>
+<td>초판의 문장은 「Labour affects supply, and supply affects the degree of utility, which governs value, or the ratio of exchange」(4장 160면)이다. 「Cost of production determines」·「determines supply」는 초판에 없다(검색 범위: 두 사본 글자층 전 면)</td>
+<td>1871 초판만</td>
+<td>❌ 초판에 그 문장은 없다. 가장 가까운 160면 문장은 생산비가 아니라 노동(「Labour」)을 주어로 하고 「affects」라고 쓴다. 생산비로 교환 비율을 말하는 문장은 따로 있는데(181–182면), 「더 많거나 적게 생산할 수 있는 물품」의 장기 교환 비율에 관한 것이다. 세 줄 공식이 뒤 판에 있는지는 확인하지 않았다</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="editions">판 차이 — 이 면은 초판만 읽었다<a class="hx" href="#editions" aria-label="‘판 차이 — 이 면은 초판만 읽었다’ 절로 바로 가는 링크">#</a></h2>
+<p>왈라스 4판(1900) 서문은 제번스가 2판 서문(xxxv–xlii면)에서 고센(Gossen)에게 수리경제학 출발점의 우선권을 일부 돌렸다고 적는다(왈라스 1900, vii면). 제번스 2판 자체는 대조하지 않았다.</p>
+<p>같은 판 두 사본(Harvard·Toronto)은 표제면·면 배치가 같고, 이 면이 인용한 문언에서 차이를 찾지 못했다(인용 낱말 기준, 글자층 오독 제외). 두 사본 모두 밑줄이 있는 독자 사본이다.</p>
+<h2 id="later">수치에 대하여<a class="hx" href="#later" aria-label="‘수치에 대하여’ 절로 바로 가는 링크">#</a></h2>
+<p>제번스의 「효용」은 사람의 행복에 더해지는 것으로 재며, 「the sum of the pleasure created and the pain prevented」(만들어 낸 쾌락과 막아 낸 고통의 합)다(53–54면). 소득과 주관적 안녕의 관계를 잰 현대 연구는 「It is almost self-evident that the utility of money decreases as a person's total wealth increases」(재산 총액이 늘수록 화폐의 효용이 줄어든다는 것은 거의 자명하다)는 155면 문장과 맞닿지만, 재는 대상(삶의 평가, 하루의 감정)이 제번스의 효용과 같다고 할 근거를 이 면에서 세우지 못했다. 그래서 수치를 옮기지 않는다.</p>
+<h2 id="related">같은 사이트의 면<a class="hx" href="#related" aria-label="‘같은 사이트의 면’ 절로 바로 가는 링크">#</a></h2>
+<ul>
+<li><a href="menger.html">멩거 『국민경제학 원리』 3장 — 가치론</a></li>
+<li><a href="walras.html">왈라스 『순수정치경제학 요론』 14–18강 — 희소성</a></li>
+<li><a href="smith-price.html">스미스 『국부론』 1권 5–7장 — 가격</a></li>
+<li><a href="ricardo.html">리카도 『원리』 7장 — 외국무역</a></li>
+<li><a href="method.html">판을 정한 방법</a></li>
+</ul>
+<h2 id="sources">출처<a class="hx" href="#sources" aria-label="‘출처’ 절로 바로 가는 링크">#</a></h2>
+<p><strong>원문</strong>
+- W. Stanley Jevons, <em>The Theory of Political Economy</em>, London and New York: Macmillan and Co., 1871(초판). Harvard(Littauer) 소장본 Google 스캔, Internet Archive — <a href="https://archive.org/details/bub_gb_Sw8ZAAAAYAAJ">https://archive.org/details/bub_gb_Sw8ZAAAAYAAJ</a> . 2·61·62·95면은 면 그림으로 대조했다.
+- 같은 판, Toronto 소장본 스캔, Internet Archive — <a href="https://archive.org/details/theoryofpolitica00jevouoft">https://archive.org/details/theoryofpolitica00jevouoft</a> . 둘째 증인.
+- Léon Walras, <em>Éléments d'économie politique pure</em>, 4e éd., Lausanne: F. Rouge, 1900. 서문 vii면(제번스 2판 서문과 고센)을 면 그림으로 대조했다. 쓴 사본(Columbia University Libraries 마이크로필름 스캔)은 대조용으로만 썼다.</p>
+<p><strong>뒤의 연구</strong>
+- Jaffé, W. (1976). Menger, Jevons and Walras De-Homogenized. <em>Economic Inquiry</em>, 1976년 12월호. doi:10.1111/j.1465-7295.1976.tb00439.x — 서지·초록 확인.</p>
+<p><strong>대조하지 않은 것</strong>
+- 2판(1879) 이후의 문언 차이, 통념 5번의 세 줄 공식이 나오는 판.
+- 영어 「marginal utility」의 첫 용례.
+- Jaffé(1976) 본문.</p><a class="totoc" href="#toc" aria-label="이 면의 절 목록으로">↑ 목차</a></div><nav class="pn"><a rel="prev" href="marx.html"><small>앞 면</small>상품 — 카를 마르크스</a><a rel="next" href="menger.html"><small>다음 면</small>가치론 — 카를 멩거</a></nav></main>
+<footer>원전으로 읽는 경제사상사 · 판 1.0 · 생성 2026-12-04 · <a href="https://github.com/BowonKwon/Economic-Classics-Original">GitHub</a> · 공개 자료 허브 <a href="https://bowonkwon.github.io/">bowonkwon.github.io</a></footer>
+<script>(function(){var k="eco-theme",r=document.documentElement,b=document.getElementById("theme");function ap(v){if(v)r.setAttribute("data-theme",v);else r.removeAttribute("data-theme");if(b)b.textContent=v==="dark"?"\u263E":v==="light"?"\u2600":"\u25D1"}var cur="";try{cur=localStorage.getItem(k)||""}catch(e){}ap(cur);if(b)b.addEventListener("click",function(){cur=cur===""?"light":cur==="light"?"dark":"";try{if(cur)localStorage.setItem(k,cur);else localStorage.removeItem(k)}catch(e){}ap(cur)})})();
+(function(){var f=document.querySelector(".vf");if(!f)return;f.hidden=false;var rows=document.querySelectorAll("#mt tbody tr");f.addEventListener("click",function(e){var t=e.target.closest("button");if(!t)return;var v=t.getAttribute("data-v");f.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===t?"true":"false")});rows.forEach(function(r){r.hidden=!!v&&r.getAttribute("data-v")!==v})})})();(function(){var d=document,r=d.documentElement,h=d.querySelector("header"),SF=900,m=SF&&window.matchMedia?matchMedia("(min-width:"+SF+"px)"):null;r.classList.add("navjs");function gap(){var on=h&&m&&m.matches&&window.CSS&&CSS.supports&&CSS.supports("overflow-x","clip");r.style.setProperty("--hh",on?(h.offsetHeight+12)+"px":".9rem")}gap();addEventListener("resize",gap);addEventListener("load",gap);var c=d.querySelector("nav.toc"),p=d.querySelector(".totoc");function pill(){p.classList.toggle("show",c.getBoundingClientRect().bottom<0)}if(c&&p){addEventListener("scroll",pill,{passive:true});addEventListener("resize",pill);pill()}var hl=d.querySelector("header a.lang,header .lang a");if(h&&hl){var fl=d.createElement("a");fl.className="tolang";fl.href=hl.getAttribute("href");fl.textContent=hl.textContent;d.body.appendChild(fl);function lp(){var off=h.getBoundingClientRect().bottom<0;fl.classList.toggle("show",off);r.style.setProperty("--tocw",p&&p.classList.contains("show")?(p.offsetWidth+8)+"px":"0px")}addEventListener("scroll",lp,{passive:true});addEventListener("resize",lp);lp()}var ls=d.querySelectorAll("header a.lang,header .lang a,a.tolang");for(var i=0;i<ls.length;i++)(function(l){l.addEventListener("click",function(){if(location.hash&&(l.getAttribute("href")||"").indexOf("http")!==0)l.href=l.href.split("#")[0]+location.hash})})(ls[i])})();</script></body></html>

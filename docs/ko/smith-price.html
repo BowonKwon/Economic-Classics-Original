@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>가격 — 척도, 구성 부분, 자연가격 (애덤 스미스) — 원전으로 읽는 경제사상사</title><meta name="description" content="『국부론』 1권 5–7장(가격의 실질과 명목, 가격의 구성 부분, 자연가격과 시장가격)을 원문 단락 단위로 읽고, 흔히 도는 통념 네 줄을 원문과 맞대 본다.">
+<script>(function(){var k="eco-theme";try{var q=new URLSearchParams(location.search).get("theme");if(q==="light"||q==="dark"){localStorage.setItem(k,q)}else if(q==="auto"){localStorage.removeItem(k)}var v=localStorage.getItem(k);if(v)document.documentElement.setAttribute("data-theme",v)}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8f7f3;--bg2:#efede6;--card:#ffffff;--line:#ddd9cf;--line2:#ebe7df;--fg:#1d1f24;--fg2:#565a63;--fg3:#7d818b;--accent:#285f86;--accent2:#9a5a2c;--mark:#1d1f24;--life:#c9d6e0;--grid:#e7e3da;--shadow:0 1px 2px rgba(30,32,40,.05),0 6px 18px rgba(30,32,40,.05);
+--display:"Noto Serif KR","Source Serif 4",Georgia,serif;--body:"Noto Sans KR",-apple-system,"Segoe UI","Apple SD Gothic Neo",Roboto,sans-serif;
+--math:"STIX Two Math","Cambria Math","Latin Modern Math","Noto Serif KR",Georgia,serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}
+*{box-sizing:border-box}html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font:16px/1.75 var(--body);background:var(--bg);color:var(--fg);overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:.55rem 1rem;display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap}
+header .brand{font-family:var(--display);font-weight:600;font-size:1.05rem;color:var(--fg)}
+header nav{display:flex;gap:.9rem;flex-wrap:wrap}header nav a{color:var(--fg2);font-size:.92rem;border-bottom:2px solid transparent}header nav a:hover{text-decoration:none;color:var(--fg)}header nav a.on{color:var(--fg);border-bottom-color:var(--accent2)}
+header .right{margin-left:auto;display:flex;gap:.6rem;align-items:center}
+header .hub{display:inline-flex;align-items:center;height:30px;padding:0 .8rem;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);font-size:.84rem;font-weight:600;white-space:nowrap}header .hub:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+header .lang{font-size:.88rem;color:var(--fg2);border:1px solid var(--line);border-radius:999px;padding:.15rem .7rem}header .lang:hover{text-decoration:none;color:var(--fg)}
+.theme{border:1px solid var(--line);background:transparent;color:var(--fg2);border-radius:999px;width:30px;height:30px;cursor:pointer;font-size:.9rem;line-height:1;padding:0}
+main{max-width:980px;margin:0 auto;padding:1.5rem 1rem 4rem;min-width:0}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.3;margin:.3rem 0 .6rem;text-wrap:balance}
+h2{font-family:var(--display);font-weight:600;font-size:1.25rem;line-height:1.35;margin:2.3rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--line);text-wrap:balance}
+h3{font-size:1.02rem;line-height:1.45;margin:1.6rem 0 .4rem}
+.eyebrow{color:var(--fg3);font-size:.86rem;margin:0}
+.hero{padding:.4rem 0 .4rem}.hero h1{font-size:clamp(1.8rem,4vw,2.5rem)}.lead{color:var(--fg2);font-size:1.06rem;max-width:68ch;margin:.2rem 0 .4rem}
+.meta{display:grid;grid-template-columns:max-content 1fr;gap:.15rem .9rem;font-size:.9rem;color:var(--fg2);margin:.3rem 0 .8rem;max-width:72ch}.meta dt{color:var(--fg3)}.meta dd{margin:0}
+.sum{border:1px solid var(--line);border-left:4px solid var(--accent2);border-radius:0 10px 10px 0;background:var(--card);padding:.7rem 1.1rem .75rem;margin:.6rem 0 1.2rem;max-width:76ch;box-shadow:var(--shadow)}
+.sum dl{margin:0}.sum dt{font-weight:700;font-size:.9rem;color:var(--fg);margin-top:.45rem}.sum dt:first-child{margin-top:0}.sum dd{margin:.05rem 0 0;line-height:1.65}
+:lang(ko) p,:lang(ko) li,:lang(ko) .lead,:lang(ko) blockquote,:lang(ko) figcaption,:lang(ko) .sum dd,:lang(ko) .meta dd{word-break:keep-all;overflow-wrap:anywhere}
+.prose p,.prose ul,.prose ol,.prose blockquote{max-width:72ch}.prose p{margin:.8rem 0}.prose ul,.prose ol{padding-left:1.3rem}.prose li{margin:.3rem 0}
+blockquote{border-left:4px solid var(--accent);background:var(--bg2);border-radius:0 10px 10px 0;padding:.75rem 1.1rem;margin:.8rem 0 1rem;font-family:var(--display);font-weight:400}blockquote p{margin:0}
+code{font-size:.88em;background:var(--bg2);border-radius:4px;padding:.05rem .3rem}
+.eq{font-family:var(--math)}p.eqblock{display:flex;align-items:baseline;gap:1rem;justify-content:space-between;max-width:52ch;margin:1rem 0 1rem 1.2rem;padding:.55rem 1rem;background:var(--bg2);border-radius:8px;font-size:1.08rem}p.eqblock .eqno{color:var(--fg3);font-size:.9rem;font-family:var(--body)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.6rem 0}th,td{border-bottom:1px solid var(--line2);padding:.42rem .6rem;text-align:left;vertical-align:top}
+thead th{color:var(--fg2);font-weight:600;font-size:.84rem;border-bottom:1px solid var(--line)}tbody tr:nth-child(even){background:color-mix(in srgb,var(--bg2) 55%,transparent)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td.v{white-space:nowrap}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 .3rem;margin:.6rem 0 1rem}.wrap table{margin:0}.wrap th,.wrap td{overflow-wrap:normal;word-break:normal;min-width:4.5em}:lang(ko) .wrap td{word-break:keep-all}
+.wrap td:first-child,.wrap th:first-child{min-width:0}
+figure{margin:1.2rem 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1rem .8rem;box-shadow:var(--shadow)}
+.chart{overflow-x:auto;-webkit-overflow-scrolling:touch}.chart svg{min-width:860px}
+svg{max-width:100%;height:auto;display:block}svg text{font-family:var(--body);fill:var(--fg2);font-size:13px}svg text.ttl{fill:var(--fg);font-size:15px;font-weight:700}svg text.axt{fill:var(--fg);font-size:13px;font-weight:600}svg text.lg{font-size:12.5px}
+svg .grid{stroke:var(--grid)}svg .ax{stroke:var(--line)}svg .life{fill:var(--life)}svg .mk-first{fill:var(--mark)}svg .mk-cmp{fill:var(--card);stroke:var(--mark);stroke-width:1.6}svg .mk-base{fill:var(--accent2)}
+svg g.m:hover .mk-first,svg g.m:hover .mk-base{stroke:var(--accent);stroke-width:2}svg g.m:hover .mk-cmp{stroke:var(--accent)}
+details{margin-top:.6rem}summary{cursor:pointer;color:var(--fg2);font-size:.88rem}
+.vf{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0 .2rem;font-size:.86rem;align-items:center}.vf span{color:var(--fg3);margin-right:.2rem}
+.vf button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:.15rem .7rem;cursor:pointer}.vf button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.pn{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:2.4rem;padding-top:1rem;font-size:.92rem}.pn a[rel=next]{margin-left:auto;text-align:right}.pn small{display:block;color:var(--fg3)}
+footer{border-top:1px solid var(--line);color:var(--fg3);font-size:.82rem;padding:1.2rem;text-align:center}
+@media(max-width:640px){header{gap:.6rem}header .right{gap:.5rem;margin-left:0}main{padding:1.2rem 1rem 4rem}p.eqblock{margin-left:0}.meta{grid-template-columns:1fr}.meta dt{margin-top:.25rem}}
+
+h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,.9rem)}
+@media(min-width:900px){body{overflow-x:clip}h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,3.9rem)}.sibs{top:var(--hh,3.9rem);max-height:calc(100vh - var(--hh,3.9rem) - .8rem)}}
+.hx{margin-left:.45rem;font-family:var(--body);font-size:.8em;font-weight:400;color:var(--fg3);opacity:0;transition:opacity .15s}.hx:hover{text-decoration:none;color:var(--accent)}
+h2:hover .hx,h3:hover .hx,.hx:focus-visible{opacity:1}@media(hover:none){.hx{opacity:.6}}
+nav.toc{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:.7rem 1rem .8rem;margin:1.3rem 0 .2rem;font-size:.92rem;max-width:72ch}
+nav.toc b{display:block;font-size:.84rem;font-weight:600;color:var(--fg2);margin-bottom:.3rem}
+nav.toc ul{list-style:none;margin:0;padding:0;columns:2;column-gap:1.8rem;max-width:none}nav.toc li{margin:0;padding:.14rem 0;break-inside:avoid;line-height:1.5}
+@media(max-width:640px){nav.toc ul{columns:1}}
+.chlist{margin:.1rem 0 1rem;font-size:.92rem}.chlist summary{font-size:.92rem}.chlist summary small{color:var(--fg3);margin-left:.4rem}
+.chlist ol,.chlist .box{list-style:none;margin:.5rem 0 .4rem;padding:.6rem 1rem .7rem;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:72ch}
+.chlist li{margin:0;padding:.16rem 0;line-height:1.5}.chlist li small{color:var(--fg3);margin-left:.35rem;white-space:nowrap}
+.chlist a[aria-current]{color:var(--fg);font-weight:600}.chlist p{margin:.3rem 0 0;font-size:.88rem}
+.chlist .tree,.chlist .tree ul{list-style:none;margin:0;padding:0}.chlist .tree>li{padding:.3rem 0}.chlist .tree>li>a{font-weight:600}
+.chlist .tree ul{padding-left:1rem;font-size:.95em}.chlist .box b{display:block;margin:.7rem 0 .1rem;font-size:.84rem;font-weight:600;color:var(--fg2);border-top:1px solid var(--line2);padding-top:.6rem}
+.totoc{position:fixed;right:.9rem;bottom:.9rem;z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow)}
+.tolang{position:fixed;bottom:.9rem;right:calc(.9rem + var(--tocw,0px));z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.tolang.show{opacity:1;visibility:visible}.tolang:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.totoc:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.navjs .totoc{opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.navjs .totoc.show{opacity:1;visibility:visible}
+@media print{.totoc,.tolang,.hx{display:none}}
+</style></head><body>
+<header><a class="brand" href="index.html">원전으로 읽는 경제사상사</a><nav><a href="index.html">처음</a><a href="index.html#pages" class="on">면</a><a href="method.html">방법</a></nav>
+<div class="right"><a class="hub" href="https://bowonkwon.github.io/">공개 자료 허브</a><button id="theme" class="theme" type="button" aria-label="테마">◑</button><a class="lang" href="../en/smith-price.html">English</a></div></header>
+<main><p class="eyebrow">17면 가운데 3번째 · 애덤 스미스</p><h1>애덤 스미스 『국부론』 1권 5–7장 — 가격</h1><dl class="meta"><dt>저작</dt><dd>『국부론』 1권 5–7장</dd><dt>기준 본문</dt><dd>캐넌 편 1904(5판 1789 바탕)</dd><dt>대조</dt><dd>초판 1776</dd></dl><aside class="sum" aria-label="요약"><dl><dt>무엇을 보는 면인가</dt><dd>『국부론』 1권 5–7장(가격의 실질과 명목, 가격의 구성 부분, 자연가격과 시장가격)을 원문 단락 단위로 읽고, 흔히 도는 통념 네 줄을 원문과 맞대 본다.</dd><dt>무엇이 보이는가</dt><dd>5장의 노동은 가치를 재는 척도(그 물건으로 「사거나 부릴 수 있는」 노동)이고, 들인 노동량의 비율을 교환의 규칙을 줄 수 있는 「유일한 사정인 것 같다」고 한 것은 자본 축적과 토지 사유 이전의 「초기의 미개한 상태」에 한정된다(I.6.1). 「같은 양의 노동은 … 같은 가치를 가질 수밖에 없다」(초판 38면)는 뒤 판에서 「가진다고 말할 수 있다」로 물러섰다. 이 세 장에 「invisible」은 한 번도 나오지 않는다.</dd><dt>조심할 것</dt><dd>판 차이는 편자 캐넌의 주와 초판 글자층에서 확인한 것이고, 2–4판의 문언은 캐넌 주가 따로 적은 곳 말고는 확인하지 않았다. 스미스의 수치는 대부분 예시이고 표본을 가진 관측이 아니다.</dd></dl></aside><details class="chlist"><summary>면 목록 <small>17면 가운데 3번째</small></summary><ol><li><a href="quesnay.html">1. 경제표 — 프랑수아 케네</a></li><li><a href="smith-division-of-labour.html">2. 분업 — 애덤 스미스</a></li><li><a href="smith-price.html" aria-current="page">3. 가격 — 애덤 스미스</a> <small>지금 읽는 면</small></li><li><a href="smith-invisible-hand.html">4. 보이지 않는 손 — 애덤 스미스</a></li><li><a href="malthus.html">5. 두 비율 — 토머스 로버트 맬서스</a></li><li><a href="say.html">6. 판로 — 장바티스트 세이</a></li><li><a href="ricardo.html">7. 외국 무역 — 데이비드 리카도</a></li><li><a href="mill.html">8. 소유 — 존 스튜어트 밀</a></li><li><a href="marx.html">9. 상품 — 카를 마르크스</a></li><li><a href="jevons.html">10. 효용과 교환 — 윌리엄 스탠리 제번스</a></li><li><a href="menger.html">11. 가치론 — 카를 멩거</a></li><li><a href="walras.html">12. 라레테 — 레옹 왈라스</a></li><li><a href="marshall.html">13. 가위의 두 날 — 앨프리드 마셜</a></li><li><a href="pareto.html">14. 소득 곡선 — 빌프레도 파레토</a></li><li><a href="veblen.html">15. 과시적 소비 — 소스타인 베블런</a></li><li><a href="pigou.html">16. 사회적 순생산물 — 아서 세실 피구</a></li><li><a href="schumpeter.html">17. 창조적 파괴 — 조지프 슘페터</a></li></ol><p><a href="index.html#pages">면 목록</a></p></details><div class="prose"><nav class="toc" id="toc" aria-label="이 면의 절"><b>이 면의 절</b><ul><li><a href="#about">이 면에서 읽는 것</a></li><li><a href="#structure">세 장의 짜임</a></li><li><a href="#ch5">5장 실질가격과 명목가격 (초판 35–56면)</a></li><li><a href="#ch6">6장 가격의 구성 부분 (초판 56–66면)</a></li><li><a href="#ch7">7장 자연가격과 시장가격 (초판 66–78면)</a></li><li><a href="#myths">통념 대 원문</a></li><li><a href="#editions">판 차이 — 초판과 5판</a></li><li><a href="#later">스미스의 수치 — 성격과 확인 범위</a></li><li><a href="#related">같은 사이트의 면</a></li><li><a href="#sources">출처</a></li></ul></nav><h2 id="about">이 면에서 읽는 것<a class="hx" href="#about" aria-label="‘이 면에서 읽는 것’ 절로 바로 가는 링크">#</a></h2>
+<p>『국부론』 1권 5장(가격의 실질과 명목), 6장(가격의 구성 부분), 7장(자연가격과 시장가격)을 읽는다. 1776 초판 1권 35–78면이다. 1–3장(<a href="smith-division-of-labour.html">분업</a>)이 분업과 교환을 세웠다면, 4장(화폐)을 거쳐 이 세 장은 교환이 <strong>어떤 비율로</strong> 이루어지는가를 묻는다. 5장은 무엇으로 재는가, 6장은 무엇으로 이루어지는가, 7장은 시장에서 어떻게 움직이는가다. 7장 끝의 예고대로 8–11장(임금·이윤·직업별 차이·지대)이 그 구성 부분을 하나씩 다룬다.</p>
+<p><strong>원문.</strong> 기준 판과 초판 면을 정한 방법은 <a href="smith-division-of-labour.html">분업</a> 면과 같다. 본문은 에드윈 캐넌(Edwin Cannan) 편 1904년판(5판 1789 바탕)을 Econlib 전자판에서 인용하고, 초판 면수는 1776년 런던 초판 1권(보스턴 공공도서관 소장본 스캔)의 글자층에서 구절을 찾아 정했다.</p>
+<p><strong>위치 표기.</strong> <code>I.5.7</code> 은 1권·5장·7단락이다(캐넌판 단락 순번). 「초판 38면」은 1776 초판 1권의 면이다. 「캐넌 주 a8」처럼 적은 표지는 Econlib 전자판의 각주 표지이고 인쇄본 각주 번호와 다르다.</p>
+<p><strong>표기.</strong> 각 대목은 원문(캐넌판) · 옮김 · 풀이 순서다.</p>
+<p><strong>핵심 용어.</strong></p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>원어</th>
+<th>옮김</th>
+<th>위치</th>
+<th>메모</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>real price / nominal price</td>
+<td>실질가격 / 명목가격</td>
+<td>I.5.7</td>
+<td>노동으로 잰 값 / 화폐로 잰 값</td>
+</tr>
+<tr>
+<td>purchase or command</td>
+<td>사거나 부릴 수 있는 (노동량)</td>
+<td>I.5.1</td>
+<td>「지배노동」이라는 뒤의 용어가 여기서 나왔다</td>
+</tr>
+<tr>
+<td>toil and trouble</td>
+<td>수고와 번거로움</td>
+<td>I.5.2</td>
+<td>실질가격의 내용</td>
+</tr>
+<tr>
+<td>higgling and bargaining of the market</td>
+<td>시장의 흥정</td>
+<td>I.5.4</td>
+<td>노동의 질 차이를 맞추는 방식</td>
+</tr>
+<tr>
+<td>component parts of price</td>
+<td>가격의 구성 부분</td>
+<td>6장 제목</td>
+<td>임금·이윤·지대. 초판은 「source of value」라는 말도 쓴다</td>
+</tr>
+<tr>
+<td>natural price / market price</td>
+<td>자연가격 / 시장가격</td>
+<td>I.7.4, I.7.7</td>
+<td></td>
+</tr>
+<tr>
+<td>effectual demand</td>
+<td>유효수요</td>
+<td>I.7.8</td>
+<td>자연가격을 치를 의사가 있는 사람의 수요. 케인스의 「유효수요」와 다른 뜻</td>
+</tr>
+<tr>
+<td>perfect liberty</td>
+<td>완전한 자유</td>
+<td>I.7.6, I.7.30</td>
+<td>7장에 2회. 업종을 마음대로 바꿀 수 있는 상태</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="structure">세 장의 짜임<a class="hx" href="#structure" aria-label="‘세 장의 짜임’ 절로 바로 가는 링크">#</a></h2>
+<ol>
+<li><strong>5장 — 척도.</strong> 노동이 실질가격이고 화폐는 명목가격이다(I.5.7). 실무로 옮기면, 영구 지대는 화폐보다 곡물로 정하는 편이 낫다(I.5.13–17).</li>
+<li><strong>6장 — 구성.</strong> 원시 상태에서는 노동량의 비율이 교환의 유일한 규칙인 것 같다(I.6.1). 자본이 쌓이면 이윤이(I.6.5), 토지가 사유되면 지대가(I.6.8) 생겨, 모든 상품의 가격은 결국 임금·이윤·지대 가운데 어떤 것, 또는 셋 모두로 나뉜다. 개선된 사회에서는 대부분 상품의 가격에 셋이 다 들어간다(I.6.10).</li>
+<li><strong>7장 — 자연가격.</strong> 지대·임금·이윤을 각각의 자연율대로 치르기에 꼭 충분한 값이 자연가격이다(I.7.4). 시장가격은 유효수요와 공급량의 비교로 움직이며(I.7.8–11) 자연가격 쪽으로 끌려간다(I.7.15). 비밀·자연 조건·독점·조합 규제는 시장가격을 오래 그 위에 띄워 둔다(I.7.20–29).</li>
+</ol>
+<p>스미스는 5장과 6장을 잇는 문장도 둔다. 6장 9단락은 임금·이윤·지대의 실질가치도 각각 사거나 부릴 수 있는 노동량으로 잰다고 해서, 5장의 척도와 6장의 구성을 묶는다(I.6.9).</p>
+<h2 id="ch5">5장 실질가격과 명목가격 (초판 35–56면)<a class="hx" href="#ch5" aria-label="‘5장 실질가격과 명목가격 (초판 35–56면)’ 절로 바로 가는 링크">#</a></h2>
+<h3>노동은 척도다 (I.5.1–2, 초판 35–36면)</h3>
+<blockquote>
+<p>The value of any commodity, therefore, to the person who possesses it, and who means not to use or consume it himself, but to exchange it for other commodities, is equal to the quantity of labour which it enables him to purchase or command. Labour, therefore, is the real measure of the exchangeable value of all commodities.</p>
+<p>Labour was the first price, the original purchase-money that was paid for all things.</p>
+</blockquote>
+<p><strong>옮김.</strong> 그러므로 어떤 상품의 가치는, 그것을 가지고 있되 스스로 쓰거나 소비하지 않고 다른 상품과 바꾸려는 사람에게는, 그것으로 사거나 부릴 수 있는 노동의 양과 같다. 그러므로 노동은 모든 상품의 교환가치를 재는 실질적 척도다(I.5.1, 초판 35면). 노동은 첫 번째 가격, 모든 것에 대해 치른 최초의 구매 대금이었다(I.5.2, 초판 36면).</p>
+<p><strong>풀이.</strong> 문장의 주어는 「어떤 상품의 가치」이고, 그 가치는 그것을 「가지고 있는 사람에게」 그 상품이 「사거나 부릴 수 있는(purchase or command)」 노동의 양과 같다. 만드는 데 <strong>들인</strong> 노동이 아니라 그 물건과 바꿔 <strong>얻을 수 있는</strong> 노동이다. 뒤의 경제학사는 이것을 「지배노동(labour commanded)」, 6장 첫 단락의 기준을 「투하노동(labour embodied)」이라 부르며 구별한다. 2단락에서 「수고와 번거로움(toil and trouble)」이 들어오면서 두 뜻이 한 문단에 겹친다. 얻으려는 사람에게 물건의 실질가격은 그것을 얻는 수고이고, 가진 사람에게는 그것이 덜어 주고 남에게 지울 수 있는 수고다. 캐넌은 2단락의 「노동으로 산다」에 흄 「상업론」(1752)의 「Everything in the world is purchased by labour」를 대조해 둔다(캐넌 주 a2).</p>
+<h3>홉스 단락 — 초판에 없다 (I.5.3)</h3>
+<blockquote>
+<p>Wealth, as Mr. Hobbes says, is power. But the person who either acquires, or succeeds to a great fortune, does not necessarily acquire or succeed to any political power, either civil or military.</p>
+</blockquote>
+<p><strong>옮김.</strong> 홉스 씨가 말하듯 부는 힘이다. 그러나 큰 재산을 얻거나 물려받은 사람이 정치적 힘, 곧 민사의 힘이든 군사의 힘이든 그것을 반드시 얻거나 물려받는 것은 아니다.</p>
+<p><strong>풀이.</strong> 부가 주는 힘은 「구매력(the power of purchasing)」, 곧 시장에 나와 있는 노동과 노동 산물에 대한 일정한 지배력뿐이라는 단락이다. 캐넌은 이 단락이 「추가와 정정(Additions and Corrections)」과 3판에서 처음 나온다고 적는다(캐넌 주 a4). 초판 글자층에서 확인하면 2단락 끝(「…to purchase or command.」) 바로 다음에 4단락의 「But though labour be the real measure…」가 이어진다(초판 36면). 홉스 인용은 초판에 없다. 캐넌은 『리바이어던』 1부 10장의 원문(「Also riches joined with liberality is Power」)을 대조해 두는데, 원문에는 「후함과 결합한」이라는 조건이 붙어 있다.</p>
+<h3>척도로 쓰지 못하는 이유 — 흥정 (I.5.4–6, 초판 36–38면)</h3>
+<blockquote>
+<p>It is adjusted, however, not by any accurate measure, but by the higgling and bargaining of the market, according to that sort of rough equality which, though not exact, is sufficient for carrying on the business of common life.</p>
+</blockquote>
+<p><strong>옮김.</strong> 그러나 그것은 어떤 정확한 척도로 맞춰지는 것이 아니라 시장의 흥정으로, 정확하지는 않아도 일상의 일을 해 나가기에는 충분한 대략의 동등함에 따라 맞춰진다(I.5.4, 초판 37면).</p>
+<p><strong>풀이.</strong> 노동이 「실질적 척도」라고 말한 바로 다음 단락에서 스미스는 그것이 <strong>실제로 쓰이는 척도가 아니라고</strong> 인정한다. 두 노동량의 비율을 정하기 어렵기 때문이다. 고된 일 한 시간이 쉬운 일 두 시간보다, 배우는 데 십 년 걸린 일 한 시간이 흔한 일 한 달보다 노동이 많을 수 있다. 그 차이를 재는 정확한 척도가 없어서 시장의 흥정이 맞춘다. 그리고 물물교환이 끝나고 화폐가 들어오면 사람들은 상품을 화폐로 재게 된다. 정육점 주인은 고기가 빵 서너 파운드어치라고 하지 않고 파운드에 3–4펜스라고 말한다(I.5.6). 캐넌은 10장(직업별 임금 차이)의 긴 논의를 여기서 가리키지 않은 것이 「기이하다」고 적는다(캐넌 주 a5).</p>
+<h3>노동만이 변하지 않는다 — 판마다 세기가 다르다 (I.5.7, 초판 38–39면)</h3>
+<p><strong>캐넌판(5판).</strong></p>
+<blockquote>
+<p>Equal quantities of labour, at all times and places, may be said to be of equal value to the labourer. In his ordinary state of health, strength and spirits; in the ordinary degree of his skill and dexterity, he must always lay down the same portion of his ease, his liberty, and his happiness. … Labour alone, therefore, never varying in its own value, is alone the ultimate and real standard by which the value of all commodities can at all times and places be estimated and compared. It is their real price; money is their nominal price only.</p>
+</blockquote>
+<p><strong>초판(1776, 38면).</strong></p>
+<blockquote>
+<p>Equal quantities of labour must at all times and places be of equal value to the labourer. He must always lay down the same portion of his ease, his liberty, and his happiness.</p>
+</blockquote>
+<p><strong>옮김.</strong> 5판: 같은 양의 노동은 언제 어디서나 노동자에게 같은 가치를 가진다고 말할 수 있다. 보통의 건강·체력·기운 상태에서, 보통 정도의 숙련과 솜씨로 일한다면, 그는 언제나 자기의 편안함·자유·행복을 같은 만큼 내려놓아야 한다. … 그러므로 그 자체의 가치가 결코 변하지 않는 노동만이 모든 상품의 가치를 언제 어디서나 평가하고 비교할 수 있는 궁극적이고 실질적인 기준이다. 노동은 상품의 실질가격이고, 화폐는 명목가격일 뿐이다. 초판: 같은 양의 노동은 언제 어디서나 노동자에게 같은 가치를 <strong>가질 수밖에 없다.</strong> 그는 언제나 자기의 편안함·자유·행복을 같은 만큼 내려놓아야 한다.</p>
+<p><strong>풀이.</strong> 같은 단락 안에서 <strong>두 군데가 판에 따라 달라졌다.</strong> 「must … be」가 「may be said to be」로 물러섰고(캐넌 주 a8), 「보통의 건강·체력·기운 상태에서, 보통 정도의 숙련과 솜씨로」라는 조건이 2판에서 들어왔다(캐넌 주 a9). 둘 다 초판 38면 글자층에서 확인했다. 노동의 「가치 불변」이 정의처럼 단정되던 것이 조건 붙은 진술로 바뀐 것이다. 바로 앞의 근거도 수치로 나온다. 16세기에 아메리카의 풍부한 광산이 발견되어 유럽에서 금은의 가치가 「그 전의 약 3분의 1로」 떨어졌다(초판 38면). 이 수치의 근거로 캐넌은 11장의 해당 단락만 가리키고(캐넌 주 a6), 이 면은 그 단락을 따로 대조하지 않았다.</p>
+<h3>대학 임대료 — 곡물로 받은 3분의 1 (I.5.10–14, 초판 39–41면)</h3>
+<blockquote>
+<p>By the 18th of Elizabeth it was enacted, That a third of the rent of all college leases should be reserved in corn, to be paid, either in kind, or according to the current prices at the nearest public market. The money arising from this corn rent, though originally but a third of the whole, is in the present times, according to Doctor Blackstone, commonly near double of what arises from the other two-thirds.</p>
+</blockquote>
+<p><strong>옮김.</strong> 엘리자베스 18년의 법률로, 모든 대학 임대차의 지대 3분의 1은 곡물로 정하되 현물로 내거나 가장 가까운 공설 시장의 시세에 따라 내도록 정해졌다. 블랙스톤 박사에 따르면 이 곡물 지대에서 나오는 돈은 본래 전체의 3분의 1에 지나지 않았는데 오늘날에는 흔히 나머지 3분의 2에서 나오는 돈의 두 배 가까이 된다(I.5.13, 초판 40–41면).</p>
+<p><strong>풀이.</strong> 스미스가 이 수치에서 끌어내는 결론은 이렇다. 옛 금전 지대는 옛 가치의 「거의 4분의 1」로 가라앉았다. 산술로 확인하면 처음에 세 몫이 같은 가치였다고 할 때 곡물 한 몫이 금전 두 몫의 두 배이므로, 금전 한 몫은 곡물 한 몫의 4분의 1이다(검산). 그리고 필립과 메리 시대 이후 영국 주화의 명목은 거의 바뀌지 않았으므로 이 하락은 「전적으로」 은 가치의 하락에서 왔다고 본다. 캐넌은 블랙스톤 『주석』 2권(1765) 322면을 출처로 단다(캐넌 주 a14). 이 규정을 추진한 토머스 스미스 경에 대해, 동료 의원들이 무슨 차이가 있겠느냐며 놀랐다는 풀러의 기록도 주에 인용되어 있다(캐넌 주 a13).</p>
+<p>이 대목은 <strong>약정의 계산 단위가 장기 채무의 실질가치를 정한다는</strong> 사례다. 스미스는 처방까지 낸다. 영구 지대를 같은 가치로 유지하려면 특정 액수의 화폐로 정하지 말라(I.5.10). 주화의 금속량이 거의 줄기만 했고(I.5.11), 은 가치도 떨어지고 있다고들 하기 때문이다(I.5.12. 다만 「확실한 증거는 없다고 본다」는 단서가 붙는다). 곡물이 세기 단위로는 은보다 나은 척도이고 해마다의 변동에는 은이 낫다(I.5.17). 이 판단의 원형은 로크의 1696년 문장이라고 캐넌은 주에서 긴 인용으로 보인다(캐넌 주 a21). 이 면은 블랙스톤 322면을 직접 대조하지 않았다.</p>
+<h3>같은 때 같은 곳에서는 화폐가 정확한 척도다 (I.5.18–22, 초판 43–45면)</h3>
+<blockquote>
+<p>At the same time and place, therefore, money is the exact measure of the real exchangeable value of all commodities. It is so, however, at the same time and place only.</p>
+</blockquote>
+<p><strong>옮김.</strong> 그러므로 같은 때 같은 곳에서는 화폐가 모든 상품의 실질 교환가치를 재는 정확한 척도다. 그러나 같은 때 같은 곳에서만 그렇다(I.5.19, 초판 44면).</p>
+<p><strong>풀이.</strong> 5장 전반부의 무게가 여기서 실무 쪽으로 기운다. 실질과 명목의 구별은 영구 지대나 아주 긴 임대차에서는 쓸모가 있지만 일상의 사고팔기에서는 쓸모가 없다(I.5.18). 광저우의 은 반 온스가 런던의 은 1온스보다 더 많은 노동을 부릴 수 있어도, 광저우에서 반 온스에 사서 런던에서 1온스에 파는 상인은 「100퍼센트를 번다」(I.5.20, 초판 44–45면). 그러고는 스스로 한계를 인정한다. 먼 시대·먼 곳의 노동 시세는 「거의 정확히 알 수 없다」. 그래서 곡물 가격으로 만족해야 한다(I.5.22, 초판 45면). 「노동이 진짜 척도」라는 명제가 실증에서는 곡물 가격이라는 대리 변수로 바뀌는 자리다. 11장의 은 가치 여담이 이 대리 변수를 쓴다.</p>
+<h3>주화 — 조폐 가격과 금은 비율 (I.5.23–42, 초판 45–56면)</h3>
+<blockquote>
+<p>In the English mint a pound weight of gold is coined into forty-four guineas and a half, which, at one-and-twenty shillings the guinea, is equal to forty-six pounds fourteen shillings and six-pence. An ounce of such gold coin, therefore, is worth 3 l. 17 s. 10 ½ d. in silver.</p>
+</blockquote>
+<p><strong>옮김.</strong> 영국 조폐국에서 금 1파운드(무게)는 기니 금화 44개 반으로 주조되고, 기니당 21실링이면 46파운드 14실링 6펜스가 된다. 그러므로 그 금화 1온스는 은으로 3파운드 17실링 10펜스 반의 값이다(I.5.31, 초판 49면).</p>
+<p><strong>풀이.</strong> 5장 후반부는 1774년 금화 개주(改鑄: 주화를 다시 찍음) 직후의 화폐 실무다. 스미스의 수치는 서로 맞물려 있어 검산할 수 있다. 1파운드는 20실링, 1실링은 12펜스다.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>항목 (단락)</th>
+<th>스미스의 수치</th>
+<th>검산</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>금 조폐 가격 (I.5.31)</td>
+<td>1파운드 → 44½기니 × 21실링 = £46 14s 6d, 온스당 £3 17s 10½d</td>
+<td>44.5 × 21 = 934.5실링. 트로이 1파운드 = 12온스이므로 934.5 ÷ 12 = 77.875실링 = £3 17s 10½d. 맞다</td>
+</tr>
+<tr>
+<td>은 조폐 가격 (I.5.33)</td>
+<td>1파운드 → 62실링, 온스당 5s 2d</td>
+<td>62 ÷ 12 = 5.167실링 = 5s 2d. 맞다</td>
+</tr>
+<tr>
+<td>영국 주화의 금은 비 (I.5.34)</td>
+<td>금 1온스 ≈ 은 「약 15온스」, 프랑스·네덜란드 주화 「약 14온스」</td>
+<td>표준 순도 그대로 77.875 ÷ 5.167 ≈ 15.07. 순금(11/12)·순은(0.925) 기준으로 고치면 ≈ 15.2. 캐넌이 인용한 매건스(1753)의 영국 비율 1 : 15.21과 맞는다(캐넌 주 a36)</td>
+</tr>
+</tbody>
+</table></div>
+<p>순도는 스미스가 I.5.41 에서 든 「순금 11온스와 합금 1온스」와 영국 은화 표준 0.925(스털링)로 계산했다. 은화 순도는 원문에 숫자로 나오지 않으므로 이 셈의 가정이다.</p>
+<p>여기서 스미스가 내놓는 방안은 오늘의 법정 통화 제도 논의와 닮았다. 은을 주화에서 지금 금에 대한 제 비율보다 낮게 매긴 만큼 거꾸로 높이 매기고, 동시에 은은 1기니의 잔돈을 넘는 지급에서는 법정 통화가 되지 못하게 정한다면 불편이 「아마 덜할 것」이라는 것이다(I.5.37). 구리가 1실링 잔돈까지만 법정 통화인 것과 같다. 손해를 보는 것은 지급 쇄도 때 6펜스 은화로 지급을 미루는 은행가뿐이라는 것이다. 프랑스 주조세 약 8퍼센트에 대해 캐넌은 「잘못된 진술」이라고 주를 달았다(캐넌 주 a41).</p>
+<h2 id="ch6">6장 가격의 구성 부분 (초판 56–66면)<a class="hx" href="#ch6" aria-label="‘6장 가격의 구성 부분 (초판 56–66면)’ 절로 바로 가는 링크">#</a></h2>
+<h3>비버와 사슴 — 초기의 미개한 상태 (I.6.1–4, 초판 56–57면)</h3>
+<blockquote>
+<p>In that early and rude state of society which precedes both the accumulation of stock and the appropriation of land, the proportion between the quantities of labour necessary for acquiring different objects seems to be the only circumstance which can afford any rule for exchanging them for one another. If among a nation of hunters, for example, it usually costs twice the labour to kill a beaver which it does to kill a deer, one beaver should naturally exchange for or be worth two deer.</p>
+</blockquote>
+<p><strong>옮김.</strong> 자본의 축적과 토지의 사유 둘 다에 앞서는 저 초기의 미개한 사회 상태에서는, 여러 물건을 얻는 데 필요한 노동량의 비율이 그것들을 서로 바꾸는 규칙을 줄 수 있는 유일한 사정인 것 같다. 예컨대 사냥꾼 부족에서 비버 한 마리를 잡는 데 보통 사슴 한 마리의 두 배 노동이 든다면, 비버 한 마리는 자연히 사슴 두 마리와 바뀌거나 그만한 가치를 가질 것이다(I.6.1, 초판 56면).</p>
+<p><strong>풀이.</strong> <strong>이 문장이 투하노동 기준이 나오는 자리이고, 그 적용 범위는 첫 구절이 못 박는다.</strong> 자본 축적과 토지 사유 「이전」이다. 그 안에서도 순수한 노동 시간만은 아니다. 더 고된 노동에는 「그 우월한 고됨」에 대한 몫이, 드문 솜씨와 재간에는 그것을 익히는 데 든 시간에 대한 보상이 붙는다(I.6.2–3). 노동의 질을 어떻게 셀지의 문제는 5장 4단락의 흥정으로 돌아간다.</p>
+<p>4단락에는 판 차이가 있다. 캐넌판은 「In this state of things, the whole produce of labour belongs to the labourer; and the quantity of labour commonly employed …」인데, 앞 절(「노동의 산물 전체는 노동자의 것이다; 그리고」)이 초판에는 없다(캐넌 주 a44). 초판 글자층에서 이 구절은 6장(57면)에 없고 8장 첫머리(78면)에서 처음 나온다. 캐넌도 이 말이 「모든 판의 I.8.2에 나온다」고 적는다. 어느 판에 있든 이 구절은 원시 상태를 말하는 문장 안에 있고, 7단락은 「이런 상태에서는 노동의 산물 전체가 언제나 노동자에게 속하지는 않는다」고 뒤집는다.</p>
+<h3>이윤은 감독 노동의 임금이 아니다 (I.6.5–7, 초판 57–59면)</h3>
+<blockquote>
+<p>The profits of stock, it may perhaps be thought, are only a different name for the wages of a particular sort of labour, the labour of inspection and direction. They are, however, altogether different, are regulated by quite different principles, and bear no proportion to the quantity, the hardship, or the ingenuity of this supposed labour of inspection and direction.</p>
+</blockquote>
+<p><strong>옮김.</strong> 자본의 이윤은 특정한 종류의 노동, 곧 감독과 지휘의 노동에 대한 임금의 다른 이름일 뿐이라고 생각할 수도 있겠다. 그러나 이윤은 그것과 전혀 다르고, 전혀 다른 원리로 정해지며, 이 이른바 감독·지휘 노동의 양이나 고됨이나 재간에 아무런 비례도 하지 않는다(I.6.6, 초판 58면).</p>
+<p><strong>풀이.</strong> 논증은 숫자 예 하나다.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>가정 (I.6.6)</th>
+<th>거친 재료 공장</th>
+<th>고급 재료 공장</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>일꾼</td>
+<td>20명 × 연 £15 = £300</td>
+<td>20명 × 연 £15 = £300</td>
+</tr>
+<tr>
+<td>재료</td>
+<td>£700</td>
+<td>£7,000</td>
+</tr>
+<tr>
+<td>「해마다 쓰이는 자본」</td>
+<td>£1,000</td>
+<td>£7,300</td>
+</tr>
+<tr>
+<td>이윤 (연 10%)</td>
+<td>약 £100</td>
+<td>약 £730</td>
+</tr>
+</tbody>
+</table></div>
+<p>감독 노동은 두 공장이 같거나 거의 같은데 이윤은 7.3배 차이 난다(730 ÷ 100, 검산). 큰 사업에서는 감독을 주임 서기에게 맡기는데 그 서기의 임금은 관리하는 자본에 비례하지 않는다. 캐넌은 「해마다 쓰이는 자본」이 오늘 말하는 자본이 아니라 열두 달의 운영 경비라고 주를 단다(캐넌 주 a45).</p>
+<p>초판은 이윤을 가격의 「구성 부분(component part)」이 아니라 「가치의 원천(a source of value)」이라고 부른다(캐넌 주 a48, 초판 59면에서 「profits of stock are a source of value」 확인). 지대도 초판은 「a third source of value」라고 쓴다(초판 60면). 「원천」에서 「구성 부분」으로 바뀐 것은 가격이 무엇으로 <strong>이루어지는가</strong>를 말하는 쪽으로 정리한 변경으로 읽힌다. 이 변경이 몇 판에서 이루어졌는지는 캐넌 주가 「Ed. 1 reads」로만 적고 있어, 2–4판의 문언은 확인하지 않았다.</p>
+<h3>지주는 뿌리지 않은 곳에서 거두기를 좋아한다 (I.6.8, 초판 59–60면)</h3>
+<blockquote>
+<p>As soon as the land of any country has all become private property, the landlords, like all other men, love to reap where they never sowed, and demand a rent even for its natural produce.</p>
+</blockquote>
+<p><strong>옮김.</strong> 한 나라의 토지가 모두 사유재산이 되자마자 지주들은, 다른 모든 사람과 마찬가지로, 뿌리지 않은 곳에서 거두기를 좋아하여 그 땅에서 저절로 나는 산물에까지 지대를 요구한다.</p>
+<p><strong>풀이.</strong> 지대의 기원을 「허가의 값(the price of the licence)」으로 설명한다. 숲의 나무, 들의 풀처럼 땅이 공유일 때는 모으는 수고만 들던 것에, 모을 허가의 값이 붙는다. 초판에서는 이 단락의 끝 두 문장 자리가 훨씬 길다. 「그 허가의 값이 토지의 첫 지대를 이룬다(which constitutes the first rent of land)」(초판 60면)는 문장이 들어 있고, 이어지는 별도 단락에서 노동량도 이윤도 교환 비율을 정하는 유일한 사정이 아니며 지대라는 「세 번째 사정」을 고려해야 한다고 설명한다(캐넌 주 a52, 초판 60면). 5판은 그 대목을 두 문장으로 줄였다. 캐넌은 1814년 뷰캐넌 판의 주를 인용한다. 「그들은 그렇게 한다. 그러나 문제는 왜 이 겉보기에 부당한 요구가 그렇게 널리 받아들여지느냐다. 다른 사람들도 뿌리지 않은 곳에서 거두기를 좋아하지만, 그 바람직한 목적에 성공하는 것은 지주들뿐인 것 같다.」(캐넌 주 a50)</p>
+<h3>모든 가격은 셋으로 분해된다 (I.6.9–24, 초판 60–66면)</h3>
+<blockquote>
+<p>In every society the price of every commodity finally resolves itself into some one or other, or all of those three parts; and in every improved society, all the three enter more or less, as component parts, into the price of the far greater part of commodities.</p>
+<p>Wages, profit, and rent, are the three original sources of all revenue as well as of all exchangeable value.</p>
+</blockquote>
+<p><strong>옮김.</strong> 모든 사회에서 모든 상품의 가격은 결국 이 세 부분 가운데 어느 하나, 또는 몇, 또는 전부로 분해된다. 그리고 진보한 사회라면 어디서든 세 부분이 모두 크든 작든 대부분 상품의 가격에 구성 부분으로 들어간다(I.6.10, 초판 60면). 임금·이윤·지대는 모든 교환가치의 근원일 뿐 아니라 모든 수입의 세 근원이다(I.6.17, 초판 63면).</p>
+<p><strong>풀이.</strong> 곡물 가격 예(I.6.11)가 이 장의 논리적 핵심이다. 농부의 자본을 보전하거나 일하는 가축과 농기구의 마모를 메울 넷째 부분이 필요해 보이지만, 말의 값 자체가 다시 지대·노동·이윤으로 이루어지므로 결국 셋으로 분해된다는 것이다. 뒤의 경제학사에서 이것은 「스미스의 도그마」라는 이름으로 비판받는다. 생산에 쓰여 없어지는 자본의 몫이 무한히 소급되면서 사라진다는 비판이다(이 면에서는 그 비판의 원전을 대조하지 않았다). 캐넌도 같은 방향의 주를 단다. 「상품」을 소득을 이루는 재화로만 이해해야 참이고(캐넌 주 a59), 「연간 총생산물」도 다른 재화를 만드는 데 쓰여 없어지는 것을 뺀 소득으로 읽어야 한다(캐넌 주 a60). 일하는 소의 유지비를 일종의 임금으로 넣으면 소 자체를 국민의 일부로 세어야 한다는 지적도 있다(캐넌 주 a54).</p>
+<p>18–23단락은 세 수입의 이름이 일상 언어에서 섞이는 경우를 다룬다. 자기 땅을 경작하는 신사는 지대와 이윤을 모두 「이윤」이라 부르고, 자기 손으로 일하는 정원사는 지대·이윤·임금 셋을 모두 「노동의 벌이」로 여긴다(I.6.23). 이름과 실질이 갈리는 이 구조는 오늘날 손해배상에서 「일실이윤」이라 부르는 것에 경영자 본인의 노동 대가(임금)나 토지 사용료(지대)가 섞여 있을 수 있다는 문제와 같다.</p>
+<h2 id="ch7">7장 자연가격과 시장가격 (초판 66–78면)<a class="hx" href="#ch7" aria-label="‘7장 자연가격과 시장가격 (초판 66–78면)’ 절로 바로 가는 링크">#</a></h2>
+<h3>자연가격 (I.7.1–6, 초판 66–67면)</h3>
+<blockquote>
+<p>When the price of any commodity is neither more nor less than what is sufficient to pay the rent of the land, the wages of the labour, and the profits of the stock employed in raising, preparing, and bringing it to market, according to their natural rates, the commodity is then sold for what may be called its natural price.</p>
+</blockquote>
+<p><strong>옮김.</strong> 어떤 상품의 가격이 그것을 기르고 손질하고 시장에 내오는 데 쓰인 토지의 지대, 노동의 임금, 자본의 이윤을 그 자연율에 따라 치르기에 꼭 충분하고 그보다 많지도 적지도 않을 때, 그 상품은 자연가격이라 부를 만한 값에 팔린다(I.7.4, 초판 66–67면).</p>
+<p><strong>풀이.</strong> 자연율은 그 시기·그 장소의 「보통 또는 평균의」 율이다(I.7.1–3). 「자연」은 규범이 아니라 평균의 뜻이다. 5단락은 이윤을 비용에 넣는 이유를 기회비용(그 자원을 다른 데 썼으면 얻었을 몫)으로 댄다. 보통 이윤을 남기지 못하는 값에 파는 사람은 「자기 자본을 달리 썼더라면 그 이윤을 얻었을 것이므로」 손해를 본 것이다. 6단락이 첫 번째 「완전한 자유(perfect liberty)」다. 자연가격은 상인이 때로 그보다 싸게 팔 수는 있어도 상당 기간 팔 법한 가장 낮은 값이되, 「완전한 자유가 있는 곳, 곧 업종을 원하는 대로 자주 바꿀 수 있는 곳에서」 그렇다(초판 67면). 캐넌은 같은 말이 I.7.30, I.10.1 에도 나온다고 적는다(캐넌 주 a68).</p>
+<h3>유효수요 (I.7.7–11, 초판 67–69면)</h3>
+<blockquote>
+<p>Such people may be called the effectual demanders, and their demand the effectual demand; since it may be sufficient to effectuate the bringing of the commodity to market. It is different from the absolute demand. A very poor man may be said in some sense to have a demand for a coach and six; he might like to have it; but his demand is not an effectual demand, as the commodity can never be brought to market in order to satisfy it.</p>
+</blockquote>
+<p><strong>옮김.</strong> 그런 사람들을 유효수요자라 부르고 그들의 수요를 유효수요라 부를 수 있다. 그 수요가 상품을 시장에 내오게 하기에 충분할 수 있기 때문이다. 이것은 절대수요와 다르다. 아주 가난한 사람도 어떤 뜻에서는 여섯 마리가 끄는 마차에 대한 수요가 있다고 할 수 있다. 그것을 갖고 싶을 수 있다. 그러나 그의 수요는 유효수요가 아니다. 그것을 채우려고 그 상품이 시장에 나올 수는 없기 때문이다(I.7.8, 초판 68면).</p>
+<p><strong>풀이.</strong> 유효수요는 <strong>자연가격을 치를 의사가 있는 사람의 수요다.</strong> 공급량이 그보다 적으면 사려는 사람 사이에 경쟁이 붙어 시장가격이 오르고, 그 폭은 모자람의 크기와 경쟁자의 부와 사치에 달렸다. 부와 사치가 같은 경쟁자 사이라면 그 상품이 그들에게 얼마나 중요한가에 달렸다. 초판은 부와 사치를 들지 않고 모자람의 크기와 그 중요도만 든다(캐넌 주 a70, 초판 68면). 봉쇄된 도시나 기근 때 생필품 값이 치솟는 이유다(I.7.9). 공급이 넘치면 파는 사람 사이에 경쟁이 붙고, 썩는 물건은 오래가는 물건보다 경쟁이 훨씬 심하다. 「오렌지가 고철보다」(I.7.10, 초판 69면). 오늘 교과서의 수요곡선(값마다 사려는 양을 이은 선)이 아니라 한 점(자연가격)에서의 수요량과 공급량을 비교하는 서술이다. 케인스의 「유효수요」와는 이름만 같다.</p>
+<h3>중심가격 (I.7.12–19, 초판 69–73면)</h3>
+<blockquote>
+<p>The natural price, therefore, is, as it were, the central price, to which the prices of all commodities are continually gravitating. Different accidents may sometimes keep them suspended a good deal above it, and sometimes force them down even somewhat below it. But whatever may be the obstacles which hinder them from settling in this center of repose and continuance, they are constantly tending towards it.</p>
+</blockquote>
+<p><strong>옮김.</strong> 그러므로 자연가격은 말하자면 중심가격이고, 모든 상품의 가격은 끊임없이 그쪽으로 끌려간다. 여러 우연이 가격을 한동안 그보다 꽤 높이 매달아 두기도 하고, 그보다 조금 아래로 끌어내리기도 한다. 그러나 가격이 이 정지와 지속의 중심에 자리 잡지 못하게 막는 장애가 무엇이든, 가격은 늘 그쪽으로 향한다(I.7.15, 초판 70면).</p>
+<p><strong>풀이.</strong> 「gravitating」은 중력의 비유다. 스미스는 20단락에서도 「if one may say so(이런 말을 써도 된다면)」라는 단서를 붙여 같은 말을 쓴다. 조정의 주체는 가격이 아니라 <strong>사람의 이익</strong>이다. 공급이 넘쳐 구성 부분 가운데 무엇이 자연율 아래로 내려가면, 그것이 지대면 지주가 땅을, 임금이나 이윤이면 노동자나 고용주가 노동이나 자본을 「이익이 시키는 대로」 거둬들인다(I.7.13). 이 세 장 어디에도 「보이지 않는 손」이라는 말은 없다(5–7장 원문에서 「invisible」 0회). 그 말은 『국부론』에서 4권 2장에 한 번 나온다(<a href="smith-invisible-hand.html">보이지 않는 손</a>).</p>
+<p>17단락은 업종에 따라 변동의 크기가 다르다는 관찰이다. 같은 수의 농부는 해마다 아주 다른 양의 곡물·포도주·기름·홉을 거두지만, 같은 수의 방적공·직조공은 해마다 거의 같은 양의 천을 짠다. 그래서 곡물 값은 수요와 공급 양쪽의 변동을 타고, 천 값은 수요의 변동만 탄다. 「모든 사람의 경험이 알려 줄 것」이라는 근거 말고 수치는 없다. 19단락의 공식 상(喪) 예는 상품 시장과 노동 시장을 나눠 보는 정교한 서술이다. 검은 천 값과 그 상인의 이윤은 오르지만 직조공 임금은 그대로이고(이미 만든 일감이 모자란 것이지 할 일감이 모자란 것이 아니므로), 재단사 임금은 오르고, 색 있는 비단 값과 그 일꾼 임금은 반년, 어쩌면 한 해 동안 내린다.</p>
+<h3>오래 위에 머무는 경우 — 비밀, 자연 조건, 독점 (I.7.20–29, 초판 73–75면)</h3>
+<blockquote>
+<p>A monopoly granted either to an individual or to a trading company has the same effect as a secret in trade or manufactures.</p>
+<p>The price of monopoly is upon every occasion the highest which can be got. The natural price, or the price of free competition, on the contrary, is the lowest which can be taken, not upon every occasion indeed, but for any considerable time altogether.</p>
+</blockquote>
+<p><strong>옮김.</strong> 개인이나 무역회사에 준 독점은 상업이나 제조업의 비밀과 같은 효과를 낸다(I.7.26). 독점가격은 어느 경우에나 받아 낼 수 있는 가장 높은 값이다. 반대로 자연가격, 곧 자유경쟁의 가격은 받을 수 있는 가장 낮은 값이다. 어느 경우에나 그런 것은 아니지만 상당한 기간을 통틀어 보면 그렇다(I.7.27, 초판 75면).</p>
+<p><strong>풀이.</strong> 시장가격을 오래 자연가격 위에 붙잡아 두는 원인이 세 갈래로 나뉜다.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>원인</th>
+<th>예 (단락)</th>
+<th>얼마나 오래</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>특수한 우연</td>
+<td>수요 증가를 숨기는 상인, 반값 재료로 같은 색을 내는 염색공의 비법 (I.7.21–22)</td>
+<td>비밀이 지켜지는 동안. 제조 비밀은 평생, 후손에게 물려줄 수도 있다</td>
+</tr>
+<tr>
+<td>자연적 원인</td>
+<td>프랑스 일부 포도밭처럼 특이한 토양·위치 (I.7.24)</td>
+<td>「영원히」 — 그 몫은 지대에서 자연율을 넘는다</td>
+</tr>
+<tr>
+<td>규제(police)</td>
+<td>독점, 동업조합의 배타적 특권, 도제법 (I.7.26–28)</td>
+<td>규제가 지속되는 동안. 조합 규제는 「확대된 독점」</td>
+</tr>
+</tbody>
+</table></div>
+<p>염색공의 비법 이득에 대해 스미스는 그것이 사실 그의 사적 노동에 대한 높은 임금인데 자본 전체에 비례해 붙기 때문에 이윤으로 여겨진다고 쓴다(I.7.22). 캐넌은 「여겨진다(considered)」고 할 만큼 누가 생각해 본 적도 없을 것이라고 주를 단다(캐넌 주 a76). 영업비밀의 경제적 지대(그 자원을 지금 쓰임에 붙잡아 두는 데 드는 것보다 더 받는 몫)를 두고 오늘도 되풀이되는 분류 문제다.</p>
+<p>30단락은 비대칭을 말한다. 시장가격은 오래 위에 머물 수는 있어도 오래 아래에 머물기는 어렵다. 손해를 보는 사람이 곧바로 땅·노동·자본을 거둬들이기 때문이다. 다만 「적어도 완전한 자유가 있는 곳에서는」(초판 76면, 이 장의 두 번째 「perfect liberty」). 31단락은 그 예외로 인도와 고대 이집트처럼 종교 원리로 아버지의 직업을 잇게 하는 「격렬한」 규제를 든다.</p>
+<h2 id="myths">통념 대 원문<a class="hx" href="#myths" aria-label="‘통념 대 원문’ 절로 바로 가는 링크">#</a></h2>
+<p>판정 기호: ✅ 원문과 맞다 · ⚠️ 일부만 맞거나 원문의 한정이 빠졌다 · ❌ 원문과 반대이거나 원문에 근거가 없다 · ❓ 이 면의 자료로는 판정하지 않는다. 「판」 칸은 인용한 문장이 초판(1776)과 캐넌판(5판 1789 바탕)에서 같은지를 적는다.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>번호</th>
+<th>통념</th>
+<th>원문 (위치)</th>
+<th>판</th>
+<th>판정</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>스미스는 「상품의 가치는 들인 노동량이 정한다」는 노동가치설을 세웠다</td>
+<td>5장의 노동은 상품으로 「사거나 부릴 수 있는」 노동량, 곧 <strong>척도</strong>다(I.5.1). 들인 노동량의 비율이 교환의 유일한 규칙인 「것 같다(seems)」고 한 것은 자본 축적과 토지 사유에 「앞서는」 초기 상태이고, 거기서도 더 고된 노동과 드문 솜씨에는 몫이 더 붙는다(I.6.1–3). 진보한 사회의 가격은 그 세 부분(임금·이윤·지대) 가운데 하나나 둘, 또는 전부로 분해된다(I.6.10). 가장 개량된 사회에도 가격이 임금만으로 이루어진 상품이 조금 있다(I.6.15, 초판 62면). 자연가격은 지대·임금·이윤을 각각의 자연율대로 치르기에 「충분한」 가격이다(I.7.4)</td>
+<td>초판(35면, 56면, 60면, 66–67면)과 캐넌판이 이 점에서 같다. 초판 6장은 이윤·지대를 「source of value」로 불러 오히려 노동 외의 원천을 더 분명히 말한다</td>
+<td>⚠️ 투하노동 기준은 원시 상태에 한정되고, 문명 사회의 가격론은 구성 부분 합산이다. 「노동은 척도」와 「노동이 가치를 정한다」를 구별해야 한다</td>
+</tr>
+<tr>
+<td>2</td>
+<td>스미스는 노동의 가치가 언제나 변하지 않는다고 단정했다</td>
+<td>「Equal quantities of labour must at all times and places be of equal value to the labourer」(초판 1권 38면) → 「may be said to be」, 보통의 건강·숙련이라는 조건 추가(I.5.7, 캐넌 주 a8·a9). 같은 장에서 먼 시대의 노동 시세는 「거의 알 수 없다」며 곡물 가격으로 대신한다(I.5.22)</td>
+<td>초판은 단정(「must」, 캐넌 주 a8). 건강·숙련 조건은 2판에서 들어왔다(a9). 「may be said to be」는 캐넌판(5판 바탕)의 문언이고, 처음 바뀐 판은 캐넌 주가 적지 않는다. 두 변경 모두 초판 38면 글자층에서 「must at all times」와 조건절이 없음을 확인</td>
+<td>⚠️ 초판에 대해서는 맞다. 뒤 판은 스스로 단정을 누그러뜨렸고, 실증에서는 곡물이라는 대리 변수로 물러선다</td>
+</tr>
+<tr>
+<td>3</td>
+<td>「노동의 산물 전체는 노동자의 것」이라고 스미스가 말했다</td>
+<td>캐넌판 I.6.4 에 있다. 그러나 이 구절은 초판 6장에 없고 초판에서는 8장 첫머리(78면)에서 처음 나온다. 어느 자리든 「자본 축적과 토지 사유 이전」을 말하는 문장이고, 세 단락 뒤 I.6.7 은 「언제나 노동자에게 속하지는 않는다」</td>
+<td>초판(57면에는 없음, 78면에 있음)과 캐넌 주 a44</td>
+<td>⚠️ 문언은 있으나 원시 상태로 한정된 서술이다</td>
+</tr>
+<tr>
+<td>4</td>
+<td>시장가격을 조정하는 것이 「보이지 않는 손」이다</td>
+<td>5–7장에 「invisible」 0회. 조정은 「gravitating」「central price」(I.7.15)와 지주·노동자·고용주의 「이익」(I.7.13–14)으로 설명된다. 『국부론』의 「invisible hand」는 4권 2장 9단락의 1회뿐(캐넌판 전자판 38개 면 — 32개 장, 서론 셋, 부록, 편자 글 둘 — 본문 검색 1회. 편자 서문의 언급 1회는 따로. 초판 두 권 글자층은 긴 s 변형 「invifible」까지 넣어 1회, 2권 35면 그림 확인)</td>
+<td>캐넌판과 초판 같음</td>
+<td>❌ 이 장들은 그 말을 쓰지 않는다. 가격 조정의 서술과 4권 2장의 은유는 다른 자리의 다른 논지다</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="editions">판 차이 — 초판과 5판<a class="hx" href="#editions" aria-label="‘판 차이 — 초판과 5판’ 절로 바로 가는 링크">#</a></h2>
+<p>이 면이 논지에 닿는다고 본 차이는 다섯 곳이다. 그 밖에 시장가격이 오르는 폭의 요인에 「경쟁자의 부와 사치」가 더해진 것(I.7.9, 캐넌 주 a70)처럼 문구가 바뀐 곳도 있다.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>위치</th>
+<th>초판 (1776)</th>
+<th>5판 (1789, 캐넌판)</th>
+<th>확인</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>I.5.3</td>
+<td>단락 없음</td>
+<td>홉스 「Wealth … is power」 단락</td>
+<td>캐넌 주 a4(「추가와 정정」·3판), 초판 36면에서 2단락 다음이 4단락임을 확인</td>
+</tr>
+<tr>
+<td>I.5.7</td>
+<td>「must at all times and places be of equal value」</td>
+<td>「may be said to be」 + 건강·숙련 조건(2판)</td>
+<td>캐넌 주 a8·a9, 초판 38면</td>
+</tr>
+<tr>
+<td>I.6.4</td>
+<td>「노동의 산물 전체는 노동자의 것」 없음</td>
+<td>있음</td>
+<td>캐넌 주 a44, 초판 57면에는 없고 78면에 있음</td>
+</tr>
+<tr>
+<td>I.6.6</td>
+<td>「profits of stock are a source of value」</td>
+<td>「constitute a component part」</td>
+<td>캐넌 주 a48, 초판 59면</td>
+</tr>
+<tr>
+<td>I.6.8</td>
+<td>단락 끝 두 문장 자리에 「the first rent of land」를 포함한 긴 대목(다음 단락까지 이어짐), 지대는 「a third source of value」</td>
+<td>그 자리를 두 문장으로 줄임, 「a third component part」</td>
+<td>캐넌 주 a52, 초판 60면</td>
+</tr>
+</tbody>
+</table></div>
+<p>이 밖의 캐넌 주 이문은 대부분 낱말·어순 수준이다. 2–4판의 문언은 캐넌 주가 따로 적은 경우(I.5.7의 2판)를 빼면 확인하지 않았다.</p>
+<h2 id="later">스미스의 수치 — 성격과 확인 범위<a class="hx" href="#later" aria-label="‘스미스의 수치 — 성격과 확인 범위’ 절로 바로 가는 링크">#</a></h2>
+<p>이 세 장의 수치는 대부분 스미스가 든 예시이고 표본을 가진 관측이 아니다. 성격에 따라 나누면 다음과 같다.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>수치 (위치)</th>
+<th>성격</th>
+<th>이 면의 확인</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>아메리카 광산으로 금은 가치 약 1/3 (I.5.7)</td>
+<td>역사적 추정</td>
+<td>스미스가 11장에서 근거를 든다고 캐넌이 가리킨다. 대조하지 않았다</td>
+</tr>
+<tr>
+<td>대학 곡물 지대 3분의 1 ≈ 나머지의 두 배 (I.5.13)</td>
+<td>블랙스톤에게서 옮긴 전문(傳聞: 남에게서 전해 들은 것)</td>
+<td>결론(1/4)의 산술은 맞다. 블랙스톤 원문은 대조하지 않았다</td>
+</tr>
+<tr>
+<td>조폐 가격·금은 비 (I.5.31–34)</td>
+<td>제도상 정해진 값</td>
+<td>서로 맞물려 검산이 맞다. 매건스 비율과도 맞다</td>
+</tr>
+<tr>
+<td>두 공장의 이윤 £100·£730 (I.6.6)</td>
+<td>가상의 예</td>
+<td>산술이 맞다</td>
+</tr>
+<tr>
+<td>곡물 값이 천 값보다 크게 변동 (I.7.17)</td>
+<td>「모든 사람의 경험」</td>
+<td>수치 없음</td>
+</tr>
+</tbody>
+</table></div>
+<p>18세기 영국 곡물 가격과 천 가격의 변동성을 실제로 비교한 가격사 연구는 이 면에서 다루지 않는다. 7장의 「업종별 변동 크기」 주장은 그런 비교로 점검할 수 있는 주장이다.</p>
+<h2 id="related">같은 사이트의 면<a class="hx" href="#related" aria-label="‘같은 사이트의 면’ 절로 바로 가는 링크">#</a></h2>
+<ul>
+<li><a href="smith-division-of-labour.html">스미스 『국부론』 1권 1–3장 — 분업</a></li>
+<li><a href="smith-invisible-hand.html">스미스 『국부론』 4권 2장 — 보이지 않는 손</a></li>
+<li><a href="marx.html">마르크스 『자본』 1권 1장 1절 — 상품</a></li>
+<li><a href="method.html">판을 정한 방법</a></li>
+</ul>
+<h2 id="sources">출처<a class="hx" href="#sources" aria-label="‘출처’ 절로 바로 가는 링크">#</a></h2>
+<p><strong>원문</strong>
+- Adam Smith, <em>An Inquiry into the Nature and Causes of the Wealth of Nations</em>, ed. Edwin Cannan, London: Methuen, 1904(5판 1789 바탕). Library of Economics and Liberty(Econlib, Liberty Fund) 전자판 1권 5–7장 — <a href="https://www.econlib.org/library/Smith/smWN.html?chapter_num=8">https://www.econlib.org/library/Smith/smWN.html?chapter_num=8</a> · <code>chapter_num=9</code> · <code>chapter_num=10</code>. Econlib 서지 면: 「The text of this edition is in the public domain.」 이 면은 본문과 캐넌 주만 옮겼다.
+- Adam Smith, <em>An Inquiry into the Nature and Causes of the Wealth of Nations</em>, vol. 1, London: W. Strahan and T. Cadell, 1776(초판). 보스턴 공공도서관 소장본 스캔, Internet Archive — <a href="https://archive.org/details/inquiryintonatur01smit_0">https://archive.org/details/inquiryintonatur01smit_0</a> . 초판 면은 스캔 글자층에서 구절을 찾아 면 머리 번호로 정했다. 1권 35–78면.
+- 같은 책 vol. 2, 1776(초판). 보스턴 공공도서관 소장본 스캔, Internet Archive — <a href="https://archive.org/details/inquiryintonatur02smit_0">https://archive.org/details/inquiryintonatur02smit_0</a> . 「통념 대 원문」 4번의 2권 35면.</p>
+<p><strong>대조하지 않은 것</strong>
+- 블랙스톤 『주석』 2권(1765) 322면, 로크 『이자율 인하 … 고찰』(1696) 74–75면, 홉스 『리바이어던』 1부 10장, 흄 「상업론」(1752), 뷰캐넌 판(1814) 주, 매건스 『Universal Merchant』(1753) — 모두 캐넌 주의 인용으로만 적었다.
+- 「스미스의 도그마」 비판의 원전.
+- I.6.6·I.6.8 변경이 2–4판 가운데 어디서 일어났는지.
+- 단락 번호와 글래스고판 번호의 일치 여부.</p><a class="totoc" href="#toc" aria-label="이 면의 절 목록으로">↑ 목차</a></div><nav class="pn"><a rel="prev" href="smith-division-of-labour.html"><small>앞 면</small>분업 — 애덤 스미스</a><a rel="next" href="smith-invisible-hand.html"><small>다음 면</small>보이지 않는 손 — 애덤 스미스</a></nav></main>
+<footer>원전으로 읽는 경제사상사 · 판 1.0 · 생성 2026-12-04 · <a href="https://github.com/BowonKwon/Economic-Classics-Original">GitHub</a> · 공개 자료 허브 <a href="https://bowonkwon.github.io/">bowonkwon.github.io</a></footer>
+<script>(function(){var k="eco-theme",r=document.documentElement,b=document.getElementById("theme");function ap(v){if(v)r.setAttribute("data-theme",v);else r.removeAttribute("data-theme");if(b)b.textContent=v==="dark"?"\u263E":v==="light"?"\u2600":"\u25D1"}var cur="";try{cur=localStorage.getItem(k)||""}catch(e){}ap(cur);if(b)b.addEventListener("click",function(){cur=cur===""?"light":cur==="light"?"dark":"";try{if(cur)localStorage.setItem(k,cur);else localStorage.removeItem(k)}catch(e){}ap(cur)})})();
+(function(){var f=document.querySelector(".vf");if(!f)return;f.hidden=false;var rows=document.querySelectorAll("#mt tbody tr");f.addEventListener("click",function(e){var t=e.target.closest("button");if(!t)return;var v=t.getAttribute("data-v");f.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===t?"true":"false")});rows.forEach(function(r){r.hidden=!!v&&r.getAttribute("data-v")!==v})})})();(function(){var d=document,r=d.documentElement,h=d.querySelector("header"),SF=900,m=SF&&window.matchMedia?matchMedia("(min-width:"+SF+"px)"):null;r.classList.add("navjs");function gap(){var on=h&&m&&m.matches&&window.CSS&&CSS.supports&&CSS.supports("overflow-x","clip");r.style.setProperty("--hh",on?(h.offsetHeight+12)+"px":".9rem")}gap();addEventListener("resize",gap);addEventListener("load",gap);var c=d.querySelector("nav.toc"),p=d.querySelector(".totoc");function pill(){p.classList.toggle("show",c.getBoundingClientRect().bottom<0)}if(c&&p){addEventListener("scroll",pill,{passive:true});addEventListener("resize",pill);pill()}var hl=d.querySelector("header a.lang,header .lang a");if(h&&hl){var fl=d.createElement("a");fl.className="tolang";fl.href=hl.getAttribute("href");fl.textContent=hl.textContent;d.body.appendChild(fl);function lp(){var off=h.getBoundingClientRect().bottom<0;fl.classList.toggle("show",off);r.style.setProperty("--tocw",p&&p.classList.contains("show")?(p.offsetWidth+8)+"px":"0px")}addEventListener("scroll",lp,{passive:true});addEventListener("resize",lp);lp()}var ls=d.querySelectorAll("header a.lang,header .lang a,a.tolang");for(var i=0;i<ls.length;i++)(function(l){l.addEventListener("click",function(){if(location.hash&&(l.getAttribute("href")||"").indexOf("http")!==0)l.href=l.href.split("#")[0]+location.hash})})(ls[i])})();</script></body></html>

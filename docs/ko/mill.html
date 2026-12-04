@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>소유 — 생산의 법칙과 분배의 제도 (존 스튜어트 밀) — 원전으로 읽는 경제사상사</title><meta name="description" content="밀 『정치경제학 원리』 2권 1장 「소유에 관하여」를 Ashley 편 1909년판(7판 본문)으로 단락 단위로 읽고 1848 초판과 대조해, 흔히 도는 통념 다섯 줄을 원문과 맞대 본다.">
+<script>(function(){var k="eco-theme";try{var q=new URLSearchParams(location.search).get("theme");if(q==="light"||q==="dark"){localStorage.setItem(k,q)}else if(q==="auto"){localStorage.removeItem(k)}var v=localStorage.getItem(k);if(v)document.documentElement.setAttribute("data-theme",v)}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8f7f3;--bg2:#efede6;--card:#ffffff;--line:#ddd9cf;--line2:#ebe7df;--fg:#1d1f24;--fg2:#565a63;--fg3:#7d818b;--accent:#285f86;--accent2:#9a5a2c;--mark:#1d1f24;--life:#c9d6e0;--grid:#e7e3da;--shadow:0 1px 2px rgba(30,32,40,.05),0 6px 18px rgba(30,32,40,.05);
+--display:"Noto Serif KR","Source Serif 4",Georgia,serif;--body:"Noto Sans KR",-apple-system,"Segoe UI","Apple SD Gothic Neo",Roboto,sans-serif;
+--math:"STIX Two Math","Cambria Math","Latin Modern Math","Noto Serif KR",Georgia,serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}
+*{box-sizing:border-box}html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font:16px/1.75 var(--body);background:var(--bg);color:var(--fg);overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:.55rem 1rem;display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap}
+header .brand{font-family:var(--display);font-weight:600;font-size:1.05rem;color:var(--fg)}
+header nav{display:flex;gap:.9rem;flex-wrap:wrap}header nav a{color:var(--fg2);font-size:.92rem;border-bottom:2px solid transparent}header nav a:hover{text-decoration:none;color:var(--fg)}header nav a.on{color:var(--fg);border-bottom-color:var(--accent2)}
+header .right{margin-left:auto;display:flex;gap:.6rem;align-items:center}
+header .hub{display:inline-flex;align-items:center;height:30px;padding:0 .8rem;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);font-size:.84rem;font-weight:600;white-space:nowrap}header .hub:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+header .lang{font-size:.88rem;color:var(--fg2);border:1px solid var(--line);border-radius:999px;padding:.15rem .7rem}header .lang:hover{text-decoration:none;color:var(--fg)}
+.theme{border:1px solid var(--line);background:transparent;color:var(--fg2);border-radius:999px;width:30px;height:30px;cursor:pointer;font-size:.9rem;line-height:1;padding:0}
+main{max-width:980px;margin:0 auto;padding:1.5rem 1rem 4rem;min-width:0}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.3;margin:.3rem 0 .6rem;text-wrap:balance}
+h2{font-family:var(--display);font-weight:600;font-size:1.25rem;line-height:1.35;margin:2.3rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--line);text-wrap:balance}
+h3{font-size:1.02rem;line-height:1.45;margin:1.6rem 0 .4rem}
+.eyebrow{color:var(--fg3);font-size:.86rem;margin:0}
+.hero{padding:.4rem 0 .4rem}.hero h1{font-size:clamp(1.8rem,4vw,2.5rem)}.lead{color:var(--fg2);font-size:1.06rem;max-width:68ch;margin:.2rem 0 .4rem}
+.meta{display:grid;grid-template-columns:max-content 1fr;gap:.15rem .9rem;font-size:.9rem;color:var(--fg2);margin:.3rem 0 .8rem;max-width:72ch}.meta dt{color:var(--fg3)}.meta dd{margin:0}
+.sum{border:1px solid var(--line);border-left:4px solid var(--accent2);border-radius:0 10px 10px 0;background:var(--card);padding:.7rem 1.1rem .75rem;margin:.6rem 0 1.2rem;max-width:76ch;box-shadow:var(--shadow)}
+.sum dl{margin:0}.sum dt{font-weight:700;font-size:.9rem;color:var(--fg);margin-top:.45rem}.sum dt:first-child{margin-top:0}.sum dd{margin:.05rem 0 0;line-height:1.65}
+:lang(ko) p,:lang(ko) li,:lang(ko) .lead,:lang(ko) blockquote,:lang(ko) figcaption,:lang(ko) .sum dd,:lang(ko) .meta dd{word-break:keep-all;overflow-wrap:anywhere}
+.prose p,.prose ul,.prose ol,.prose blockquote{max-width:72ch}.prose p{margin:.8rem 0}.prose ul,.prose ol{padding-left:1.3rem}.prose li{margin:.3rem 0}
+blockquote{border-left:4px solid var(--accent);background:var(--bg2);border-radius:0 10px 10px 0;padding:.75rem 1.1rem;margin:.8rem 0 1rem;font-family:var(--display);font-weight:400}blockquote p{margin:0}
+code{font-size:.88em;background:var(--bg2);border-radius:4px;padding:.05rem .3rem}
+.eq{font-family:var(--math)}p.eqblock{display:flex;align-items:baseline;gap:1rem;justify-content:space-between;max-width:52ch;margin:1rem 0 1rem 1.2rem;padding:.55rem 1rem;background:var(--bg2);border-radius:8px;font-size:1.08rem}p.eqblock .eqno{color:var(--fg3);font-size:.9rem;font-family:var(--body)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.6rem 0}th,td{border-bottom:1px solid var(--line2);padding:.42rem .6rem;text-align:left;vertical-align:top}
+thead th{color:var(--fg2);font-weight:600;font-size:.84rem;border-bottom:1px solid var(--line)}tbody tr:nth-child(even){background:color-mix(in srgb,var(--bg2) 55%,transparent)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td.v{white-space:nowrap}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 .3rem;margin:.6rem 0 1rem}.wrap table{margin:0}.wrap th,.wrap td{overflow-wrap:normal;word-break:normal;min-width:4.5em}:lang(ko) .wrap td{word-break:keep-all}
+.wrap td:first-child,.wrap th:first-child{min-width:0}
+figure{margin:1.2rem 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1rem .8rem;box-shadow:var(--shadow)}
+.chart{overflow-x:auto;-webkit-overflow-scrolling:touch}.chart svg{min-width:860px}
+svg{max-width:100%;height:auto;display:block}svg text{font-family:var(--body);fill:var(--fg2);font-size:13px}svg text.ttl{fill:var(--fg);font-size:15px;font-weight:700}svg text.axt{fill:var(--fg);font-size:13px;font-weight:600}svg text.lg{font-size:12.5px}
+svg .grid{stroke:var(--grid)}svg .ax{stroke:var(--line)}svg .life{fill:var(--life)}svg .mk-first{fill:var(--mark)}svg .mk-cmp{fill:var(--card);stroke:var(--mark);stroke-width:1.6}svg .mk-base{fill:var(--accent2)}
+svg g.m:hover .mk-first,svg g.m:hover .mk-base{stroke:var(--accent);stroke-width:2}svg g.m:hover .mk-cmp{stroke:var(--accent)}
+details{margin-top:.6rem}summary{cursor:pointer;color:var(--fg2);font-size:.88rem}
+.vf{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0 .2rem;font-size:.86rem;align-items:center}.vf span{color:var(--fg3);margin-right:.2rem}
+.vf button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:.15rem .7rem;cursor:pointer}.vf button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.pn{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:2.4rem;padding-top:1rem;font-size:.92rem}.pn a[rel=next]{margin-left:auto;text-align:right}.pn small{display:block;color:var(--fg3)}
+footer{border-top:1px solid var(--line);color:var(--fg3);font-size:.82rem;padding:1.2rem;text-align:center}
+@media(max-width:640px){header{gap:.6rem}header .right{gap:.5rem;margin-left:0}main{padding:1.2rem 1rem 4rem}p.eqblock{margin-left:0}.meta{grid-template-columns:1fr}.meta dt{margin-top:.25rem}}
+
+h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,.9rem)}
+@media(min-width:900px){body{overflow-x:clip}h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,3.9rem)}.sibs{top:var(--hh,3.9rem);max-height:calc(100vh - var(--hh,3.9rem) - .8rem)}}
+.hx{margin-left:.45rem;font-family:var(--body);font-size:.8em;font-weight:400;color:var(--fg3);opacity:0;transition:opacity .15s}.hx:hover{text-decoration:none;color:var(--accent)}
+h2:hover .hx,h3:hover .hx,.hx:focus-visible{opacity:1}@media(hover:none){.hx{opacity:.6}}
+nav.toc{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:.7rem 1rem .8rem;margin:1.3rem 0 .2rem;font-size:.92rem;max-width:72ch}
+nav.toc b{display:block;font-size:.84rem;font-weight:600;color:var(--fg2);margin-bottom:.3rem}
+nav.toc ul{list-style:none;margin:0;padding:0;columns:2;column-gap:1.8rem;max-width:none}nav.toc li{margin:0;padding:.14rem 0;break-inside:avoid;line-height:1.5}
+@media(max-width:640px){nav.toc ul{columns:1}}
+.chlist{margin:.1rem 0 1rem;font-size:.92rem}.chlist summary{font-size:.92rem}.chlist summary small{color:var(--fg3);margin-left:.4rem}
+.chlist ol,.chlist .box{list-style:none;margin:.5rem 0 .4rem;padding:.6rem 1rem .7rem;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:72ch}
+.chlist li{margin:0;padding:.16rem 0;line-height:1.5}.chlist li small{color:var(--fg3);margin-left:.35rem;white-space:nowrap}
+.chlist a[aria-current]{color:var(--fg);font-weight:600}.chlist p{margin:.3rem 0 0;font-size:.88rem}
+.chlist .tree,.chlist .tree ul{list-style:none;margin:0;padding:0}.chlist .tree>li{padding:.3rem 0}.chlist .tree>li>a{font-weight:600}
+.chlist .tree ul{padding-left:1rem;font-size:.95em}.chlist .box b{display:block;margin:.7rem 0 .1rem;font-size:.84rem;font-weight:600;color:var(--fg2);border-top:1px solid var(--line2);padding-top:.6rem}
+.totoc{position:fixed;right:.9rem;bottom:.9rem;z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow)}
+.tolang{position:fixed;bottom:.9rem;right:calc(.9rem + var(--tocw,0px));z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.tolang.show{opacity:1;visibility:visible}.tolang:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.totoc:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.navjs .totoc{opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.navjs .totoc.show{opacity:1;visibility:visible}
+@media print{.totoc,.tolang,.hx{display:none}}
+</style></head><body>
+<header><a class="brand" href="index.html">원전으로 읽는 경제사상사</a><nav><a href="index.html">처음</a><a href="index.html#pages" class="on">면</a><a href="method.html">방법</a></nav>
+<div class="right"><a class="hub" href="https://bowonkwon.github.io/">공개 자료 허브</a><button id="theme" class="theme" type="button" aria-label="테마">◑</button><a class="lang" href="../en/mill.html">English</a></div></header>
+<main><p class="eyebrow">17면 가운데 8번째 · 존 스튜어트 밀</p><h1>존 스튜어트 밀 『정치경제학 원리』 2권 1장 — 소유</h1><dl class="meta"><dt>저작</dt><dd>『정치경제학 원리』 2권 1장</dd><dt>기준 본문</dt><dd>Ashley 편 1909(7판 본문)</dd><dt>대조</dt><dd>초판 1848</dd></dl><aside class="sum" aria-label="요약"><dl><dt>무엇을 보는 면인가</dt><dd>밀 『정치경제학 원리』 2권 1장 「소유에 관하여」를 Ashley 편 1909년판(7판 본문)으로 단락 단위로 읽고 1848 초판과 대조해, 흔히 도는 통념 다섯 줄을 원문과 맞대 본다.</dd><dt>무엇이 보이는가</dt><dd>생산의 법칙과 조건은 「물리적 진리의 성격」을 띠고 분배는 「오로지 인간 제도의 문제」라는 구분 바로 다음 단락이 분배 규칙의 결과는 「생산의 법칙만큼이나 자의적이지 않다」고 적는다(II.1.3). 이 단서는 초판에도 있다. 초판과 7판을 대조하면 Ashley 판 각주가 표시하지 않은 변경이 여럿 나온다. 「공동체의 의견과 감정」이 「공동체의 지배적 부분의 의견과 감정」이 된 것이 그 하나다(II.1.2, 초판 240면).</dd><dt>조심할 것</dt><dd>2–6판은 대조하지 않아 Ashley 각주가 없는 변경은 어느 판에서 들어왔는지 모른다. 공산주의 평가는 판마다 크게 다르다(초판 「conclusive against Communism」 → 3판 이후, 사유재산이 지금 보는 불평등한 분배를 반드시 가져오고 그것과 공산주의 둘 가운데 골라야 한다면이라는 조건 아래 「dust in the balance」).</dd></dl></aside><details class="chlist"><summary>면 목록 <small>17면 가운데 8번째</small></summary><ol><li><a href="quesnay.html">1. 경제표 — 프랑수아 케네</a></li><li><a href="smith-division-of-labour.html">2. 분업 — 애덤 스미스</a></li><li><a href="smith-price.html">3. 가격 — 애덤 스미스</a></li><li><a href="smith-invisible-hand.html">4. 보이지 않는 손 — 애덤 스미스</a></li><li><a href="malthus.html">5. 두 비율 — 토머스 로버트 맬서스</a></li><li><a href="say.html">6. 판로 — 장바티스트 세이</a></li><li><a href="ricardo.html">7. 외국 무역 — 데이비드 리카도</a></li><li><a href="mill.html" aria-current="page">8. 소유 — 존 스튜어트 밀</a> <small>지금 읽는 면</small></li><li><a href="marx.html">9. 상품 — 카를 마르크스</a></li><li><a href="jevons.html">10. 효용과 교환 — 윌리엄 스탠리 제번스</a></li><li><a href="menger.html">11. 가치론 — 카를 멩거</a></li><li><a href="walras.html">12. 라레테 — 레옹 왈라스</a></li><li><a href="marshall.html">13. 가위의 두 날 — 앨프리드 마셜</a></li><li><a href="pareto.html">14. 소득 곡선 — 빌프레도 파레토</a></li><li><a href="veblen.html">15. 과시적 소비 — 소스타인 베블런</a></li><li><a href="pigou.html">16. 사회적 순생산물 — 아서 세실 피구</a></li><li><a href="schumpeter.html">17. 창조적 파괴 — 조지프 슘페터</a></li></ol><p><a href="index.html#pages">면 목록</a></p></details><div class="prose"><nav class="toc" id="toc" aria-label="이 면의 절"><b>이 면의 절</b><ul><li><a href="#about">이 면에서 읽는 것</a></li><li><a href="#structure">장의 짜임</a></li><li><a href="#s1">§1 생산과 분배 (II.1.1–4, Ashley 199–201면 · 초판 239–241면)</a></li><li><a href="#s2">§2 질문을 세우기 (II.1.5–9, Ashley 201–204면 · 초판 241–243면)</a></li><li><a href="#s3">§3 공산주의 검토 (II.1.10–18, Ashley 204–211면)</a></li><li><a href="#s4">§4 비공산주의적 사회주의와 결론 (II.1.19–25, Ashley 211–217면)</a></li><li><a href="#myths">통념 대 원문</a></li><li><a href="#editions">판 차이 — 1848 초판과 7판(Ashley 1909)</a></li><li><a href="#later">수치에 대하여</a></li><li><a href="#related">같은 사이트의 면</a></li><li><a href="#sources">출처</a></li></ul></nav><h2 id="about">이 면에서 읽는 것<a class="hx" href="#about" aria-label="‘이 면에서 읽는 것’ 절로 바로 가는 링크">#</a></h2>
+<p>존 스튜어트 밀 『정치경제학 원리 — 사회철학에의 몇 가지 응용과 함께(Principles of Political Economy, with some of their Applications to Social Philosophy)』 2권 「분배(Distribution)」의 첫 장 「소유에 관하여(Of Property)」를 단락 단위로 읽는다. 1권 「생산」을 마치고 2권을 여는 장이라, 생산과 분배의 성격 차이를 밝히는 §1이 책 전체의 이음매다. 이어서 사유재산의 기원과 사회철학적 질문(§2), 공산주의 반론 검토(§3), 생시몽주의·푸리에주의(§4)가 온다.</p>
+<p><strong>원문.</strong> 기준 판은 W. J. Ashley 편 1909년판(London: Longmans, Green, and Co.)이다. 밀 생전 마지막 개정판인 7판 본문에 1–6판 사이의 의미 있는 변경을 각주로 단 판이다. 본문은 Econlib 전자판에서 인용한다. 이 전자판이 1909년판 그대로인지는 Rutgers 대학 도서관 소장 1909 초쇄 스캔(속표지 뒷면 「Edited by W. J. Ashley November 1909」)의 글자층과 단락마다 기계 대조해 확인했다. 다만 II.1.2·II.1.3 의 두 곳은 전자판에 스캔에 없는 쉼표가 있어 인용은 스캔을 따랐다. 초판 면수는 1848년 런던 초판(John W. Parker, 2권 가운데 1권, 바이에른 주립도서관 소장본 스캔)에서 정했다. 토론토판 『밀 전집』(1963–)은 편자들의 판권을 확인하지 않아 쓰지 않았다.</p>
+<p><strong>위치 표기.</strong> <code>II.1.3</code> 은 2권·1장·3단락이다. 단락 번호는 Econlib 이 단 번호(장 첫머리부터 절을 가로질러 센 값)다. 「Ashley 200면」은 1909년판 면, 「초판 240면」은 1848년 1권 면이다. §는 원문의 절 번호다. 7판 §3–4는 초판과 구성이 달라 초판 면을 단락마다 대응시키지 않았다(아래 「판 차이」).</p>
+<p><strong>표기.</strong> 각 대목은 원문(Ashley 판) · 옮김 · 풀이 순서다. 대괄호 속 연도(「[1848]」「[1852]」)는 Ashley 가 본문에 넣은 것이다. 「Ashley 각주 a1」처럼 적은 표지는 Econlib 전자판의 각주 표지다.</p>
+<p><strong>핵심 용어.</strong></p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>원어</th>
+<th>옮김</th>
+<th>위치</th>
+<th>메모</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>laws and conditions of the Production of wealth</td>
+<td>부의 생산의 법칙과 조건</td>
+<td>II.1.1</td>
+<td>「물리적 진리의 성격」</td>
+</tr>
+<tr>
+<td>Distribution of wealth</td>
+<td>부의 분배</td>
+<td>II.1.2</td>
+<td>「인간 제도의 문제일 뿐」</td>
+</tr>
+<tr>
+<td>institution of individual property</td>
+<td>개인 소유 제도</td>
+<td>II.1.4</td>
+<td>장의 주제</td>
+</tr>
+<tr>
+<td>first occupancy</td>
+<td>선점</td>
+<td>II.1.5</td>
+<td>법정이 처음 인정한 것</td>
+</tr>
+<tr>
+<td>Communism / Socialism</td>
+<td>공산주의 / 사회주의</td>
+<td>II.1.9, II.1.19</td>
+<td>밀은 공산주의를 사회주의의 「극단」으로 둔다</td>
+</tr>
+<tr>
+<td>St. Simonism / Fourierism</td>
+<td>생시몽주의 / 푸리에주의</td>
+<td>II.1.20</td>
+<td>「비공산주의적 사회주의」</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="structure">장의 짜임<a class="hx" href="#structure" aria-label="‘장의 짜임’ 절로 바로 가는 링크">#</a></h2>
+<p>밀은 아래 순서를 「It is not so with」「doubtless … But」「If, therefore」로 잇는다.</p>
+<ol>
+<li><strong>§1 생산과 분배.</strong> 생산은 물리적 진리의 성격을 띤다(II.1.1). 분배는 인간 제도일 뿐이다(II.1.2). 그러나 분배 규칙의 결과는 자의적이지 않다(II.1.3).</li>
+<li><strong>§2 질문.</strong> 이전의 점유에 얽매이지 않은 식민자 공동체라면 개인 소유와 공동 소유 가운데 무엇을 고를까(II.1.6).</li>
+<li><strong>§3 공산주의 반론 검토.</strong> 최선 대 최선으로 비교해야 한다(II.1.10–18). 판단 기준은 인간의 자유와 자발성이다(II.1.18).</li>
+<li><strong>§4 생시몽주의·푸리에주의</strong>(II.1.19–25).</li>
+<li><strong>결론.</strong> 인간 개선의 지금 단계에서 주로 겨냥할 목표는 개인 소유 체제를 뒤엎는 것이 아니라 개선하고, 모두가 그 혜택에 온전히 참여하게 하는 것이다(II.1.25).</li>
+</ol>
+<p>1번의 셋째 문장(II.1.3)의 단서가 뒤의 비교 검토 전체를 가능하게 한다. 분배가 순전히 자의적이라면 공산주의와 사유재산을 결과로 견줄 이유가 없다.</p>
+<h2 id="s1">§1 생산과 분배 (II.1.1–4, Ashley 199–201면 · 초판 239–241면)<a class="hx" href="#s1" aria-label="‘§1 생산과 분배 (II.1.1–4, Ashley 199–201면 · 초판 239–241면)’ 절로 바로 가는 링크">#</a></h2>
+<h3>생산 (II.1.1, Ashley 199–200면 · 초판 239–240면)</h3>
+<blockquote>
+<p>The laws and conditions of the Production of wealth partake of the character of physical truths. There is nothing optional or arbitrary in them. … We cannot, indeed, foresee to what extent the modes of production may be altered, or the productiveness of labour increased, by future extensions of our knowledge of the laws of nature, suggesting new processes of industry of which we have at present no conception. But howsoever we may succeed in making for ourselves more space within the limits set by the constitution of things, we know that there must be limits. We cannot alter the ultimate properties either of matter or mind, but can only employ those properties more or less successfully, to bring about the events in which we are interested.</p>
+</blockquote>
+<p><strong>옮김.</strong> 부의 생산의 법칙과 조건은 물리적 진리의 성격을 띤다. 거기에는 마음대로 고르거나 정할 것이 없다. … 우리가 지금은 상상도 못 하는 새 산업 공정을 자연법칙에 대한 지식이 넓어지면서 찾아내 생산 방식이 얼마나 바뀌고 노동의 생산성이 얼마나 오를지는 미리 내다볼 수 없다. 그러나 사물의 구성이 정한 한계 안에서 우리가 공간을 얼마나 넓히든, 한계가 있어야 한다는 것은 안다. 우리는 물질이나 정신의 궁극적 속성을 바꿀 수 없고, 다만 그 속성을 우리가 바라는 일을 일으키는 데 더 잘 혹은 덜 잘 쓸 수 있을 뿐이다.</p>
+<p><strong>풀이.</strong> 「물리적 진리」는 기술 불변을 뜻하지 않는다. 같은 단락이 지식의 확장으로 생산 방식이 바뀔 것을 인정한다. 바꿀 수 없는 것은 물질과 정신의 궁극적 속성이고, 그 안에서 생산 방식과 생산성은 지식에 따라 바뀐다. 앞부분의 「Whether they like it or not」 세 문장(축적의 한계, 경작 방법이 개선되지 않는 한 같은 땅에서 노동을 두 배로 해도 식량이 두 배가 되지 않는다, 비생산적 지출은 「pro tanto」(그만큼) 공동체를 가난하게 하는 경향이 있다)은 1권의 결론(자본·수확 체감·생산적 소비)을 요약한다. 끝의 두 문장은 3판(1852)에서 고친 것이다. 초판은 「those limits exist ; there are ultimate laws, which we did not make, which we cannot alter, and to which we can only conform」이었다(초판 240면, Ashley 각주 a1).</p>
+<h3>분배 (II.1.2, Ashley 200면 · 초판 240면)</h3>
+<blockquote>
+<p>It is not so with the Distribution of wealth. That is a matter of human institution solely. The things once there, mankind, individually or collectively, can do with them as they like. … Even what a person has produced by his individual toil, unaided by any one, he cannot keep, unless by the permission of society. … The distribution of wealth, therefore, depends on the laws and customs of society. The rules by which it is determined are what the opinions and feelings of the ruling portion of the community make them, and are very different in different ages and countries; and might be still more different, if mankind so chose.</p>
+</blockquote>
+<p><strong>옮김.</strong> 부의 분배는 그렇지 않다. 그것은 오로지 인간 제도의 문제다. 일단 물건이 생기면 사람들은 개인으로든 집단으로든 그것을 마음대로 할 수 있다. … 누구의 도움도 없이 혼자 애써 만든 것조차 사회의 허락 없이는 지킬 수 없다. … 그러므로 부의 분배는 사회의 법과 관습에 달려 있다. 분배를 정하는 규칙은 공동체의 지배적 부분의 의견과 감정이 만드는 대로이고, 시대와 나라마다 매우 다르며, 사람들이 그렇게 고르기만 하면 더욱 다를 수도 있다.</p>
+<p><strong>풀이.</strong> 소유는 사회가 강제력으로 지켜 주어야 유지된다. 사회가 가만히 있기만 해도 다른 사람이 빼앗을 것이므로 사회가 「en masse」로 개입하거나 사람을 고용해 지켜야 한다. 분배가 「법과 관습」의 문제라는 말은 그 규칙을 정하는 쪽의 문제라는 말이다. 밀은 그 쪽을 「공동체의 지배적 부분」이라고 부를 뿐 법원이나 입법자를 따로 들지 않는다. 초판과 7판 사이에 이 단락에서 세 군데가 바뀌었다. 「the general consent of society」→「the consent of society, or rather of those who dispose of its active force」, 「unless it is the will of society that he should」→「unless by the permission of society」(이 둘은 3판, Ashley 각주 a2), 그리고 「the opinions and feelings of the community」→「… of the ruling portion of the community」(Ashley 각주 없음, 초판 240면 대조). 첫째와 셋째는 「사회 전체의 합의」에서 「실제로 힘을 쥔 쪽」으로 주어를 옮겼고, 둘째는 사회의 「의지」를 사회의 「허락」으로 바꾸었다.</p>
+<h3>결과는 자의적이지 않다 (II.1.3, Ashley 200–201면 · 초판 240–241면)</h3>
+<blockquote>
+<p>The opinions and feelings of mankind, doubtless, are not a matter of chance. They are consequences of the fundamental laws of human nature, combined with the existing state of knowledge and experience, and the existing condition of social institutions and intellectual and moral culture. But the laws of the generation of human opinions are not within our present subject. … We have here to consider, not the causes, but the consequences, of the rules according to which wealth may be distributed. Those, at least, are as little arbitrary, and have as much the character of physical laws, as the laws of production. Human beings can control their own acts, but not the consequences of their acts either to themselves or to others. Society can subject the distribution of wealth to whatever rules it thinks best: but what practical results will flow from the operation of those rules must be discovered, like any other physical or mental truths, by observation and reasoning.</p>
+</blockquote>
+<p><strong>옮김.</strong> 사람들의 의견과 감정은 물론 우연의 산물이 아니다. 그것은 인간 본성의 기본 법칙이 그때의 지식·경험 수준, 그때의 사회 제도와 지적·도덕적 교양 상태와 결합해 낳은 결과다. 그러나 인간 의견이 생겨나는 법칙은 지금의 주제가 아니다. … 여기서 살필 것은 부를 분배하는 규칙의 원인이 아니라 결과다. 적어도 그 결과는 생산의 법칙만큼이나 자의적이지 않고 물리 법칙의 성격을 띤다. 사람은 자기 행위는 통제할 수 있지만 그 행위가 자기나 남에게 미치는 결과는 통제할 수 없다. 사회는 부의 분배를 무엇이든 가장 좋다고 생각하는 규칙에 따르게 할 수 있다. 그러나 그 규칙이 작동해 어떤 실제 결과가 나올지는 다른 물리적·정신적 진리처럼 관찰과 추론으로 발견해야 한다.</p>
+<p><strong>풀이.</strong> 이 단락이 「생산 대 분배」 구분의 나머지 반쪽이다. 구분은 <strong>원인</strong> 쪽에 걸려 있다(누가 무엇을 근거로 규칙을 정하는가). <strong>결과</strong> 쪽에서는 분배도 생산과 같은 지위에 선다. 그래서 2권의 나머지(임금·이윤·지대·소작 제도 비교)가 경제학의 대상이 된다. 초판(240–241면)에도 「Those, at least, are as little arbitrary, and have as much the character of physical laws, as the laws of production」는 그대로 있다. 다른 표현은 달랐다. 의견의 원인이 「the constitution of the planet which we inhabit, modified by local or special peculiarities」였고, 통제 못 하는 결과가 「even on their own minds」였으며, 마지막 문장은 「what practical results shall flow from the operation of those rules, society cannot choose, but must be content to learn」였다. Ashley 판 각주는 이 단락의 변경을 표시하지 않는다.</p>
+<h3>장의 주제 (II.1.4, Ashley 201면 · 초판 241면)</h3>
+<blockquote>
+<p>Among these, our attention is first claimed by that primary and fundamental institution, on which, unless in some exceptional and very limited cases, the economical arrangements of society have always rested, though in its secondary features it has varied, and is liable to vary. I mean, of course, the institution of individual property.</p>
+</blockquote>
+<p><strong>옮김.</strong> 그 가운데 먼저 주의를 끄는 것은, 몇몇 예외적이고 아주 제한된 경우를 빼면 사회의 경제적 짜임이 늘 그 위에 서 있었던 저 일차적이고 근본적인 제도다. 부차적 특징에서는 달라져 왔고 달라질 수 있지만 말이다. 물론 개인 소유 제도를 말한다.</p>
+<h2 id="s2">§2 질문을 세우기 (II.1.5–9, Ashley 201–204면 · 초판 241–243면)<a class="hx" href="#s2" aria-label="‘§2 질문을 세우기 (II.1.5–9, Ashley 201–204면 · 초판 241–243면)’ 절로 바로 가는 링크">#</a></h2>
+<h3>법정은 법보다 먼저다 (II.1.5, Ashley 201면 · 초판 241–242면)</h3>
+<blockquote>
+<p>Private property, as an institution, did not owe its origin to any of those considerations of utility, which plead for the maintenance of it when established. Enough is known of rude ages, both from history and from analogous states of society in our own time, to show that tribunals (which always precede laws) were originally established, not to determine rights, but to repress violence and terminate quarrels. With this object chiefly in view, they naturally enough gave legal effect to first occupancy, by treating as the aggressor the person who first commenced violence, by turning, or attempting to turn, another out of possession.</p>
+</blockquote>
+<p><strong>옮김.</strong> 사유재산 제도는 일단 생긴 뒤 그것을 유지하자고 호소하는 효용의 고려에서 비롯하지 않았다. 역사와 오늘날의 비슷한 사회 상태에서 알 수 있는 만큼만 보아도, 법정(언제나 법보다 먼저다)은 본디 권리를 정하려고가 아니라 폭력을 억누르고 다툼을 끝내려고 세워졌다. 이 목적을 주로 염두에 두었으니 법정은 자연스럽게 선점에 법적 효력을 주었다. 남을 점유에서 쫓아내거나 쫓아내려 하며 먼저 폭력을 쓴 사람을 공격자로 다룬 것이다.</p>
+<p><strong>풀이.</strong> 재산의 <strong>기원</strong>(분쟁 종결, 점유 보호)과 <strong>정당화</strong>(효용)를 가른다. 「법정은 언제나 법보다 먼저다」라는 괄호는 재판이 규칙 형성에 앞선다는 관찰이다. 초판은 「which plead so strongly for the maintenance of it」이었다(초판 241면). 「so strongly」가 빠진 시점은 확인하지 않았다(Ashley 각주 없음).</p>
+<h3>백지의 식민자 (II.1.6–7, Ashley 201–202면 · 초판 242–243면)</h3>
+<blockquote>
+<p>We may suppose a community unhampered by any previous possession; a body of colonists, occupying for the first time an uninhabited country; bringing nothing with them but what belonged to them in common, and having a clear field for the adoption of the institutions and polity which they judged most expedient; required, therefore, to choose whether they would conduct the work of production on the principle of individual property, or on some system of common ownership and collective agency.</p>
+</blockquote>
+<p><strong>옮김.</strong> 이전의 점유에 전혀 얽매이지 않은 공동체를 가정할 수 있다. 사람이 살지 않던 땅을 처음 차지하는 식민자 무리가, 공동으로 가진 것 말고는 아무것도 가져오지 않고 가장 적절하다고 판단하는 제도와 정체를 채택할 백지를 앞에 두고, 생산을 개인 소유 원리로 할지 어떤 공동 소유·집단 행동 체계로 할지 골라야 하는 처지라고 하자.</p>
+<p><strong>풀이.</strong> 실제 유럽의 재산 질서는 정복과 폭력에서 시작했으므로 비교 대상으로 삼지 않는다(II.1.16). 사유재산을 택한다면 출발점의 불평등이 없고, 토지와 도구를 공정하게 나누며, 덜 강건한 사람에게 보상까지 하는 상태를 가정한다(II.1.7). 백지 상태에서 제도를 고르게 하는 사고 실험이라는 점에서 뒤의 사회계약론적 정의론의 원초적 상황과 구조가 닮았다. 다만 밀은 그 선택을 결과(행복·자유)의 비교로 하려 한다.</p>
+<h3>두 부류의 비판자 (II.1.8–9, Ashley 202–204면)</h3>
+<blockquote>
+<p>The assailants of the principle of individual property may be divided into two classes: those whose scheme implies absolute equality in the distribution of the physical means of life and enjoyment, and those who admit inequality, but grounded on some principle, or supposed principle, of justice or general expediency, and not, like so many of the existing social inequalities, dependent on accident alone.</p>
+</blockquote>
+<p><strong>옮김.</strong> 개인 소유 원리를 공격하는 사람들은 두 부류로 나눌 수 있다. 생활과 향유의 물질적 수단을 절대적으로 평등하게 나누자는 쪽과, 불평등을 인정하되 지금의 많은 사회적 불평등처럼 우연에만 기대지 않고 정의나 일반적 편의의 어떤 원리(또는 원리라고 여기는 것)에 근거하게 하자는 쪽이다(II.1.9).</p>
+<p><strong>풀이.</strong> 첫째 부류의 대표로 오언과 그 추종자, 루이 블랑, 카베를 들고 이를 「공산주의」라 부른다. 둘째 부류가 생시몽주의·푸리에주의다. 이 단락은 2판(1849)에서 들어왔다. 초판에는 그 자리에 오언주의·공산주의·생시몽주의를 짧게 소개하는 문장이 있었다(Ashley 각주 a4). II.1.8 에는 Ashley 가 「[1848]」을 넣어 「지금 같은 시대」가 1848년임을 표시한다.</p>
+<h2 id="s3">§3 공산주의 검토 (II.1.10–18, Ashley 204–211면)<a class="hx" href="#s3" aria-label="‘§3 공산주의 검토 (II.1.10–18, Ashley 204–211면)’ 절로 바로 가는 링크">#</a></h2>
+<p>§3 전체는 3판(1852)에서 2판(1849)의 대목 일부를 살려 다시 썼다(Ashley 각주 a5, 원래 본문은 Ashley 판 부록 K). 초판에서는 §3(244–250면)의 논변을 §4 첫 문장이 「These arguments, to my mind conclusive against Communism」이라고 정리했다(초판 250면).</p>
+<h3>반론마다 (II.1.10–15, Ashley 204–208면)</h3>
+<blockquote>
+<p>But how small a part of all the labour performed in England, from the lowest-paid to the highest, is done by persons working for their own benefit. From the Irish reaper or hodman to the chief justice or the minister of state, nearly all the work of society is remunerated by day wages or fixed salaries.</p>
+</blockquote>
+<p><strong>옮김.</strong> 그러나 가장 적게 받는 사람부터 가장 많이 받는 사람까지 영국에서 행해지는 모든 노동 가운데 자기 이익을 위해 일하는 사람이 하는 몫은 얼마나 작은가. 아일랜드인 추수꾼이나 벽돌 나르는 인부부터 수석재판관이나 국무대신까지, 사회의 일은 거의 모두 일당이나 정해진 봉급으로 보수를 받는다(II.1.11).</p>
+<p><strong>풀이.</strong> 「모두가 자기 몫의 일을 피하려 할 것」이라는 반론에 대한 답이다. 그 어려움은 이미 지금 체제에도 있다는 것이다. 밀은 반론을 하나씩 받는다. 노력의 유인(II.1.11–12), 인구 증가(II.1.13. 공산주의야말로 여론이 「이기적 무절제」에 가장 강하게 반대할 체제라고 답한다), 노동 배분의 공정성(II.1.14. 「더 실제적인 어려움」으로 인정한다), 그리고 이런 어려움은 「실재하지만 반드시 넘을 수 없는 것은 아니다」(II.1.15).</p>
+<h3>저울 위의 먼지 (II.1.16, Ashley 208–209면)</h3>
+<blockquote>
+<p>If, therefore, the choice were to be made between Communism with all its chances, and the present [1852] state of society with all its sufferings and injustices; if the institution of private property necessarily carried with it as a consequence, that the produce of labour should be apportioned as we now see it, almost in an inverse ratio to the labour … if this or Communism were the alternative, all the difficulties, great or small, of Communism would be but as dust in the balance. But to make the comparison applicable, we must compare Communism at its best, with the régime of individual property, not as it is, but as it might be made. The principle of private property has never yet had a fair trial in any country</p>
+</blockquote>
+<p><strong>옮김.</strong> 그러므로 온갖 가능성을 지닌 공산주의와 온갖 고통과 불의를 지닌 현재[1852]의 사회 상태 가운데 하나를 골라야 한다면, 그리고 사유재산 제도가 지금 보듯 노동 생산물을 노동에 거의 반비례하게 나누는 결과를 필연적으로 뒤따르게 한다면 … 이것과 공산주의 가운데 하나를 골라야 한다면, 공산주의의 어려움은 크든 작든 저울 위의 먼지에 지나지 않을 것이다. 그러나 비교가 맞으려면 최선의 공산주의를, 지금 있는 그대로가 아니라 될 수 있는 모습의 개인 소유 체제와 비교해야 한다. 사유재산 원리는 아직 어느 나라에서도 공정한 시험을 받아 본 적이 없다.</p>
+<p><strong>풀이.</strong> 밀의 비교 원칙은 「최선 대 최선」이다. 현실의 사유재산과 이상의 공산주의를 견주는 것도, 그 반대도 틀린 비교라는 것이다. 「사유재산 원리는 공정한 시험을 받아 본 적이 없다」 이하 단락 후반(정복에서 시작한 재산 분배, 재산이 되어서는 안 될 것을 재산으로 만든 법, 부의 집중을 부추긴 입법)은 초판 §5(253면)에도 거의 같게 있다. 「저울 위의 먼지」 대비는 초판에 없다(초판 글자층 검색).</p>
+<h3>판단 기준 — 자유 (II.1.17–18, Ashley 209–211면)</h3>
+<blockquote>
+<p>If a conjecture may be hazarded, the decision will probably depend mainly on one consideration, viz. which of the two systems is consistent with the greatest amount of human liberty and spontaneity. … The perfection both of social arrangements and of practical morality would be, to secure to all persons complete independence and freedom of action, subject to no restriction but that of not doing injury to others</p>
+</blockquote>
+<p><strong>옮김.</strong> 추측을 해 본다면, 결정은 아마 주로 한 가지 고려, 곧 두 체제 가운데 어느 쪽이 인간의 자유와 자발성을 가장 크게 허용하는가에 달려 있을 것이다. … 사회 제도와 실천 도덕이 함께 완성된 상태란 모든 사람에게, 남에게 해를 끼치지 않는 것 말고는 아무 제약도 받지 않는 완전한 독립과 행동의 자유를 보장하는 것이다(II.1.18).</p>
+<p><strong>풀이.</strong> 『자유론』(1859)의 위해 원칙(남에게 해를 끼치는 경우에만 자유를 제한할 수 있다)과 같은 문장이 『원리』 §3 안에 있다. 「subject to no restriction but that of not doing injury to others」는 초판 §3(248면)에 이미 있다. 초판의 앞부분은 「The perfection of social arrangements」였고, 7판은 「both of」와 「and of practical morality」를 더했다. 늘어난 문장이 어느 판에서 들어왔는지는 확인하지 않았다. II.1.17은 사유재산의 본질을 「자기 노동과 절제의 결실」 보장으로 두고, 자기 공로나 노력 없이 전해 받은 남의 노동·절제의 결실을 보장하는 것은 「본질이 아니라 부수적 결과」이고, 그것이 어느 높이에 이르면 사유재산을 정당하게 하는 목적과 부딪친다고 적는다. 그래서 제도를 판단하려면 보수와 노력의 비례라는 원칙에 어긋나게 작동하는 것을 모두 바로잡았다고 가정해야 한다고 한다. 그리고 보편 교육과 인구 제한이 전제되면 사회주의 문제는 「미래가 정할, 두 제도의 상대적 장점을 견주는 문제일 뿐(a mere question of comparative advantages, which futurity must determine)」이라고 한다.</p>
+<h2 id="s4">§4 비공산주의적 사회주의와 결론 (II.1.19–25, Ashley 211–217면)<a class="hx" href="#s4" aria-label="‘§4 비공산주의적 사회주의와 결론 (II.1.19–25, Ashley 211–217면)’ 절로 바로 가는 링크">#</a></h2>
+<blockquote>
+<p>It is for experience to determine how far or how soon any one or more of the possible systems of community of property will be fitted to substitute itself for the "organization of industry" based on private ownership of land and capital. In the meantime we may, without attempting to limit the ultimate capabilities of human nature, affirm, that the political economist, for a considerable time to come, will be chiefly concerned with the conditions of existence and progress belonging to a society founded on private property and individual competition; and that the object to be principally aimed at, in the present stage of human improvement, is not the subversion of the system of individual property, but the improvement of it, and the full participation of every member of the community in its benefits.</p>
+</blockquote>
+<p><strong>옮김.</strong> 공동 소유의 여러 가능한 체계 가운데 어느 하나 또는 여럿이 토지와 자본의 사적 소유에 기초한 「산업 조직」을 얼마나, 또 얼마나 빨리 대신할 만해질지는 경험이 정할 일이다. 그동안 우리는 인간 본성의 궁극적 능력에 한계를 긋지 않으면서도, 정치경제학자는 상당 기간 주로 사유재산과 개인 경쟁에 기초한 사회의 존립과 진보 조건을 다룰 것이고, 인간 개선의 지금 단계에서 주로 겨냥할 목표는 개인 소유 체제를 뒤엎는 것이 아니라 그것을 개선하고 공동체의 모든 구성원이 그 혜택에 온전히 참여하게 하는 것이라고 단언할 수 있다(II.1.25, Ashley 216–217면).</p>
+<p><strong>풀이.</strong> §4는 생시몽주의(능력에 따른 불평등 분배, 지도부의 배정 — II.1.21)와 푸리에주의(약 2,000명 결사, 최저 생계 보장 뒤 노동·자본·재능에 미리 정한 비율로 분배 — II.1.22)를 소개한다. 푸리에주의 서술은 2판(1849)에서 들어왔다(Ashley 각주 a9). 결론 바로 앞의 두 문장은, 각 형태의 사회주의는 「시험해 볼 기회(opportunity of trial)」를 가질 자격이 있고, 시험하는 사람들 말고는 누구에게도 인적·금전적 위험을 지우지 않고 적당한 규모(moderate scale)로 시험할 수 있다고 적는다(Ashley 216면). 「뒤엎지 말고 개선하자」는 결론은 초판 §5 첫머리에도 있다(「It is not the subversion of the system of individual property that should be aimed at ; but the improvement of it, and the participation of every member of the community in its benefits」, 초판 252–253면). 7판은 「full」을 더하고 「in the present stage of human improvement」로 시기를 한정했다.</p>
+<h2 id="myths">통념 대 원문<a class="hx" href="#myths" aria-label="‘통념 대 원문’ 절로 바로 가는 링크">#</a></h2>
+<p>판정 기호: ✅ 원문과 맞다 · ⚠️ 일부만 맞거나 원문의 한정이 빠졌다 · ❌ 원문과 반대이거나 원문에 근거가 없다 · ❓ 이 면의 자료로는 판정하지 않는다. 「판」 칸은 같은 대목이 초판(1848)에 어떻게 있는지를 적는다.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>번호</th>
+<th>통념</th>
+<th>원문 (위치)</th>
+<th>판</th>
+<th>판정</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>밀은 분배를 사회가 마음대로 정할 수 있는 자의적 영역으로 보았다</td>
+<td>「Those, at least, are as little arbitrary, and have as much the character of physical laws, as the laws of production.」 — 「those」는 분배 규칙의 결과(II.1.3, Ashley 200–201면)</td>
+<td>초판 241면에 같은 문장</td>
+<td>⚠️ 규칙의 선택은 사회의 일이지만 규칙의 결과는 자의적이지 않다는 단서가 같은 절에 있다</td>
+</tr>
+<tr>
+<td>2</td>
+<td>밀은 생산의 법칙을 기술과 무관한 고정 법칙으로 보았다</td>
+<td>「We cannot, indeed, foresee to what extent the modes of production may be altered, or the productiveness of labour increased, by future extensions of our knowledge of the laws of nature」(II.1.1, Ashley 199면)</td>
+<td>초판 240면에도 「the modes of production may be altered, or its powers increased」</td>
+<td>⚠️ 바꿀 수 없다고 한 것은 물질·정신의 궁극적 속성(초판: 「ultimate laws, which we did not make, which we cannot alter」)과 거기서 오는 한계이고, 생산 방식과 생산성은 지식에 따라 바뀐다고 인정한다</td>
+</tr>
+<tr>
+<td>3</td>
+<td>밀은 분배 규칙을 「공동체의 의견과 감정」이 만든다고 했다</td>
+<td>7판: 「the opinions and feelings of the ruling portion of the community」(II.1.2, Ashley 200면)</td>
+<td>초판 240면: 「the opinions and feelings of the community」. Ashley 각주 없음</td>
+<td>⚠️ 초판 문장이다. 7판은 「지배적 부분」으로 고쳤다. 바뀐 판은 확인하지 않았다(2–6판은 대조하지 않았다)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>밀은 (만년에) 사회주의자였다 / 공산주의에 반대했다</td>
+<td>초판: 「These arguments, to my mind conclusive against Communism」(초판 250면). 7판: 두 대안뿐이고 지금의 분배가 사유재산의 필연적 결과라면, 공산주의의 어려움은 현재 사회의 불의에 비해 「dust in the balance」, 다만 「최선 대 최선」으로 비교해야 한다(II.1.16, Ashley 208면, Ashley 표시 [1852]). 각 사회주의는 「opportunity of trial」의 자격이 있다(II.1.25)</td>
+<td>1848 ↔ 3판(1852) 이후</td>
+<td>⚠️ 판마다 평가가 다르다. 두 판에 공통인 것은 「사유재산 체제를 뒤엎지 말고 개선하자」는 결론이다(초판 252–253면 · Ashley 217면). 7판은 이 결론을 「인간 개선의 지금 단계」로 한정한다</td>
+</tr>
+<tr>
+<td>5</td>
+<td>사유재산은 효용 때문에 생겼다</td>
+<td>「Private property, as an institution, did not owe its origin to any of those considerations of utility, which plead for the maintenance of it when established.」 법정이 폭력을 억누르려고 선점에 법적 효력을 주었다(II.1.5, Ashley 201면)</td>
+<td>초판 241면(「plead so strongly」)</td>
+<td>❌ 원문은 기원과 정당화를 나눈다. 제도를 유지하자고 호소하는 효용의 고려는 기원이 아니고, 기원은 폭력을 억누르고 다툼을 끝내려던 법정의 실무다. 평화 유지라는 실용적 동기까지 배제하는 문장은 아니다</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="editions">판 차이 — 1848 초판과 7판(Ashley 1909)<a class="hx" href="#editions" aria-label="‘판 차이 — 1848 초판과 7판(Ashley 1909)’ 절로 바로 가는 링크">#</a></h2>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>대목</th>
+<th>초판 1848 (1권)</th>
+<th>7판 (Ashley 1909)</th>
+<th>Ashley 각주</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>생산 법칙 끝 (II.1.1)</td>
+<td>「those limits exist ; there are ultimate laws, which we did not make, which we cannot alter, and to which we can only conform」(240면)</td>
+<td>「we know that there must be limits. We cannot alter the ultimate properties either of matter or mind …」(200면)</td>
+<td>a1: 3판(1852)</td>
+</tr>
+<tr>
+<td>생산성 (II.1.1)</td>
+<td>「or its powers increased」(240면)</td>
+<td>「or the productiveness of labour increased」(199면)</td>
+<td>없음</td>
+</tr>
+<tr>
+<td>동의의 주체 (II.1.2)</td>
+<td>「by the general consent of society」, 「unless it is the will of society that he should」(240면)</td>
+<td>「by the consent of society, or rather of those who dispose of its active force」, 「unless by the permission of society」(200면)</td>
+<td>a2: 3판</td>
+</tr>
+<tr>
+<td>규칙을 만드는 의견 (II.1.2)</td>
+<td>「the opinions and feelings of the community」(240면)</td>
+<td>「… of the ruling portion of the community」(200면)</td>
+<td>없음</td>
+</tr>
+<tr>
+<td>의견의 원인 (II.1.3)</td>
+<td>「the fundamental laws of human nature, and of the constitution of the planet which we inhabit, modified by local or special peculiarities」(240–241면)</td>
+<td>「the fundamental laws of human nature, combined with the existing state of knowledge and experience, and the existing condition of social institutions and intellectual and moral culture」(200면)</td>
+<td>없음</td>
+</tr>
+<tr>
+<td>결과의 범위 (II.1.3)</td>
+<td>「not the consequences of their acts, even on their own minds」(241면)</td>
+<td>「not the consequences of their acts either to themselves or to others」(201면)</td>
+<td>없음</td>
+</tr>
+<tr>
+<td>결과를 아는 법 (II.1.3)</td>
+<td>「society cannot choose, but must be content to learn」(241면)</td>
+<td>「must be discovered, like any other physical or mental truths, by observation and reasoning」(201면)</td>
+<td>없음</td>
+</tr>
+<tr>
+<td>효용 (II.1.5)</td>
+<td>「which plead so strongly for the maintenance of it」(241면)</td>
+<td>「which plead for the maintenance of it」(201면)</td>
+<td>없음</td>
+</tr>
+<tr>
+<td>절 구성</td>
+<td>§1–§5: 서론 239, 질문 241, 공산주의 244, 생시몽주의 250, 「not subversion, but improvement」 252(목차)</td>
+<td>§1–§4(푸리에주의 포함)</td>
+<td>a5·a9: §3 3판 개고, 푸리에주의 2판 추가</td>
+</tr>
+<tr>
+<td>공산주의 평가</td>
+<td>「conclusive against Communism」(250면)</td>
+<td>「dust in the balance」(208면), 「opportunity of trial」(216면)</td>
+<td>a5</td>
+</tr>
+<tr>
+<td>결론</td>
+<td>「It is not the subversion … that should be aimed at ; but the improvement of it, and the participation of every member …」(252–253면)</td>
+<td>「the object to be principally aimed at, in the present stage of human improvement, is not the subversion …, but the improvement of it, and the full participation of every member …」(217면)</td>
+<td>a10: 끝 단락의 뒷부분은 3판(1852) 문언, 2판(1849) 문언은 각주에 전사</td>
+</tr>
+</tbody>
+</table></div>
+<p>「Ashley 각주」 칸이 「없음」인 줄은 Ashley 판이 표시하지 않은 변경이다. Internet Archive 의 Rutgers 사본 항목 설명이 인용한 편자 서문은 「notes of all the significant changes or additions made by Mill in the course of the six editions revised by himself」라고 하지만(서문 자체는 이 면에서 읽지 않았다), §1–2의 표현 변경 몇 곳은 빠졌다. 각 변경이 2–6판 가운데 어느 판에서 들어왔는지는 중간 판을 대조하지 않아 모른다. 대조는 초판 239–241면의 전 문장과 그에 대응하는 7판 문장, 그 밖은 위 표의 문장과 절 머리만 했다.</p>
+<h2 id="later">수치에 대하여<a class="hx" href="#later" aria-label="‘수치에 대하여’ 절로 바로 가는 링크">#</a></h2>
+<p>이 장은 제도의 원리와 비교 기준을 논하는 규범적 논증이라 원문과 직접 맞닿는 측정이 없다. 다만 밀 자신이 분배 규칙의 결과는 「관찰과 추론으로 발견해야 한다」고 했으므로, 재산·상속 제도의 효과를 잰 뒤의 연구는 이 장의 방법론적 요구에 대한 응답으로 읽을 수 있다. 그런 연구는 이 면에서 다루지 않는다.</p>
+<h2 id="related">같은 사이트의 면<a class="hx" href="#related" aria-label="‘같은 사이트의 면’ 절로 바로 가는 링크">#</a></h2>
+<ul>
+<li><a href="malthus.html">맬서스 『인구론』 1798 1–2장 — 두 비율</a></li>
+<li><a href="ricardo.html">리카도 『원리』 7장 — 외국무역</a></li>
+<li><a href="marx.html">마르크스 『자본』 1권 1장 1절 — 상품</a></li>
+<li><a href="method.html">판을 정한 방법</a></li>
+</ul>
+<h2 id="sources">출처<a class="hx" href="#sources" aria-label="‘출처’ 절로 바로 가는 링크">#</a></h2>
+<p><strong>원문</strong>
+- John Stuart Mill, <em>Principles of Political Economy, with some of their Applications to Social Philosophy</em>, ed. W. J. Ashley, London: Longmans, Green, and Co., 1909(7판 본문). Library of Economics and Liberty(Econlib, Liberty Fund) 전자판 2권 1장 — <a href="https://www.econlib.org/library/Mill/mlP.html?chapter_num=17">https://www.econlib.org/library/Mill/mlP.html?chapter_num=17</a> . Econlib 서지 칸: 「The text of this edition is in the public domain.」 이 면은 본문과 Ashley 각주만 옮겼다.
+- 같은 판 1909 초쇄. Rutgers University Libraries 소장본 스캔, Internet Archive — <a href="https://archive.org/details/principlesofpol00mill">https://archive.org/details/principlesofpol00mill</a> . 전자판이 이 판 그대로인지 확인하고 Ashley 면수를 정했다.
+- John Stuart Mill, <em>Principles of Political Economy</em>, vol. 1, London: John W. Parker, 1848(초판). 바이에른 주립도서관 소장본 스캔, Internet Archive — <a href="https://archive.org/details/bub_gb_rB5SAAAAcAAJ">https://archive.org/details/bub_gb_rB5SAAAAcAAJ</a> . 239–241면은 전 문장, 그 밖은 표의 문장과 절 머리를 대조했다.</p>
+<p><strong>대조하지 않은 것</strong>
+- 2–6판(1849–1865)의 문언 — 「Ashley 각주 없음」 변경이 들어온 판.
+- 2–6판의 §3 원문 — II.1.18 문장 앞부분에 「both of」와 「and of practical morality」가 들어온 판.
+- Ashley 편자 서문(「significant changes」의 범위).
+- Ashley 판 부록 K(초판 §3 원문 전재)와 초판 244–250면의 일치 여부.</p><a class="totoc" href="#toc" aria-label="이 면의 절 목록으로">↑ 목차</a></div><nav class="pn"><a rel="prev" href="ricardo.html"><small>앞 면</small>외국 무역 — 데이비드 리카도</a><a rel="next" href="marx.html"><small>다음 면</small>상품 — 카를 마르크스</a></nav></main>
+<footer>원전으로 읽는 경제사상사 · 판 1.0 · 생성 2026-12-04 · <a href="https://github.com/BowonKwon/Economic-Classics-Original">GitHub</a> · 공개 자료 허브 <a href="https://bowonkwon.github.io/">bowonkwon.github.io</a></footer>
+<script>(function(){var k="eco-theme",r=document.documentElement,b=document.getElementById("theme");function ap(v){if(v)r.setAttribute("data-theme",v);else r.removeAttribute("data-theme");if(b)b.textContent=v==="dark"?"\u263E":v==="light"?"\u2600":"\u25D1"}var cur="";try{cur=localStorage.getItem(k)||""}catch(e){}ap(cur);if(b)b.addEventListener("click",function(){cur=cur===""?"light":cur==="light"?"dark":"";try{if(cur)localStorage.setItem(k,cur);else localStorage.removeItem(k)}catch(e){}ap(cur)})})();
+(function(){var f=document.querySelector(".vf");if(!f)return;f.hidden=false;var rows=document.querySelectorAll("#mt tbody tr");f.addEventListener("click",function(e){var t=e.target.closest("button");if(!t)return;var v=t.getAttribute("data-v");f.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===t?"true":"false")});rows.forEach(function(r){r.hidden=!!v&&r.getAttribute("data-v")!==v})})})();(function(){var d=document,r=d.documentElement,h=d.querySelector("header"),SF=900,m=SF&&window.matchMedia?matchMedia("(min-width:"+SF+"px)"):null;r.classList.add("navjs");function gap(){var on=h&&m&&m.matches&&window.CSS&&CSS.supports&&CSS.supports("overflow-x","clip");r.style.setProperty("--hh",on?(h.offsetHeight+12)+"px":".9rem")}gap();addEventListener("resize",gap);addEventListener("load",gap);var c=d.querySelector("nav.toc"),p=d.querySelector(".totoc");function pill(){p.classList.toggle("show",c.getBoundingClientRect().bottom<0)}if(c&&p){addEventListener("scroll",pill,{passive:true});addEventListener("resize",pill);pill()}var hl=d.querySelector("header a.lang,header .lang a");if(h&&hl){var fl=d.createElement("a");fl.className="tolang";fl.href=hl.getAttribute("href");fl.textContent=hl.textContent;d.body.appendChild(fl);function lp(){var off=h.getBoundingClientRect().bottom<0;fl.classList.toggle("show",off);r.style.setProperty("--tocw",p&&p.classList.contains("show")?(p.offsetWidth+8)+"px":"0px")}addEventListener("scroll",lp,{passive:true});addEventListener("resize",lp);lp()}var ls=d.querySelectorAll("header a.lang,header .lang a,a.tolang");for(var i=0;i<ls.length;i++)(function(l){l.addEventListener("click",function(){if(location.hash&&(l.getAttribute("href")||"").indexOf("http")!==0)l.href=l.href.split("#")[0]+location.hash})})(ls[i])})();</script></body></html>

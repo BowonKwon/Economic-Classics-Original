@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>라레테 — 마지막 욕구의 강도 (레옹 왈라스) — 원전으로 읽는 경제사상사</title><meta name="description" content="왈라스 『순수정치경제학 요론』 초판(1874)의 14·15·18강(효용 곡선·최대 만족·라레테)을 프랑스어 원문으로 읽고 4판(1900)과 대조해, 흔히 도는 통념 다섯 줄을 원문과 맞대 본다.">
+<script>(function(){var k="eco-theme";try{var q=new URLSearchParams(location.search).get("theme");if(q==="light"||q==="dark"){localStorage.setItem(k,q)}else if(q==="auto"){localStorage.removeItem(k)}var v=localStorage.getItem(k);if(v)document.documentElement.setAttribute("data-theme",v)}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8f7f3;--bg2:#efede6;--card:#ffffff;--line:#ddd9cf;--line2:#ebe7df;--fg:#1d1f24;--fg2:#565a63;--fg3:#7d818b;--accent:#285f86;--accent2:#9a5a2c;--mark:#1d1f24;--life:#c9d6e0;--grid:#e7e3da;--shadow:0 1px 2px rgba(30,32,40,.05),0 6px 18px rgba(30,32,40,.05);
+--display:"Noto Serif KR","Source Serif 4",Georgia,serif;--body:"Noto Sans KR",-apple-system,"Segoe UI","Apple SD Gothic Neo",Roboto,sans-serif;
+--math:"STIX Two Math","Cambria Math","Latin Modern Math","Noto Serif KR",Georgia,serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#7fb2d6;--accent2:#d39467;--mark:#ebe9e4;--life:#3b4c5a;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}
+*{box-sizing:border-box}html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font:16px/1.75 var(--body);background:var(--bg);color:var(--fg);overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:.55rem 1rem;display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap}
+header .brand{font-family:var(--display);font-weight:600;font-size:1.05rem;color:var(--fg)}
+header nav{display:flex;gap:.9rem;flex-wrap:wrap}header nav a{color:var(--fg2);font-size:.92rem;border-bottom:2px solid transparent}header nav a:hover{text-decoration:none;color:var(--fg)}header nav a.on{color:var(--fg);border-bottom-color:var(--accent2)}
+header .right{margin-left:auto;display:flex;gap:.6rem;align-items:center}
+header .hub{display:inline-flex;align-items:center;height:30px;padding:0 .8rem;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);font-size:.84rem;font-weight:600;white-space:nowrap}header .hub:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+header .lang{font-size:.88rem;color:var(--fg2);border:1px solid var(--line);border-radius:999px;padding:.15rem .7rem}header .lang:hover{text-decoration:none;color:var(--fg)}
+.theme{border:1px solid var(--line);background:transparent;color:var(--fg2);border-radius:999px;width:30px;height:30px;cursor:pointer;font-size:.9rem;line-height:1;padding:0}
+main{max-width:980px;margin:0 auto;padding:1.5rem 1rem 4rem;min-width:0}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.3;margin:.3rem 0 .6rem;text-wrap:balance}
+h2{font-family:var(--display);font-weight:600;font-size:1.25rem;line-height:1.35;margin:2.3rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--line);text-wrap:balance}
+h3{font-size:1.02rem;line-height:1.45;margin:1.6rem 0 .4rem}
+.eyebrow{color:var(--fg3);font-size:.86rem;margin:0}
+.hero{padding:.4rem 0 .4rem}.hero h1{font-size:clamp(1.8rem,4vw,2.5rem)}.lead{color:var(--fg2);font-size:1.06rem;max-width:68ch;margin:.2rem 0 .4rem}
+.meta{display:grid;grid-template-columns:max-content 1fr;gap:.15rem .9rem;font-size:.9rem;color:var(--fg2);margin:.3rem 0 .8rem;max-width:72ch}.meta dt{color:var(--fg3)}.meta dd{margin:0}
+.sum{border:1px solid var(--line);border-left:4px solid var(--accent2);border-radius:0 10px 10px 0;background:var(--card);padding:.7rem 1.1rem .75rem;margin:.6rem 0 1.2rem;max-width:76ch;box-shadow:var(--shadow)}
+.sum dl{margin:0}.sum dt{font-weight:700;font-size:.9rem;color:var(--fg);margin-top:.45rem}.sum dt:first-child{margin-top:0}.sum dd{margin:.05rem 0 0;line-height:1.65}
+:lang(ko) p,:lang(ko) li,:lang(ko) .lead,:lang(ko) blockquote,:lang(ko) figcaption,:lang(ko) .sum dd,:lang(ko) .meta dd{word-break:keep-all;overflow-wrap:anywhere}
+.prose p,.prose ul,.prose ol,.prose blockquote{max-width:72ch}.prose p{margin:.8rem 0}.prose ul,.prose ol{padding-left:1.3rem}.prose li{margin:.3rem 0}
+blockquote{border-left:4px solid var(--accent);background:var(--bg2);border-radius:0 10px 10px 0;padding:.75rem 1.1rem;margin:.8rem 0 1rem;font-family:var(--display);font-weight:400}blockquote p{margin:0}
+code{font-size:.88em;background:var(--bg2);border-radius:4px;padding:.05rem .3rem}
+.eq{font-family:var(--math)}p.eqblock{display:flex;align-items:baseline;gap:1rem;justify-content:space-between;max-width:52ch;margin:1rem 0 1rem 1.2rem;padding:.55rem 1rem;background:var(--bg2);border-radius:8px;font-size:1.08rem}p.eqblock .eqno{color:var(--fg3);font-size:.9rem;font-family:var(--body)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.6rem 0}th,td{border-bottom:1px solid var(--line2);padding:.42rem .6rem;text-align:left;vertical-align:top}
+thead th{color:var(--fg2);font-weight:600;font-size:.84rem;border-bottom:1px solid var(--line)}tbody tr:nth-child(even){background:color-mix(in srgb,var(--bg2) 55%,transparent)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td.v{white-space:nowrap}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 .3rem;margin:.6rem 0 1rem}.wrap table{margin:0}.wrap th,.wrap td{overflow-wrap:normal;word-break:normal;min-width:4.5em}:lang(ko) .wrap td{word-break:keep-all}
+.wrap td:first-child,.wrap th:first-child{min-width:0}
+figure{margin:1.2rem 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1rem .8rem;box-shadow:var(--shadow)}
+.chart{overflow-x:auto;-webkit-overflow-scrolling:touch}.chart svg{min-width:860px}
+svg{max-width:100%;height:auto;display:block}svg text{font-family:var(--body);fill:var(--fg2);font-size:13px}svg text.ttl{fill:var(--fg);font-size:15px;font-weight:700}svg text.axt{fill:var(--fg);font-size:13px;font-weight:600}svg text.lg{font-size:12.5px}
+svg .grid{stroke:var(--grid)}svg .ax{stroke:var(--line)}svg .life{fill:var(--life)}svg .mk-first{fill:var(--mark)}svg .mk-cmp{fill:var(--card);stroke:var(--mark);stroke-width:1.6}svg .mk-base{fill:var(--accent2)}
+svg g.m:hover .mk-first,svg g.m:hover .mk-base{stroke:var(--accent);stroke-width:2}svg g.m:hover .mk-cmp{stroke:var(--accent)}
+details{margin-top:.6rem}summary{cursor:pointer;color:var(--fg2);font-size:.88rem}
+.vf{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0 .2rem;font-size:.86rem;align-items:center}.vf span{color:var(--fg3);margin-right:.2rem}
+.vf button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:.15rem .7rem;cursor:pointer}.vf button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.pn{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:2.4rem;padding-top:1rem;font-size:.92rem}.pn a[rel=next]{margin-left:auto;text-align:right}.pn small{display:block;color:var(--fg3)}
+footer{border-top:1px solid var(--line);color:var(--fg3);font-size:.82rem;padding:1.2rem;text-align:center}
+@media(max-width:640px){header{gap:.6rem}header .right{gap:.5rem;margin-left:0}main{padding:1.2rem 1rem 4rem}p.eqblock{margin-left:0}.meta{grid-template-columns:1fr}.meta dt{margin-top:.25rem}}
+
+h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,.9rem)}
+@media(min-width:900px){body{overflow-x:clip}h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,3.9rem)}.sibs{top:var(--hh,3.9rem);max-height:calc(100vh - var(--hh,3.9rem) - .8rem)}}
+.hx{margin-left:.45rem;font-family:var(--body);font-size:.8em;font-weight:400;color:var(--fg3);opacity:0;transition:opacity .15s}.hx:hover{text-decoration:none;color:var(--accent)}
+h2:hover .hx,h3:hover .hx,.hx:focus-visible{opacity:1}@media(hover:none){.hx{opacity:.6}}
+nav.toc{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:.7rem 1rem .8rem;margin:1.3rem 0 .2rem;font-size:.92rem;max-width:72ch}
+nav.toc b{display:block;font-size:.84rem;font-weight:600;color:var(--fg2);margin-bottom:.3rem}
+nav.toc ul{list-style:none;margin:0;padding:0;columns:2;column-gap:1.8rem;max-width:none}nav.toc li{margin:0;padding:.14rem 0;break-inside:avoid;line-height:1.5}
+@media(max-width:640px){nav.toc ul{columns:1}}
+.chlist{margin:.1rem 0 1rem;font-size:.92rem}.chlist summary{font-size:.92rem}.chlist summary small{color:var(--fg3);margin-left:.4rem}
+.chlist ol,.chlist .box{list-style:none;margin:.5rem 0 .4rem;padding:.6rem 1rem .7rem;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:72ch}
+.chlist li{margin:0;padding:.16rem 0;line-height:1.5}.chlist li small{color:var(--fg3);margin-left:.35rem;white-space:nowrap}
+.chlist a[aria-current]{color:var(--fg);font-weight:600}.chlist p{margin:.3rem 0 0;font-size:.88rem}
+.chlist .tree,.chlist .tree ul{list-style:none;margin:0;padding:0}.chlist .tree>li{padding:.3rem 0}.chlist .tree>li>a{font-weight:600}
+.chlist .tree ul{padding-left:1rem;font-size:.95em}.chlist .box b{display:block;margin:.7rem 0 .1rem;font-size:.84rem;font-weight:600;color:var(--fg2);border-top:1px solid var(--line2);padding-top:.6rem}
+.totoc{position:fixed;right:.9rem;bottom:.9rem;z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow)}
+.tolang{position:fixed;bottom:.9rem;right:calc(.9rem + var(--tocw,0px));z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.tolang.show{opacity:1;visibility:visible}.tolang:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.totoc:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.navjs .totoc{opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.navjs .totoc.show{opacity:1;visibility:visible}
+@media print{.totoc,.tolang,.hx{display:none}}
+</style></head><body>
+<header><a class="brand" href="index.html">원전으로 읽는 경제사상사</a><nav><a href="index.html">처음</a><a href="index.html#pages" class="on">면</a><a href="method.html">방법</a></nav>
+<div class="right"><a class="hub" href="https://bowonkwon.github.io/">공개 자료 허브</a><button id="theme" class="theme" type="button" aria-label="테마">◑</button><a class="lang" href="../en/walras.html">English</a></div></header>
+<main><p class="eyebrow">17면 가운데 12번째 · 레옹 왈라스</p><h1>레옹 왈라스 『순수정치경제학 요론』 14–18강 — 라레테(희소성)</h1><dl class="meta"><dt>저작</dt><dd>『순수정치경제학 요론』 1874 14·15·18강</dd><dt>기준 본문</dt><dd>초판 1874(–77)</dd><dt>대조</dt><dd>4판 1900</dd></dl><aside class="sum" aria-label="요약"><dl><dt>무엇을 보는 면인가</dt><dd>왈라스 『순수정치경제학 요론』 초판(1874)의 14·15·18강(효용 곡선·최대 만족·라레테)을 프랑스어 원문으로 읽고 4판(1900)과 대조해, 흔히 도는 통념 다섯 줄을 원문과 맞대 본다.</dd><dt>무엇이 보이는가</dt><dd>왈라스는 rareté(라레테, 흔히 「희소성」)를 「가진 양으로 채운 마지막 욕구의 강도」로 정의하고(14강, 80면) 「라레테는, 말하자면, 개인적」이라고 쓴다(18강, 102면). 초판 OCR에서 「marginal」은 한 번도 잡히지 않고, 서문은 한 달 전 알게 된 제번스의 교환 방정식이 자기 식과 「엄밀하게 같다」며 그 식의 우선권을 제번스에게 돌린다(vii–viii면). 「모색(tâtonnement)」은 OCR 검색으로 1874년 분책에서 한 번(127면), 1877년 둘째 분책에서 23번 잡힌다.</dd><dt>조심할 것</dt><dd>2판·3판은 대조하지 않았다. 그래서 4판에서 보이는 차이가 어느 판에서 생겼는지는 16강 끝 세 절(고센·제번스·Grenznutzen, 2판) 말고는 모른다.</dd></dl></aside><details class="chlist"><summary>면 목록 <small>17면 가운데 12번째</small></summary><ol><li><a href="quesnay.html">1. 경제표 — 프랑수아 케네</a></li><li><a href="smith-division-of-labour.html">2. 분업 — 애덤 스미스</a></li><li><a href="smith-price.html">3. 가격 — 애덤 스미스</a></li><li><a href="smith-invisible-hand.html">4. 보이지 않는 손 — 애덤 스미스</a></li><li><a href="malthus.html">5. 두 비율 — 토머스 로버트 맬서스</a></li><li><a href="say.html">6. 판로 — 장바티스트 세이</a></li><li><a href="ricardo.html">7. 외국 무역 — 데이비드 리카도</a></li><li><a href="mill.html">8. 소유 — 존 스튜어트 밀</a></li><li><a href="marx.html">9. 상품 — 카를 마르크스</a></li><li><a href="jevons.html">10. 효용과 교환 — 윌리엄 스탠리 제번스</a></li><li><a href="menger.html">11. 가치론 — 카를 멩거</a></li><li><a href="walras.html" aria-current="page">12. 라레테 — 레옹 왈라스</a> <small>지금 읽는 면</small></li><li><a href="marshall.html">13. 가위의 두 날 — 앨프리드 마셜</a></li><li><a href="pareto.html">14. 소득 곡선 — 빌프레도 파레토</a></li><li><a href="veblen.html">15. 과시적 소비 — 소스타인 베블런</a></li><li><a href="pigou.html">16. 사회적 순생산물 — 아서 세실 피구</a></li><li><a href="schumpeter.html">17. 창조적 파괴 — 조지프 슘페터</a></li></ol><p><a href="index.html#pages">면 목록</a></p></details><div class="prose"><nav class="toc" id="toc" aria-label="이 면의 절"><b>이 면의 절</b><ul><li><a href="#about">이 면에서 읽는 것</a></li><li><a href="#structure">14–18강의 짜임</a></li><li><a href="#preface">서문 — 제번스를 알게 된 한 달 (v–viii면)</a></li><li><a href="#utility">효용의 두 성분 (14강 §71–74, 77–79면)</a></li><li><a href="#rarete">라레테의 정의 (14강 §75, 80–81면)</a></li><li><a href="#maximum">최대 만족 정리 (15강 §76–81, 82–87면)</a></li><li><a href="#cause">라레테는 교환가치의 원인이고, 개인적이다 (18강 §96–98, 99–102면)</a></li><li><a href="#tatonnement">「모색」의 첫 자리 (22강 §124–127, 126–127면)</a></li><li><a href="#myths">통념 대 원문</a></li><li><a href="#editions">판 차이 — 1874 초판과 1900 4판</a></li><li><a href="#later">수치에 대하여</a></li><li><a href="#related">같은 사이트의 면</a></li><li><a href="#sources">출처</a></li></ul></nav><h2 id="about">이 면에서 읽는 것<a class="hx" href="#about" aria-label="‘이 면에서 읽는 것’ 절로 바로 가는 링크">#</a></h2>
+<p>왈라스(Léon Walras, 1834–1910)의 『순수정치경제학 요론, 또는 사회적 부의 이론』(Éléments d'économie politique pure, ou Théorie de la richesse sociale) 초판 가운데 2절 「교환의 수학적 이론」의 14강 「효용 또는 욕구 곡선」(77–81면), 15강 「최대 만족 정리」(82–87면), 18강 「라레테, 곧 교환가치의 원인에 관하여」(99–104면)를 읽는다. 16·17강(88–98면)은 요약하고, 서문(v–viii면)과 22강의 「모색」 대목(126–127면)을 함께 본다. 같은 사이트의 <a href="jevons.html">제번스</a>·<a href="menger.html">멩거</a> 면과 같은 물음을 다룬다.</p>
+<p><strong>원문.</strong> 기준 판은 초판이다(Lausanne: Imprimerie L. Corbaz &amp; Cie; Paris: Guillaumin &amp; Cie; Bâle: H. Georg, 1874, 서문 끝 「Lausanne, 30 juin 1874」). 초판은 두 분책으로 나왔다. 1–34강(1–208면)이 1874년, 35–64강(211–407면)이 둘째 분책이다(209–210면 자리에는 접힌 도판이 있다). 둘째 분책이 1877년에 나왔다는 것은 4판 서문의 문장(「La seconde partie de la première édition parut en 1877」, 1900, vii면)으로 확인했다. 이 면이 쓴 Harvard 소장본 스캔은 두 분책을 1874 표제 아래 한 권으로 묶었고 둘째 분책의 표제면은 없다. 판 차이 대조에는 4판(Lausanne: F. Rouge, 1900, 「QUATRIÈME ÉDITION」)을 썼다. 1954년 영역(Jaffé)은 번역자 판권이 남아 쓰지 않았다. 번역은 프랑스어 원문에서 직접 했다.</p>
+<p><strong>위치 표기.</strong> 강(Leçon)과 단락 번호(원문의 §번호) + 초판 면. 예: 18강 §98, 101면.</p>
+<p><strong>표기.</strong> 각 대목은 원문 · 옮김 · 풀이 순서다. 원문의 이탤릭은 옮기지 않았다. 「rareté」는 우리말로 옮기면 뜻이 좁아지거나 넓어지므로 「라레테」로 음역하고 처음 나올 때 풀이를 붙인다. 「OCR」은 스캔에서 기계로 읽어 낸 글자층을 말한다.</p>
+<p><strong>핵심 용어.</strong></p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>원어</th>
+<th>옮김</th>
+<th>위치</th>
+<th>메모</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>utilité d'extension (extensive)</td>
+<td>넓이의 효용</td>
+<td>14강 §71, 77면</td>
+<td>값이 0일 때 소비될 양. 잴 수 있다</td>
+</tr>
+<tr>
+<td>utilité d'intensité (intensive)</td>
+<td>세기의 효용</td>
+<td>14강 §72, 78면</td>
+<td>수요곡선의 기울기에 작용하는 것(두 상품의 세기의 효용이 함께 작용한다). 「잴 단위가 있다고 가정」한다(§74)</td>
+</tr>
+<tr>
+<td>utilité effective</td>
+<td>실효 효용</td>
+<td>14강 §75, 80면</td>
+<td>가진 양으로 채운 욕구의 총합(넓이)</td>
+</tr>
+<tr>
+<td>rareté</td>
+<td>라레테(마지막 충족 욕구의 강도)</td>
+<td>14강 §75, 80면</td>
+<td>「희소성」으로 흔히 옮긴다. 정의는 개인의 마지막 욕구 강도</td>
+</tr>
+<tr>
+<td>condition de satisfaction maximum</td>
+<td>최대 만족 조건</td>
+<td>서문 vii면, 15강</td>
+<td>라레테의 비 = 가격</td>
+</tr>
+<tr>
+<td>porteur</td>
+<td>보유자</td>
+<td>곳곳</td>
+<td>어떤 상품을 가지고 시장에 나온 사람</td>
+</tr>
+<tr>
+<td>tâtonnement</td>
+<td>모색</td>
+<td>22강 §126, 127면</td>
+<td>1874 분책에는 이 한 번</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="structure">14–18강의 짜임<a class="hx" href="#structure" aria-label="‘14–18강의 짜임’ 절로 바로 가는 링크">#</a></h2>
+<ol>
+<li>수요곡선의 뒤에 있는 원인을 찾는다(14강 §71).</li>
+<li>넓이의 효용, 세기의 효용, 가진 양을 가른다(§71–73).</li>
+<li>세기의 효용을 잴 단위가 있다고 가정한다(§74, 79면).</li>
+<li>라레테는 가진 양으로 채운 마지막 욕구의 강도다(§75, 80면).</li>
+<li>최대 만족 정리: 라레테의 비가 가격과 같을 때 만족이 가장 크다(15강 §80, 86면).</li>
+<li>그러므로 가격은 라레테의 비이고, 교환가치는 라레테에 비례한다(18강 §97, 101면).</li>
+<li>라레테가 교환가치의 원인이고, 라레테는 개인적이다(§98, 101–102면).</li>
+</ol>
+<p>왈라스는 9–13강에서 수요곡선과 가격을 먼저 다룬 뒤, 14강에서 「그 곡선은 어디서 오는가」로 거슬러 올라간다. 제번스가 효용에서, 멩거가 욕구 충족이 재화에 달려 있다는 의식(재화의 「Bedeutung」, 중요도)에서 시작해 교환으로 가는 것과 순서가 반대다. 18강 §98은 이 순서를 스스로 밝힌다(「arriver à la rareté en partant de la valeur d'échange」).</p>
+<h2 id="preface">서문 — 제번스를 알게 된 한 달 (v–viii면)<a class="hx" href="#preface" aria-label="‘서문 — 제번스를 알게 된 한 달 (v–viii면)’ 절로 바로 가는 링크">#</a></h2>
+<blockquote>
+<p>Ce demi-volume était entièrement rédigé et presque entièrement imprimé, et j'avais communiqué le principe de la théorie qui y est exposée à l'Académie des Sciences morales et politiques, à Paris¹, lorsqu'il y a un mois, j'ai eu connaissance d'un ouvrage sur le même sujet, intitulé : « The theory of Political Economy, » publié en 1871 chez Macmillan &amp; Cᵒ, à Londres, par M. W. Stanley Jevons, professeur d'économie politique à Manchester.</p>
+<p>il fait reposer toute cette application sur une formule fondamentale qu'il appelle équation d'échange, et qui est rigoureusement identique à celle qui me sert à moi-même de point de départ et que j'appelle condition de satisfaction maximum.</p>
+<p>C'est ce qui fait que je puis restituer, comme je le dois, à M. Jevons la priorité de sa formule, en conservant des droits sur quelques déductions importantes.</p>
+</blockquote>
+<p><strong>옮김.</strong> 이 반 권은 다 써 두었고 거의 다 인쇄된 상태였으며, 거기 펼친 이론의 원리를 파리의 도덕·정치과학 아카데미에 알린 뒤였는데, 한 달 전에 같은 주제를 다룬 책을 알게 되었다. 1871년 런던 맥밀런 사에서 맨체스터의 정치경제학 교수 W. 스탠리 제번스 씨가 낸 「The theory of Political Economy」다. … 그는 이 적용 전체를 그가 「교환 방정식」이라고 부르는 기본식 위에 세우는데, 그 식은 내가 출발점으로 삼고 「최대 만족 조건」이라고 부르는 식과 엄밀하게 같다. … 그래서 나는 마땅히 제번스 씨에게 그 식의 우선권을 돌려 드리고, 몇 가지 중요한 연역에 대한 권리만 지닌다(vii–viii면).</p>
+<p><strong>풀이.</strong> 아카데미 통지는 각주(본문의 「Paris¹」)가 1874년 1월 아카데미 회보 또는(ou) 『Journal des Économistes』 1874년 4월호를 보라고 적는다(vii면). 서문 날짜는 1874년 6월 30일이다(viii면). 「한 달 전」이므로 제번스를 안 것은 1874년 5월 말께가 된다(서문 날짜에서 센 것). 왈라스는 제번스가 「방법의 일반적·철학적 설명」에, 자기는 「교환의 수학적 이론」의 깊은 설명에 힘을 쏟았다고 나눈다. 제번스의 이름은 이 서문(vii–viii면)에만 있고 본문 64강에는 없다(검색 범위: OCR 전 면). 제번스의 교환 방정식은 <a href="jevons.html">제번스</a> 면에서 읽는다.</p>
+<h2 id="utility">효용의 두 성분 (14강 §71–74, 77–79면)<a class="hx" href="#utility" aria-label="‘효용의 두 성분 (14강 §71–74, 77–79면)’ 절로 바로 가는 링크">#</a></h2>
+<blockquote>
+<p>Supposons que ce rapport existe, et nous allons pouvoir nous rendre un compte exact et mathématique de l'influence respective de l'utilité d'extension, de l'utilité d'intensité et de la quantité possédée sur les prix. Je suppose donc qu'il existe un étalon de mesure de l'intensité des besoins ou de l'utilité intensive, commun non-seulement aux unités similaires d'une même espèce de la richesse mais aux unités différentes des espèces diverses de la richesse.</p>
+</blockquote>
+<p><strong>옮김.</strong> 이 관계가 있다고 가정하자. 그러면 넓이의 효용, 세기의 효용, 가진 양이 각각 가격에 미치는 영향을 정확하고 수학적으로 설명할 수 있다. 그러므로 나는 욕구의 세기, 곧 세기의 효용을 재는 기준 단위가 있다고 가정한다. 그 단위는 같은 종류의 부(富)의 비슷한 단위들에 공통일 뿐 아니라 여러 종류의 부의 서로 다른 단위들에도 공통이다(§74, 79면).</p>
+<p><strong>풀이.</strong> 처음 보기에는(au premier abord) 세기의 <strong>절대</strong> 효용(l'utilité absolue d'intensité)이 시간이나 공간과 직접 잴 수 있는 관계에 있지 않아 「우리를 벗어나」 분석을 더 밀고 나갈 수 없어 보인다고 먼저 말한 뒤(§74 첫머리), 측정 단위를 <strong>가정으로</strong> 들여온다. 이 관계가 있다고 가정하면 넓이의 효용·세기의 효용·가진 양이 가격에 미치는 영향을 「정확하고 수학적으로」(exact et mathématique) 설명할 수 있다고 하고(§74, 79면), 뒤의 라레테 곡선(그림 3)은 이 가정 위에 그린다. 넓이의 효용은 값이 0일 때 소비될 양이라 「잴 수 있는 크기」라고 하고(§71, 78면), 세기의 효용은 수요곡선의 기울기에 작용하는데, (A)의 수요곡선 기울기는 (A)의 세기의 효용뿐 아니라 (B)의 세기의 효용에도 달려 있다고 한다(§72, 78면). (1)이 가진 상대 상품 (B)의 양도 기울기에 작용한다(§73, 79면).</p>
+<h2 id="rarete">라레테의 정의 (14강 §75, 80–81면)<a class="hx" href="#rarete" aria-label="‘라레테의 정의 (14강 §75, 80–81면)’ 절로 바로 가는 링크">#</a></h2>
+<blockquote>
+<p>Et, en appelant rareté l'intensité du dernier besoin satisfait par une quantité possédée de marchandise, la courbe … serait la courbe de rareté en fonction de la quantité possédée de (B) pour le même individu.</p>
+<p>Il faut admettre, je le répète, que la rareté croît quand la quantité possédée décroît, et réciproquement.</p>
+</blockquote>
+<p><strong>옮김.</strong> 그리고 가진 상품의 양으로 채운 마지막 욕구의 강도를 라레테라고 부르면, 그 곡선은 같은 개인에게 (B)의 가진 양의 함수로서의 라레테 곡선이 될 것이다(§75, 80면). … 거듭 말하지만, 가진 양이 줄면 라레테는 커지고 그 반대도 그렇다는 것을 받아들여야 한다(81면).</p>
+<p><strong>풀이.</strong> 「utilité effective」(실효 효용)는 넓이, 라레테는 길이다. 왈라스의 그림(Fig. 3)은 세로축 Oq 에 양을, 가로축 Or 에 욕구의 강도를 놓으므로 라레테는 가로 길이로 나타난다(79–80면). 축을 바꾸어 놓고 보면 제번스의 총효용·최종 효용도 구분(<a href="jevons.html">제번스</a>)과 같은 짜임이다. 「Il faut admettre」(받아들여야 한다)라고 쓰듯, 라레테가 양과 반대로 움직인다는 것도 증명이 아니라 전제로 둔다.</p>
+<h2 id="maximum">최대 만족 정리 (15강 §76–81, 82–87면)<a class="hx" href="#maximum" aria-label="‘최대 만족 정리 (15강 §76–81, 82–87면)’ 절로 바로 가는 링크">#</a></h2>
+<blockquote>
+<p>Deux marchandises étant données sur un marché, la satisfaction maximum des besoins, ou le maximum d'utilité effective, a lieu, pour chaque porteur, lorsque le rapport des intensités des derniers besoins satisfaits, ou le rapport des raretés, est égal au prix.</p>
+</blockquote>
+<p><strong>옮김.</strong> 한 시장에 두 상품이 주어졌을 때, 각 보유자에게 욕구의 최대 만족, 곧 실효 효용의 최대는 마지막으로 채운 욕구들의 강도의 비, 곧 라레테의 비가 가격과 같을 때 이루어진다(§80, 86면).</p>
+<p><strong>풀이.</strong> 증명은 교환을 s 번의 작은 교환으로 쪼개 각 단계의 득실을 넓이로 비교하는 기하 논증이다(§77–79, 83–86면). 같은 §80은 등식에 이르기 전까지는 라레테가 「가격 × 상대 라레테」보다 작은 쪽을 팔고 큰 쪽을 사는 것이 이롭다고 덧붙인다. 곡선이 끊겨 있으면 교환량이 일정 범위에서 정해지지 않을 수 있다는 단서도 있다(87면). 이어지는 §81은 이 조건에서 수요곡선의 식을 끌어내고, 효용 곡선의 식을 알 수 없으므로 수요곡선은 「경험적」이라고 한다(87면). 16·17강(88–98면)은 수요곡선의 모양과 두 상품 교환의 일반 해를 다룬다(이 면에서는 문장 단위로 읽지 않았다).</p>
+<h2 id="cause">라레테는 교환가치의 원인이고, 개인적이다 (18강 §96–98, 99–102면)<a class="hx" href="#cause" aria-label="‘라레테는 교환가치의 원인이고, 개인적이다 (18강 §96–98, 99–102면)’ 절로 바로 가는 링크">#</a></h2>
+<blockquote>
+<p>Les prix courants ou prix d'équilibre sont égaux aux rapports des raretés. Soit autrement : Les valeurs d'échange sont proportionnelles aux raretés.</p>
+<p>il est certain que la rareté est la cause de la valeur d'échange. La valeur d'échange est un fait relatif; la rareté est un fait absolu.</p>
+<p>La rareté, pourrait-on dire, est individuelle. C'est seulement en ce qui concerne tel ou tel individu qu'on peut, … définir la rareté la dérivée de l'utilité effective par rapport à la quantité possédée, exactement comme on définit la vitesse la dérivée de l'espace parcouru par rapport au temps employé à le parcourir.</p>
+</blockquote>
+<p><strong>옮김.</strong> 시장 가격, 곧 균형 가격은 라레테의 비와 같다. 달리 말하면, 교환가치는 라레테에 비례한다(§97, 101면). … 라레테가 교환가치의 원인임은 확실하다. 교환가치는 상대적 사실이고, 라레테는 절대적 사실이다(§98, 101면). … 라레테는 개인적이라고 할 수 있다. 오직 이런저런 개인에 대해서만, … 라레테를 가진 양에 대한 실효 효용의 도함수로 정의할 수 있다. 속도를 걸린 시간에 대한 지나간 거리의 도함수로 정의하는 것과 꼭 같다(§98, 102면).</p>
+<p><strong>풀이.</strong> 「pourrait-on dire」(말하자면)라는 한정이 붙어 있다. 「상품 (A)의 라레테」라는 것은 없고 보유자 (1), (2), (3)…의 라레테가 있을 뿐이라고 같은 면에서 적는다. §98은 이 라레테가 1절(21단락)에서 「효용과 수량 제한」의 이중 조건으로 정의한 라레테와 「엄밀히 같다」고 한다. 1절의 라레테도 일상어의 「드묾」이 아니다. §22는 이것이 역학의 「속도」 같은 과학의 뜻이라 라레테와 풍부함이 서로 맞서지 않고, 유용하고 양이 제한되어 있으면 드물다(rare)고 한다(24면). 14강의 라레테는 그것을 개인의 마지막 욕구 강도라는 크기로 바꾼 것이다. 가격의 변화는 네 원인, 곧 두 상품 각각의 효용과 가진 양의 변화 가운데 하나 이상에서 온다고 한다(§99, 102면). 이 사정들은 실제로 정하기는 다소 어려울 수 있지만 「이론적으로는」 불가능하다고 할 까닭이 없고, 교환자 모두에게 부분 수요곡선의 요소를 차례로 묻는 조사(enquête)가 문제를 밝혀 줄 것이라고 한다(103면).</p>
+<h2 id="tatonnement">「모색」의 첫 자리 (22강 §124–127, 126–127면)<a class="hx" href="#tatonnement" aria-label="‘「모색」의 첫 자리 (22강 §124–127, 126–127면)’ 절로 바로 가는 링크">#</a></h2>
+<blockquote>
+<p>Il s'agit de fonder sur le fait de cette détermination sans calcul une méthode de résolution par tâtonnement des équations d'égalité de l'offre et de la demande totales.</p>
+</blockquote>
+<p><strong>옮김.</strong> 계산 없이 (각 교환자의 수요·공급이) 정해진다는 이 사실 위에, 총공급과 총수요가 같다는 방정식들을 모색으로 푸는 방법을 세우는 것이 과제다(§126, 127면).</p>
+<p><strong>풀이.</strong> 22강 「균형 가격 성립의 법칙」은 여러 상품의 교환이다. §126은 가격을 「우연히(au hasard)」 외칠(crier) 수밖에 없다고 하고(127면), 강 머리의 요지는 수요가 공급보다 크면 가격을 비례해 올리고 작으면 내린다는 규칙을 적는다(126면). 「tâtonnement」이라는 낱말 자체는 1874 분책(1–208면)에서 이 한 번뿐이다(검색 범위: OCR 전 면, 127면은 그림으로 확인). 나머지 23번은 둘째 분책의 생산·자본 시장(252–310면)과 독점(378–379면)에 있다.</p>
+<h2 id="myths">통념 대 원문<a class="hx" href="#myths" aria-label="‘통념 대 원문’ 절로 바로 가는 링크">#</a></h2>
+<p>판정 기호: ✅ 원문과 맞다 · ⚠️ 일부만 맞거나 원문의 한정이 빠졌다 · ❌ 원문과 반대이거나 원문에 근거가 없다 · ❓ 이 면의 자료로는 판정하지 않는다. 「판」 칸은 판정에 쓴 판을 적는다(「1874 ↔ 1900」은 초판과 4판을 견주었다는 뜻).</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>번호</th>
+<th>통념</th>
+<th>원문 (위치)</th>
+<th>판</th>
+<th>판정</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>왈라스는 「한계효용(utilité marginale)」으로 가치를 설명했다</td>
+<td>1874–77 초판 전문에 「marginal」이 없다(검색 범위: Harvard 사본 OCR 전 면, UC 사본 OCR 로 다시 셈). 그의 말은 「rareté … l'intensité du dernier besoin satisfait」(14강 §75, 80면). 4판(1900)에도 「utilité marginale」은 없고 「marginal」은 「productivité marginale」(생산성)에만 쓰인다(4판 OCR 전 면)</td>
+<td>1874 ↔ 1900</td>
+<td>❌ 초판의 말은 rareté 다. 4판은 오스트리아 학자들의 말 「Grenznutzen」을 「utilité-limite」로 풀어 소개한다(1900, 172면)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>제번스·멩거·왈라스가 같은 이론을 서로 모른 채 동시에 발견했다</td>
+<td>1874 서문: 거의 인쇄가 끝난 「한 달 전」 제번스의 책을 알았고, 기본식이 「rigoureusement identique」라며 우선권을 제번스에게 돌린다(vii–viii면). 4판 서문: 「théorie produite presque simultanément par Jevons, M. Menger et moi」(1900, xvi면), 멩거는 「indépendamment de nous trois, en 1872」(vii면). 4판 16강 끝 세 단락(고센·제번스·Grenznutzen)은 「2판에서 더한 것」이고, 초판 본문에서 세 저작을 인용하지 않은 것은 「그 존재를 전혀 몰랐기」 때문이라고 각주에 적는다(1900, 172면)</td>
+<td>1874 ↔ 1900</td>
+<td>⚠️ 「거의 동시·독립」은 왈라스 자신이 4판(1900)에서 정리한 서술이다. 1874 책이 나올 때 그는 제번스를 알았고 서문에서 그렇게 밝혔다. 방법도 다르다. 왈라스는 수요곡선에서 거슬러 올라가 효용으로 가고(원문 14강 §73–74), 효용 측정 단위를 가정으로 둔다(§74). 세 사람을 한 묶음으로 보는 서술사 비판은 Jaffé(1976)(초록만 확인)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>「모색(tâtonnement)」은 1874 초판의 교환 이론부터 있었다</td>
+<td>1874 분책(1–34강)에는 낱말이 한 번, 22강 §126 「une méthode de résolution par tâtonnement」(127면). 같은 강 요지에 「수요 &gt; 공급이면 가격을 비례해 올린다」(126면). 나머지 23회는 1877 분책(252–379면). 4판 글자층에서는 47회(서문 포함, 오독이 있어 대략치)</td>
+<td>1874 ↔ 1877 ↔ 1900</td>
+<td>⚠️ 낱말과 가격 조정 규칙은 1874 분책에 있다. 가격 조정 규칙은 두 상품 교환에서 이미 나오고(12강 69면 — 수요가 공급보다 큰 상품은 값이 오르고 그 반대는 내린다), 낱말은 한 번뿐이며 여러 상품 교환(22강)에서 처음 나온다. 1877 분책의 23회는 생산·자본 시장의 모색과, 기업가가 이윤이 가장 큰 값을 찾는 「tâtonnement」(378–379면)이다. 4판 서문은 생산의 예비 모색을 「실제로가 아니라 bons(증서) 위에서」 하는 것으로 바꾸었다고 적는다(1900 서문, 글자층 기준)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>왈라스는 가격을 외치는 경매인(auctioneer) 한 명을 상정했다</td>
+<td>1874: 경쟁이 가장 잘 조직된 시장은 「agents de change, courtiers de commerce, crieurs」 같은 중개인이 매매를 한데 모아 조건을 알리고 외쳐(à la criée) 거래하는 시장이라고 한다(9강, 48면). 중개인이 없는 큰 시장(「même sans courtiers ni crieurs」)에서도 몇 분 만에 균형 가격이 정해지는 것을 볼 수 있다고도 한다(12강, 69면). 「commissaire」(경매사)는 초판 전문에 없다(검색 범위: OCR 전 면)</td>
+<td>1874 초판(1–208면)</td>
+<td>⚠️ 원문의 모델은 실제 거래소의 여러 중개인이다. 가격을 외치는 「한 사람」이라는 말은 이 판에 없다. 「경매인」 독해가 언제 누구에게서 나왔는지는 이 면에서 확인하지 않았다</td>
+</tr>
+<tr>
+<td>5</td>
+<td>rareté(희소성)는 재화가 세상에 드물다는 객관적 사실이다</td>
+<td>「l'intensité du dernier besoin satisfait par une quantité possédée de marchandise」(14강 §75, 80면). 「il n'y a rien qui soit la rareté de la marchandise (A)」 … 「La rareté, pourrait-on dire, est individuelle」(18강 §98, 102면)</td>
+<td>1874 초판</td>
+<td>❌ 왈라스의 rareté 는 세상에 드묾이 아니다. 1절(§21)의 정의는 효용 + 수량 제한이고, §22는 이것이 일상어가 아니라 과학의 뜻이며 희소와 풍부는 서로 반대가 아니라고 밝힌다(24면). 풍부한 재화도 이 뜻으로는 희소하다. 이론의 크기로서의 라레테는 보유자 한 사람이 가진 양으로 채운 마지막 욕구의 강도이고(§75, 80면), 왈라스는 둘이 「엄밀히 같다」고 하며(§98, 101면), 재화 하나에 공통된 라레테는 없고 라레테는 개인적이라고 한다(102면). 우리말 「희소성」으로만 옮기면 뒤의 뜻이 사라진다</td>
+</tr>
+</tbody>
+</table></div>
+<p>4판(1900) 부분(1–3번)은 면 그림·글자층으로 확인했지만 독립 검토자의 블라인드 대조는 거치지 않았다. 1874–77 초판 부분은 블라인드 대조를 거쳤다.</p>
+<h2 id="editions">판 차이 — 1874 초판과 1900 4판<a class="hx" href="#editions" aria-label="‘판 차이 — 1874 초판과 1900 4판’ 절로 바로 가는 링크">#</a></h2>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>대목</th>
+<th>초판(1874)</th>
+<th>4판(1900)</th>
+<th>확인</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>라레테 정의(§75)</td>
+<td>「par une quantité <strong>possédée</strong> de marchandise」(80면)</td>
+<td>「par une quantité <strong>consommée</strong> de marchandise」(76면)</td>
+<td>두 판 그림</td>
+</tr>
+<tr>
+<td>도함수 정의</td>
+<td>18강 §98(102면)에 속도의 비유와 함께</td>
+<td>§75(76면)에 r = φ(q) = Φ′(q) 식으로 앞당겨 둠</td>
+<td>두 판 그림</td>
+</tr>
+<tr>
+<td>고센·제번스·멩거</td>
+<td>본문에 없음. 서문에 제번스</td>
+<td>16강 끝에 고센·제번스·「Grenznutzen」 단락. 각주: 2판에서 더했다(172면)</td>
+<td>4판 그림</td>
+</tr>
+<tr>
+<td>둘째 분책 연도</td>
+<td>이 사본에 표시 없음</td>
+<td>「parut en 1877」(vii면)</td>
+<td>4판 그림</td>
+</tr>
+<tr>
+<td>tâtonnement 출현</td>
+<td>1874 분책 1회, 1877 분책 23회</td>
+<td>47회(글자층, 서문 포함)</td>
+<td>글자층 셈</td>
+</tr>
+</tbody>
+</table></div>
+<p>위 표의 「4판」 면은 4판 원판의 인쇄 면이다. 2판·3판은 대조하지 않았다(간행 연도도 이 면에서 확인하지 않았다). 그래서 4판에서 보이는 차이가 어느 판에서 생겼는지는 각주가 밝힌 16강 끝 세 절(고센·제번스·Grenznutzen, 2판) 말고는 모른다.</p>
+<p>27강은 가치의 기원에 관한 세 학설 가운데 「옳은 것은 뷔를라마키와 나의 아버지 A.-A. 왈라스의 학설」이라 하고(§155, 157면), 아버지의 1831년 책 『De la nature de la richesse et de l'origine de la valeur』가 라레테 학설을 경제학에 「실제로 들여왔다」고 적는다(162면). 1874 초판의 문장이다(4판에서의 변화는 대조하지 않았다).</p>
+<h2 id="later">수치에 대하여<a class="hx" href="#later" aria-label="‘수치에 대하여’ 절로 바로 가는 링크">#</a></h2>
+<p>왈라스는 세기의 효용을 재는 단위를 가정하고(§74), 가격 변화의 원인들은 교환자에게 묻는 조사로 밝힐 수 있고 「이론적으로」 불가능하지 않다고만 말한다(§99, 103면). 그가 말한 조사를 실제로 한 현대 측정은 이 면에서 다루지 않는다. 일반균형의 계산 가능성·안정성 문제도 이 면의 범위 밖이다.</p>
+<h2 id="related">같은 사이트의 면<a class="hx" href="#related" aria-label="‘같은 사이트의 면’ 절로 바로 가는 링크">#</a></h2>
+<ul>
+<li><a href="jevons.html">제번스 『정치경제학 이론』 3–4장 — 효용과 교환</a></li>
+<li><a href="menger.html">멩거 『국민경제학 원리』 3장 — 가치론</a></li>
+<li><a href="pareto.html">파레토 『정치경제학 강의』 — 소득 곡선과 오펠리미테 최대</a></li>
+<li><a href="smith-price.html">스미스 『국부론』 1권 5–7장 — 가격</a></li>
+<li><a href="method.html">판을 정한 방법</a></li>
+</ul>
+<h2 id="sources">출처<a class="hx" href="#sources" aria-label="‘출처’ 절로 바로 가는 링크">#</a></h2>
+<p><strong>원문</strong>
+- Léon Walras, <em>Éléments d'économie politique pure, ou Théorie de la richesse sociale</em>, Lausanne: L. Corbaz; Paris: Guillaumin; Bâle: H. Georg, 1874(초판, 35–64강은 1877 분책). Harvard College Library 소장본 Google 스캔, Internet Archive — <a href="https://archive.org/details/lmentsdconomiep01walrgoog">https://archive.org/details/lmentsdconomiep01walrgoog</a> . vii·48·79·80·86·101·102·127면은 면 그림으로 대조했다. 낱말 찾기와 셈에는 같은 사본의 OCR 글자층을 썼다.
+- 같은 책 4판(「QUATRIÈME ÉDITION」), Lausanne: F. Rouge; Paris: F. Pichon, 1900. 쓴 사본(Columbia University Libraries 마이크로필름 스캔)은 대조용으로만 썼고 면 그림을 싣지 않는다. 표제면·vii·xvi·76·172면은 면 그림으로 대조했다.</p>
+<p><strong>뒤의 연구</strong>
+- Jaffé, W. (1976). Menger, Jevons and Walras De-Homogenized. <em>Economic Inquiry</em>, 1976년 12월호. doi:10.1111/j.1465-7295.1976.tb00439.x — 서지·초록 확인.</p>
+<p><strong>대조하지 않은 것</strong>
+- 2판·3판의 간행 연도와 문언, 「bons」 문장의 4판 면(그림을 확인하지 않았다).
+- 「경매인」 독해의 출처.
+- 16·17강(88–98면)의 문장 단위 대조.
+- Jaffé(1976) 본문.</p><a class="totoc" href="#toc" aria-label="이 면의 절 목록으로">↑ 목차</a></div><nav class="pn"><a rel="prev" href="menger.html"><small>앞 면</small>가치론 — 카를 멩거</a><a rel="next" href="marshall.html"><small>다음 면</small>가위의 두 날 — 앨프리드 마셜</a></nav></main>
+<footer>원전으로 읽는 경제사상사 · 판 1.0 · 생성 2026-12-04 · <a href="https://github.com/BowonKwon/Economic-Classics-Original">GitHub</a> · 공개 자료 허브 <a href="https://bowonkwon.github.io/">bowonkwon.github.io</a></footer>
+<script>(function(){var k="eco-theme",r=document.documentElement,b=document.getElementById("theme");function ap(v){if(v)r.setAttribute("data-theme",v);else r.removeAttribute("data-theme");if(b)b.textContent=v==="dark"?"\u263E":v==="light"?"\u2600":"\u25D1"}var cur="";try{cur=localStorage.getItem(k)||""}catch(e){}ap(cur);if(b)b.addEventListener("click",function(){cur=cur===""?"light":cur==="light"?"dark":"";try{if(cur)localStorage.setItem(k,cur);else localStorage.removeItem(k)}catch(e){}ap(cur)})})();
+(function(){var f=document.querySelector(".vf");if(!f)return;f.hidden=false;var rows=document.querySelectorAll("#mt tbody tr");f.addEventListener("click",function(e){var t=e.target.closest("button");if(!t)return;var v=t.getAttribute("data-v");f.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===t?"true":"false")});rows.forEach(function(r){r.hidden=!!v&&r.getAttribute("data-v")!==v})})})();(function(){var d=document,r=d.documentElement,h=d.querySelector("header"),SF=900,m=SF&&window.matchMedia?matchMedia("(min-width:"+SF+"px)"):null;r.classList.add("navjs");function gap(){var on=h&&m&&m.matches&&window.CSS&&CSS.supports&&CSS.supports("overflow-x","clip");r.style.setProperty("--hh",on?(h.offsetHeight+12)+"px":".9rem")}gap();addEventListener("resize",gap);addEventListener("load",gap);var c=d.querySelector("nav.toc"),p=d.querySelector(".totoc");function pill(){p.classList.toggle("show",c.getBoundingClientRect().bottom<0)}if(c&&p){addEventListener("scroll",pill,{passive:true});addEventListener("resize",pill);pill()}var hl=d.querySelector("header a.lang,header .lang a");if(h&&hl){var fl=d.createElement("a");fl.className="tolang";fl.href=hl.getAttribute("href");fl.textContent=hl.textContent;d.body.appendChild(fl);function lp(){var off=h.getBoundingClientRect().bottom<0;fl.classList.toggle("show",off);r.style.setProperty("--tocw",p&&p.classList.contains("show")?(p.offsetWidth+8)+"px":"0px")}addEventListener("scroll",lp,{passive:true});addEventListener("resize",lp);lp()}var ls=d.querySelectorAll("header a.lang,header .lang a,a.tolang");for(var i=0;i<ls.length;i++)(function(l){l.addEventListener("click",function(){if(location.hash&&(l.getAttribute("href")||"").indexOf("http")!==0)l.href=l.href.split("#")[0]+location.hash})})(ls[i])})();</script></body></html>
