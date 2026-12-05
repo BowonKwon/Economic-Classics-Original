@@ -2,7 +2,7 @@
 
 경제학 고전 열다섯 사람의 저작 열일곱 대목을 원판 스캔에서 읽고, 그 대목을 두고 흔히 하는 말 70줄을 원문과 맞대 보는 사이트입니다. 케네의 『경제표』(1759)에서 슘페터의 『자본주의·사회주의·민주주의』(1942)까지, 면마다 원문을 옮기고 풀이를 붙인 뒤 「통념 대 원문」 표로 견줍니다. 번역은 원문에서 직접 했습니다.
 
-A site that reads seventeen passages by fifteen economists in scans of their original editions, and sets 70 things commonly said about those passages against the original text. From Quesnay's *Tableau économique* (1759) to Schumpeter's *Capitalism, Socialism and Democracy* (1942), each page quotes the original, adds a commentary and compares the common claims with the text in a table. The translations are made directly from the originals.
+A site that reads seventeen passages by fifteen economists in scans of their original editions, and sets 70 things commonly said about those passages against the original text. From Quesnay's *Tableau économique* (1759) to Schumpeter's *Capitalism, Socialism, and Democracy* (1942), each page quotes the original, adds a commentary and compares the common claims with the text in a table. The translations are made directly from the originals.
 
 - 사이트 · Site: https://bowonkwon.github.io/Economic-Classics-Original/
 - 한국어 · Korean: https://bowonkwon.github.io/Economic-Classics-Original/ko/
@@ -28,7 +28,7 @@ A site that reads seventeen passages by fifteen economists in scans of their ori
 | 파레토 · Pareto | 『정치경제학 강의』 1896–97 · *Cours d'économie politique* 1896–97 | 1권 1896 · 2권 1897 · vol. 1 1896, vol. 2 1897 |
 | 베블런 · Veblen | 『유한계급론』 1899 1·3·4·6장 · *Theory of the Leisure Class* 1899, ch. 1, 3, 4, 6 | 초판 1899 · 1st ed. 1899 |
 | 피구 · Pigou | 『후생경제학』 1920 2부 6장 · *Economics of Welfare* 1920, Part II, ch. 6 | 초판 1920 · 1st ed. 1920 |
-| 슘페터 · Schumpeter | 『자본주의·사회주의·민주주의』 1942 7–8장 · *Capitalism, Socialism and Democracy* 1942, ch. 7–8 | Harper 판(판권 1942) · Harper edition (copyright 1942) |
+| 슘페터 · Schumpeter | 『자본주의·사회주의·민주주의』 1942 7–8장 · *Capitalism, Socialism, and Democracy* 1942, ch. 7–8 | Harper 판(판권 1942) · Harper edition (copyright 1942) |
 
 판을 고른 방법, 면 표기, 판정 기호, 판권 기준은 사이트의 「판을 정한 방법」 면에 있습니다. · How the editions were chosen, the locators, the verdict symbols and the copyright criteria are on the site's Method page.
 
@@ -55,6 +55,7 @@ Keynes's *General Theory* (1936) is not in this version because it may still be 
 | 판 · Version | 날짜 · Date | 바뀐 것 · Changes |
 |---|---|---|
 | 1.0 | 2026-12-04 | 첫 공개 · First release |
+| 1.0.1 | 2026-12-05 | 슘페터 면: 읽은 사본의 판권면 인쇄 부호 「L-S」를 1943년 11월 인쇄로 읽고 근거를 적음. 책 제목을 표제면대로 *Capitalism, Socialism, and Democracy* 로 · Schumpeter page: the printing code "L-S" on the copyright page of the copy read is read as November 1943, with its source; the title follows the title page, *Capitalism, Socialism, and Democracy* |
 
 ## 라이선스 · License
 
