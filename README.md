@@ -7,6 +7,7 @@ A site that reads seventeen passages by fifteen economists in scans of their ori
 - 사이트 · Site: https://bowonkwon.github.io/Economic-Classics-Original/
 - 한국어 · Korean: https://bowonkwon.github.io/Economic-Classics-Original/ko/
 - English: https://bowonkwon.github.io/Economic-Classics-Original/en/
+- 같은 시리즈 · In the same series: 원전으로 읽는 통계학사 · *Statistics in the Original* — https://bowonkwon.github.io/Statistics-in-the-Original/; 원전으로 읽는 지식재산 제도사 · *Intellectual Property in the Original* — https://bowonkwon.github.io/Intellectual-Property-in-the-Original/
 
 ## 면 · Pages
 
@@ -56,6 +57,7 @@ Keynes's *General Theory* (1936) is not in this version because it may still be 
 |---|---|---|
 | 1.0 | 2026-12-04 | 첫 공개 · First release |
 | 1.0.1 | 2026-12-05 | 슘페터 면: 읽은 사본의 판권면 인쇄 부호 「L-S」를 1943년 11월 인쇄로 읽고 근거를 적음. 책 제목을 표제면대로 *Capitalism, Socialism, and Democracy* 로 · Schumpeter page: the printing code "L-S" on the copyright page of the copy read is read as November 1943, with its source; the title follows the title page, *Capitalism, Socialism, and Democracy* |
+| 1.0.2 | 2026-12-05 | 바닥글에 같은 시리즈의 다른 두 사이트 링크 · Footer links to the other two sites of the series |
 
 ## 라이선스 · License
 
