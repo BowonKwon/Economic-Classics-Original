@@ -59,6 +59,7 @@ Keynes's *General Theory* (1936) is not in this version because it may still be 
 | 1.0.1 | 2026-12-05 | 슘페터 면: 읽은 사본의 판권면 인쇄 부호 「L-S」를 1943년 11월 인쇄로 읽고 근거를 적음. 책 제목을 표제면대로 *Capitalism, Socialism, and Democracy* 로 · Schumpeter page: the printing code "L-S" on the copyright page of the copy read is read as November 1943, with its source; the title follows the title page, *Capitalism, Socialism, and Democracy* |
 | 1.0.2 | 2026-12-05 | 바닥글에 같은 시리즈의 다른 두 사이트 링크 · Footer links to the other two sites of the series |
 | 1.0.3 | 2026-12-05 | 리카도 면과 스미스 「보이지 않는 손」 면: 연구 설계 표의 통계 용어(OLS, 표준오차, 군집, 고정효과, Tobit, 도구변수, 2SLS)를 풀어 적음 · Ricardo page and Smith "invisible hand" page: the statistical terms in the research-design tables (OLS, standard error, clustering, fixed effects, Tobit, instrumental variable, 2SLS) are explained |
+| 1.0.4 | 2026-12-21 | 모든 면: 처음 나오는 이름 · 약칭 · 서지 용어(편자, Econlib, GAEZ, NBER, 표제면 · 판권면, OCR 등)와 옛 단위 · 경제학 용어에 짧은 풀이를 붙임. 첫 면 요약에 판정하지 않은 줄(❓) 수를 함께 적음. 방법 면 「1962. 12. 31.」 날짜가 번호 목록으로 바뀌어 보이지 않던 것을 고침 · All pages: short glosses for names, abbreviations and bibliographic terms at their first appearance (editors, Econlib, GAEZ, NBER, OCR and others), and for old units and economic terms. The summary on the first page now also gives the number of lines not judged (❓). On the Korean method page, the date "1962. 12. 31.", which had been turned into a numbered list and lost, is fixed |
 
 ## 라이선스 · License
 
