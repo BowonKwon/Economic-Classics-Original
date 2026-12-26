@@ -7,7 +7,7 @@ A site that reads seventeen passages by fifteen economists in scans of their ori
 - 사이트 · Site: https://bowonkwon.github.io/Economic-Classics-Original/
 - 한국어 · Korean: https://bowonkwon.github.io/Economic-Classics-Original/ko/
 - English: https://bowonkwon.github.io/Economic-Classics-Original/en/
-- 같은 시리즈 · In the same series: 원전으로 읽는 통계학사 · *Statistics in the Original* — https://bowonkwon.github.io/Statistics-in-the-Original/; 원전으로 읽는 지식재산 제도사 · *Intellectual Property in the Original* — https://bowonkwon.github.io/Intellectual-Property-in-the-Original/
+- 같은 시리즈 · In the same series: 원전으로 읽는 통계학사 · *Statistics in the Original* — https://bowonkwon.github.io/Statistics-in-the-Original/; 원전으로 읽는 지식재산 제도사 · *Intellectual Property in the Original* — https://bowonkwon.github.io/Intellectual-Property-in-the-Original/; 원전으로 읽는 『페더럴리스트』 · *The Federalist in the Original* — https://bowonkwon.github.io/Federalist-in-the-Original/
 
 ## 면 · Pages
 
@@ -60,6 +60,7 @@ Keynes's *General Theory* (1936) is not in this version because it may still be 
 | 1.0.2 | 2026-12-05 | 바닥글에 같은 시리즈의 다른 두 사이트 링크 · Footer links to the other two sites of the series |
 | 1.0.3 | 2026-12-05 | 리카도 면과 스미스 「보이지 않는 손」 면: 연구 설계 표의 통계 용어(OLS, 표준오차, 군집, 고정효과, Tobit, 도구변수, 2SLS)를 풀어 적음 · Ricardo page and Smith "invisible hand" page: the statistical terms in the research-design tables (OLS, standard error, clustering, fixed effects, Tobit, instrumental variable, 2SLS) are explained |
 | 1.0.4 | 2026-12-21 | 모든 면: 처음 나오는 이름 · 약칭 · 서지 용어(편자, Econlib, GAEZ, NBER, 표제면 · 판권면, OCR 등)와 옛 단위 · 경제학 용어에 짧은 풀이를 붙임. 첫 면 요약에 판정하지 않은 줄(❓) 수를 함께 적음. 방법 면 「1962. 12. 31.」 날짜가 번호 목록으로 바뀌어 보이지 않던 것을 고침 · All pages: short glosses for names, abbreviations and bibliographic terms at their first appearance (editors, Econlib, GAEZ, NBER, OCR and others), and for old units and economic terms. The summary on the first page now also gives the number of lines not judged (❓). On the Korean method page, the date "1962. 12. 31.", which had been turned into a numbered list and lost, is fixed |
+| 1.0.5 | 2026-12-27 | 바닥글의 같은 시리즈 링크에 「원전으로 읽는 『페더럴리스트』」를 더함 · The footer's series links now include The Federalist in the Original |
 
 ## 라이선스 · License
 
